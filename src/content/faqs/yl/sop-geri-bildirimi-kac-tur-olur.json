@@ -1,0 +1,10 @@
+{
+  "q": "SOP geri bildirimi kaç tur olur?",
+  "a": "Kapsama göre değişir; amaç metni öğrencinin gerçek hikâyesiyle güçlendirmek ve programla uyumunu netleştirmektir. Geri bildirim dil, yapı, odak ve argüman düzeyinde yapılır.",
+  "scope": [
+    "/yuksek-lisans/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

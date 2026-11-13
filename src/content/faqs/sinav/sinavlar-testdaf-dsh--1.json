@@ -1,0 +1,10 @@
+{
+  "q": "TestDaF sınavı nedir ve kimler girer?",
+  "a": "TestDaF, Almanca eğitim veren programlara başvururken dil kanıtı olarak kullanılan, üniversite hayatına yönelik bir sınavdır. Okuma, dinleme, yazma ve konuşma olmak üzere dört bölümden oluşur. Almanya’daki üniversiteler tarafından tanınır; hangi sınavı kabul ettiğini hedef üniversite belirler.",
+  "scope": [
+    "/sinavlar/testdaf-dsh/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

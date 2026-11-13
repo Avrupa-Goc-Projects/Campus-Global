@@ -1,0 +1,54 @@
+{
+  "campus": "kings-education-brighton",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Kings Education, Kings English Prices sayfası, Brighton bölümü (Tuition, Accommodation, Supplements and other charges tabloları, 2027 sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 85 }],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon, düşük sezon (yaz yüksek sezonunda haftada 305 GBP)", "perWeek": 270 },
+    { "type": "Oxford Place rezidansı (okulun içinde), tek kişilik özel banyolu (en-suite) oda, yarım pansiyon, düşük sezon (yüksek sezonda haftada 510 GBP)", "perWeek": 470 },
+    { "type": "Pavilion Point rezidansı, tek kişilik özel banyolu (en-suite) oda, yarım pansiyon, düşük sezon (yüksek sezonda haftada 510 GBP)", "perWeek": 475 },
+    { "type": "Pavilion Point rezidansı, tek kişilik özel banyolu (en-suite) oda, kendi yemeğini yapma, düşük sezon (yüksek sezonda haftada 445 GBP)", "perWeek": 410 },
+    { "type": "Pavilion Point rezidansı, özel banyolu stüdyo ve özel mutfak köşesi, yarım pansiyon, düşük sezon (yüksek sezonda haftada 580 GBP)", "perWeek": 550 },
+    { "type": "Pavilion Point rezidansı, özel banyolu stüdyo ve özel mutfak köşesi, kendi yemeğini yapma, düşük sezon (yüksek sezonda haftada 520 GBP)", "perWeek": 480 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 375 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 340 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 28 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 470 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 410 }
+      ]
+    },
+    {
+      "course": "IELTS Preparation (haftada 28 ders, 8’i IELTS odaklı)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 470 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 410 }
+      ]
+    },
+    {
+      "course": "Diploma of General English (haftada 20 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 305 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 300 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 295 }
+      ]
+    },
+    {
+      "course": "Diploma of Intensive English (haftada 28 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 360 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 350 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 345 }
+      ]
+    }
+  ]
+}

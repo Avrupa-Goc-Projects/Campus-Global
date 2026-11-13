@@ -1,0 +1,10 @@
+{
+  "q": "Westminster Üniversitesi Londra’da mı?",
+  "a": "Evet, University of Westminster Londra’da dört kampüsle eğitim veriyor: Cavendish, Marylebone ve Regent merkezi Londra’da, Harrow ise kuzeybatı Londra’da. Hangi bölümün hangi kampüste olduğunu üniversite konu başına listeliyor.",
+  "scope": [
+    "/universite/ingiltere/westminster-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

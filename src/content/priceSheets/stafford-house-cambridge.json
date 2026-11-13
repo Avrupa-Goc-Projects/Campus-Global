@@ -1,0 +1,67 @@
+{
+  "campus": "stafford-house-cambridge",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Stafford House International, Price List 2026 (PDF), Cambridge sayfası, s. 2-3: Tuition Fees, Materials Fee, Other Charges ve Accommodation Fees tabloları",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 80 }],
+  "notIncluded": [
+    "Ders materyali ücreti (okulun listesinde ayrı kalem): 1-4 hafta için haftada 10 GBP, 5-12 hafta 50 GBP, 13-24 hafta 100 GBP, 25-36 hafta 150 GBP, 37 hafta ve üzeri 200 GBP",
+    "Konaklama rezervasyon ücreti: 70 GBP (konaklama seçersen)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, ortak banyo, yarım pansiyon, 16 yaş ve üzeri", "perWeek": 245 },
+    { "type": "Aile yanı (homestay), ikili oda (yalnızca birlikte kalan iki arkadaş için), ortak banyo, yarım pansiyon, 16 yaş ve üzeri", "perWeek": 215 },
+    { "type": "Aile yanı (homestay), tek kişilik oda, ortak banyo, yalnızca kahvaltı, 18 yaş ve üzeri", "perWeek": 220 },
+    { "type": "Aile yanı (homestay), ikili oda (yalnızca birlikte kalan iki arkadaş için), ortak banyo, yalnızca kahvaltı, 18 yaş ve üzeri", "perWeek": 200 },
+    { "type": "Superior aile yanı, tek kişilik oda, özel banyo, yarım pansiyon, 16 yaş ve üzeri", "perWeek": 330 },
+    { "type": "Superior aile yanı, tek kişilik oda, özel banyo, yalnızca kahvaltı, 18 yaş ve üzeri", "perWeek": 290 },
+    { "type": "Stafford House Residence, tek kişilik özel banyolu (en-suite) oda, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 260 }
+  ],
+  "courses": [
+    {
+      "course": "General English, Standard (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 345 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 325 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 305 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 265 }
+      ]
+    },
+    {
+      "course": "General English, Intensive (haftada 25 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 400 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 385 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 345 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 300 }
+      ]
+    },
+    {
+      "course": "General English, Super Intensive (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 430 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 415 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 370 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 315 }
+      ]
+    },
+    {
+      "course": "IELTS ve Cambridge CAE hazırlık, Intensive (haftada 25 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 400 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 385 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 345 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 300 }
+      ]
+    },
+    {
+      "course": "IELTS ve Cambridge CAE hazırlık, Super Intensive (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 430 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 415 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 370 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 315 }
+      ]
+    }
+  ]
+}

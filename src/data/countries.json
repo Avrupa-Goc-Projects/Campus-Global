@@ -1,0 +1,184 @@
+[
+  {
+    "id": "almanya",
+    "nameTr": "Almanya",
+    "flag": "de",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "amerika",
+    "nameTr": "Amerika",
+    "flag": "us",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "avustralya",
+    "nameTr": "Avustralya",
+    "flag": "au",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "avusturya",
+    "nameTr": "Avusturya",
+    "flag": "at",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "belcika",
+    "nameTr": "Belçika",
+    "flag": "be",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "cekya",
+    "nameTr": "Çekya",
+    "flag": "cz",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "dubai",
+    "nameTr": "Dubai",
+    "flag": "ae",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "finlandiya",
+    "nameTr": "Finlandiya",
+    "flag": "fi",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "fransa",
+    "nameTr": "Fransa",
+    "flag": "fr",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "guney-afrika",
+    "nameTr": "Güney Afrika",
+    "flag": "za",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "guney-kore",
+    "nameTr": "Güney Kore",
+    "flag": "kr",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "hollanda",
+    "nameTr": "Hollanda",
+    "flag": "nl",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "ingiltere",
+    "nameTr": "İngiltere",
+    "flag": "gb",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "irlanda",
+    "nameTr": "İrlanda",
+    "flag": "ie",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "ispanya",
+    "nameTr": "İspanya",
+    "flag": "es",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "isvicre",
+    "nameTr": "İsviçre",
+    "flag": "ch",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "italya",
+    "nameTr": "İtalya",
+    "flag": "it",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "kanada",
+    "nameTr": "Kanada",
+    "flag": "ca",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "letonya",
+    "nameTr": "Letonya",
+    "flag": "lv",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "litvanya",
+    "nameTr": "Litvanya",
+    "flag": "lt",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "macaristan",
+    "nameTr": "Macaristan",
+    "flag": "hu",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "malta",
+    "nameTr": "Malta",
+    "flag": "mt",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "polonya",
+    "nameTr": "Polonya",
+    "flag": "pl",
+    "hasPillar": true,
+    "summary": null
+  },
+  {
+    "id": "rusya",
+    "nameTr": "Rusya",
+    "flag": "ru",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "ukrayna",
+    "nameTr": "Ukrayna",
+    "flag": "ua",
+    "hasPillar": false,
+    "summary": null
+  },
+  {
+    "id": "yeni-zelanda",
+    "nameTr": "Yeni Zelanda",
+    "flag": "nz",
+    "hasPillar": false,
+    "summary": null
+  }
+]

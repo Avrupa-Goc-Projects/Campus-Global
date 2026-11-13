@@ -1,0 +1,43 @@
+{
+  "topic": "ingiltere-yonetim-sekli",
+  "title": "İngiltere yönetim şekli: Avam Kamarası üye sayısı, seçim aralığı ve Kuzey İrlanda Meclisi",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "mps-650",
+      "label": "Birleşik Krallık Parlamentosu'nun (Avam Kamarası) üye sayısı",
+      "value": "650 milletvekili",
+      "amount": 650,
+      "unit": "members",
+      "validFrom": "GOV.UK seçim rehberinin güncel hâli",
+      "sourceName": "GOV.UK, Vote in UK elections: General election (Open Government Licence v3.0)",
+      "sourceUrl": "https://www.gov.uk/elections-in-the-uk/general-election",
+      "quote": "There are 650 Members of Parliament",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "election-interval",
+      "label": "Genel seçimlerin olağan aralığı",
+      "value": "genellikle 5 yılda bir",
+      "amount": 5,
+      "unit": "years",
+      "validFrom": "GOV.UK seçim rehberinin güncel hâli",
+      "sourceName": "GOV.UK, Vote in UK elections: General election (Open Government Licence v3.0)",
+      "sourceUrl": "https://www.gov.uk/elections-in-the-uk/general-election",
+      "quote": "General elections (elections to the UK Parliament) usually take place every 5 years.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "nia-members",
+      "label": "Kuzey İrlanda Meclisi (Northern Ireland Assembly) üye sayısı",
+      "value": "90 üye",
+      "amount": 90,
+      "unit": "members",
+      "validFrom": "GOV.UK seçim rehberinin güncel hâli",
+      "sourceName": "GOV.UK, Vote in UK elections: Northern Ireland Assembly (Open Government Licence v3.0)",
+      "sourceUrl": "https://www.gov.uk/elections-in-the-uk/northern-ireland-assembly",
+      "quote": "There are 90 Members of the Legislative Assembly",
+      "checked": "2026-11-12"
+    }
+  ]
+}

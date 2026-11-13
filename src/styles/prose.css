@@ -1,0 +1,26 @@
+/*
+ * Long-form body text (guides, KVKK, cookie policy, other utility pages). The mock has no
+ * Markdown body, so this only maps plain HTML from content files onto mock C tokens and the
+ * mock's own text sizes (.h3 21px/720, body 17px/1.55, .micro 15px, teal-700 links,
+ * dashed teal-200 separators). No new colours, radii or shadows. Imported by global.css with
+ * layer(components). Wrap rendered Markdown in <div class="prose-cg">.
+ */
+.prose-cg { max-width: 46rem; color: var(--color-ink-950); }
+.prose-cg > * + * { margin-top: 1rem; }
+.prose-cg h2 { margin-top: 2.25rem; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 1.875rem); line-height: 1.15; font-weight: 780; letter-spacing: -0.018em; }
+.prose-cg h3 { margin-top: 1.75rem; font-size: 1.3125rem; line-height: 1.25; font-weight: 720; letter-spacing: -0.012em; }
+.prose-cg h2 + *, .prose-cg h3 + * { margin-top: 0.6rem; }
+.prose-cg p, .prose-cg li { line-height: 1.6; }
+.prose-cg a { color: var(--color-teal-700); font-weight: 650; text-decoration: underline; }
+.prose-cg a:hover { color: var(--color-teal-800); }
+.prose-cg strong { font-weight: 720; }
+.prose-cg ul, .prose-cg ol { display: grid; gap: 0.4rem; padding-left: 1.25rem; }
+.prose-cg ul { list-style: disc; }
+.prose-cg ol { list-style: decimal; }
+.prose-cg li::marker { color: var(--color-teal-700); font-weight: 700; }
+.prose-cg blockquote { padding: 0.9rem 1.1rem; border-radius: 20px; background: var(--color-teal-50); color: var(--color-teal-800); font-weight: 620; }
+.prose-cg hr { border: 0; border-top: 1px dashed var(--color-teal-200); margin-block: 2rem; }
+.prose-cg table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.prose-cg th, .prose-cg td { padding: 0.6rem 0.75rem; border-top: 1px dashed var(--color-teal-200); text-align: left; vertical-align: top; }
+.prose-cg th { font-weight: 720; }
+.prose-cg small, .prose-cg figcaption { font-size: 0.9375rem; color: var(--color-ink-700); }

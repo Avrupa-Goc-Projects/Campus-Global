@@ -1,0 +1,10 @@
+{
+  "q": "Vize başvurusunu danışman mı yapar?",
+  "a": "Danışmanlık göçmenlik hukuku hizmeti değildir. Campus Global okul ve belge sürecini organize etmeye, vize dosyasında okul/konaklama/finansal belge mantığını takip etmeye destek olabilir; karar resmi makamlara aittir.",
+  "scope": [
+    "/universite/danismanlik-kapsam/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,67 @@
+{
+  "campus": "english-path-brisbane",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP Brisbane sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 250 }],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 75 AUD, 5-11 hafta 150 AUD, 12-23 hafta 250 AUD, 24 hafta ve üzeri 325 AUD; EAP + IELTS için 150 AUD",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 18 yaş ve üzeri için 390 AUD, 18 yaş altı için 400 AUD",
+    "Banka havalesi ücreti: Türkiye’den ödemede 100 AUD, Tayland ve Tayvan 110 AUD, Suudi Arabistan 80 AUD, diğer ülkeler 60 AUD",
+    "18 yaş altı için vasi (caregiver) yerleştirme ücreti 225 AUD ve vasi ücreti haftada 75 AUD",
+    "Seyahat sigortası (yalnızca öğrenci vizesi olmayanlar için, isteğe bağlı): haftada 30 AUD"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı 18+ (Standard), tek kişilik oda, yarım pansiyon", "perWeek": 455 },
+    { "type": "Aile yanı 18+ (Standard), tek kişilik oda, tam pansiyon", "perWeek": 470 },
+    { "type": "Aile yanı 18+ (Standard), tek kişilik oda, yalnızca akşam yemeği", "perWeek": 390 },
+    { "type": "Aile yanı 18+ (Standard), tek kişilik oda, yemeksiz (self-catering)", "perWeek": 345 },
+    { "type": "Aile yanı 18+ (Standard), iki kişilik oda, yarım pansiyon (iki öğrenci birlikte)", "perWeek": 420 },
+    { "type": "Aile yanı 18+ (Standard), iki kişilik oda, tam pansiyon (iki öğrenci birlikte)", "perWeek": 435 },
+    { "type": "Aile yanı 18+ (Standard), iki kişilik oda, yalnızca akşam yemeği (iki öğrenci birlikte)", "perWeek": 360 },
+    { "type": "Aile yanı 18+ (Standard), iki kişilik oda, yemeksiz (iki öğrenci birlikte)", "perWeek": 315 },
+    { "type": "Aile yanı 18 yaş altı, tek kişilik oda, yarım pansiyon", "perWeek": 500 },
+    { "type": "Aile yanı 18 yaş altı, tek kişilik oda, tam pansiyon", "perWeek": 510 },
+    { "type": "Aile yanı 18 yaş altı, iki kişilik oda, yarım pansiyon", "perWeek": 455 },
+    { "type": "Aile yanı 18 yaş altı, iki kişilik oda, tam pansiyon", "perWeek": 465 },
+    { "type": "EP House Share, tek kişilik oda (okula toplu taşımayla yaklaşık 40-50 dk)", "perWeek": 300, "weeksMin": 4 },
+    { "type": "EP House Share, çift kişilik oda, tek kişi kalıyor (okula toplu taşımayla yaklaşık 40-50 dk)", "perWeek": 340, "weeksMin": 4 },
+    { "type": "EP House Share, çift kişilik oda, iki kişi kalıyor (yalnızca çiftler)", "perWeek": 450, "weeksMin": 4 },
+    { "type": "Bunk Brisbane, yurt odası 4-6 yataklı (okula yaklaşık 10 dk)", "perWeek": 555 },
+    { "type": "Bunk Brisbane, yurt odası 8-10 yataklı (okula yaklaşık 10 dk)", "perWeek": 535 },
+    { "type": "Bunk Brisbane, yalnızca kadınlara 4 yataklı oda (okula yaklaşık 10 dk)", "perWeek": 575 },
+    { "type": "Student One, stüdyo, okulun listesinde “From” (okula yürüyerek yaklaşık 5 dk)", "perWeek": 699, "weeksMin": 12 },
+    { "type": "Student One, 5 odalı apartmanda tek kişilik oda, okulun listesinde “From” (okula yürüyerek yaklaşık 5 dk)", "perWeek": 399, "weeksMin": 12 },
+    { "type": "CLLIX, stüdyo oda (okula yürüyerek yaklaşık 11 dk)", "perWeek": 1332 },
+    { "type": "CLLIX, 1 yatak odalı daire (okula yürüyerek yaklaşık 11 dk)", "perWeek": 1450 }
+  ],
+  "courses": [
+    {
+      "course": "Classic Morning (haftada 15 saat, 20 ders, 09:00-12:15; yalnızca 1-23 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 400 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 380 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning, Genel İngilizce (haftada 20 saat, 25 ders, 09:00-13:30; CRICOS 118983J)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 475 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 455 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 430 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning, Genel İngilizce + IELTS hazırlık (haftada 20 saat, 25 ders, 09:00-13:30; CRICOS 113974F)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 475 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 455 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 430 }
+      ]
+    },
+    {
+      "course": "IELTS sınav hazırlık (haftada 20 saat, 25 ders, 09:00-13:30; 1-10 hafta; CRICOS 119933M)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 10, "pricePerWeek": 475 }]
+    }
+  ]
+}

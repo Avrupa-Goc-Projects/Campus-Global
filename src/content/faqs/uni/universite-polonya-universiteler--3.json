@@ -1,0 +1,10 @@
+{
+  "q": "Polonya üniversite sıralaması başvuru kararımı belirler mi?",
+  "a": "Hayır, sıralama yalnızca bir göstergedir. Bölümün müfredatı, dil şartı, ücret ve şehir kararı daha çok etkiler; üniversitenin kabul koşullarını resmî sayfasından kontrol et.",
+  "scope": [
+    "/universite/polonya/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

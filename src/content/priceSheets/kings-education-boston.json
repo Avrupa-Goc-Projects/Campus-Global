@@ -1,0 +1,72 @@
+{
+  "campus": "kings-education-boston",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Kings Education, Kings English Prices sayfası, Kings Boston bölümü (Tuition, Accommodation, Supplements and other charges tabloları, 2027 sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 175 }],
+  "notIncluded": [
+    "Aile yanı yerleştirme ücreti (host family placement fee): 150 USD (okulun listesinde ayrı kalem, aile yanı seçersen)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon, düşük sezon (yaz yüksek sezonunda haftada 525 USD), en az 4 hafta", "perWeek": 480, "weeksMin": 4 },
+    { "type": "Fisher College rezidansı, tek kişilik oda, ortak banyo, yarım pansiyon (2 Mayıs - 25 Ağustos 2027 arası)", "perWeek": 745 },
+    { "type": "Fisher College rezidansı, ikili oda, ortak banyo, yarım pansiyon (2 Mayıs - 25 Ağustos 2027 arası)", "perWeek": 695 },
+    { "type": "Fisher College rezidansı, tek kişilik oda, ortak banyo, kendi yemeğini yapma (2 Mayıs - 25 Ağustos 2027 arası)", "perWeek": 555 },
+    { "type": "Fisher College rezidansı, ikili oda, ortak banyo, kendi yemeğini yapma (2 Mayıs - 25 Ağustos 2027 arası)", "perWeek": 510 },
+    { "type": "Fisher HI rezidansı, ikili oda, ortak banyo, yarım pansiyon (3 Ocak - 2 Mayıs ve 25 Ağustos - 18 Aralık 2027 arası)", "perWeek": 815 },
+    { "type": "Fisher HI rezidansı, ikili oda, ortak banyo, kendi yemeğini yapma (3 Ocak - 2 Mayıs ve 25 Ağustos - 18 Aralık 2027 arası)", "perWeek": 635 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 505 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 485 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 28 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 645 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 580 }
+      ]
+    },
+    {
+      "course": "Vacation Course (haftada 20 ders, 2-12 hafta)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 12, "pricePerWeek": 480 }
+      ]
+    },
+    {
+      "course": "TOEFL Preparation (haftada 31 ders, belirli başlangıç tarihleri)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 645 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 585 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 525 }
+      ]
+    },
+    {
+      "course": "Intensive TOEFL (haftada 35 ders, yalnızca Boston)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 665 },
+        { "weeksMin": 12, "weeksMax": 52, "pricePerWeek": 620 }
+      ]
+    },
+    {
+      "course": "Diploma of General English (haftada 20 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 475 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 470 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 465 }
+      ]
+    },
+    {
+      "course": "Diploma of Intensive English (haftada 28 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 525 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 515 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 505 }
+      ]
+    }
+  ]
+}

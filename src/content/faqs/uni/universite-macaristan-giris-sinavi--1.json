@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan üniversite giriş sınavı var mı?",
+  "a": "Merkezi bir ulusal sınav yok; her üniversite kendi giriş değerlendirmesini yapar. Tıp ve diş hekimliğinde Semmelweis ve Szeged gibi üniversiteler biyoloji, kimya ve İngilizceyi ölçen yazılı test ile sözlü görüşme uygular.",
+  "scope": [
+    "/universite/macaristan/giris-sinavi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

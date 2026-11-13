@@ -1,0 +1,10 @@
+{
+  "q": "Almanca bilmeden Almanya’da üniversite okunur mu?",
+  "a": "İngilizce lisans programları vardır ancak sayıları ve kontenjanları sınırlı olabilir. Almanca programlar için TestDaF, DSH veya eşdeğer sınavlar istenebilir; günlük yaşam ve staj için de Almanca önemli avantaj sağlar.",
+  "scope": [
+    "/universite/almanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

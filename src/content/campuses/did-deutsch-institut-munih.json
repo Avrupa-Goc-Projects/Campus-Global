@@ -1,0 +1,22 @@
+{
+  "id": "did-deutsch-institut-munih",
+  "school": "did-deutsch-institut",
+  "country": "almanya",
+  "city": "munih",
+  "cityName": "Münih",
+  "address": "Arnulfstraße 10, 80335 München, Almanya",
+  "pricesUrl": "https://www.did.de/fileadmin/downloads/pdf/pricelists/2027/did_deutsch-institut_Prices_2027_Adults_EN.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve euro cinsindendir; bir ders 45 dakikadır. Okul kurs ücretini hafta sayısına bağlı toplamlar olarak yazıyor: Standard kursta 1, 2, 3 ve 4 hafta için 200, 400, 600 ve 800 EUR; 5 ile 8. haftalarda her hafta 200 EUR ek; 9. haftadan sonra her hafta 100 EUR ek (Intensive: 250 ve 150 EUR, Premium: 300 ve 200 EUR). Okulun hesap örneği: 12 haftalık Standard kurs = 8 x 200 + 4 x 100 = 2.000 EUR. Liste Berlin, Frankfurt, Hamburg ve Münih için ortak; ders ücretleri dört şubede aynı.",
+    "Tablonun ilk sütunu 1-8 hafta için haftalık tutardır (okulun toplamları hafta sayısına tam bölünüyor). “9. haftadan itibaren her ek hafta” sütunu yalnızca dokuzuncu haftadan sonraki haftalar içindir ve ilk sekiz haftanın toplamına eklenir; hesaplayıcı bu kuralla çalışır. Örnek: Premium, 12 hafta = 8 x 300 + 4 x 200 = 3.200 EUR. Okul 9. haftadan sonrası için üst sınır yazmıyor; genel Almanca sayfası 1-48, Münih sayfası 1-52 hafta diyor. Hesaplayıcı 52 haftaya kadar çalışıyor, daha uzun kalış için bize sor.",
+    "Kayıt ücreti 50 EUR’dur, iade edilmez ve hesaplayıcının toplamına girer. Ders materyali fiyata dahil değil: fiyat listesi düzeye göre ayda yaklaşık 30 EUR, Münih sayfası ayda yaklaşık 25 EUR yazıyor. Yüksek sezonda (5 Temmuz - 13 Ağustos 2027) 9 haftadan kısa rezervasyonlarda ders ücretine haftada 35 EUR eklenir. İkisi de toplamda yok.",
+    "Konaklama fiyatları kişi başı, pazardan cumartesiye haftalıktır. Okul Münih sütununda belediye turizm katkısı yazmıyor (Berlin ve Frankfurt sütunlarında var); kayıt öncesinde okuldan teyit et. Aile yanı ve özel odada yaz (4 Temmuz - 14 Ağustos 2027) için haftada 35 EUR, kış (19 Aralık 2027 - 1 Ocak 2028) için 100 EUR ek ücret yazıyor; öğrenci yurdunda yaz ek ücreti haftada 35 EUR.",
+    "Çift kişilik odalar (okulda “Come2gether”) birlikte seyahat eden iki kişi içindir. Münih’te öğrenci yurdu, okulun sayfasına göre München-Süd yurdudur (Forstenrieder Allee 109); okulun yurt sayfası hafta içi kahvaltı ve akşam yemeğinin fiyata dahil olduğunu yazıyor. Fiyat listesi Münih yurdu için hangi binayı kastettiğini ve yemekleri belirtmiyor. Okulun Münih sayfası “Student Residence” ve “Student Residence Süd” için iki ayrı fiyat tablosu gösteriyor, ikisinde de fiyat aynı; sitede kendi sayfası olan tek Münih yurdu München-Süd olduğu için satırı ona bağladık, bu bizim çıkarımımız. Fiyat listesi yurt için 18 yaş ve üzeri, yurdun sayfası 17 yaş ve üzeri diyor; kayıt öncesinde teyit et. Yurdun haftalık fiyatı toplam kalış süresine göre belirlenir ve tüm haftalara uygulanır (okulun örnek paketi bunu doğruluyor: 12 hafta Standard + yurt = 2.000 + 12 x 395 = 6.740 EUR). Tek seferlik 150 EUR hizmet bedeli ile hasar yoksa iade edilen 300 EUR depozito rezervasyonda ödenir; ikisi de toplamda yok.",
+    "Listede şu kalemler de var ve toplamda yok: etkinlik programı (fiyat listesinde yaklaşık haftada 25 EUR, Münih sayfasında ulaşım ve giriş ücretleri için haftada 15-25 EUR), sorumluluk, kaza ve sağlık sigortası (haftada 12 EUR), havalimanı transferi (MUC, tek yön 150 EUR) ve ana tren istasyonu transferi (tek yön 125 EUR).",
+    "Birebir ders (45 dakikalık ders 65 EUR, yalnızca grup dersiyle birlikte), iş Almancası, telc ve Goethe sınav hazırlığı, TestDaF hazırlığı, öğretmen eğitimi, staj ve üniversite yerleştirme paketleri bu tabloya alınmadı.",
+    "Okulun 2026 listesinde ders ücretleri 2027 ile aynı; ders materyali ayda yaklaşık 25 EUR, gençlik oteli tek kişilik oda 350 EUR ve çift kişilik oda 255 EUR yazıyor. 2026’da başlayacaksan güncel tutarı bize sor."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "topic": "heidelberg-sehir-rehberi",
+  "title": "Heidelberg: nüfus, üniversite ve masraf rakamları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-city",
+      "label": "Heidelberg nüfusu (şehrin kendi ifadesi)",
+      "value": "yaklaşık 155.000 kişi",
+      "amount": 155000,
+      "unit": "persons",
+      "sourceName": "Stadt Heidelberg, Heidelberg in Zahlen",
+      "sourceUrl": "https://www.heidelberg.de/HD/Rathaus/Heidelberg+in+Zahlen.html",
+      "quote": "Heidelberg zählt rund 155.000 Einwohner und ist von der Altersstruktur seiner Bevölkerung her eine junge Stadt.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foreign-share",
+      "label": "Yabancı uyruklu nüfus oranı",
+      "value": "yüzde 22",
+      "amount": 22,
+      "unit": "percent",
+      "sourceName": "Stadt Heidelberg, Heidelberg in Zahlen",
+      "sourceUrl": "https://www.heidelberg.de/HD/Rathaus/Heidelberg+in+Zahlen.html",
+      "quote": "Mit einem Ausländeranteil von 22 Prozent ist Heidelberg geprägt von Internationalität und Weltoffenheit.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "under-30-share",
+      "label": "30 yaşın altındaki nüfus oranı",
+      "value": "yaklaşık yüzde 40",
+      "amount": 40,
+      "unit": "percent",
+      "sourceName": "Stadt Heidelberg, Heidelberg in Zahlen",
+      "sourceUrl": "https://www.heidelberg.de/HD/Rathaus/Heidelberg+in+Zahlen.html",
+      "quote": "Etwa 40 Prozent der Einwohner sind jünger als 30 Jahre, circa 16 Prozent älter als 65.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "students-city",
+      "label": "Heidelberg’deki yükseköğretim kurumlarının toplam öğrenci sayısı",
+      "value": "yaklaşık 38.500 öğrenci",
+      "amount": 38500,
+      "unit": "students",
+      "sourceName": "Stadt Heidelberg, Heidelberg in Zahlen",
+      "sourceUrl": "https://www.heidelberg.de/HD/Rathaus/Heidelberg+in+Zahlen.html",
+      "quote": "An den Hochschulen Heidelbergs studieren etwa 38.500 Studierende, rund 30.000 davon an der Universität Heidelberg.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uni-students",
+      "label": "Heidelberg Üniversitesi toplam öğrenci sayısı",
+      "value": "32.178 öğrenci",
+      "amount": 32178,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Universität Heidelberg, Students & Young Researchers",
+      "sourceUrl": "https://www.uni-heidelberg.de/en/university/facts-figures/students-young-researchers",
+      "quote": "Total number of students (Winter 2025/26) 32,178",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uni-international",
+      "label": "Heidelberg Üniversitesi uluslararası öğrenci sayısı",
+      "value": "6.633 uluslararası öğrenci (yüzde 20,6)",
+      "amount": 6633,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Universität Heidelberg, Students & Young Researchers",
+      "sourceUrl": "https://www.uni-heidelberg.de/en/university/facts-figures/students-young-researchers",
+      "quote": "International 6,633 (20.6%)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "excellence-status",
+      "label": "Heidelberg Üniversitesi “University of Excellence” statüsü",
+      "value": "2007’den beri “University of Excellence”",
+      "sourceName": "Universität Heidelberg, Facts & Figures",
+      "sourceUrl": "https://www.uni-heidelberg.de/en/university/facts-figures",
+      "quote": "University of Excellence since 2007",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "semester-fee",
+      "label": "Dönem katkı payı (Semesterbeitrag), dönem başına",
+      "value": "189,80 euro",
+      "amount": 189.8,
+      "unit": "EUR/semester",
+      "sourceName": "Universität Heidelberg, Beiträge & Gebühren",
+      "sourceUrl": "https://www.uni-heidelberg.de/de/studium/studienorganisation/beitraege-gebuehren",
+      "quote": "Für ein Studium an der Universität Heidelberg ist aktuell ein Semesterbeitrag in Höhe von 189,80 Euro zu bezahlen.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-comenius",
+      "label": "Studierendenwerk Heidelberg, Comeniushaus kira aralığı, aylık",
+      "value": "278 ile 360 euro",
+      "unit": "EUR/month",
+      "sourceName": "Studierendenwerk Heidelberg, Our Dorms",
+      "sourceUrl": "https://www.stw.uni-heidelberg.de/en/wohnheime",
+      "quote": "Comeniushaus Humboldtstraße 19-21, 69120 Heidelberg Rent range 278,00 € – 360,00 €",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-holbeinring",
+      "label": "Studierendenwerk Heidelberg, Holbeinring ve Sickingenstraße kira aralığı, aylık",
+      "value": "243 ile 385 euro",
+      "unit": "EUR/month",
+      "sourceName": "Studierendenwerk Heidelberg, Our Dorms",
+      "sourceUrl": "https://www.stw.uni-heidelberg.de/en/wohnheime",
+      "quote": "Holbeinring 1-35 & Sickingenstrasse 15-25 Holbeinring 1-35, 69126 Heidelberg Rent range 243,00 € – 385,00 €",
+      "checked": "2026-11-11"
+    }
+  ]
+}

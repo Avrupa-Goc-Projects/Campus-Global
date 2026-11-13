@@ -1,0 +1,10 @@
+{
+  "q": "IMAT’tan kaç puan almalıyım?",
+  "a": "Sınav 90 puan üzerinden değerlendirilir: doğru 1,5, yanlış -0,4, boş 0. AB adayları ve İtalya’da yaşayan AB dışı adaylar için sıralamaya girme eşiği 20 puandır. Yurt dışında yaşayan AB dışı adaylarda bu eşik aranmaz, puanın sıfırdan büyük olması yeterlidir. Sıralama üniversitenin kontenjanına göre yapıldığı için ‘yeterli puan’ her yıl değişir.",
+  "scope": [
+    "/sinavlar/imat/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

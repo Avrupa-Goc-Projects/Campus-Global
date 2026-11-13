@@ -1,0 +1,10 @@
+{
+  "q": "Yurt dışında okumak için bankada ne kadar para olmalı?",
+  "a": "Bu, gittiğin ülkenin vize kuralına bağlıdır. DAAD’a göre Almanya için ayda 992 €, yılda 11.904 € gösterilmesi gerekiyor; İtalya Ankara Büyükelçiliği’nin 2026/27 belgesi yılda 10.179,85 € yazıyor; İngiltere için GOV.UK Londra’da ayda 1.529 £, Londra dışında 1.171 £ ister. Diğer ülkelerin tutarını bu araca eklemedik, konsolosluk sayfasından öğren.",
+  "scope": [
+    "/araclar/butce-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

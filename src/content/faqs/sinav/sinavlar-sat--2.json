@@ -1,0 +1,10 @@
+{
+  "q": "SAT ücreti ne kadar?",
+  "a": "College Board’un resmî sayfasına göre SAT kayıt ücreti 68 dolardır. ABD ve ABD toprakları dışında girenler için buna 43 dolarlık uluslararası ücret eklenir. Geç kayıt ve merkez değişikliği gibi ek ücretler de vardır; kayıt öncesinde resmî ücret sayfasını kontrol et.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

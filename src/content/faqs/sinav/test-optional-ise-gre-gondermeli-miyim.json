@@ -1,0 +1,10 @@
+{
+  "q": "Test optional ise GRE göndermeli miyim?",
+  "a": "Skorun programın ortalamasına yakın ya da üzerindeyse göndermek dosyanı destekleyebilir. Skor zayıfsa göndermemek ve dosyada akademik başarına, projelerine ve referanslarına ağırlık vermek daha iyi olabilir.",
+  "scope": [
+    "/sinavlar/gre/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

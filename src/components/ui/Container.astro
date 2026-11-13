@@ -1,0 +1,11 @@
+---
+// Mock container: `mx-auto max-w-[1200px] px-5 md:px-8`. Soft-panel inner containers that carry
+// `py-14 md:py-20` must also get `cg-py` (phone 44px rhythm hook, see cg-extra.css header).
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends HTMLAttributes<'div'> {
+  class?: string;
+}
+const { class: className, ...rest } = Astro.props;
+---
+<div class:list={['mx-auto max-w-[1200px] px-5 md:px-8', className]} {...rest}><slot /></div>

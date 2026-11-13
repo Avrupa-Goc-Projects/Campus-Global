@@ -1,0 +1,10 @@
+{
+  "q": "Almanya yüksek lisans başvuru tarihleri lisanstakiyle aynı mı?",
+  "a": "Hayır, her program kendi başvuru penceresini belirler. Passau’da örneğin bir yapay zekâ programı kış dönemi için 1 Nisan ile 31 Mayıs arasında başvuru alırken bir işletme programı 1 Nisan ile 30 Haziran arasında alıyor. Bu yüzden yüksek lisansta genel tarih yerine programın sayfasına bakılmalı.",
+  "scope": [
+    "/universite/almanya/basvuru-takvimi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

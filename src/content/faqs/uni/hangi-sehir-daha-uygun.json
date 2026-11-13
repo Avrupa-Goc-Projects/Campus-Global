@@ -1,0 +1,10 @@
+{
+  "q": "Hangi şehir daha uygun?",
+  "a": "Bütçe, bölüm ve yaşam beklentisine göre değişir. Madrid ve Barcelona daha pahalı olabilir; alternatif şehirler değerlendirilebilir.",
+  "scope": [
+    "/universite/ispanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

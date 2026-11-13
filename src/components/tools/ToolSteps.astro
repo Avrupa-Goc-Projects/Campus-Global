@@ -1,0 +1,23 @@
+---
+// Three-step strip on a tool page (ToolShell `tool`): what to enter, what you get, and that sending
+// it to a consultant is optional. Content from src/data/tools.ts, so it matches the /araclar/ guide.
+import Icon from '@/components/ui/Icon.astro';
+import { toolByPath } from '@/data/tools';
+
+interface Props {
+  path: string;
+}
+
+const t = toolByPath(Astro.props.path);
+---
+{t && (
+  <div class="ts">
+    <ol class="ts-steps" aria-label="Bu araç nasıl çalışır?">
+      <li><span class="ts-n" aria-hidden="true">1</span><span><b>Bilgini gir</b><small>{t.need}</small></span></li>
+      <li><span class="ts-n" aria-hidden="true">2</span><span><b>Sonucu gör</b><small>{t.get}</small></span></li>
+      <li><span class="ts-n" aria-hidden="true">3</span><span><b>İstersen danışmana gönder</b><small>Sonuç ve girdilerin gider; aynı soruları baştan sormayız.</small></span></li>
+    </ol>
+    {/* Privacy is not repeated here: every tool hero's own lead already says it. */}
+    <p class="ts-meta"><span><Icon name="clock" />Yaklaşık {t.minutes} dk</span>{!t.private && t.ask && <span><Icon name="lock" />{t.ask}</span>}</p>
+  </div>
+)}

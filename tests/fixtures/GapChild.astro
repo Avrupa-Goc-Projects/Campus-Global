@@ -1,0 +1,7 @@
+---
+// Test fixture: a section that records a missing client value.
+import { need } from '@/lib/placeholder';
+const price = need(null, 'fixture.child-gap');
+---
+
+<p>{price ?? 'fiyat yok'}</p>

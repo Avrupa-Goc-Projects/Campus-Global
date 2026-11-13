@@ -1,0 +1,22 @@
+{
+  "id": "global-village-victoria",
+  "school": "global-village",
+  "country": "kanada",
+  "city": "victoria",
+  "cityName": "Victoria",
+  "address": "1290 Broad Street, Suite 200, Victoria, BC V8W 2A5, Kanada",
+  "pricesUrl": "https://gvenglish.com/wp-content/uploads/2025/12/GV-Fees-Booklet.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "CAD",
+  "validityNote": "Okulun listesi 2026 başlangıçları içindir. Okul, 2027’de başlayacak çalışmalar için 31 Ekim 2026’ya kadar alınan kayıtlara 2026 ücretlerinin (ders ve konaklama) uygulanacağını yazıyor; bu tarih 31 Ekim 2026’da geçti ve okulun sitesinde 2027 listesini göremedik. 2027 başlangıçları için güncel fiyatı okuldan yazılı olarak teyit et.",
+  "notes": [
+    "Fiyatlar kişi başı, haftalık ve Kanada doları (CAD) cinsindendir; bir ders 50 dakikadır.",
+    "Okulun yetişkin fiyat kitapçığı Victoria ve Calgary için ortaktır (güncelleme tarihi 14 Nisan 2026): ders ücretleri iki şubede aynıdır, konaklama ücretleri şubeye göre değişir. Bu sayfada Victoria sütunu gösteriliyor.",
+    "Kayıt ücreti 175 CAD, tek seferliktir ve iade edilmez; hesaplayıcının toplamına eklenir. Materyal ve teknoloji ücreti (GV Online öğrenme lisansı dahil) tüm programlar için haftada 15 CAD’dir ve hesaplayıcının toplamına haftalık ücret olarak eklenir.",
+    "Haftada 10 derslik, yalnızca öğleden sonra yapılan seçenek haftada 200 CAD olarak listelenmiş ve yerleştirme testi gerekebiliyor; tabloya alınmadı.",
+    "Konaklama tutarları Victoria için haftalık fiyatlardır; yaş sınırları satırlarda yazıyor. Konaklama yerleştirme ücreti 320 CAD (iade edilmez) ve 1 Haziran - 31 Ağustos arasında tüm aile yanı seçeneklerine eklenen haftada 50 CAD yaz ek ücreti hesaplayıcının toplamında yoktur. Havalimanı transferi tek yön YYJ için 150 CAD, YVR’den Victoria’ya (yalnızca 18 yaş ve üstü) 325 CAD’dir.",
+    "Çift kişilik oda fiyatları (Victoria için tam pansiyon 270 CAD, yarım pansiyon 245 CAD) okulun kitapçığında var; kişi başı mı oda başı mı olduğu belirtilmediği için tabloya alınmadı. 18 yaş altı aile yanı fiyatları da tabloya alınmadı.",
+    "IELTS Preparation (okulun kitapçığında yalnızca Victoria için), English for Academic Purposes, Business English, Gap Semester, 50 yaş üstü programı, özel dersler ve genç programları için okulun kitapçığındaki ücretler bu tabloya alınmadı."
+  ]
+}

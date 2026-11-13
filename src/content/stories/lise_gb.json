@@ -1,0 +1,44 @@
+{
+  "key": "lise_gb",
+  "sub": "İngiltere, lise",
+  "place": "İngiltere",
+  "flag": "gb",
+  "railLabel": "İngiltere",
+  "railSub": "Lise",
+  "homeOrder": null,
+  "formProgram": "lise",
+  "formCountry": "İngiltere",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-gb2.jpg",
+      "alt": "Örnek görsel: Kalabalık bir kütüphane okuma salonunda çalışan öğrenciler",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ya da velinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb1.jpg",
+      "alt": "Örnek görsel: Londra’da Millennium Köprüsü’nde sırt çantalı bir öğrenci",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: A-Level ya da IB seçimi ve konaklama]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-su2.jpg",
+      "alt": "Örnek görsel: Sınıfta kitaplarını taşıyan gülümseyen bir öğrenci",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci ya da veli yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Test optional başvuruda SAT gereksiz mi?",
+  "a": "Hayır. Test optional, SAT göndermenin zorunlu olmadığı anlamına gelir; güçlü bir skor bazı profillerde akademik dosyayı destekleyebilir. Karar okul, bölüm ve öğrencinin genel başvuru gücüne göre verilmelidir.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

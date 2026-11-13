@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global bütçe çıkarır mı?",
+  "a": "Campus Global ülke, şehir, okul, konaklama ve başvuru kalemlerini tabloya dökmeye yardımcı olur. Rakamlar okul ve resmî kurum kaynaklarından güncel olarak doğrulanmalıdır.",
+  "scope": [
+    "/yuksek-lisans/maliyetler/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

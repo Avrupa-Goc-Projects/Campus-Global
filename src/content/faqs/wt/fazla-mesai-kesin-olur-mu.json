@@ -1,0 +1,10 @@
+{
+  "q": "Fazla mesai kesin olur mu?",
+  "a": "Hayır. Fazla mesai sezon yoğunluğu, eyalet kuralları, işveren politikası ve performansa göre değişir. Bütçeyi fazla mesai varsayımı üzerine kurmak risklidir.",
+  "scope": [
+    "/work-and-travel/is-alanlari/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

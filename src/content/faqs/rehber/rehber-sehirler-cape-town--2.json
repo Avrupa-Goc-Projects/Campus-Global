@@ -1,0 +1,10 @@
+{
+  "q": "Cape Town ile Türkiye arasında saat farkı kaç saat?",
+  "a": "Türkiye, Cape Town’dan yıl boyu 1 saat ileride. Güney Afrika UTC+2 kullanıp yaz saati uygulamıyor, Türkiye ise yaz saatini yıl boyu sürdürerek UTC+3’te kalıyor; Cape Town’da saat 09.00 iken Türkiye’de 10.00.",
+  "scope": [
+    "/rehber/sehirler/cape-town/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

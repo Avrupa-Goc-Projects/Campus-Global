@@ -1,0 +1,10 @@
+{
+  "q": "ACT superscore her okulda kabul edilir mi?",
+  "a": "Hayır. Bazı üniversiteler superscore kabul eder, bazıları tek oturum skorunu dikkate alır. Hedef okul listesi bazında kontrol edilmelidir.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

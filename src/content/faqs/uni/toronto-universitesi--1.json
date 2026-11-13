@@ -1,0 +1,10 @@
+{
+  "q": "Toronto Üniversitesi nerede, kaç kampüsü var?",
+  "a": "Kanada’nın Ontario eyaletinde, Toronto ve çevresinde. Üç kampüsü var: St. George (Toronto’nun merkezi), Mississauga (batı) ve Scarborough (doğu).",
+  "scope": [
+    "/universite/kanada/toronto-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

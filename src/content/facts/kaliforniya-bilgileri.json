@@ -1,0 +1,88 @@
+{
+  "topic": "kaliforniya-bilgileri",
+  "title": "Kaliforniya bilgileri: alan, nüfus yapısı, kira ve yükseköğretim sistemleri",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "land-area",
+      "label": "Kaliforniya kara alanı",
+      "value": "155.858,33 mil kare",
+      "amount": 155858.33,
+      "unit": "square miles",
+      "validFrom": "2020 sayımı",
+      "sourceName": "U.S. Census Bureau, QuickFacts: California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/CA/PST045224",
+      "quote": "Land area in square miles, 2020 155,858.33",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foreign-born",
+      "label": "Kaliforniya’da yurt dışında doğanların oranı",
+      "value": "yüzde 27,0",
+      "amount": 27.0,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/CA/PST045224",
+      "quote": "Foreign-born persons, percent, 2020-2024 27.0%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "non-english-home",
+      "label": "Kaliforniya’da evde İngilizce dışında bir dil konuşanların oranı (5 yaş ve üstü)",
+      "value": "yüzde 44,4",
+      "amount": 44.4,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/CA/PST045224",
+      "quote": "Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 44.4%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "median-rent",
+      "label": "Kaliforniya genelinde medyan aylık brüt kira (tüm kiracılar)",
+      "value": "2.036 dolar",
+      "amount": 2036,
+      "unit": "USD/month",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/CA/PST045224",
+      "quote": "Median gross rent, 2020-2024 $2,036",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uc-campuses",
+      "label": "University of California kampüs sayısı",
+      "value": "10 kampüs",
+      "amount": 10,
+      "unit": "campuses",
+      "sourceName": "University of California, About us",
+      "sourceUrl": "https://www.universityofcalifornia.edu/about-us",
+      "quote": "Our system spans 10 world-renowned campuses, 6 academic health centers, 21 health professional schools, and 3 national labs.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "csu-universities",
+      "label": "California State University sistemindeki üniversite sayısı",
+      "value": "22 üniversite",
+      "amount": 22,
+      "unit": "universities",
+      "sourceName": "California State University, About the CSU",
+      "sourceUrl": "https://www.calstate.edu/csu-system/about-the-csu",
+      "quote": "The CSU system is made up of 22 universities across the state of California.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ccc-colleges",
+      "label": "California Community Colleges sistemindeki kolej sayısı",
+      "value": "116 kolej",
+      "amount": 116,
+      "unit": "colleges",
+      "sourceName": "California Community Colleges Chancellor’s Office, Key Facts",
+      "sourceUrl": "https://www.cccco.edu/About-Us/Key-Facts",
+      "quote": "the 73 California community college districts and 116 colleges",
+      "checked": "2026-11-11"
+    }
+  ]
+}

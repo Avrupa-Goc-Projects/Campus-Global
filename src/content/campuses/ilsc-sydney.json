@@ -1,0 +1,23 @@
+{
+  "id": "ilsc-sydney",
+  "school": "ilsc",
+  "country": "avustralya",
+  "city": "sydney",
+  "cityName": "Sydney",
+  "address": "540 George Street, Level 6 & 7, Sydney, NSW 2000, Avustralya",
+  "pricesUrl": "https://www.ilsc.com/language-schools/price-list/sydney",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "AUD",
+  "notes": [
+    "Fiyatlar kişi başı, haftalık ve Avustralya doları (AUD) cinsindendir; bir ders 50 dakikadır.",
+    "Okul 2027 ücretlerini 1 Ocak - 31 Aralık 2027 arasında alınan yetişkin program kayıtlarına, kurs başlangıç tarihinden bağımsız olarak uyguluyor; 2026 ücretlerini 2026’da alınan kayıtlara uyguluyor. Okul 2026 listesini aynı sayfada ayrı sekmede yayımlıyor. Bu sayfada 2027 listesi gösteriliyor.",
+    "Materyal ücreti zorunludur: 1-4 hafta için 60 AUD, 5 hafta ve üzeri için haftada 15 AUD (en fazla 450 AUD). Süreye göre değiştiği için hesaplayıcının toplamına dahil değildir.",
+    "Kayıt ücreti 250 AUD, tek seferliktir ve iade edilmez; hesaplayıcının toplamına eklenir.",
+    "Konaklama tutarı 18 yaş ve üstü için yarım pansiyon aile yanı haftalık fiyatıdır. Konaklama istersen okul ayrıca 370 AUD konaklama yönetim ücreti alır; havalimanı transferi tek yön 200 AUD’dir. Bu tutarlar toplamda yoktur.",
+    "Öğrenci yurdu ve apartman fiyatlarını sağlayıcılar belirlediği için okul sabit bir liste vermiyor; bu seçenekler tabloya alınmadı.",
+    "Okulun ek program ücretleri listesinde 220 AUD “Cambridge Materials Fee” yer alıyor; okul bunun kimlerden ve normal materyal ücretine ek olarak mı alındığını açıkça yazmıyor. Bu tutar toplamda yoktur.",
+    "Özel ders, genç öğrenci ücretleri ve ek hizmet ücretleri bu tabloya alınmadı."
+  ],
+  "validityNote": "31 Aralık 2026’ya kadar yapılan kayıtlarda, kurs hangi tarihte başlarsa başlasın okulun 2026 fiyatları uygulanıyor. Bu tablodaki 2027 fiyatları 1 Ocak - 31 Aralık 2027 arasında alınan yetişkin program kayıtları için geçerli."
+}

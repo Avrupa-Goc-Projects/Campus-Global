@@ -1,0 +1,179 @@
+---
+// C12 home proof panel "Kanıt panosu" (mock index.html lines 791-863, accepted v3 state).
+// Real: the ICEF badge card and the Turkey map with the office pins (offices collection).
+// Samples (D5): the four counters, the Google rating line and the five reviews. In production the
+// panel keeps the head, the ICEF card and the map only, until real data exists. No Review or
+// AggregateRating JSON-LD is ever emitted from this panel.
+// Scripts: counters.ts (data-cg-count), carousel.ts ([data-cg-car]), reveal.ts (pins, stars, ring).
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { resolveLink } from '@/data/nav';
+import { homeCounters, reviews as sampleReviews, samplePhoto, type ReviewItem } from '@/data/proof';
+import { site } from '@/data/site';
+import { withoutSamples } from '@/lib/gates';
+import { countAttrs, figureText } from './proof-format';
+import { crop } from './stories';
+import { turkeyPath } from './turkey-path';
+import VideoWall from './VideoWall.astro';
+import { homeVideoIds, videosFor } from '@/data/videoStories';
+import { isProd } from '@/lib/placeholder';
+
+interface Props {
+  reviews?: ReviewItem[];
+  /** Counters are sample data today; true renders them on preview only. */
+  counters?: boolean;
+}
+
+const reviews = withoutSamples(Astro.props.reviews ?? sampleReviews);
+const counters = (Astro.props.counters ?? true) && withoutSamples([homeCounters.students]).length > 0;
+const reviewRows = await Promise.all(
+  reviews.map(async (r) => ({ ...r, photoSrc: await crop(samplePhoto(r.photo), 420, 300, r.photoPosition ?? undefined) })),
+);
+const anySample = counters || reviews.some((r) => r.isSample);
+
+// Pins in the mock DOM order (İstanbul, Bursa, Ankara, İzmir, Antalya, Adana).
+const pinOrder = ['istanbul', 'bursa', 'ankara', 'izmir', 'antalya', 'adana'];
+const offices = (await getCollection('offices')).sort((a, b) => pinOrder.indexOf(a.data.slug) - pinOrder.indexOf(b.data.slug));
+const contact = resolveLink('/iletisim/');
+const officesHref = contact ? `${contact}#ofisler` : undefined;
+const stars = [0, 1, 2, 3, 4];
+// V2 (2026-11-05, preview only until the user picks it): calm editorial proof, no mint tiles.
+const preview = !isProd;
+// Three of our own students' reels (2026-11-10, replaces the first three borrowed videos).
+const homeVideos = videosFor({ ids: homeVideoIds });
+---
+<section id="kanit" class="cg-proof" aria-labelledby="cg-proof-title" data-cg={preview ? 'counters carousel reveal rough proof-switch' : 'counters carousel reveal'}>
+  {preview && (
+    <div class="proof-switch" role="group" aria-label="Önizleme: kanıt panosu versiyonu" data-sample>
+      <span>Önizleme:</span>
+      <button type="button" data-proof-show="v1" aria-pressed="false">V1 Şimdiki</button>
+      <button type="button" data-proof-show="v2" aria-pressed="true">V2 Yeni</button>
+    </div>
+  )}
+  <div class:list={['cg-proof-in mx-auto max-w-[1200px] px-5 py-12 md:px-8 md:py-16']} data-proof-v="v1" hidden={preview}>
+    <div class="cg-proof-head">
+      <div class="max-w-[40rem]">
+        <p class="cg-eyebrow">Kanıt panosu</p>
+        <h2 id="cg-proof-title" class="h2 mt-3">Sözümüz değil, kanıtlarımız konuşsun.</h2>
+        {(counters || reviewRows.length > 0) && <p class="lead mt-3">Rakamlar, yorumlar ve akreditasyon tek yerde.</p>}
+      </div>
+      <div class="cg-icef">
+        <img class="cg-icef-img" src={site.icef.badge} alt={`ICEF Accredited, Trusted Agency rozeti, ajans numarası ${site.icef.iasId}`} width="180" height="211" loading="lazy" decoding="async" />
+        <div class="cg-icef-body">
+          <p class="cg-icef-k">ICEF akrediteli acente</p>
+          <p class="cg-icef-n">IAS #{site.icef.iasId}</p>
+          <p class="cg-icef-l">{site.icef.profileUrl ? <a class="link" href={site.icef.profileUrl} rel="noopener">Kaydı doğrula</a> : <Ph key="site.icef.profileUrl" label="ICEF IAS bağlantısı" />}</p>
+        </div>
+      </div>
+    </div>
+
+    {/* User 2026-11-05: student videos replace the "öğrenci yola çıktı" and "kabul oranı" tiles. */}
+    <div class="cg-proof-top">
+      <div class="cg-vids">
+        <p class="cg-vids-t"><b>Öğrencilerimizden kısa videolar</b><span>Birine dokun, sesli izle.</span></p>
+        <VideoWall bare videos={homeVideos} />
+      </div>
+      {counters && (
+        <dl class="cg-counters cg-counters-2">
+          <div class="cg-count-card">
+            <dt>Google<span class="cgp-x"> puanı</span></dt>
+            <dd class="cg-fig"><span class="cg-stars" role="img" aria-label="5 üzerinden 5 yıldız">{stars.map(() => <Icon name="star" class="star" />)}</span><span class="cg-num"><span {...countAttrs(homeCounters.googleRating)}>{figureText(homeCounters.googleRating)}</span><small>/ 5</small></span></dd>
+          </div>
+          <div class="cg-count-card">
+            <dt><span class="cgp-x">şehirde </span>ofis</dt>
+            <dd class="cg-fig"><span class="cg-pips" aria-hidden="true">{Array.from({ length: site.officeCount }, () => <i></i>)}</span><span class="cg-num"><span data-cg-count={site.officeCount}>{site.officeCount}</span></span></dd>
+          </div>
+        </dl>
+      )}
+    </div>
+
+    <div class="cg-lower">
+      {reviewRows.length > 0 && (
+        <div class="cg-car" data-cg-car aria-roledescription="döngü" aria-label={`Google yorumları${anySample ? ' (örnek)' : ''}`}>
+          <div class="cg-car-head">
+            <div class="cg-g-head">
+              <p class="cg-g-title"><span class="cg-g" aria-hidden="true">G</span><span class="cgp-gt">Google yorumları</span></p>
+              <p class="cg-g-rate"><b>{figureText(homeCounters.googleRating)}</b>/ 5<span class="cg-stars" role="img" aria-label="5 üzerinden 5 yıldız">{stars.map(() => <Icon name="star" class="star" />)}</span><span>{figureText(homeCounters.googleReviews)} yorum</span></p>
+            </div>
+            <div class="cg-car-ctl">
+              <button type="button" class="cg-ctl" data-cg-prev aria-label="Önceki yorum"><Icon name="chevron-left" /></button>
+              <button type="button" class="cg-ctl" data-cg-next aria-label="Sonraki yorum"><Icon name="chevron-right" /></button>
+              <button type="button" class="cg-ctl cg-pause" data-cg-pause aria-pressed="false" aria-label="Otomatik geçişi durdur"><Icon name="pause" class="cg-i-pause" /><Icon name="play" class="cg-i-play" /></button>
+            </div>
+          </div>
+          <ul class="cg-car-track" tabindex="0" aria-live="off">
+            {reviewRows.map((r) => (
+              <li class="cg-rev" role="group" aria-roledescription="slayt"><img class="cgp-rev-ph" src={r.photoSrc} alt="" width="420" height="300" loading="lazy" decoding="async" /><div class="cg-rev-who"><span class:list={['cg-av', `cg-av-${r.colorIndex}`]} aria-hidden="true">{r.initials}</span><span><b>{r.name}</b><small>{r.city} · {r.program}</small></span></div><div class="cg-rev-meta"><span class="cg-stars" role="img" aria-label="5 üzerinden 5 yıldız">{stars.map(() => <Icon name="star" class="star" />)}</span><span class="cg-rev-when">{r.when}</span></div><p class="cg-rev-q">{r.quote}</p><p class="cgp-rev-qs">“{r.shortQuote}”</p></li>
+            ))}
+          </ul>
+          <div class="cg-dots" role="group" aria-label="Yorum seç">{reviewRows.map((_, i) => <button type="button" class="cg-dot" data-cg-dot={i} aria-label={`Yorum ${i + 1}`}></button>)}</div>
+        </div>
+      )}
+
+      <div class="cg-map" data-cg-watch>
+        <div class="cg-map-head">
+          <h3 class="cg-h3">{site.officeCount} şehirde ofis</h3>
+          {officesHref && <a class="cg-map-link" href={officesHref}>Ofisler<Icon name="arrow-right" /></a>}
+        </div>
+        <div class="cg-map-stage">
+          <svg class="cg-map-svg" viewBox="0 0 920 400" aria-hidden="true" focusable="false"><path class="cg-land" d={turkeyPath} /></svg>
+          {offices.map((o, i) => {
+            const style = `left:${o.data.mapPin.left.toFixed(2)}%;top:${o.data.mapPin.top.toFixed(2)}%;--i:${i}`;
+            const cls = ['cg-pin', `cg-pin-${o.data.mapPin.label}`];
+            const inner = <><span class="cg-pin-dot"></span><span class="cg-pin-name">{o.data.cityName}</span></>;
+            return officesHref
+              ? <a class:list={cls} href={officesHref} style={style} aria-label={`${o.data.cityName} ofisi`}>{inner}</a>
+              : <span class:list={cls} style={style}>{inner}</span>;
+          })}
+        </div>
+      </div>
+    </div>
+    {anySample && <p class="cg-note"><span class="cgp-nl">Rakamlar ve yorumlar örnektir (ofis ve ICEF hariç).</span><span class="cgp-ns">Rakamlar ve yorumlar: örnek</span></p>}
+  </div>
+  {preview && (
+    <div class="pv2 mx-auto max-w-[1200px] px-5 py-12 md:px-8 md:py-16" data-proof-v="v2">
+      <p class="cg-eyebrow">Kanıt panosu</p>
+      <p class="h2 mt-3 pv2-title" aria-hidden="true">Sözümüz değil, <span class="rough-em" data-rough="underline">kanıtlarımız</span> konuşsun.</p>
+
+      <div class="pv2-vids">
+        <p class="pv2-vt"><b>Öğrencilerimizden kısa videolar</b><span>Birine dokun, sesli izle.</span></p>
+        <VideoWall bare videos={homeVideos} />
+      </div>
+
+      <dl class="pv2-facts">
+        {counters && <div><dt>Google puanı <span class="pv2-sample">örnek</span></dt><dd>{figureText(homeCounters.googleRating)}<small> / 5</small></dd></div>}
+        <div><dt>şehirde ofis</dt><dd>{site.officeCount}</dd></div>
+        <div><dt>ICEF akrediteli acente</dt><dd class="pv2-icef"><img src={site.icef.badge} alt="ICEF Accredited rozeti" width="180" height="211" loading="lazy" decoding="async" />IAS #{site.icef.iasId}</dd></div>
+      </dl>
+
+      <div class="pv2-lower">
+        {reviewRows.length > 0 && (
+          <div class="pv2-quotes">
+            {/* Google Maps style list (user 2026-11-05): summary row, then avatar, name, stars, time, text. */}
+            <div class="gr-sum">
+              <span class="gr-g" aria-hidden="true">G</span>
+              <div><p class="gr-t">Google yorumları <span class="pv2-sample">örnek</span></p>
+              <p class="gr-rate"><b>{figureText(homeCounters.googleRating)}</b><span class="gr-stars" role="img" aria-label="5 üzerinden 5 yıldız">{stars.map(() => <Icon name="star" />)}</span><span>{figureText(homeCounters.googleReviews)} yorum</span></p></div>
+            </div>
+            <div class="gr-nav"><button type="button" class="gr-btn" data-gr-prev aria-label="Önceki yorumlar"><Icon name="chevron-left" /></button><button type="button" class="gr-btn" data-gr-next aria-label="Sonraki yorumlar"><Icon name="chevron-right" /></button></div>
+            <ul class="gr-list" data-cg="gr-scroll" tabindex="0" aria-label="Google yorumları, yana kaydır">{reviewRows.map((r) => (
+              <li class="gr-item">
+                <div class="gr-who"><span class:list={['gr-av', `gr-av-${r.colorIndex}`]} aria-hidden="true">{r.initials.charAt(0)}</span><span><b>{r.name}</b><small>{r.city} · {r.program}</small></span></div>
+                <p class="gr-meta"><span class="gr-stars" role="img" aria-label="5 üzerinden 5 yıldız">{stars.map(() => <Icon name="star" />)}</span><span>{r.when}</span></p>
+                <p class="gr-text">{r.quote}</p>
+              </li>
+            ))}</ul>
+          </div>
+        )}
+        <div class="pv2-map">
+          <p class="pv2-k">{site.officeCount} şehirde ofis {officesHref && <a href={officesHref}>Ofisler<Icon name="arrow-right" /></a>}</p>
+          <div class="pv2-map-stage">
+            <svg viewBox="0 0 920 400" aria-hidden="true" focusable="false"><path d={turkeyPath} /></svg>
+            {offices.map((o) => <span class={`pv2-pin pv2-pin-${o.data.mapPin.label}`} style={`left:${o.data.mapPin.left.toFixed(2)}%;top:${o.data.mapPin.top.toFixed(2)}%`}><i></i>{o.data.cityName}</span>)}
+          </div>
+        </div>
+      </div>
+    </div>
+  )}
+</section>

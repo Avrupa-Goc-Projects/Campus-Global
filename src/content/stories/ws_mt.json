@@ -1,0 +1,45 @@
+{
+  "key": "ws_mt",
+  "sub": "Malta, Work & Study",
+  "place": "Malta",
+  "flag": "mt",
+  "railLabel": "Malta",
+  "railSub": "Work & Study",
+  "homeOrder": null,
+  "formProgram": "ws",
+  "formCountry": "Malta",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-mt1.jpg",
+      "alt": "Örnek görsel: Malta’da limana bakan bir terasta oturan genç bir kadın",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-mt2.jpg",
+      "alt": "Örnek görsel: Deniz kenarındaki masalarda oturan insanlar, karşıda Valletta",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: kurs yoğunluğu, konaklama ve çalışma planı]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-mt3.jpg",
+      "alt": "Örnek görsel: Denize inen bir patika",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "thumb": "../../assets/samples/sample-mt1-thumb.jpg",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

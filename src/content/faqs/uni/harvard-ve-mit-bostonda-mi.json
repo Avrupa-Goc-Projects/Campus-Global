@@ -1,0 +1,10 @@
+{
+  "q": "Harvard ve MIT Boston’da mı?",
+  "a": "Hayır, ikisinin de NCES’teki adresi Cambridge, Boston’un komşu şehri. Boston’da olanlar örneğin Boston University, Northeastern, Emerson ve Suffolk; Boston College Chestnut Hill’de, Tufts Medford’da, Brandeis Waltham’da.",
+  "scope": [
+    "/universite/amerika/boston-universiteleri/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

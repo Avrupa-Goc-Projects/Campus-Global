@@ -1,0 +1,99 @@
+---
+// Campus page "other costs" (T14): one-off fees, accommodation options per week and the notes of the
+// campus (seasonal supplements, exclusions, unit conversions), plus the mandatory fees charged per week
+// (the calculator adds them to the total). Every part is optional; with nothing to
+// show the section is not rendered. Figures come from the same rows as the price table.
+import { formatMoney, type Currency, type Stay, type WeeklyFee } from '@/components/tools/price-math';
+import { OPEN_ENDED_WEEKS } from '@/lib/schools/sheets';
+import { bandLabel, groupStays } from '@/lib/schools/model';
+
+interface Props {
+  title?: string;
+  currency: Currency;
+  fees: Array<{ name: string; amount: number }>;
+  weeklyFees?: WeeklyFee[];
+  /** Mandatory fees that are not in the calculator total (labels with the school's amount). */
+  notIncluded?: string[];
+  accommodation: Stay[];
+  notes: string[];
+  id?: string;
+}
+
+const { title = 'Kayıt ücreti, konaklama ve notlar', currency, fees, weeklyFees = [], notIncluded = [], accommodation, notes, id = 'ucretler' } = Astro.props;
+const money = (n: number) => formatMoney(n, currency);
+/** "2 hafta", "6+ hafta": the stay length an entry with week bounds serves. */
+const stayLength = (stay: Stay) => bandLabel(stay.weeksMin ?? 1, stay.weeksMax ?? OPEN_ENDED_WEEKS);
+const bounded = (stay: Stay) => stay.weeksMin !== undefined || stay.weeksMax !== undefined;
+/** A step entry ("first 2 weeks 490, each additional week 205") reads as the school's rule, never as a weekly price. */
+const stayPrice = (stay: Stay) => (stay.after ? `ilk ${stay.after.weeks} hafta ${money(stay.after.total)}, sonra her ek hafta ${money(stay.perWeek)}` : money(stay.perWeek));
+const stayGroups = groupStays(accommodation);
+const show = fees.length > 0 || weeklyFees.length > 0 || notIncluded.length > 0 || accommodation.length > 0 || notes.length > 0;
+---
+{show && (
+  <section id={id} class="section" aria-labelledby={`${id}-title`} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={`${id}-title`} class="h2">{title}</h2>
+      </div>
+      <div class="sf-grid mt-8">
+        {fees.length > 0 && (
+          <div class="note-card">
+            <h3 class="h3">Tek seferlik ücretler</h3>
+            <dl class="sf-rows">{fees.map((fee) => <div><dt>{fee.name}</dt><dd>{money(fee.amount)}</dd></div>)}</dl>
+          </div>
+        )}
+        {weeklyFees.length > 0 && (
+          <div class="note-card">
+            <h3 class="h3">Haftalık zorunlu ücretler</h3>
+            <dl class="sf-rows">
+              {weeklyFees.map((fee) => (
+                <div>
+                  <dt>{fee.label}{fee.maxWeeks ? ` (en fazla ${fee.maxWeeks} hafta)` : ''}</dt>
+                  <dd>{money(fee.amount)} / hafta</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
+        {notIncluded.length > 0 && (
+          <div class="note-card">
+            <h3 class="h3">Bu toplamda olmayan zorunlu ücretler</h3>
+            <ul class="mt-3 grid gap-2 text-[0.98rem] text-ink-700">{notIncluded.map((label) => <li>{label}</li>)}</ul>
+          </div>
+        )}
+        {accommodation.length > 0 && (
+          <div class="note-card">
+            <h3 class="h3">Konaklama (kişi başı, haftalık)</h3>
+            <dl class="sf-rows" data-cg="mfold" data-mfold-items="4" data-mfold-label="{n} konaklama seçeneği daha gör">
+              {stayGroups.map((g) => (
+                <div>
+                  <dt>{g.type}</dt>
+                  {g.entries.some(bounded)
+                    ? <dd class="sf-bands">{g.entries.map((stay) => (stay.after ? stayPrice(stay) : `${stayLength(stay)}: ${money(stay.perWeek)}`)).join(' · ')}</dd>
+                    : <dd>{money(g.entries[0].perWeek)}</dd>}
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
+        {notes.length > 0 && (
+          <div class="note-card sf-notes">
+            <h3 class="h3">Fiyatlarla ilgili notlar</h3>
+            <ul class="mt-3 grid gap-2 text-[0.98rem] text-ink-700" data-cg="mfold" data-mfold-h="260" data-mfold-label="Tüm notları oku">{notes.map((note) => <li>{note}</li>)}</ul>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .sf-grid { display: grid; gap: 1.25rem; }
+  @media (min-width: 900px) { .sf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sf-notes { grid-column: 1 / -1; } }
+  .sf-rows { margin-top: 0.75rem; display: grid; }
+  .sf-rows > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-top: 1px dashed var(--color-teal-200); font-size: 0.9375rem; }
+  .sf-rows > div:first-child { border-top: 0; }
+  .sf-rows dt { color: var(--color-ink-700); }
+  .sf-rows dd { font-weight: 720; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .sf-rows dd.sf-bands { white-space: normal; text-align: right; max-width: 16rem; font-weight: 650; }
+</style>

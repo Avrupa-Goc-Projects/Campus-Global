@@ -1,0 +1,10 @@
+{
+  "q": "Goethe veya TestDaF yerine Telc seçilir mi?",
+  "a": "Bu karar hedef kurum, işveren, üniversite veya resmi başvuru kanalının kabul ettiği sınav listesine göre verilmelidir. Telc bazı amaçlar için uygun olabilir; ancak kabul şartı değişebileceği için güncel şartname kaynak alınmalıdır.",
+  "scope": [
+    "/dil-okullari/telc-hazirlik/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

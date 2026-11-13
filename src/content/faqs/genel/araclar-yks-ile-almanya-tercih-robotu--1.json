@@ -1,0 +1,10 @@
+{
+  "q": "YKS puanıyla Almanya’da üniversiteye girilir mi?",
+  "a": "YKS puanı tek başına bir kabul puanı değildir. Alman Büyükelçiliği’nin bilgi notuna göre 12 yıllık genel lise mezunu, YKS’de belirli bir puan eşiğini aşıp bir yükseköğretim programına yerleştiğini belgelerse yerleştiği dalda ya da benzer dalda doğrudan kabul edilebilir. Kararı üniversite verir; koşulları başvurmadan önce hedef üniversiteden teyit et.",
+  "scope": [
+    "/araclar/yks-ile-almanya-tercih-robotu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

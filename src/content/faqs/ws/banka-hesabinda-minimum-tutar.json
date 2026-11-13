@@ -1,0 +1,10 @@
+{
+  "q": "Banka hesabında minimum tutar?",
+  "a": "Minimum tutar ülkeye, program süresine, kur seviyesine ve resmî hesaplama yöntemine göre değişir. En doğru yaklaşım, hedef ülkenin güncel kılavuzunu ve okulun finansal belge beklentisini birlikte kontrol etmektir.",
+  "scope": [
+    "/work-and-study/sartlar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,53 @@
+{
+  "campus": "london-school-of-english-londra",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "The London School of English, Fees sayfası, Weekly fees 2027 sütunu (General English, Business & Professional English, Accommodation, Additional Fees)",
+  "extraFees": [{ "name": "Kayıt ücreti (online rezervasyon)", "amount": 95 }],
+  "accommodation": [
+    { "type": "Aile yanı Silver, ortak banyo, kahvaltı dahil", "perWeek": 280 },
+    { "type": "Aile yanı Silver, ortak banyo, kahvaltı ve haftada 3 akşam yemeği", "perWeek": 335 },
+    { "type": "Aile yanı Gold, özel banyo, kahvaltı dahil", "perWeek": 350 },
+    { "type": "Aile yanı Gold, özel banyo, kahvaltı ve haftada 3 akşam yemeği", "perWeek": 405 },
+    { "type": "Prince Consort Village, Bronze stüdyo, mutfaklı (self-catering)", "perWeek": 485 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 24 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 720 },
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 685 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 649 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 595 }
+      ]
+    },
+    {
+      "course": "General English (haftada 12 saat, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 495 },
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 455 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 430 }
+      ]
+    },
+    {
+      "course": "General English (haftada 12 saat, öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 375 },
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 350 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 330 }
+      ]
+    },
+    {
+      "course": "Business & Professional English (haftada 30 saat)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 1490 }]
+    },
+    {
+      "course": "Business & Professional English (haftada 15 saat, sabah)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 920 }]
+    },
+    {
+      "course": "Business & Professional English (haftada 15 saat, öğleden sonra)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 810 }]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "topic": "rtu-riga-harc",
+  "title": "RTU: yıllık öğrenim ücreti örnekleri, başvuru ve depozito ücretleri, yaşam gideri",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "catalogue-from",
+      "label": "RTU 2027/28 kataloğunda yıllık ücretin başlangıç tutarı (“From” fiyatı)",
+      "value": "3.360 euro",
+      "amount": 3360,
+      "unit": "EUR/year",
+      "validFrom": "2027/28 akademik yılı kataloğu",
+      "sourceName": "RTU, Study Programme Catalogue 2027 (PDF)",
+      "sourceUrl": "https://www.rtu.lv/writable/editor_files/files/study_programme_catalogue_2027_(full)_v3.pdf",
+      "quote": "From 3360 EUR per year",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-civil-eng",
+      "label": "Civil Engineering (lisans, 3 yıl), yıllık ücret: AB/EFTA/aday ülke sütunu ve AB dışı sütunu aynı",
+      "value": "4.030 euro",
+      "amount": 4030,
+      "unit": "EUR/year",
+      "sourceName": "RTU, Bachelor’s studies tablosu (EU countries / Non EU countries)",
+      "sourceUrl": "https://www.rtu.lv/en/studies/bachelor-studies",
+      "quote": "Civil Engineering 3 years € 4 030 € 4 030 Autumn",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-cs-candidate",
+      "label": "Computer Systems (lisans, 3 yıl), yıllık ücret: AB/EFTA/aday ülke sütunu",
+      "value": "4.570 euro",
+      "amount": 4570,
+      "unit": "EUR/year",
+      "sourceName": "RTU, Bachelor’s studies tablosu (EU countries / Non EU countries)",
+      "sourceUrl": "https://www.rtu.lv/en/studies/bachelor-studies",
+      "quote": "Computer Systems 3 years € 4 570 € 5 030 Autumn / Spring",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-cs-non-eu",
+      "label": "Computer Systems (lisans, 3 yıl), yıllık ücret: AB dışı sütunu",
+      "value": "5.030 euro",
+      "amount": 5030,
+      "unit": "EUR/year",
+      "sourceName": "RTU, Bachelor’s studies tablosu (EU countries / Non EU countries)",
+      "sourceUrl": "https://www.rtu.lv/en/studies/bachelor-studies",
+      "quote": "Computer Systems 3 years € 4 570 € 5 030 Autumn / Spring",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-ent-candidate",
+      "label": "Entrepreneurship and Management (lisans, 3 yıl), yıllık ücret: AB/EFTA/aday ülke sütunu",
+      "value": "3.360 euro",
+      "amount": 3360,
+      "unit": "EUR/year",
+      "sourceName": "RTU, Bachelor’s studies tablosu (EU countries / Non EU countries)",
+      "sourceUrl": "https://www.rtu.lv/en/studies/bachelor-studies",
+      "quote": "Entrepreneurship and Management 3 years € 3 360 € 3 890 Autumn",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-ent-non-eu",
+      "label": "Entrepreneurship and Management (lisans, 3 yıl), yıllık ücret: AB dışı sütunu",
+      "value": "3.890 euro",
+      "amount": 3890,
+      "unit": "EUR/year",
+      "sourceName": "RTU, Bachelor’s studies tablosu (EU countries / Non EU countries)",
+      "sourceUrl": "https://www.rtu.lv/en/studies/bachelor-studies",
+      "quote": "Entrepreneurship and Management 3 years € 3 360 € 3 890 Autumn",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "master-cs",
+      "label": "Computer Systems (master, 2 yıl), yıllık ücret: iki sütunda da aynı",
+      "value": "6.150 euro",
+      "amount": 6150,
+      "unit": "EUR/year",
+      "sourceName": "RTU, Master’s studies tablosu (EU countries / Non EU countries)",
+      "sourceUrl": "https://www.rtu.lv/en/studies/master-studies",
+      "quote": "Computer Systems 2 years € 6 150 € 6 150 Autumn / Spring",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (bir kerelik, Computer Systems lisans sayfasında)",
+      "value": "165 euro",
+      "amount": 165,
+      "unit": "EUR one-time",
+      "sourceName": "RTU başvuru portalı, [BSc] Computer Systems",
+      "sourceUrl": "https://apply.rtu.lv/courses/course/4-bsc-computer-systems",
+      "quote": "Application fee €165 one-time",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "deposit",
+      "label": "Depozito (bir kerelik, Computer Systems lisans sayfasında)",
+      "value": "250 euro",
+      "amount": 250,
+      "unit": "EUR one-time",
+      "sourceName": "RTU başvuru portalı, [BSc] Computer Systems",
+      "sourceUrl": "https://apply.rtu.lv/courses/course/4-bsc-computer-systems",
+      "quote": "Deposit €250 one-time",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "living-monthly",
+      "label": "Letonya’da ortalama aylık yaşam gideri (RTU kataloğu, oturum izni asgarisi)",
+      "value": "820 euro",
+      "amount": 820,
+      "unit": "EUR/month",
+      "sourceName": "RTU, Study Programme Catalogue 2027 (PDF)",
+      "sourceUrl": "https://www.rtu.lv/writable/editor_files/files/study_programme_catalogue_2027_(full)_v3.pdf",
+      "quote": "Average living expenses in Latvia: 820 EUR/month (The minimum required amount set by the Latvian government for applying for a residence permit.)",
+      "checked": "2026-11-11"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "key": "lise_us",
+  "sub": "Amerika, lise",
+  "place": "Amerika",
+  "flag": "us",
+  "railLabel": "Amerika",
+  "railSub": "Lise",
+  "homeOrder": null,
+  "formProgram": "lise",
+  "formCountry": "Amerika",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-su2.jpg",
+      "alt": "Örnek görsel: Sınıfta kitaplarını taşıyan gülümseyen bir öğrenci",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ya da velinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-us2.jpg",
+      "alt": "Örnek görsel: Arkada New York silüeti, iskelede duran gençler",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: okul türü, AP ve konaklama seçimi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-pa1.jpg",
+      "alt": "Örnek görsel: Sarılan, gülümseyen bir kadın ve çocuk",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci ya da veli yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

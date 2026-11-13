@@ -1,0 +1,67 @@
+{
+  "topic": "san-diego-sehir-bilgileri",
+  "title": "San Diego şehir bilgileri: alan, nüfus yapısı ve kira",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "land-area",
+      "label": "San Diego şehri kara alanı",
+      "value": "325,88 mil kare",
+      "amount": 325.88,
+      "unit": "square miles",
+      "validFrom": "2020 sayımı",
+      "sourceName": "U.S. Census Bureau, QuickFacts: San Diego city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/sandiegocitycalifornia/PST045224",
+      "quote": "Land area in square miles, 2020 325.88",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foreign-born",
+      "label": "Yurt dışında doğanların oranı",
+      "value": "yüzde 25,1",
+      "amount": 25.1,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: San Diego city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/sandiegocitycalifornia/PST045224",
+      "quote": "Foreign-born persons, percent, 2020-2024 25.1%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "non-english-home",
+      "label": "Evde İngilizce dışında bir dil konuşanların oranı (5 yaş ve üstü)",
+      "value": "yüzde 39,0",
+      "amount": 39.0,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: San Diego city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/sandiegocitycalifornia/PST045224",
+      "quote": "Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 39.0%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "median-rent",
+      "label": "Şehir genelinde medyan aylık brüt kira (tüm kiracılar, öğrenci konaklaması değil)",
+      "value": "2.313 dolar",
+      "amount": 2313,
+      "unit": "USD/month",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: San Diego city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/sandiegocitycalifornia/PST045224",
+      "quote": "Median gross rent, 2020-2024 $2,313",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-share",
+      "label": "25 yaş ve üstünde lisans ya da üstü diploması olanların oranı",
+      "value": "yüzde 51,0",
+      "amount": 51.0,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: San Diego city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/sandiegocitycalifornia/PST045224",
+      "quote": "Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 51.0%",
+      "checked": "2026-11-11"
+    }
+  ]
+}

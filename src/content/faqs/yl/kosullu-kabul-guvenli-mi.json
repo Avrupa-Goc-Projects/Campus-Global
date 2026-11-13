@@ -1,0 +1,10 @@
+{
+  "q": "Koşullu kabul güvenli mi?",
+  "a": "Koşullu kabul, belirli şartları tamamlarsan kayda ilerleyebileceğini gösterir; otomatik kesin kayıt anlamına gelmez. Dil skoru, mezuniyet belgesi ya da mali evrak gibi koşulları zamanında kapatman gerekir.",
+  "scope": [
+    "/yuksek-lisans/dil-hazirlik/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

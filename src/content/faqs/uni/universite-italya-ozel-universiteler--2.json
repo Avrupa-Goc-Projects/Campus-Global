@@ -1,0 +1,10 @@
+{
+  "q": "Bocconi üniversitesi özel mi?",
+  "a": "Evet. Bakanlığın istatistik portalı Bocconi’yi devlet dışı (non statali) üniversiteler arasında listeliyor. Bu yüzden ücretini ve kabul kurallarını kendisi belirliyor.",
+  "scope": [
+    "/universite/italya/ozel-universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Japonya’da aylık asgari ücret var mı?",
+  "a": "Hayır, resmî birim saat. MHLW bölge bölge saatlik tutar yayımlıyor; aylık gelir çalıştığın saate göre değişiyor. Aylık bir rakam görürsen hangi saat sayısıyla hesaplandığına bak.",
+  "scope": [
+    "/ulkeler/japonya/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

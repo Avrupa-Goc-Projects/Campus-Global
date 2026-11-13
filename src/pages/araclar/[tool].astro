@@ -1,0 +1,40 @@
+---
+// The tool pages (T10): /araclar/uygunluk-kontrolu/, /araclar/dil-okulu-fiyat-hesaplama/ and any later tool
+// whose island is src/components/tools/tool-<slug>.astro (content-clusters conventions, section 12).
+// One dynamic file instead of two static ones so the production gate applies: a tool page whose
+// `dataGaps` is non-empty (the price calculator, `price-matrix`) is left out of the build, exactly
+// like the pages [...slug].astro renders. Content: src/content/pages/araclar/*.md; islands:
+// src/components/tools/. The hub /araclar/ is index.astro.
+import type { GetStaticPaths } from 'astro';
+import ToolPage from '@/templates/ToolPage.astro';
+import { applyPageGates, getBuiltPages } from '@/lib/gates';
+import type { PageEntry } from '@/templates/page-data';
+
+export const getStaticPaths = (async () => {
+  // Defined inside: Astro hoists getStaticPaths above the other frontmatter statements.
+  const TOOLS = {
+    '/araclar/uygunluk-kontrolu/': 'eligibility',
+    '/araclar/dil-okulu-fiyat-hesaplama/': 'price',
+  } as const;
+  await applyPageGates();
+  const pages = await getBuiltPages();
+  return pages
+    .filter((entry) => entry.data.template === 'T10')
+    .map((entry) => {
+      const slug = entry.data.path.split('/')[2];
+      // Tools added after WP-15 need no edit here: the slug names its island
+      // src/components/tools/tool-<slug>.astro, which ToolPage resolves (and throws when it is missing).
+      const tool: string = TOOLS[entry.data.path as keyof typeof TOOLS] ?? slug;
+      return { params: { tool: slug }, props: { entry, tool } };
+    });
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: PageEntry;
+  /** 'eligibility' | 'price' (WP-15 islands) or the slug of a tool-<slug>.astro island. */
+  tool: string;
+}
+
+const { entry, tool } = Astro.props;
+---
+<ToolPage entry={entry} tool={tool} />

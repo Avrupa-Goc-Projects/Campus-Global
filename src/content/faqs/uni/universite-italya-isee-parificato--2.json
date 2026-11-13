@@ -1,0 +1,10 @@
+{
+  "q": "ISEE ile ISEE parificato arasındaki fark ne?",
+  "a": "ISEE, İtalya’da yaşayan ve geliri İtalya’da olan ailelerin DSU beyannamesiyle aldığı göstergedir. ISEE parificato ise yurt dışı gelir ve varlık belgeleriyle, kuruma göre bir CAF, üniversite ya da bölgesel DSU kurumu tarafından hesaplanır.",
+  "scope": [
+    "/universite/italya/isee-parificato/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

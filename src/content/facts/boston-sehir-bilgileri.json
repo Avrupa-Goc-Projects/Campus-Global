@@ -1,0 +1,40 @@
+{
+  "topic": "boston-sehir-bilgileri",
+  "title": "Boston şehir bilgileri: MBTA toplu taşıma ücretleri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "mbta-subway-fare",
+      "label": "MBTA metro (subway) tek biniş ücreti",
+      "value": "2,40 dolar",
+      "amount": 2.4,
+      "unit": "USD/ride",
+      "sourceName": "MBTA, Fares Overview (Standard One-Way Fares; Subway and Bus Passes)",
+      "sourceUrl": "https://www.mbta.com/fares",
+      "quote": "Subway One-Way $2.40 with CharlieCard, CharlieTicket, contactless payment, or cash",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "mbta-bus-fare",
+      "label": "MBTA yerel otobüs tek biniş ücreti",
+      "value": "1,70 dolar",
+      "amount": 1.7,
+      "unit": "USD/ride",
+      "sourceName": "MBTA, Fares Overview (Standard One-Way Fares; Subway and Bus Passes)",
+      "sourceUrl": "https://www.mbta.com/fares",
+      "quote": "Bus One-Way $1.70 with CharlieCard, CharlieTicket, contactless payment, or cash",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "mbta-7-day-pass",
+      "label": "MBTA 7 günlük metro ve otobüs bileti (ilk kullanımdan itibaren)",
+      "value": "22,50 dolar",
+      "amount": 22.5,
+      "unit": "USD/7 days",
+      "sourceName": "MBTA, Fares Overview (Standard One-Way Fares; Subway and Bus Passes)",
+      "sourceUrl": "https://www.mbta.com/fares",
+      "quote": "7-Day Pass $22.50 Unlimited travel for 7 days from first use",
+      "checked": "2026-11-12"
+    }
+  ]
+}

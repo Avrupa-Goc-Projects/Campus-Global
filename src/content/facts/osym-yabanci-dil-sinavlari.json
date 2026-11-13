@@ -1,0 +1,214 @@
+{
+  "topic": "osym-yabanci-dil-sinavlari",
+  "title": "ÖSYM yabancı dil sınavları: YDS, YÖKDİL, e-YDS ve uluslararası sınav eşdeğerlikleri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "yds-fee-2026",
+      "label": "YDS sınav ücreti (2026-YDS/1 ve 2026-YDS/2)",
+      "value": "1.200 TL",
+      "amount": 1200,
+      "unit": "TRY",
+      "validFrom": "2026 YDS sınavları",
+      "sourceName": "ÖSYM, 2026-YDS/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026-yds2-kilavuz-ve-basvuru-bilgileri",
+      "quote": "SINAV ÜCRETİ : 1.200 TL",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yds2-date",
+      "label": "2026-YDS/2 sınav tarihi",
+      "value": "22 Kasım 2026",
+      "sourceName": "ÖSYM, 2026-YDS/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026-yds2-kilavuz-ve-basvuru-bilgileri",
+      "quote": "2026-YDS/2 SINAV TARİHİ, SAATİ VE SÜRESİ : 22 Kasım 2026, 10.15, 3 saat (180 dakika)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yds-duration",
+      "label": "YDS sınav süresi",
+      "value": "3 saat (180 dakika)",
+      "amount": 180,
+      "unit": "minutes",
+      "sourceName": "ÖSYM, 2026-YDS/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026-yds2-kilavuz-ve-basvuru-bilgileri",
+      "quote": "2026-YDS/2 SINAV TARİHİ, SAATİ VE SÜRESİ : 22 Kasım 2026, 10.15, 3 saat (180 dakika)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yds2-application",
+      "label": "2026-YDS/2 başvuru tarihleri",
+      "value": "30 Eylül - 8 Ekim 2026",
+      "sourceName": "ÖSYM, 2026-YDS/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026-yds2-kilavuz-ve-basvuru-bilgileri",
+      "quote": "2026-YDS/2 BAŞVURU TARİHLERİ : 30 Eylül – 8 Ekim 2026 (Ücret ödeme için son gün, 9 Ekim 2026)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yds-questions",
+      "label": "YDS İngilizce, Almanca, Fransızca, Arapça ve Rusça testi soru sayısı",
+      "value": "80 soruluk test",
+      "amount": 80,
+      "unit": "questions",
+      "sourceName": "ÖSYM, 2026-YDS/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026-yds2-kilavuz-ve-basvuru-bilgileri",
+      "quote": "çoktan seçmeli 80 sorudan oluşan testler kullanılır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yds-doctorate-score",
+      "label": "YDS’de doktora ve doçentlik başvurusu için istenen puan",
+      "value": "100 üzerinden en az 55",
+      "amount": 55,
+      "unit": "points/100",
+      "sourceName": "ÖSYM, 2026-YDS/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026-yds2-kilavuz-ve-basvuru-bilgileri",
+      "quote": "doktora ve sanatta yeterlik çalışmasına başvuracak adayların da 100 üzerinden en az 55 puan almaları gerekmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yokdil1-date",
+      "label": "2026-YÖKDİL/1 sınav tarihi",
+      "value": "8 Mart 2026 (YÖKDİL/1)",
+      "sourceName": "ÖSYM, 2026-YÖKDİL/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/yokdil2-kilavuz-ve-basvuru-bilgileri-20260624105822135",
+      "quote": "2026-YÖKDİL/1 SINAV TARİHİ, SAATİ VE SÜRESİ : 8 Mart 2026, 10.15, 3 saat (180 dakika)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yokdil2-date",
+      "label": "2026-YÖKDİL/2 sınav tarihi",
+      "value": "9 Ağustos 2026 (YÖKDİL/2)",
+      "sourceName": "ÖSYM, 2026-YÖKDİL/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/yokdil2-kilavuz-ve-basvuru-bilgileri-20260624105822135",
+      "quote": "2026-YÖKDİL/2 SINAV TARİHİ, SAATİ VE SÜRESİ : 9 Ağustos 2026, 10.15, 3 saat (180 dakika)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yokdil-fee-2026",
+      "label": "YÖKDİL sınav ücreti (2026)",
+      "value": "1.200 TL",
+      "amount": 1200,
+      "unit": "TRY",
+      "validFrom": "2026 YÖKDİL sınavları",
+      "sourceName": "ÖSYM, 2026-YÖKDİL/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/yokdil2-kilavuz-ve-basvuru-bilgileri-20260624105822135",
+      "quote": "SINAV ÜCRETİ : 1.200 TL",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yokdil-validity",
+      "label": "YÖKDİL sonuçlarının lisansüstü için geçerlilik süresi",
+      "value": "lisansüstü eğitimde 5 yıl",
+      "amount": 5,
+      "unit": "years",
+      "sourceName": "ÖSYM, 2026-YÖKDİL/2 Başvuru Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/yokdil2-kilavuz-ve-basvuru-bilgileri-20260624105822135",
+      "quote": "Sınav sonuçları, lisansüstü eğitim ve yabancı dil hazırlık muafiyetinde sınavın gerçekleştirildiği tarihten itibaren 5 (beş) yıl, öğretim elemanı kadroları ile doçentlik başvurularında ise sürekli geçerlidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eyds-fee-2026",
+      "label": "e-YDS sınav ücreti (2026)",
+      "value": "2.150 TL",
+      "amount": 2150,
+      "unit": "TRY",
+      "validFrom": "2026 e-YDS sınavları",
+      "sourceName": "ÖSYM, 2026 Elektronik Yabancı Dil Sınavı (e-YDS) Kılavuzu",
+      "sourceUrl": "https://www.osym.gov.tr/2026elektronik-yabanci-dil-sinavi-2026-eyds-kilavuzu",
+      "quote": "SINAV ÜCRETİ : 2.150 TL",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eyds12-date",
+      "label": "e-YDS 2026/12 (İngilizce) sınav tarihi",
+      "value": "19.12.2026",
+      "sourceName": "ÖSYM, Sınav Takvimi (oluşturma tarihi 12.11.2026)",
+      "sourceUrl": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
+      "quote": "e-YDS 2026/12 İngilizce Sınav Tarihi: 19.12.2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eyds12-application",
+      "label": "e-YDS 2026/12 (İngilizce) başvuru tarihleri",
+      "value": "02.12.2026 - 10.12.2026",
+      "sourceName": "ÖSYM, Sınav Takvimi (oluşturma tarihi 12.11.2026)",
+      "sourceUrl": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
+      "quote": "e-YDS 2026/12 İngilizce Başvuru Tarihi: 02.12.2026 10.12.2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "equivalence-update",
+      "label": "ÖSYM eşdeğerlik dokümanının güncelleme tarihi",
+      "value": "11 Mart 2025",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "Güncelleme Tarihi: 11.03.2025",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "equivalence-validity",
+      "label": "Eşdeğerlik amacıyla sonuç belgesi kullanım süresi",
+      "value": "sınav tarihinden itibaren 5 yıllık kullanım süresi",
+      "amount": 5,
+      "unit": "years",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "bir geçerlik tarihi belirtilmemiş ise belgede belirtilen sınav tarihinden itibaren 5 (beş) yıl süre ile eşdeğerlik amacı ile kullanılabilir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-ibt-for-60",
+      "label": "YDS 60 puanın ÖSYM eşdeğeri: TOEFL iBT",
+      "value": "TOEFL iBT 72 puan",
+      "amount": 72,
+      "unit": "points",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "TOEFL iBT KPDS/ÜDS/YDS/e-YDS 120 100 114 95 108 90 102 85 96 80 90 75 84 70 78 65 72 60 66 55 60 50 54 45 48 40",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-ibt-for-55",
+      "label": "YDS 55 puanın ÖSYM eşdeğeri: TOEFL iBT",
+      "value": "TOEFL iBT 66 puan",
+      "amount": 66,
+      "unit": "points",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "TOEFL iBT KPDS/ÜDS/YDS/e-YDS 120 100 114 95 108 90 102 85 96 80 90 75 84 70 78 65 72 60 66 55 60 50 54 45 48 40",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pte-for-60",
+      "label": "YDS 60 puanın ÖSYM eşdeğeri: PTE Academic",
+      "value": "PTE Academic 55 puan",
+      "amount": 55,
+      "unit": "points",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "PTE Academic KPDS/ÜDS/YDS/e-YDS 90 100 87 95 84 90 81 85 78 80 75 75 71 70 67 65 55 60 50 55 45 50 38 45 30 40",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pte-for-55",
+      "label": "YDS 55 puanın ÖSYM eşdeğeri: PTE Academic",
+      "value": "PTE Academic 50 puan",
+      "amount": 50,
+      "unit": "points",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "PTE Academic KPDS/ÜDS/YDS/e-YDS 90 100 87 95 84 90 81 85 78 80 75 75 71 70 67 65 55 60 50 55 45 50 38 45 30 40",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cambridge-c1-for-60",
+      "label": "YDS 60 puanın ÖSYM eşdeğeri: Cambridge C1 Advanced",
+      "value": "Cambridge C1 Advanced’de C notu",
+      "sourceName": "ÖSYM, Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı (güncelleme 11.03.2025)",
+      "sourceUrl": "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf",
+      "quote": "Cambridge C1 Advanced KPDS/ÜDS/YDS/e-YDS A 80 B 70 C 60",
+      "checked": "2026-11-12"
+    }
+  ]
+}

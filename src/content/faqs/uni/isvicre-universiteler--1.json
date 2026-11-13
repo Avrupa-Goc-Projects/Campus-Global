@@ -1,0 +1,10 @@
+{
+  "q": "İsviçre’de kaç üniversite var?",
+  "a": "swissuniversities’in akredite kurumlar listesinde 12 üniversite (ETH Zürich ve EPFL dahil) var; ayrıca uygulamalı bilimler üniversiteleri, pedagoji yüksekokulları ve diğer akredite kurumlar listeleniyor. 12 sayısı bizim sayımız.",
+  "scope": [
+    "/universite/isvicre/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

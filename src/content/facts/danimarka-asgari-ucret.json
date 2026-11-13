@@ -1,0 +1,141 @@
+{
+  "topic": "danimarka-asgari-ucret",
+  "title": "Danimarka: yasal asgari ücret yok; toplu sözleşme, öğrenci çalışma sınırı ve çalışma izni maaş sınırı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "eurostat-no-minimum",
+      "label": "Danimarka: 1 Temmuz 2026 itibarıyla ulusal asgari ücret yok",
+      "value": "Danimarka’da ulusal asgari ücret yok",
+      "validFrom": "1 Temmuz 2026 itibarıyla (Eurostat)",
+      "sourceName": "Eurostat, Minimum wage statistics (Statistics Explained; veri Temmuz 2026)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Minimum_wage_statistics",
+      "quote": "As of 1 July 2026, there was no national minimum wage in Denmark, Italy, Austria, Finland and Sweden.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eurostat-collective",
+      "label": "Danimarka: asgari ücretler belirli sektörler için toplu sözleşmelerle konuyor",
+      "value": "sektörel toplu sözleşmeler",
+      "validFrom": "1 Temmuz 2026 itibarıyla (Eurostat)",
+      "sourceName": "Eurostat, Minimum wage statistics (Statistics Explained; veri Temmuz 2026)",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Minimum_wage_statistics",
+      "quote": "In Denmark, Italy, Austria , Finland and Sweden, as well as in Iceland, Norway and Switzerland, minimum wage are laid down by collective agreements for a range of specific sectors.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ministry-no-statutory",
+      "label": "Danimarka: yasal asgari ücret yok",
+      "value": "Danimarka’da yasal asgari ücret yok",
+      "sourceName": "Business in Denmark (Danimarka Çalışma Bakanlığı rehberi), Pay (güncelleme: 19.05.2026)",
+      "sourceUrl": "https://businessindenmark.virk.dk/guidance/employment-and-dismissal/pay/",
+      "quote": "Denmark does not have a statutory minimum wage.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ministry-regulation",
+      "label": "Danimarka: ücret ve çalışma koşulları kim belirliyor",
+      "value": "toplu sözleşme ya da bireysel anlaşma",
+      "sourceName": "Business in Denmark (Danimarka Çalışma Bakanlığı rehberi), Pay (güncelleme: 19.05.2026)",
+      "sourceUrl": "https://businessindenmark.virk.dk/guidance/employment-and-dismissal/pay/",
+      "quote": "Pay and employment conditions are, as a rule, regulated by collective agreements or are negotiated individually between employers and employees.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ministry-union-statistics",
+      "label": "Danimarka: sektör asgari ücreti ve sendika ücret istatistikleri",
+      "value": "sendikalar yıllık ücret istatistiği yayımlıyor",
+      "sourceName": "Business in Denmark (Danimarka Çalışma Bakanlığı rehberi), Pay (güncelleme: 19.05.2026)",
+      "sourceUrl": "https://businessindenmark.virk.dk/guidance/employment-and-dismissal/pay/",
+      "quote": "The individual agreement can stipulate a minimum wage for the sector, and the trade unions publish annual wage statistics, which can be used as a starting point for salary negotiations.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-hours",
+      "label": "Danimarka: devlet onaylı yükseköğretim öğrencisinin aylık çalışma sınırı (Eylül-Mayıs)",
+      "value": "ayda 90 saat",
+      "amount": 90,
+      "unit": "hours/month",
+      "validFrom": "Mevcut kural; SIRI sayfası 1 Ekim 2026 tarihli",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "You are allowed to work: 90 hours per month during the normal period of study from September to May, and full-time through June, July and August.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-summer",
+      "label": "Danimarka: öğrencinin yaz ayları çalışma hakkı",
+      "value": "Haziran, Temmuz ve Ağustos’ta tam zamanlı",
+      "validFrom": "SIRI sayfası 1 Ekim 2026 tarihli",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "You are allowed to work: 90 hours per month during the normal period of study from September to May, and full-time through June, July and August.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-illegal-work",
+      "label": "Danimarka: izin verilenden fazla çalışmanın sonucu",
+      "value": "uyarı, para cezası ya da oturum izninin iptali",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "It will be regarded as illegal work, if you work more hours than you are allowed to. If you work illegally, you can receive a warning, a fine or your residence permit as a student can be revoked.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "non-state-approved",
+      "label": "Danimarka: devlet onaylı olmayan yükseköğretim programlarında çalışma izni",
+      "value": "2 Mayıs 2025 ve sonrasında başvuranlara çalışma izni verilmiyor",
+      "validFrom": "2 Mayıs 2025 ve sonrasında yapılan başvurular",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "As a student in a non-state-approved higher educational programme, you will only get a limited work permit if you have been granted or applied for a residence permit before 2 May 2025. If you have applied for a residence permit on or after 2 May 2025, you will not be granted a limited work permit and therefore do not have the right to work.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkish-citizens",
+      "label": "Danimarka: AB-Türkiye Ortaklık Anlaşması kapsamındaki Türk vatandaşları için istisna",
+      "value": "kapsamdaki Türk vatandaşlarına çalışma izni verilebiliyor",
+      "validFrom": "SIRI sayfası 1 Ekim 2026 tarihli",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "If you are a Turkish citizen covered by the Association Agreement between the EU and Turkey and you have applied for or been granted a residence permit as a student in a higher educational programme, you can be granted a limited work permit even if you submitted your application on or after 2 May 2025.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-funds",
+      "label": "Danimarka: yükseköğretim oturum izni için aylık geçim şartı",
+      "value": "7.426 Danimarka kronu",
+      "amount": 7426,
+      "unit": "DKK/month",
+      "validFrom": "2026 düzeyi (SIRI sayfası 1 Ekim 2026 tarihli)",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "You have sufficient funds, if your disposable amount corresponds to DKK 7,426 (2026 level) per month.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-funds-cap",
+      "label": "Danimarka öğrenci oturum izni: bir yıldan uzun öğrenimde gösterilecek en yüksek tutar (12 ay)",
+      "value": "en fazla 89.112 Danimarka kronu",
+      "amount": 89112,
+      "unit": "DKK",
+      "validFrom": "2026 düzeyi (SIRI sayfası 1 Ekim 2026 tarihli)",
+      "sourceName": "Danish Agency for International Recruitment and Integration (SIRI), nyidanmark.dk: Higher educational programmes (güncelleme: 01-10-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education",
+      "quote": "If you are studying more than one year, you must be able to document funds for 12 months. That means a maximum of DKK 89,112 (2026 level).",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pay-limit",
+      "label": "Danimarka: Pay Limit Scheme ile çalışma izni için asgari yıllık maaş",
+      "value": "552.000 Danimarka kronu",
+      "amount": 552000,
+      "unit": "DKK/year",
+      "validFrom": "2026 düzeyi; her yıl 1 Ocak’ta güncelleniyor (SIRI sayfası 22 Eylül 2026 tarihli)",
+      "sourceName": "SIRI, nyidanmark.dk: Pay Limit Scheme (güncelleme: 22-09-2026)",
+      "sourceUrl": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Pay-Limit-Scheme",
+      "quote": "The minimum amount DKK 552,000 (2026 level). The minimum amount is regulated every year on 1 January.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

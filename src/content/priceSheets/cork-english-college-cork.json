@@ -1,0 +1,42 @@
+{
+  "campus": "cork-english-college-cork",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Cork English College, CEC Adult & Junior Fees and Dates 2026 (PDF sayfa 2-3: General English Programmes, Registration & Additional Fees, Adult Accommodation Fees)",
+  "extraFees": [{ "name": "Kayıt ücreti (registration fee)", "amount": 75 }],
+  "accommodation": [
+    { "type": "Standart aile yanı, tek kişilik oda, hafta içi yarım pansiyon, hafta sonu tam pansiyon", "perWeek": 280 },
+    { "type": "Executive aile yanı, özel banyolu tek kişilik oda, hafta içi yarım pansiyon, hafta sonu tam pansiyon", "perWeek": 340 },
+    { "type": "Öğrenci apartmanı (1 Ocak - 23 Mayıs ve 17 Ağustos - 31 Aralık), özel banyolu tek kişilik oda", "perWeek": 330 },
+    { "type": "Öğrenci apartmanı (1 Ocak - 23 Mayıs ve 17 Ağustos - 31 Aralık), ortak banyolu tek kişilik oda", "perWeek": 295 }
+  ],
+  "courses": [
+    {
+      "course": "General English, AE107 (haftada 20 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 295 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 260 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 230 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 205 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 195 }
+      ]
+    },
+    {
+      "course": "Intensive General English, AE107B (haftada 26 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 360 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 325 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 295 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 270 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 260 }
+      ]
+    },
+    {
+      "course": "Combination English, AE108 (haftada 20 + 5 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 695 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 660 }
+      ]
+    }
+  ]
+}

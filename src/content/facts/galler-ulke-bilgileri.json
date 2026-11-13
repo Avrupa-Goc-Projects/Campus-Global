@@ -1,0 +1,79 @@
+{
+  "topic": "galler-ulke-bilgileri",
+  "title": "Galler: şehir nüfusları ve Galce konuşanlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "la-cardiff",
+      "label": "Cardiff belediye alanı nüfusu (principal area, 2025 ortası tahmini)",
+      "value": "381.516 kişi",
+      "amount": 381516,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based, mid-2025",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE424&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Cardiff\",\"W06000015\",381516",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "la-swansea",
+      "label": "Swansea belediye alanı nüfusu (principal area, 2025 ortası tahmini)",
+      "value": "249.429 kişi",
+      "amount": 249429,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based, mid-2025",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE424&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Swansea\",\"W06000011\",249429",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "la-newport",
+      "label": "Newport belediye alanı nüfusu (principal area, 2025 ortası tahmini)",
+      "value": "168.584 kişi",
+      "amount": 168584,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based, mid-2025",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE424&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Newport\",\"W06000022\",168584",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "la-wrexham",
+      "label": "Wrexham belediye alanı nüfusu (principal area, 2025 ortası tahmini)",
+      "value": "137.977 kişi",
+      "amount": 137977,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based, mid-2025",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE424&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Wrexham\",\"W06000006\",137977",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "la-gwynedd",
+      "label": "Gwynedd (Bangor’un bağlı olduğu belediye alanı) belediye alanı nüfusu (principal area, 2025 ortası tahmini)",
+      "value": "120.295 kişi",
+      "amount": 120295,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based, mid-2025",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE424&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Gwynedd\",\"W06000002\",120295",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "welsh-speakers-2021",
+      "label": "Galce konuşabildiğini söyleyenler (3 yaş ve üstü, 2021 sayımı)",
+      "value": "yaklaşık 538.000 kişi (yüzde 17,8)",
+      "amount": 538000,
+      "unit": "persons",
+      "validFrom": "Census 2021",
+      "sourceName": "ONS, Welsh language, Wales: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/language/bulletins/welshlanguagewales/census2021",
+      "quote": "In 2021, an estimated 538,000 usual residents in Wales aged three years and over (17.8%) reported being able to speak Welsh, which is a decrease since 2011 (562,000, 19.0%).",
+      "checked": "2026-11-12"
+    }
+  ]
+}

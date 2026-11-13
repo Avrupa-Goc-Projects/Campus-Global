@@ -1,0 +1,10 @@
+{
+  "q": "Sadece dil okulu ile üniversiteye geçiş aynı şehirde mi olmalı?",
+  "a": "Zorunlu değil; ancak sınav merkezi ve uçuş maliyetlerini planlarken şehir seçimini netleştirmek stresi azaltır.",
+  "scope": [
+    "/dil-okullari/amerika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,179 @@
+{
+  "topic": "kanada-vizesi",
+  "title": "Kanada vizesi ve öğrenim izni: IRCC kuralları, ücretler ve geçim tutarı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "visa-required-rule",
+      "label": "Kanada: vize gerektiren ülke vatandaşları için kural",
+      "value": "geçerli bir ziyaretçi vizesi ve pasaport",
+      "validFrom": "IRCC sayfası 31 Temmuz 2026 tarihli (dcterms.modified)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), What you need to enter Canada",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "quote": "If you’re a citizen of any of the countries or territories listed below, you need a valid visitor visa and a valid passport to visit or transit through Canada.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkiye-in-visa-list",
+      "label": "Kanada: Türkiye, vize gerektiren ülkeler listesinde",
+      "value": "Türkiye, vize gerektiren ülkeler listesinde",
+      "validFrom": "IRCC sayfası 31 Temmuz 2026 tarihli (dcterms.modified)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), What you need to enter Canada (Visa-required countries or territories listesi)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "quote": "Tunisia Türkiye Turkmenistan Tuvalu",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "study-permit-not-a-visa",
+      "label": "Kanada: öğrenim izni vize değildir",
+      "value": "öğrenim izni vize değil",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), What you need to enter Canada (Foreign workers and students)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "quote": "A work permit or study permit is not a visa. In most cases, you’ll also need a valid visitor visa or an eTA to enter Canada.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-issued-automatically",
+      "label": "Kanada: öğrenim izni onaylanınca vize otomatik veriliyor",
+      "value": "vize otomatik düzenleniyor",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), What you need to enter Canada (Foreign workers and students)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "quote": "If you need a visa or an eTA, we’ll issue it automatically once your application is approved.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "six-month-rule",
+      "label": "Kanada: 6 ay ve daha kısa programlar için öğrenim izni şartı",
+      "value": "6 ay ya da daha kısa programda öğrenim izni gerekmiyor",
+      "amount": 6,
+      "unit": "months",
+      "validFrom": "IRCC sayfası 9 Eylül 2026 tarihli (Page details)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Who can study without a permit",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html",
+      "quote": "You don’t need a study permit if you’re coming to Canada for a program that lasts 6 months or less.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "most-need-permit",
+      "label": "Kanada: yabancıların çoğu okumak için öğrenim izni ister",
+      "value": "çoğu yabancı için öğrenim izni gerekli",
+      "validFrom": "IRCC sayfası 9 Eylül 2026 tarihli (Page details)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Who can study without a permit",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html",
+      "quote": "Most foreign nationals need a study permit to study in Canada.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "apply-online",
+      "label": "Kanada: öğrenim izni başvurusu çevrimiçi yapılır",
+      "value": "çevrimiçi başvuru zorunlu",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: How to apply",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html",
+      "quote": "If you’re applying for a study permit, you must apply online, whether you’re outside of Canada or already in Canada.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "apply-before-arrival",
+      "label": "Kanada: öğrenim izni genelde gelmeden önce alınır",
+      "value": "genelde Kanada’ya gelmeden önce başvuru",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: How to apply",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html",
+      "quote": "Generally, you must apply for a study permit before you come to Canada.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "funds-1-person",
+      "label": "Kanada: ilk yıl geçim masrafı için gösterilecek tutar, 1 kişi (Quebec dışı, öğrenim ücreti ve ulaşım hariç)",
+      "value": "23.448 Kanada doları",
+      "amount": 23448,
+      "unit": "CAD/year",
+      "validFrom": "1 Eylül 2026 ve sonrasında yapılan başvurular (IRCC tablosu her yıl güncelleniyor)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Proof of financial support (sayfa tarihi 28 Ağustos 2026)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "quote": "Number of family members (including the applicant) Amount required per year (excluding tuition and transportation costs) (in CAN$) 1 $23,448",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "funds-2-people",
+      "label": "Kanada: ilk yıl geçim masrafı için gösterilecek tutar, 2 kişi (başvuran dahil, Quebec dışı)",
+      "value": "29.192 Kanada doları",
+      "amount": 29192,
+      "unit": "CAD/year",
+      "validFrom": "1 Eylül 2026 ve sonrasında yapılan başvurular",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Proof of financial support (sayfa tarihi 28 Ağustos 2026)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "quote": "1 $23,448 2 $29,192 3 $35,888",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "funds-tuition-note",
+      "label": "Kanada: gösterilecek para yalnızca geçim masrafını kapsar",
+      "value": "öğrenim ücreti ve ulaşım ayrıca",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Proof of financial support (sayfa tarihi 28 Ağustos 2026)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "quote": "These amounts do not include tuition and transportation costs.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visitor-visa-fee",
+      "label": "Kanada: ziyaretçi vizesi (tek ya da çok girişli) ücreti, kişi başı",
+      "value": "kişi başı 100 Kanada doları",
+      "amount": 100,
+      "unit": "CAD",
+      "validFrom": "IRCC ücret listesi 10 Kasım 2026 tarihli",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Citizenship and immigration application fees: Fee list (Date modified: 2026-11-10)",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "quote": "Visitor visa - per person Single or multiple entry temporary resident visa What's this? Single or multiple entry temporary resident visa The same fee applies to both types of visas. We’ll decide which visa to give you based on your application. Find out more about the difference between single and multiple entry visas . 100.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pal-tal-validity",
+      "label": "Kanada: 2026 başvuru yılı için PAL/TAL geçerlilik süresi",
+      "value": "2026 kota yılı için 31 Aralık 2026’ya kadar",
+      "validFrom": "2026 öğrenim izni kotası yılı (IRCC sayfası 2 Eylül 2026 tarihli)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Provincial attestation letter or territorial attestation letter",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+      "quote": "until December 31, 2026, for the 2026 study permit cap year This means that your PAL/TAL was issued between January 1, 2026, and December 31, 2026. You can’t apply with a PAL/TAL that was issued during a previous study permit cap year.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pal-tal-what",
+      "label": "Kanada: PAL/TAL nedir",
+      "value": "eyaletin verdiği yer onayı mektubu",
+      "validFrom": "IRCC sayfası 2 Eylül 2026 tarihli",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Study permit: Provincial attestation letter or territorial attestation letter",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+      "quote": "The provincial attestation letter or territorial attestation letter (PAL/TAL) is a letter from the province or territory where you plan to study that confirms there’s space for you provided by the designated learning institution (DLI) you plan to attend usually required to apply for a study permit",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eta-eligible-list",
+      "label": "Kanada: vize gerektirip belirli şartlarla eTA alabilen ülkelerin listesi (Türkiye bu listede değil)",
+      "value": "Türkiye eTA listesinde değil",
+      "validFrom": "IRCC sayfası 31 Temmuz 2026 tarihli (dcterms.modified)",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), What you need to enter Canada (Travellers who may be eligible for an eTA instead of a visa)",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "quote": "Eligible visa-required countries Antigua and Barbuda Argentina Brazil Costa Rica Indonesia Malaysia Mexico Morocco Panama Philippines St. Kitts and Nevis St. Lucia St. Vincent and the Grenadines Seychelles Thailand Trinidad and Tobago Uruguay",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "biometrics-rule",
+      "label": "Kanada: geçici ikamet başvurularında parmak izi ve fotoğraf (biyometri)",
+      "value": "muaf değilsen biyometri veriyorsun",
+      "validFrom": "IRCC sayfası, dcterms.modified 30 Mart 2026",
+      "sourceName": "IRCC (Kanada Göç, Mülteci ve Vatandaşlık Bakanlığı), Biometrics",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics.html",
+      "quote": "Unless you’re exempt, you need to give your fingerprints and a photo when you apply for any of the following: temporary residence (except US nationals)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "mfa-passport-validity",
+      "label": "Vize başvurusunda pasaportun geçerlilik süresi için Dışişleri tavsiyesi",
+      "value": "bir yıl",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Vize başvurunuzda pasaportunuzun geçerlilik süresinin başvurduğunuz tarihten ileriye doğru en az bir yıl olmasına özen gösterilmesi tavsiye olunur.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

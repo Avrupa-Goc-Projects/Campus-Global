@@ -1,0 +1,10 @@
+{
+  "q": "Mezuniyet belgesi e-Devlet’ten alınır mı?",
+  "a": "e-Devlet Kapısı’nda YÖK hizmetleri altında “Yükseköğretim Mezun Belgesi Sorgulama” ve “Yükseköğretim Mezun Belgesi Doğrulama” hizmetleri listeleniyor. Belgenin İngilizce çıktısı olup olmadığını giriş yapmadan göremedik; hizmeti kendi hesabından aç ya da üniversitenin öğrenci işlerine sor.",
+  "scope": [
+    "/rehber/diploma-ingilizce/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

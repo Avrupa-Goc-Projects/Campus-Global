@@ -1,0 +1,11 @@
+{
+  "q": "Yurtdışında dil okulu fiyatları ülkeye göre neden farklı?",
+  "a": "Haftalık maliyeti kurs saati, konaklama tipi (aile, yurt, stüdyo), şehir ve sezon belirler. Campus Global’de bütçeyi kalem kalem açıp güncel kur ve kampanyayla netleştiriyoruz; nihai teklif okul onayı ve görüşmeyle kesinleşir.",
+  "scope": [
+    "/araclar/dil-okulu-fiyat-hesaplama/",
+    "/dil-okullari/fiyatlar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

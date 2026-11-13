@@ -1,0 +1,151 @@
+{
+  "topic": "liverpool-universitesi",
+  "title": "Liverpool Üniversitesi: 2027/28 ücretleri, IELTS, Türkiye başvuru şartları ve sıralama",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-cs",
+      "label": "Computer Science BSc (Hons), uluslararası öğrenci tam zamanlı yıllık ücreti",
+      "value": "33.000 sterlin",
+      "amount": 33000,
+      "unit": "GBP/year",
+      "validFrom": "2027/28 akademik yılı (kurs sayfasındaki ücret)",
+      "sourceName": "University of Liverpool, Computer Science BSc (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons",
+      "quote": "International fees Full-time place, per year - £33,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-mech",
+      "label": "Mechanical Engineering BEng (Hons), uluslararası öğrenci tam zamanlı yıllık ücreti",
+      "value": "33.000 sterlin",
+      "amount": 33000,
+      "unit": "GBP/year",
+      "validFrom": "2027/28 akademik yılı (kurs sayfasındaki ücret)",
+      "sourceName": "University of Liverpool, Mechanical Engineering BEng (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/mechanical-engineering-beng-hons",
+      "quote": "International fees Full-time place, per year - £33,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-business",
+      "label": "Business Management BA (Hons), uluslararası öğrenci tam zamanlı yıllık ücreti",
+      "value": "28.000 sterlin",
+      "amount": 28000,
+      "unit": "GBP/year",
+      "validFrom": "2027/28 akademik yılı (kurs sayfasındaki ücret)",
+      "sourceName": "University of Liverpool, Business Management BA (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/business-management-ba-hons",
+      "quote": "International fees Full-time place, per year - £28,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-law",
+      "label": "Law LLB (Hons), uluslararası öğrenci tam zamanlı yıllık ücreti",
+      "value": "28.000 sterlin",
+      "amount": 28000,
+      "unit": "GBP/year",
+      "validFrom": "2027/28 akademik yılı (kurs sayfasındaki ücret)",
+      "sourceName": "University of Liverpool, Law LLB (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/law-llb-hons",
+      "quote": "International fees Full-time place, per year - £28,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deposit-masters",
+      "label": "Uluslararası master adayları için genellikle istenen depozito (toplam ücretten düşülür)",
+      "value": "2.000 sterlin",
+      "amount": 2000,
+      "unit": "GBP",
+      "sourceName": "University of Liverpool, Tuition fees (international)",
+      "sourceUrl": "https://www.liverpool.ac.uk/international/scholarships-and-fees/tuition-fees/",
+      "quote": "you’ll usually need to pay a deposit of £2,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-cs",
+      "label": "IELTS şartı, Computer Science BSc (Hons)",
+      "value": "IELTS 6,0 genel, hiçbir bölümde 5,5’in altı olmamalı",
+      "sourceName": "University of Liverpool, Computer Science BSc (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons",
+      "quote": "IELTS 6.0 overall, with no component below 5.5",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-business",
+      "label": "IELTS şartı, Business Management BA (Hons)",
+      "value": "IELTS 6,5 genel, hiçbir bölümde 5,5’in altı olmamalı",
+      "sourceName": "University of Liverpool, Business Management BA (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/business-management-ba-hons",
+      "quote": "IELTS 6.5 overall, with no component below 5.5",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-law",
+      "label": "IELTS şartı, Law LLB (Hons)",
+      "value": "IELTS 6,5 genel, hiçbir bölümde 5,5’in altı olmamalı",
+      "sourceName": "University of Liverpool, Law LLB (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/law-llb-hons",
+      "quote": "IELTS 6.5 overall, with no component below 5.5",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-ug-entry",
+      "label": "Türkiye’den lisans başvurusu için üniversitenin yazdığı akademik şart (Lise Diploması)",
+      "value": "Onaylı okullardan en az yüzde 75 ya da 5 üzerinden 4 ve temel derslerde asgari puanlar",
+      "amount": 75,
+      "sourceName": "University of Liverpool, Türkiye (international students)",
+      "sourceUrl": "https://www.liverpool.ac.uk/international/countries/turkiye.php",
+      "quote": "A minimum score of 75% from approved schools or scores of 4/5 with minimum scores in key subjects.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-pg-entry",
+      "label": "Türkiye’den master başvurusu için üniversitenin yazdığı akademik şart",
+      "value": "4 yıllık lisans diploması; 4,0 üzerinden en az 2,7 ya da yüzde 75",
+      "sourceName": "University of Liverpool, Türkiye (international students)",
+      "sourceUrl": "https://www.liverpool.ac.uk/international/countries/turkiye.php",
+      "quote": "We require a 4 year Bachelor's degree (Lisans Derecesi / Lisans Diplomasi) from a recognised institution, with a minimum GPA of 2.7 out of 4.0, or 75%.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-students",
+      "label": "Uluslararası öğrenci sayısı ve temsil edilen ülke sayısı",
+      "value": "8.000’e yakın öğrenci, 135’ten fazla ülke",
+      "sourceName": "University of Liverpool, Türkiye (international students)",
+      "sourceUrl": "https://www.liverpool.ac.uk/international/countries/turkiye.php",
+      "quote": "Of our 30,000 students, nearly 8,000 are from outside the UK, representing more than 135 countries.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-deadline-2027",
+      "label": "Computer Science BSc (Hons) için uluslararası öğrenci başvuru son tarihi (UCAS, 2027 girişi)",
+      "value": "Uluslararası öğrenciler için UCAS son başvuru günü 30 Haziran 2027",
+      "validFrom": "2027 girişi",
+      "sourceName": "University of Liverpool, Computer Science BSc (Hons)",
+      "sourceUrl": "https://www.liverpool.ac.uk/courses/computer-science-bsc-hons",
+      "quote": "The deadline for international students is 30 June 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "154. sıra (beraberlik)",
+      "amount": 154,
+      "sourceName": "Times Higher Education, University of Liverpool",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-liverpool",
+      "quote": "=154 th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "qs-2027",
+      "label": "QS Dünya Üniversiteleri Sıralaması 2027, üniversitenin kendi sayfasındaki ifade",
+      "value": "139. sıra",
+      "amount": 139,
+      "sourceName": "University of Liverpool, About us",
+      "sourceUrl": "https://www.liverpool.ac.uk/about/",
+      "quote": "We've moved up to 139th in the world, rising 8 places since last year",
+      "checked": "2026-11-12"
+    }
+  ]
+}

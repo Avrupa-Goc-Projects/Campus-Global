@@ -1,0 +1,36 @@
+{
+  "key": "it_tip",
+  "sub": "İtalya, tıp",
+  "place": "İtalya",
+  "flag": "it",
+  "railLabel": "İtalya",
+  "railSub": "Tıp",
+  "homeOrder": 0,
+  "formProgram": "uni",
+  "formCountry": "İtalya",
+  "parent": false,
+  "slides": [
+    {
+      "video": "DePaPbAxQ_y",
+      "alt": "Campus Global ekibinden Adriana, İtalya’da bir üniversite binasının önünde konuşuyor",
+      "kicker": "Ekibimiz anlatıyor",
+      "title": "İtalya’da İngilizce tıp",
+      "text": "Harç muafiyeti ve devlet bursu aile gelirine bağlı; şartlarını seninle birlikte kontrol ederiz.",
+      "end": false
+    },
+    {
+      "video": "DeL_pZbx8j5",
+      "alt": "Öğrencimiz Sude, Roma’da Tor Vergata Üniversitesi’nin önünde konuşuyor",
+      "kicker": "Gidenlerden",
+      "title": "Aydın’dan Roma’da tıbba",
+      "text": "YKS’den sonra 3 ay IMAT’a çalıştı; şimdi Roma Tor Vergata’da tıp okuyor.",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": true,
+    "date": "2026-11-13",
+    "ref": "owner confirmation 2026-11-13: Adriana agreed to the use of her videos"
+  },
+  "isSample": false
+}

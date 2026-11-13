@@ -1,0 +1,90 @@
+---
+// C13 "Nasıl çalışıyoruz?" as a chat (decision D6: one component, two depths).
+// - full (home, mock index.html lines 866-979): sticky `.how-side` (intro + notes), step marks
+//   with the logo assembly, "Elinize geçen" output bubbles, the assure bubble and the phone step
+//   selector (stepper.ts, assembly.ts).
+// - basic (inner pages, lib.py chat_section): intro and notes in one side column, the chat; the
+//   step pills carry the same logo assembly as the home (user 2026-11-05: "use the home's logo idea").
+// Keeps #nasil-calisiyoruz, #tab-student/#tab-parent, #panel-student/#panel-parent and the
+// [data-for] blocks (process.ts). Step answers are service promises: TODO(client) Q9.
+import Icon from '@/components/ui/Icon.astro';
+import StepMark from './StepMark.astro';
+import ProcessIntro from './process/ProcessIntro.astro';
+import ProcessNotes from './process/ProcessNotes.astro';
+import { processAssure, type ProcessStep } from './defaults';
+import { isProd } from '@/lib/placeholder';
+
+interface Props {
+  variant?: 'full' | 'basic';
+  steps: ProcessStep[];
+  title?: string;
+  lead?: string;
+  /** Wrap the title in `.hl` (inner pages do, the home does not). */
+  highlight?: boolean;
+  /** Student/parent tabs, the parent thread and the notes (default true). */
+  withParentTab?: boolean;
+}
+
+const { variant = 'basic', steps, title = 'Nasıl çalışıyoruz?', highlight, withParentTab = true } = Astro.props;
+const full = variant === 'full';
+const lead =
+  Astro.props.lead ??
+  (full
+    ? 'Beş adım var ve her birinde ne olacağını baştan bilirsin. Bu soruları çok duyduk, cevapları burada.'
+    : 'Beş adım var ve her birinde ne olacağını baştan bilirsin. Sık gelen soruları sohbet gibi dizdik.');
+const hl = highlight ?? !full;
+const words: Record<number, string> = { 4: 'Dört', 5: 'Beş' };
+const count = full ? (words[steps.length] ?? String(steps.length)) : String(steps.length);
+const mark = '/brand/logo-mark-112.png';
+const anchors = ['process', 'reveal', 'assembly', ...(full ? ['stepper'] : [])].join(' ');
+const threads = [
+  { kind: 'student' as const, id: 'panel-student', tab: 'tab-student', me: 'Sen', sr: 'Öğrenci' },
+  ...(withParentTab ? [{ kind: 'parent' as const, id: 'panel-parent', tab: 'tab-parent', me: 'Veli', sr: 'Veli' }] : []),
+];
+---
+<section id="nasil-calisiyoruz" class="soft-panel" aria-labelledby="how-title" data-cg={anchors}>
+  <div class="how-grid mx-auto max-w-[1200px] px-5 py-14 md:px-8 md:py-20 cg-py">
+    {/* Intro and notes share the side column on every page, so the notes sit under the intro
+        instead of at the bottom of a tall empty column next to the chat. */}
+    <div class="how-side">
+      <ProcessIntro title={title} lead={lead} highlight={hl} tabs={withParentTab} />
+      {withParentTab && <ProcessNotes />}
+    </div>
+
+    <div class="how-chat">
+      <div class="chat" {...(full ? {} : { 'data-cg': 'mfold', 'data-mfold-h': '420', 'data-mfold-label': 'Tüm adımları gör' })}>
+        <div class="chat-head">
+          <img src={mark} alt="" width="36" height="36" loading="lazy" decoding="async" />
+          <div class="leading-tight">
+            <p class="font-bold">Campus Global</p>
+            <p class="text-sm text-ink-700"><span data-for="student">{count} adım, senin sorularınla</span>{withParentTab && <span data-for="parent" hidden>{count} adım, velilerin sorularıyla</span>}</p>
+          </div>
+        </div>
+        {full && (
+          <div class="cg-stepper" data-cgs-stepper><ol class="cg-seg" aria-label="Adımlar">{steps.map((s, i) => <li><button type="button" class="cg-seg-b" data-cgs-go={i} aria-label={`${i + 1}. adım: ${s.label}`}><span class="sr-only">{i + 1}. adım</span></button></li>)}</ol><p class="cg-count" aria-live="polite"><span data-cgs-count>1 / {steps.length}</span></p></div>
+        )}
+        {threads.map((t) => (
+          <ol class="thread" id={t.id} role="tabpanel" aria-labelledby={withParentTab ? t.tab : 'how-title'} hidden={t.kind === 'parent'}>
+            {steps.map((s, i) => (
+              <li class="step">
+                <p class="sep sep--mark"><StepMark step={i + 1} /><span class="sep-num">{i + 1}</span>{s.label}</p>
+                <div class="msg msg-me"><span class="msg-avatar" aria-hidden="true">{t.me}</span><p class="bubble"><span class="sr-only">{t.sr}: </span>{t.kind === 'student' ? s.studentQ : s.parentQ}</p></div>
+                <div class="msg msg-cg"><img class="msg-avatar" src={mark} alt="" width="30" height="30" loading="lazy" decoding="async" /><p class="bubble"><span class="sr-only">Campus Global: </span>{t.kind === 'student' ? s.studentA : s.parentA}</p></div>
+                {full && s.output && (
+                  <div class="msg msg-cg msg-out"><span class="out-bubble"><Icon name="file-check" /><span class="out-text"><span class="out-label">Elinize geçen</span><span class="out-name">{s.output}</span></span></span></div>
+                )}
+              </li>
+            ))}
+            {full && t.kind === 'student' && !isProd && (
+              <li class="msg msg-cg msg-assure"><p class="assure-bubble"><Icon name="shield-check" /><span><strong>{processAssure.strong}</strong> {processAssure.text}</span></p></li>
+            )}
+          </ol>
+        ))}
+        {full && (
+          <div class="cg-stepnav" data-cgs-stepnav><button type="button" class="btn btn-soft btn-sm" data-cgs-prev hidden><Icon name="arrow-left" />Önceki adım</button><button type="button" class="btn btn-soft btn-sm cg-next" data-cgs-next>Sonraki adım<Icon name="arrow-right" /></button></div>
+        )}
+      </div>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,20 @@
+{
+  "id": "ela-malta-st-julians",
+  "school": "ela-malta",
+  "country": "malta",
+  "city": "st-julians",
+  "cityName": "St Julian’s",
+  "address": "65 Telgha Ta’ Birkirkara, St Julian’s STJ 1143, Malta",
+  "pricesUrl": "https://elamalta.com/prices/",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Okul fiyatları haftalık ve euro cinsinden, “2027 Price List” başlığıyla yayımlıyor; 8 hafta ve üzeri kurslar “extended-stay” fiyatından hesaplanır. Bir ders 45 dakikadır.",
+    "Okulun fiyat sayfasının başında bir fiyat tahmin aracı var; araç nihai fiyatın okul tarafından teyit edileceğini yazıyor ve bazı ek ücretleri (kayıt 30 EUR, sigorta haftada 14 EUR, transfer tek yön 25 EUR ve gidiş-dönüş 48 EUR) sayfanın altındaki 2027 listesinden farklı gösteriyor. Biz sayfadaki basılı 2027 listesini aldık.",
+    "Yüksek sezonda (Haziran, Temmuz ve Ağustos) okul kişi başı haftada 50 EUR ek ücret yazıyor; bu tutar tabloda ve toplamda yok.",
+    "Kayıt ücreti 40 EUR’dur ve toplama eklenir. Dijital ders materyali ilk seviye için 35 EUR, her ek seviye için 25 EUR; okul bunları ilgili olduğunda ayrıca alınan hizmetler arasında listeliyor, toplamda yok. Listede ayrıca vize idari ücreti 50 EUR, isteğe bağlı sigorta haftada 20 EUR, transfer tek yön 35 EUR ve gidiş-dönüş 65 EUR yazıyor.",
+    "Özel birebir kurs, Total Immersion, CLIL öğretmen eğitimi, konuşma ve özel ders eklentileri, yaz kampı, 50+ ve çocuk programları tabloya alınmadı. Sınav hazırlığı satırı (4 hafta için haftada 345, 6 hafta için 335, 8 hafta için 320 EUR) aradaki hafta sayılarının nasıl hesaplanacağını yazmadığı için girilmedi.",
+    "Okulun fiyat sayfası ve konaklama sayfası konaklama için fiyat vermiyor (kendi yemeğini yaptığın daireler, aile yanı, gençlik rezidansları, otel ve hostel seçenekleri teklif üzerine), bu yüzden konaklama satırı yok."
+  ]
+}

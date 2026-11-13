@@ -1,0 +1,10 @@
+{
+  "q": "Her diploma otomatik tanınır mı?",
+  "a": "Hayır. Kurum, program, eğitim dili, eğitim modeli, devam durumu ve meslek alanı gibi kriterler değerlendirmeyi etkileyebilir.",
+  "scope": [
+    "/rehber/yok-denkligi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Danimarka’da öğrenci ayda kaç saat çalışabilir?",
+  "a": "SIRI’ye göre devlet onaylı bir yükseköğretim programındaki öğrenci Eylül-Mayıs arasında ayda 90 saat, Haziran, Temmuz ve Ağustos’ta tam zamanlı çalışabiliyor. İzin verilenden fazla çalışmak yasa dışı sayılıyor ve oturum izninin iptaline kadar varabilen sonuçlar doğurabiliyor.",
+  "scope": [
+    "/ulkeler/danimarka/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

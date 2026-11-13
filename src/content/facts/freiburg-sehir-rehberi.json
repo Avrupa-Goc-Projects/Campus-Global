@@ -1,0 +1,124 @@
+{
+  "topic": "freiburg-sehir-rehberi",
+  "title": "Freiburg: nüfus, üniversite, masraf ve başvuru rakamları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-register",
+      "label": "Freiburg nüfusu, belediye kayıt sistemi (Melderegister)",
+      "value": "234.565 kişi",
+      "amount": 234565,
+      "unit": "persons",
+      "validFrom": "Aralık 2025 satırı",
+      "sourceName": "Stadt Freiburg, FR.ITZ: Bevölkerungsbestand - Übersicht",
+      "sourceUrl": "https://fritz.freiburg.de/asw/asw.dll?aw=Bevoelkerung%2FBESTAND_UEBERSICHT",
+      "quote": "2025 Dezember 234.565 - 238.299",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "population-official",
+      "label": "Freiburg nüfusu, resmî güncelleme (Eyalet İstatistik Dairesi, 2022 sayımı temelli)",
+      "value": "238.299 kişi",
+      "amount": 238299,
+      "unit": "persons",
+      "validFrom": "Aralık 2025 satırı",
+      "sourceName": "Stadt Freiburg, FR.ITZ: Bevölkerungsbestand - Übersicht (Statistisches Landesamt BW sütunu)",
+      "sourceUrl": "https://fritz.freiburg.de/asw/asw.dll?aw=Bevoelkerung%2FBESTAND_UEBERSICHT",
+      "quote": "2025 Dezember 234.565 - 238.299",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uni-students",
+      "label": "Freiburg Üniversitesi öğrenci sayısı",
+      "value": "yaklaşık 24.500 öğrenci",
+      "amount": 24500,
+      "unit": "students",
+      "sourceName": "Universität Freiburg, ana sayfa (Studying in Freiburg)",
+      "sourceUrl": "https://uni-freiburg.de/en/",
+      "quote": "The University of Freiburg currently has around 24,500 students.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "degree-programmes",
+      "label": "Freiburg Üniversitesi program sayısı",
+      "value": "yaklaşık 240 derece programı",
+      "amount": 240,
+      "unit": "programmes",
+      "sourceName": "Universität Freiburg, ana sayfa (Studying in Freiburg)",
+      "sourceUrl": "https://uni-freiburg.de/en/",
+      "quote": "The University offers a broad interdisciplinary spectrum of high-quality research and teaching with its eleven faculties and around 240 degree programmes, as well as 453 full and 28 junior professorships.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "shanghai-ranking",
+      "label": "Freiburg Üniversitesi, Shanghai sıralamasındaki yeri (üniversitenin kendi beyanı)",
+      "value": "Almanya’da beşinci, dünyada ilk 101-150 aralığında",
+      "sourceName": "Universität Freiburg, The University at a glance",
+      "sourceUrl": "https://uni-freiburg.de/en/university/the-university-at-a-glance/",
+      "quote": "In the Germany-wide comparison of the Shanghai Ranking, for example, it is ranked fifth and is listed among the 101–150 best universities worldwide.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "semester-fee",
+      "label": "Dönem katkı payı (Semesterbeitrag), dönem başına",
+      "value": "190 euro",
+      "amount": 190,
+      "unit": "EUR/semester",
+      "sourceName": "Universität Freiburg, Semester fees and tuition",
+      "sourceUrl": "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/",
+      "quote": "The current semester fee is 190.00 Euros per semester, which comprises:",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "semesterticket",
+      "label": "RVF Semesterticket, dönem başına",
+      "value": "98 euro",
+      "amount": 98,
+      "unit": "EUR/semester",
+      "validFrom": "Dönem başı itibarıyla 6 ay geçerli",
+      "sourceName": "RVF (Regio-Verkehrsverbund Freiburg), Semesterticket",
+      "sourceUrl": "https://www.rvf.de/en/fahrkarten/abos-monatskarten/semesterticket",
+      "quote": "Ticket Price per semester 98,00 €",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-seepark-single",
+      "label": "Studentensiedlung am Seepark: koridor ya da ortak dairede tek kişilik oda kirası, aylık",
+      "value": "270 ile 450 euro",
+      "unit": "EUR/month",
+      "sourceName": "Studierendenwerk Freiburg-Schwarzwald, Student Houses Studentensiedlung am Seepark",
+      "sourceUrl": "https://www.swfr.de/en/wohnen/wohnheime/wohnheime-in-freiburg/student-houses-studentensiedlung-am-seepark",
+      "quote": "270,00 – 450,00 € for a single room in a floor- or a flat-sharing community",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "portal-opens",
+      "label": "Başvuru portalının açılış tarihi (kış ve yaz dönemi)",
+      "value": "kış dönemi için 1 Haziran, yaz dönemi için 1 Aralık",
+      "sourceName": "Universität Freiburg, Full-Time Studies (degree seekers)",
+      "sourceUrl": "https://uni-freiburg.de/en/studies/applying/international-applicants/full-time-studies/",
+      "quote": "The application portal opens on 1 June for the winter semester and on 1 December for the summer semester.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "studienkolleg-window",
+      "label": "Studienkolleg (Feststellungsprüfung) başvuru dönemi",
+      "value": "kış dönemi için 1 Haziran ile 15 Temmuz, yaz dönemi için 1 Aralık ile 15 Ocak",
+      "sourceName": "Universität Freiburg, Full-Time Studies (degree seekers), Studienkolleg bölümü",
+      "sourceUrl": "https://uni-freiburg.de/en/studies/applying/international-applicants/full-time-studies/",
+      "quote": "from 1 June to 15 July for the winter semester or from 1 December to 15 January for the summer semester",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "quota-non-eu",
+      "label": "Kontenjanlı programlarda AB dışı adaylara ayrılan pay",
+      "value": "yüzde 8 (tıp, diş hekimliği ve eczacılıkta yüzde 5)",
+      "amount": 8,
+      "unit": "percent",
+      "sourceName": "Universität Freiburg, Full-Time Studies (degree seekers), Allocation of places",
+      "sourceUrl": "https://uni-freiburg.de/en/studies/applying/international-applicants/full-time-studies/",
+      "quote": "places for (non-EU) international applicants are allocated according to a quota (8% in all degree programmes with admission restrictions and 5% in the subjects Medicine, Dentistry, and Pharmacy)",
+      "checked": "2026-11-11"
+    }
+  ]
+}

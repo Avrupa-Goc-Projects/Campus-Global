@@ -1,0 +1,22 @@
+---
+// Topic illustration beside the calm hero (guide pages): hand-drawn scene on a soft blob, hidden on
+// phones. Preview builds add a Teal / Mercan colour switch for the whole page (illu-switch.ts).
+import { isProd } from '@/lib/placeholder';
+import { illuSrc, topicArtFor } from './topic-art';
+
+interface Props {
+  line?: string;
+  path: string;
+}
+
+const { line, path } = Astro.props;
+const key = topicArtFor(line, path);
+---
+<figure class="ta illu-bg"><img src={illuSrc(key)} data-illu={key} alt="" width="440" height="330" decoding="async" /></figure>
+{!isProd && (
+  <div class="illu-switch" role="group" aria-label="Önizleme: çizim rengi" data-cg="illu-switch" data-sample>
+    <span>Çizim rengi:</span>
+    <button type="button" data-illu-color="teal" aria-pressed="true">Teal</button>
+    <button type="button" data-illu-color="coral" aria-pressed="false">Mercan</button>
+  </div>
+)}

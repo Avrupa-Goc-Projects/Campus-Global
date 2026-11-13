@@ -1,0 +1,21 @@
+{
+  "id": "navitas-perth",
+  "school": "navitas",
+  "country": "avustralya",
+  "city": "perth",
+  "cityName": "Perth",
+  "address": "211 Newcastle Street, Northbridge WA 6003, Avustralya",
+  "pricesUrl": "https://www.navitasenglish.edu.au/wp-content/uploads/tuition-fees-2026.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "AUD",
+  "notes": [
+    "Okulun fiyat listesi başlıklarında tutarları \"AU$\" olarak yazıyor, yani Avustralya doları. Fiyatlar haftalık ve kişi başıdır; liste 1 Ocak - 31 Aralık 2026 arasında yapılan başvurular için geçerli. Okulun ücret sayfasında Perth için 2027 listesi yok; sayfadaki 2027 tablosu Griffith English Language Institute içindir, Perth için değildir.",
+    "Okulun listesinde ders ücreti süreye göre değişmiyor: her kurs için gündüz ve akşam sınıflarına ayrı, tek bir haftalık tutar yazılmış. Tablodaki hafta aralığı her kursun okul tarafından yazılan toplam süresidir (örneğin General English 1 ile 60 hafta). Perth ve Sydney aynı PDF’te yan yana listelenir; bu sayfada Perth sütunu gösteriliyor ve Perth tutarları Sydney tutarlarından düşüktür.",
+    "Ders materyali haftada A$20, 24 hafta ve üzeri kalışta toplam A$480; hesaplayıcı bunu hafta sayısıyla çarpar ve 24. haftada keser. Taksit planı kurulum ücreti A$200 ve Cambridge sınav ücreti her seviye için A$450 hesaplayıcının toplamına dahil değil.",
+    "Part-time General English ve IELTS Preparation yalnızca öğrenci vizesi olmayanlar içindir (Perth gündüz A$480, akşam A$430); bu satırlar tabloya alınmadı. Özel ders saati A$150.",
+    "Aile yanı konaklama tutarları okulun Ocak 2026’dan geçerli ayrı konaklama listesindendir. Tabloya alınmayan ücretler: aile yanı yerleştirme ücreti A$370, havalimanı transferi tek yön A$175, özel diyet haftada A$60. 4 haftadan kısa kalışlarda tek kişilik aile yanında Perth’te haftada A$30 ek ücret her zaman uygulanır.",
+    "Zorunlu Overseas Student Health Cover (OSHC) sağlık sigortası bu fiyatlara dahil değil; okul bunu ayrı bir sayfada anlatıyor.",
+    "18 yaş altı aile yanı fiyatları tabloya alınmadı."
+  ]
+}

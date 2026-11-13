@@ -1,0 +1,10 @@
+{
+  "q": "Bu sonuç bir teklif ya da kabul garantisi mi?",
+  "a": "Hayır. Sonuç, senin yazdığın tutarların toplamıdır ve bir ön hesaptır. Campus Global fiyatı, kabul, burs ya da vize anlamına gelmez; ücretler her yıl değişir. Kesin tutar için programın resmî ücret sayfasına ve konsolosluğun güncel listesine bak.",
+  "scope": [
+    "/araclar/butce-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

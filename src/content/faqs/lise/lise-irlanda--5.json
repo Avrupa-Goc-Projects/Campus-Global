@@ -1,0 +1,10 @@
+{
+  "q": "Aile yanı konaklama mı yatılı okul mu daha iyi?",
+  "a": "Öğrencinin yaşı, sosyal yapısı, okul lokasyonu ve aile beklentisine göre değişir. Aile yanı yerel kültüre uyum sağlayabilir; yatılı okul daha yapılandırılmış bir günlük düzen sunabilir.",
+  "scope": [
+    "/lise/irlanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

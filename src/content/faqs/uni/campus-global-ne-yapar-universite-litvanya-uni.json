@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global ne yapar?",
+  "a": "Okul listesi, belge, vize ve bütçe planını birlikte hazırlamaya destek olur.",
+  "scope": [
+    "/universite/litvanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

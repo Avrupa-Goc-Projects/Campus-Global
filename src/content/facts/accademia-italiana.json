@@ -1,0 +1,202 @@
+{
+  "topic": "accademia-italiana",
+  "title": "Accademia Italiana: MUR kararları, 2026-27 ücretleri ve kabul bilgileri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "mur-first-level",
+      "label": "MUR kararı: Accademia italiana di Arte Moda e Design di Roma (Floransa merkezi “sede decentrata”) birinci düzey akademik diploma vermeye yetkili",
+      "value": "4 Şubat 2013 tarihli karar (prot. n. 76), art. 11 d.P.R. 212/2005",
+      "validFrom": "4 Şubat 2013 kararı; 19 Kasım 2024 kararında anılıyor",
+      "sourceName": "MUR (İtalya Üniversite ve Araştırma Bakanlığı), Bakan Kararı, 19.11.2024, kayıt no. 0001777 (Accademia italiana di Arte Moda e Design, “Design Craft” I. düzey master)",
+      "sourceUrl": "https://valutazioni-afam.mur.gov.it/474/download",
+      "quote": "VISTO il decreto ministeriale del 4.02.2013 (prot. n. 76), con cui l’Istituzione denominata Accademia italiana di Arte Moda e Design di Roma, sede decentrata di Firenze, è stata autorizzata, ai sensi dell’art. 11 d.P.R. n. 212 del 2005, a rilasciare i titoli accademici relativi ai corsi di diploma accademico di primo livello",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "mur-master-2024",
+      "label": "MUR kararı: “Design Craft” birinci düzey master kursu",
+      "value": "2024/25 akademik yılı için yetki",
+      "validFrom": "2024/25 akademik yılı",
+      "sourceName": "MUR (İtalya Üniversite ve Araştırma Bakanlığı), Bakan Kararı, 19.11.2024, kayıt no. 0001777 (Accademia italiana di Arte Moda e Design, “Design Craft” I. düzey master)",
+      "sourceUrl": "https://valutazioni-afam.mur.gov.it/474/download",
+      "quote": "è autorizzata, ai sensi dell’art. 11 del d.P.R. n. 212/2005, ad attivare il nuovo corso di master di I livello in “Design Craft”",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "founded",
+      "label": "Kuruluş yılı (okulun kendi ifadesi)",
+      "value": "1984",
+      "amount": 1984,
+      "sourceName": "Accademia Italiana, ana sayfa",
+      "sourceUrl": "https://www.accademiaitaliana.com/en",
+      "quote": "è stata fondata nel 1984",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "afam-credits",
+      "label": "MUR onaylı üç yıllık program: kredi",
+      "value": "180 CFA (yılda 60 CFA)",
+      "amount": 180,
+      "unit": "CFA",
+      "sourceName": "Accademia Italiana, Bachelor’s Degree programs",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/departments/bachelor-degree",
+      "quote": "(180 CFA; 60 CFA per academic year)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-bachelor-extra-eu",
+      "label": "Lisans (Bachelor’s Degree) kursları yıllık ücret (bir akademik yıl), AB dışı vatandaşlar",
+      "value": "13.900 euro",
+      "amount": 13900,
+      "unit": "EUR/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Accademia Italiana, Tuition Fees 2026/2027",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/tuition-fees",
+      "quote": "Bachelor’s Degree Courses fees for the academic year 2026-2027: Students Total costs Extra-EU citizens 13.900 € EU citizens 12.900 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-foundation-extra-eu",
+      "label": "Foundation Year yıllık ücret (bir akademik yıl), AB dışı vatandaşlar",
+      "value": "8.500 euro",
+      "amount": 8500,
+      "unit": "EUR/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Accademia Italiana, Tuition Fees 2026/2027",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/tuition-fees",
+      "quote": "Foundation Year fees for the academic year 2026-2027: Students Total costs Extra-EU citizens 8.500 € EU citizens 8.000 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-master-extra-eu",
+      "label": "Master (Master’s Degree) kursları yıllık ücret (bir akademik yıl), AB dışı vatandaşlar",
+      "value": "14.400 euro",
+      "amount": 14400,
+      "unit": "EUR/year",
+      "validFrom": "2026-2027 akademik yılı (okulun 2026/2027 ücret belgesi)",
+      "sourceName": "Accademia Italiana, Fees 2026 | 2027 (ücret belgesi, PDF; okulun Tuition Fees sayfasından bağlantılı)",
+      "sourceUrl": "https://drive.google.com/file/d/1t3RVK3qVFvKFItzDfiC6TDmiUY2rAQ1a/view",
+      "quote": "2.500 € 10.300 € 1.600 € 14.400 €",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "fee-one-year-master",
+      "label": "Tek yıllık master (One-Year Master) toplam ücret",
+      "value": "10.900 euro",
+      "amount": 10900,
+      "unit": "EUR",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Accademia Italiana, Tuition Fees 2026/2027",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/tuition-fees",
+      "quote": "One-Year Master’s Degree Courses fees for the academic year 2026-2027: Fees Costs Enrollment Fee 1.500 € Admin and Labs 7.800 € Tuition 1.600 € Total 10.900 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-professional-year",
+      "label": "Tam zamanlı bir yıllık profesyonel kurs ücreti",
+      "value": "9.200 euro",
+      "amount": 9200,
+      "unit": "EUR",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Accademia Italiana, Tuition Fees 2026/2027",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/tuition-fees",
+      "quote": "One-year full time courses 9.200 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-summer",
+      "label": "Yaz kursları (40-80 saat) ücret aralığı",
+      "value": "1.200 ile 2.200 euro",
+      "unit": "EUR",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Accademia Italiana, Tuition Fees 2026/2027",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/tuition-fees",
+      "quote": "Summer Courses (40-80 hours) 1.200 € - 2.200€",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fees-per-year",
+      "label": "Lisans ve master ücretlerinin birimi",
+      "value": "tutarlar bir akademik yıl için",
+      "validFrom": "2026-2027 akademik yılı (okulun 2026/2027 ücret belgesi)",
+      "sourceName": "Accademia Italiana, Fees 2026 | 2027 (ücret belgesi, PDF; okulun Tuition Fees sayfasından bağlantılı)",
+      "sourceUrl": "https://drive.google.com/file/d/1t3RVK3qVFvKFItzDfiC6TDmiUY2rAQ1a/view",
+      "quote": "All fees are per academic year.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dsu-tax",
+      "label": "MUR/AFAM onaylı lisans ve master öğrencilerinin bölgesel DSU kurumuna ödediği yıllık vergi",
+      "value": "yılda 140 euro",
+      "amount": 140,
+      "unit": "EUR/year",
+      "validFrom": "2026-2027 akademik yılı (okulun 2026/2027 ücret belgesi)",
+      "sourceName": "Accademia Italiana, Fees 2026 | 2027 (ücret belgesi, PDF; okulun Tuition Fees sayfasından bağlantılı)",
+      "sourceUrl": "https://drive.google.com/file/d/1t3RVK3qVFvKFItzDfiC6TDmiUY2rAQ1a/view",
+      "quote": "An annual tax of 140 euros must be paid to the DSU regional agency (Diritto allo Studio Universitario) by all students enrolled in a MUR/ AFAM accredited bachelor’s or master’s degree.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "instalment-fee-extra-eu",
+      "label": "AB dışı lisans öğrencisi: iki taksitle ödeme için isteğe bağlı ek ücret",
+      "value": "700 euro ek ücret",
+      "amount": 700,
+      "unit": "EUR",
+      "validFrom": "2026-2027 akademik yılı (okulun 2026/2027 ücret belgesi)",
+      "sourceName": "Accademia Italiana, Fees 2026 | 2027 (ücret belgesi, PDF; okulun Tuition Fees sayfasından bağlantılı)",
+      "sourceUrl": "https://drive.google.com/file/d/1t3RVK3qVFvKFItzDfiC6TDmiUY2rAQ1a/view",
+      "quote": "13.900 € Optional fee for payment in two installments 700 €",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "eabhes-12-years",
+      "label": "Avrupa Bachelor (EABHES) programı: giriş testi yok, en az eğitim süresi",
+      "value": "en az 12 yıllık eğitim",
+      "amount": 12,
+      "unit": "years",
+      "sourceName": "Accademia Italiana, SSS: What documents do I need to submit with my application?",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/documents-for-application",
+      "quote": "There is no admissions test for the programs accredited by the EABHES; however, applicants must have at least 12 years of educations and possess the academic qualifications required to enroll in university in their countries of origin.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "apply-lead-time",
+      "label": "Başvuru için önerilen süre",
+      "value": "dersler başlamadan en az 45 gün önce",
+      "amount": 45,
+      "unit": "days",
+      "sourceName": "Accademia Italiana, SSS: When do courses begin? What are the application deadlines?",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/courses-begin-deadlines",
+      "quote": "We suggest you send your application at least 45 days before the start of the courses",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "start-florence",
+      "label": "Floransa: üç yıllık MUR ve EABHES programlarının başlangıcı",
+      "value": "Floransa’da Eylül ayı başlangıçlı",
+      "sourceName": "Accademia Italiana, SSS: When do courses begin? What are the application deadlines?",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/courses-begin-deadlines",
+      "quote": "In Florence the three-year programs accredited by the MIUR and EABHES and professional courses begin in September.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "start-rome",
+      "label": "Roma: üç yıllık EABHES programı ve master başlangıcı",
+      "value": "Roma’da Ekim ayı başlangıçlı",
+      "sourceName": "Accademia Italiana, SSS: When do courses begin? What are the application deadlines?",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/courses-begin-deadlines",
+      "quote": "In Rome the three-year accredited by EABHES programs, the master course and the year-long programs in Fashion Design and Interior Design begin in October",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "language",
+      "label": "Eğitim dili",
+      "value": "İngilizce ve İtalyanca",
+      "sourceName": "Accademia Italiana, SSS: What is the language of instruction?",
+      "sourceUrl": "https://www.accademiaitaliana.com/en/faq/language-of-instruction",
+      "quote": "The courses are taught both in english and italian",
+      "checked": "2026-11-12"
+    }
+  ]
+}

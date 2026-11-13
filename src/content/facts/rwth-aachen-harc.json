@@ -1,0 +1,103 @@
+{
+  "topic": "rwth-aachen-harc",
+  "title": "RWTH Aachen: öğrenim harcı, dönem katkı payı ve yaşam gideri",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "tuition-non-eu",
+      "label": "AB dışı öğrenci için ek öğrenim harcı (RWTH’nin duyurusu)",
+      "value": "Ek öğrenim harcı yok",
+      "sourceName": "RWTH Aachen, Financing Your Studies",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bqmn/lidx/1",
+      "quote": "RWTH Aachen University continues its policy of not charging additional tuition fees for international students from non-EU countries. All students, regardless of citizenship, are responsible only for the standard semester fee.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "semester-fee-ws2627",
+      "label": "Dönem katkı payı, 2026/27 kış yarıyılı (AStA tablosunda toplam)",
+      "value": "358,34 euro",
+      "amount": 358.34,
+      "unit": "EUR/semester",
+      "validFrom": "WS26/27 sekmesinde",
+      "validUntil": "2027-03-31",
+      "sourceName": "AStA RWTH Aachen, Semester fee",
+      "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
+      "quote": "Total mobility contribution 216,57 € Social contribution (Studierendenwerk Aachen) [Contribution regulations of the Studierendenwerk] 128,00 € Total 358,34 €",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "academy-msc-tuition",
+      "label": "RWTH International Academy M.Sc. programları, toplam öğrenim harcı (4 yarıyıl)",
+      "value": "24.000 euro",
+      "amount": 24000,
+      "unit": "EUR total",
+      "sourceName": "RWTH International Academy, Your way to us",
+      "sourceUrl": "https://www.academy.rwth-aachen.de/en/programs/masters-degree-programs/your-way-to-us",
+      "quote": "Tuition fees M.Sc.: 24,000 € (4 semester standard course duration)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "academy-mpa-tuition",
+      "label": "RWTH International Academy MPA European Studies, toplam öğrenim harcı (3 yarıyıl)",
+      "value": "18.000 euro",
+      "amount": 18000,
+      "unit": "EUR total",
+      "sourceName": "RWTH International Academy, Your way to us",
+      "sourceUrl": "https://www.academy.rwth-aachen.de/en/programs/masters-degree-programs/your-way-to-us",
+      "quote": "Tuition fees MPA: 18,000 € (3 semester standard course duration)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "living-monthly-min",
+      "label": "RWTH’nin önerdiği asgari aylık yaşam gideri bütçesi",
+      "value": "1.100 euro",
+      "amount": 1100,
+      "unit": "EUR/month",
+      "sourceName": "RWTH Aachen, Costs",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bqmo/lidx/1",
+      "quote": "You should budget at least 1,100 euros per month for living expenses when studying at RWTH Aachen University:",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "living-accommodation",
+      "label": "RWTH’nin tablosunda barınma ve bağlı giderler (aylık)",
+      "value": "400 ila 600 euro",
+      "unit": "EUR/month",
+      "sourceName": "RWTH Aachen, Costs",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bqmo/lidx/1",
+      "quote": "Accommodation and associated costs between 400 and 600 euros",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "living-food",
+      "label": "RWTH’nin tablosunda yemek (aylık)",
+      "value": "200 ila 300 euro",
+      "unit": "EUR/month",
+      "sourceName": "RWTH Aachen, Costs",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bqmo/lidx/1",
+      "quote": "Food between 200 and 300 euros",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "living-health-insurance",
+      "label": "RWTH’nin tablosunda sağlık sigortası (aylık)",
+      "value": "100 ila 150 euro",
+      "unit": "EUR/month",
+      "sourceName": "RWTH Aachen, Costs",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bqmo/lidx/1",
+      "quote": "Health insurance between 100 and 150 euros",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ftba-fee",
+      "label": "Fast Track Bachelor Admission (FTBA) destek paketi, tek seferlik ücret",
+      "value": "3.600 euro",
+      "amount": 3600,
+      "unit": "EUR one-time",
+      "sourceName": "RWTH Aachen, Information for Prospective FTBA Students",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bmtbkf/lidx/1/",
+      "quote": "The one-time fee for the FTBA support package is 3,600 euros.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Nakit ödeme kabul edebilir miyim?",
+  "a": "Kayıt dışı nakit işler ciddi risk taşır. Bordro, vergi ve sponsor bildirimi olmayan çalışmalar vize statünü etkileyebilir.",
+  "scope": [
+    "/work-and-travel/is-alanlari/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

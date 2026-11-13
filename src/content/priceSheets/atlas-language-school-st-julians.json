@@ -1,0 +1,56 @@
+{
+  "campus": "atlas-language-school-st-julians",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Atlas Language School, Price List 2026 (PDF, v4 Dec 2025), s. 3-4: Atlas Malta (General English & Exam Preparation, Accommodation, Additional Fees) ve s. 7: Useful Info",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 75 },
+    { "name": "Ders kitabı (ilk kitap, zorunlu)", "amount": 40 }
+  ],
+  "notIncluded": [
+    "Sonraki ders kitapları: yeni dönem başında ya da seviye değişiminde kitap başına 40 EUR",
+    "Konaklama yerleştirme ücreti: 75 EUR (aile yanı ya da apartman seçersen)",
+    "Konaklama depozitosu: 100 EUR, iade edilir, varışta alınır (aile yanı ya da apartman seçersen)",
+    "Yaz ek ücreti (13 Haziran - 6 Eylül), ek ücretler listesinde: haftada 50 EUR; okul 12 hafta ve daha uzun kurs ve konaklamada uygulamıyor",
+    "Havalimanı varış transferi: tek yön 40 EUR (Atlas konaklaması seçersen zorunlu)"
+  ],
+  "accommodation": [
+    { "type": "Apartman, tek kişilik oda, kendi yemeğini yapma", "perWeek": 390 },
+    { "type": "Apartman, özel banyolu (en-suite) tek kişilik oda, kendi yemeğini yapma", "perWeek": 490 },
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 350 }
+  ],
+  "courses": [
+    {
+      "course": "General English Fluency, GE20 (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 200 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 180 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 160 }
+      ]
+    },
+    {
+      "course": "General English Fluency Plus, GE26 ve GE26IELTS (haftada 20 grup dersi ve en fazla 6 ek grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 260 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 240 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 220 }
+      ]
+    },
+    {
+      "course": "General English Fluency Intensive, GE26INT (haftada 20 grup dersi ve 6 birebir ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 455 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 435 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 415 }
+      ]
+    },
+    {
+      "course": "FCE, CAE ya da IELTS hazırlık, tam zamanlı (FCE20, CAE20, IELTS20; haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 225 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 200 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 180 }
+      ]
+    }
+  ]
+}

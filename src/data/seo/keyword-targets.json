@@ -1,0 +1,4165 @@
+{
+  "version": 1,
+  "source": "Semrush TR organic positions and Keyword Magic, exported 2026-11-09",
+  "pages": {
+    "/": {
+      "primary": "yurtdışı eğitim danışmanlığı",
+      "volume": 1600,
+      "secondary": [],
+      "year": false
+    },
+    "/araclar/": {
+      "primary": "yurtdışı üniversite hesaplama araçları",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/araclar/butce-hesaplama/": {
+      "primary": "yurt dışında üniversite okumanın maliyeti",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/araclar/dil-okulu-fiyat-hesaplama/": {
+      "primary": "dil okulu fiyat hesaplama",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/araclar/nc-hesaplama/": {
+      "primary": "nc puanı hesaplama",
+      "volume": 260,
+      "secondary": [
+        "nc hesaplama"
+      ],
+      "year": false
+    },
+    "/araclar/uygunluk-kontrolu/": {
+      "primary": "yurtdışı üniversite uygunluk kontrolü",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/araclar/yks-ile-almanya-tercih-robotu/": {
+      "primary": "yks puanı ile almanya'da okumak",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/": {
+      "primary": "dil okulu",
+      "volume": 3600,
+      "secondary": [
+        "yurtdışı dil okulları",
+        "yurtdışı dil okulu",
+        "ingilizce dil okulu",
+        "yurtdışı dil eğitimi"
+      ],
+      "year": false
+    },
+    "/dil-okullari/akademik-yil/": {
+      "primary": "akademik yıl hazırlığı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/almanya/": {
+      "primary": "almanya dil okulu",
+      "volume": 1000,
+      "secondary": [
+        "almanya ingilizce",
+        "almanya dil kursu",
+        "almanca dil okulu",
+        "almanya daki dil okulları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/almanya/berlin/": {
+      "primary": "berlin dil okulu",
+      "volume": 110,
+      "secondary": [
+        "berlin dil okulları",
+        "berlinde almanca kursu",
+        "berlin dil kursu fiyatları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/almanya/berlin/did-deutsch-institut/": {
+      "primary": "did deutsch institut berlin",
+      "volume": 170,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/almanya/berlin/gls/": {
+      "primary": "gls berlin",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/almanya/berlin/humboldt-institut/": {
+      "primary": "humboldt institut",
+      "volume": 320,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/almanya/fiyatlar/": {
+      "primary": "almanya dil okulu fiyatları",
+      "volume": 480,
+      "secondary": [
+        "almanya dil kursu fiyatları",
+        "almanca dil okulu fiyatları",
+        "almanya da almanca kursu fiyatları"
+      ],
+      "year": true
+    },
+    "/dil-okullari/almanya/hamburg/did-deutsch-institut/": {
+      "primary": "did deutsch institut hamburg",
+      "volume": 90,
+      "secondary": [
+        "did institut hamburg"
+      ],
+      "year": false
+    },
+    "/dil-okullari/almanya/munih/": {
+      "primary": "münih dil okulu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/almanya/sartlar/": {
+      "primary": "almanya dil okulu şartları",
+      "volume": 20,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/amerika/": {
+      "primary": "amerika dil okulu",
+      "volume": 880,
+      "secondary": [
+        "amerika dil okulları",
+        "amerikan dil okulları",
+        "abd dil okulu",
+        "amerika ingilizce",
+        "amerika dil eğitimi"
+      ],
+      "year": false
+    },
+    "/dil-okullari/amerika/boston/kings-education/": {
+      "primary": "kings education boston",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/amerika/fiyatlar/": {
+      "primary": "amerika dil okulları fiyatları",
+      "volume": 590,
+      "secondary": [
+        "abd dil okulu fiyatları",
+        "amerika dil kursu fiyatları",
+        "amerika ingilizce dil okulu fiyatları",
+        "amerika da dil eğitimi fiyatları"
+      ],
+      "year": true
+    },
+    "/dil-okullari/amerika/houston/els/": {
+      "primary": "els language centers",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/amerika/new-york/": {
+      "primary": "new york dil okulları",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/amerika/new-york/kings-education/": {
+      "primary": "kings education new york",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/amerika/st-petersburg/els/": {
+      "primary": "els st petersburg",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/avustralya/": {
+      "primary": "avustralya dil okulu",
+      "volume": 1000,
+      "secondary": [
+        "avustralya ingilizce",
+        "avustralya ingilizce dil okulları",
+        "avustralya da dil eğitimi",
+        "avustralya ingilizce kursu"
+      ],
+      "year": false
+    },
+    "/dil-okullari/avustralya/melbourne/ilsc/": {
+      "primary": "ilsc melbourne",
+      "volume": 260,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/avusturya/": {
+      "primary": "avusturya dil okulu",
+      "volume": 140,
+      "secondary": [
+        "avusturya ingilizce",
+        "avusturya da dil eğitimi"
+      ],
+      "year": false
+    },
+    "/dil-okullari/belcika/": {
+      "primary": "belçika dil okulu",
+      "volume": 0,
+      "secondary": [
+        "belçika ingilizce",
+        "belçika da dil eğitimi"
+      ],
+      "year": false
+    },
+    "/dil-okullari/cekya/": {
+      "primary": "çekya dil okulu",
+      "volume": 0,
+      "secondary": [
+        "çekya ingilizce"
+      ],
+      "year": false
+    },
+    "/dil-okullari/danismanlik-destegi/": {
+      "primary": "dil okulu danışmanlık",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/dubai/": {
+      "primary": "dubai dil okulu",
+      "volume": 590,
+      "secondary": [
+        "dubai ingilizce",
+        "dubai dil eğitimi",
+        "dubai ingilizce dil kursu",
+        "dubai de dil okuluna gitmek"
+      ],
+      "year": false
+    },
+    "/dil-okullari/fiyatlar/": {
+      "primary": "yurtdışı dil okulu fiyatları",
+      "volume": 1300,
+      "secondary": [
+        "yurtdışı dil eğitimi fiyatları",
+        "3 aylık yurtdışı dil eğitimi fiyatları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/fransa/": {
+      "primary": "fransa dil okulu",
+      "volume": 210,
+      "secondary": [
+        "fransa ingilizce"
+      ],
+      "year": false
+    },
+    "/dil-okullari/guney-afrika/": {
+      "primary": "güney afrika dil okulu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/guney-kore/": {
+      "primary": "kore dil okulu",
+      "volume": 170,
+      "secondary": [
+        "güney kore dil okulları",
+        "kore dil eğitimi"
+      ],
+      "year": false
+    },
+    "/dil-okullari/hollanda/": {
+      "primary": "hollanda dil okulu",
+      "volume": 260,
+      "secondary": [
+        "hollanda ingilizce",
+        "hollanda dil kursu",
+        "hollanda ingilizce dil okulları",
+        "hollanda da ingilizce dil eğitimi"
+      ],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/": {
+      "primary": "ingiltere dil okulu",
+      "volume": 1900,
+      "secondary": [
+        "ingiltere ingilizce kursu",
+        "ingiltere dil kursu",
+        "ingiltere dil eğitimi",
+        "ingiltereye dil okuluna gitmek"
+      ],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/bournemouth/anglo-continental/": {
+      "primary": "anglo continental",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/bournemouth/kings-education/": {
+      "primary": "kings education bournemouth",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/brighton/elc-schools/": {
+      "primary": "elc brighton",
+      "volume": 260,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/brighton/kings-education/": {
+      "primary": "kings education brighton",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/brighton/oxford-international/": {
+      "primary": "oxford international brighton",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/brighton/st-giles/": {
+      "primary": "st giles brighton",
+      "volume": 70,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/cambridge/st-giles/": {
+      "primary": "st giles cambridge",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/cambridge/stafford-house/": {
+      "primary": "stafford house cambridge",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/fiyatlar/": {
+      "primary": "ingiltere dil okulu fiyatları",
+      "volume": 1300,
+      "secondary": [
+        "ingiltere dil kursu fiyatları",
+        "ingiltere de 3 aylık dil eğitimi fiyatları",
+        "ingiltere de dil kursu ücretleri",
+        "ingiltere 2 haftalık dil kursu fiyatları"
+      ],
+      "year": true
+    },
+    "/dil-okullari/ingiltere/londra/": {
+      "primary": "londra dil okulu",
+      "volume": 880,
+      "secondary": [
+        "londra dil okulu fiyatları",
+        "londra dil eğitimi",
+        "londra dil kursu",
+        "londra ingilizce kursu"
+      ],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/bayswater/": {
+      "primary": "bayswater",
+      "volume": 390,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/english-path/": {
+      "primary": "english path",
+      "volume": 210,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/international-house-london/": {
+      "primary": "international house london",
+      "volume": 590,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/kings-education/": {
+      "primary": "kings education london",
+      "volume": 50,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/london-school-of-english/": {
+      "primary": "london school of english",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/st-giles/": {
+      "primary": "st giles london",
+      "volume": 260,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/londra/stafford-house/": {
+      "primary": "stafford house london",
+      "volume": 320,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ingiltere/manchester/": {
+      "primary": "manchester dil okulu",
+      "volume": 260,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/irlanda/": {
+      "primary": "irlanda dil okulu",
+      "volume": 1000,
+      "secondary": [
+        "irlanda dil kursu",
+        "irlanda da dil okulu ve çalışma",
+        "irlanda da dil eğitimi",
+        "irlanda dil eğitimi ve çalışma"
+      ],
+      "year": false
+    },
+    "/dil-okullari/irlanda/dublin/": {
+      "primary": "dublin dil okulları",
+      "volume": 140,
+      "secondary": [
+        "dublin dil okulu fiyatları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/irlanda/dublin/atlas-language-school/": {
+      "primary": "atlas dil okulu",
+      "volume": 170,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/irlanda/dublin/delfin-english-school/": {
+      "primary": "delfin english school",
+      "volume": 50,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/irlanda/dublin/dorset-college-dublin/": {
+      "primary": "dorset college dublin",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/irlanda/dublin/emerald-cultural-institute/": {
+      "primary": "emerald dublin",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/irlanda/fiyatlar/": {
+      "primary": "irlanda dil okulu fiyatları",
+      "volume": 720,
+      "secondary": [
+        "irlanda dil okulu ücretleri",
+        "irlanda dil eğitimi ücretleri",
+        "irlanda dil okulu paket fiyatları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/ispanya/": {
+      "primary": "ispanya dil okulu",
+      "volume": 480,
+      "secondary": [
+        "ispanya ingilizce",
+        "ispanya dil kursu",
+        "ispanyolca kursu ispanya"
+      ],
+      "year": false
+    },
+    "/dil-okullari/isvicre/": {
+      "primary": "isviçre dil okulu",
+      "volume": 170,
+      "secondary": [
+        "isviçre ingilizce",
+        "isviçre ingilizce dil okulları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/italya/": {
+      "primary": "italya dil okulu",
+      "volume": 260,
+      "secondary": [
+        "italya ingilizce",
+        "italyanca dil okulları",
+        "italya ingilizce dil okulu"
+      ],
+      "year": false
+    },
+    "/dil-okullari/italya/fiyatlar/": {
+      "primary": "italya dil okulları fiyatları",
+      "volume": 50,
+      "secondary": [
+        "italya da dil kursu fiyatları",
+        "italya da italyanca kursu fiyatları"
+      ],
+      "year": true
+    },
+    "/dil-okullari/kanada/": {
+      "primary": "kanada dil okulu",
+      "volume": 590,
+      "secondary": [
+        "kanada dil eğitimi",
+        "kanada dil okulu başvuru"
+      ],
+      "year": false
+    },
+    "/dil-okullari/kanada/fiyatlar/": {
+      "primary": "kanada dil okulları fiyatları",
+      "volume": 390,
+      "secondary": [
+        "kanada dil kursu fiyatları",
+        "kanada ingilizce dil okulları fiyatları"
+      ],
+      "year": true
+    },
+    "/dil-okullari/kanada/toronto/": {
+      "primary": "kanada toronto dil okulları",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/kanada/toronto/ilsc/": {
+      "primary": "ilsc toronto",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/kurslar/": {
+      "primary": "yurtdışı ingilizce kursu",
+      "volume": 320,
+      "secondary": [
+        "yurtdışı ingilizce",
+        "yurt dışı dil kursu"
+      ],
+      "year": false
+    },
+    "/dil-okullari/kurslar/birebir/": {
+      "primary": "birebir ingilizce dersi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/kurslar/genel-ingilizce/": {
+      "primary": "genel ingilizce kursu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/kurslar/is-ingilizcesi/": {
+      "primary": "iş ingilizcesi kursu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/macaristan/": {
+      "primary": "macaristan dil okulu",
+      "volume": 0,
+      "secondary": [
+        "macaristan ingilizce"
+      ],
+      "year": false
+    },
+    "/dil-okullari/malta-avantaj/": {
+      "primary": "malta dil okulu avantajları",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/malta/": {
+      "primary": "malta dil okulu",
+      "volume": 2900,
+      "secondary": [
+        "malta dil kursu",
+        "malta ingilizce kursu",
+        "malta ingilizce",
+        "malta dil eğitimi",
+        "malta ingilizce dil okulları"
+      ],
+      "year": false
+    },
+    "/dil-okullari/malta/fiyatlar/": {
+      "primary": "malta dil okulu fiyatları",
+      "volume": 1900,
+      "secondary": [
+        "malta ingilizce kursu fiyatları",
+        "malta da dil eğitimi fiyatları",
+        "malta dil okulları fiyatları her şey dahil",
+        "malta dil kursu fiyatları",
+        "malta dil okulu ücretleri",
+        "maltada dil eğitimi fiyatları"
+      ],
+      "year": true
+    },
+    "/dil-okullari/malta/sliema/iels/": {
+      "primary": "iels malta",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/malta/st-julians/maltalingua/": {
+      "primary": "maltalingua",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/ogretmen-egitimi/": {
+      "primary": "tesol",
+      "volume": 1300,
+      "secondary": [
+        "tesol sertifikası",
+        "tesol nedir",
+        "celta",
+        "celta nedir"
+      ],
+      "year": false
+    },
+    "/dil-okullari/okullar/atlas-language-school/": {
+      "primary": "atlas language school",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/bayswater/": {
+      "primary": "bayswater college",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/did-deutsch-institut/": {
+      "primary": "did deutsch institut",
+      "volume": 320,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/els/": {
+      "primary": "els dil okulu",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/ilsc/": {
+      "primary": "ilsc",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/kings-education/": {
+      "primary": "kings education",
+      "volume": 210,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/oxford-international/": {
+      "primary": "oxford international",
+      "volume": 210,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/st-giles/": {
+      "primary": "st giles international",
+      "volume": 590,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/okullar/stafford-house/": {
+      "primary": "stafford house",
+      "volume": 170,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/polonya/": {
+      "primary": "polonya dil okulu",
+      "volume": 140,
+      "secondary": [
+        "polonya ingilizce"
+      ],
+      "year": false
+    },
+    "/dil-okullari/telc-hazirlik/": {
+      "primary": "telc sınavına hazırlık",
+      "volume": 0,
+      "secondary": [
+        "telc almanca kursu"
+      ],
+      "year": false
+    },
+    "/dil-okullari/universiteye-hazirlik/": {
+      "primary": "dil okulundan üniversiteye geçiş",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/dil-okullari/yeni-zelanda/": {
+      "primary": "yeni zelanda dil okulu",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/lise/": {
+      "primary": "yurt dışı lise eğitimi",
+      "volume": 260,
+      "secondary": [
+        "yurtdışında lise okumak için gerekenler",
+        "yurtdışı lise",
+        "yurtdışında lise",
+        "yurtdışı lise değişim programları",
+        "yurtdışında lise okumak"
+      ],
+      "year": false
+    },
+    "/lise/almanya/": {
+      "primary": "almanya lise",
+      "volume": 260,
+      "secondary": [
+        "almanya da lise okumak",
+        "almanya lise eğitimi"
+      ],
+      "year": false
+    },
+    "/lise/amerika/": {
+      "primary": "amerika lise",
+      "volume": 480,
+      "secondary": [
+        "amerikada lise okumak",
+        "amerika lise eğitimi",
+        "amerika da lise kaç yıl"
+      ],
+      "year": false
+    },
+    "/lise/danisman-secimi/": {
+      "primary": "lise danışmanı seçimi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/lise/ingiltere/": {
+      "primary": "ingiltere lise eğitimi",
+      "volume": 1600,
+      "secondary": [
+        "ingiltere de lise okumak",
+        "ingiltere de lise okumak için gerekenler"
+      ],
+      "year": false
+    },
+    "/lise/ingiltere/a-level/": {
+      "primary": "a level",
+      "volume": 480,
+      "secondary": [
+        "a level nedir",
+        "a level ne demek",
+        "a level okulları"
+      ],
+      "year": false
+    },
+    "/lise/irlanda/": {
+      "primary": "irlanda lise",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/lise/isvicre/": {
+      "primary": "isviçre liseleri",
+      "volume": 30,
+      "secondary": [
+        "isviçre de lise eğitimi ücretleri"
+      ],
+      "year": false
+    },
+    "/lise/kanada/": {
+      "primary": "kanada lise",
+      "volume": 210,
+      "secondary": [
+        "kanada lise eğitimi",
+        "kanada lise değişim programı",
+        "kanada da lise okumak"
+      ],
+      "year": false
+    },
+    "/lise/yatili-okullar/": {
+      "primary": "yatılı lise yurtdışı",
+      "volume": 0,
+      "secondary": [
+        "ingiltere yatılı lise"
+      ],
+      "year": false
+    },
+    "/ofisler/adana/": {
+      "primary": "adana yurtdışı eğitim danışmanlığı",
+      "volume": 90,
+      "secondary": [],
+      "year": false
+    },
+    "/ofisler/ankara/": {
+      "primary": "ankara yurtdışı eğitim danışmanlığı",
+      "volume": 110,
+      "secondary": [
+        "ankara yurtdışı eğitim"
+      ],
+      "year": false
+    },
+    "/ofisler/antalya/": {
+      "primary": "antalya yurtdışı eğitim danışmanlığı",
+      "volume": 90,
+      "secondary": [],
+      "year": false
+    },
+    "/ofisler/bursa/": {
+      "primary": "bursa yurtdışı eğitim danışmanlığı",
+      "volume": 170,
+      "secondary": [
+        "bursa eğitim danışmanlığı"
+      ],
+      "year": false
+    },
+    "/ofisler/istanbul/": {
+      "primary": "istanbul yurtdışı eğitim danışmanlığı",
+      "volume": 170,
+      "secondary": [
+        "yurtdışı eğitim istanbul"
+      ],
+      "year": false
+    },
+    "/ofisler/izmir/": {
+      "primary": "izmir yurtdışı eğitim danışmanlığı",
+      "volume": 140,
+      "secondary": [
+        "eğitim danışmanlığı izmir"
+      ],
+      "year": false
+    },
+    "/rehber/": {
+      "primary": "yurtdışında okumak için gerekenler",
+      "volume": 720,
+      "secondary": [
+        "yurtdışında okumak",
+        "yurtdışında okumak için ne yapılmalı"
+      ],
+      "year": false
+    },
+    "/rehber/ab-uyesi-olmayan-ulkeler/": {
+      "primary": "isviçre avrupa birliğinde mi",
+      "volume": 1000,
+      "secondary": [
+        "isviçre ab üyesi mi",
+        "isviçre avrupa birliği üyesi mi",
+        "isviçre avrupa ülkesi mi",
+        "avrupa birliği ülkeleri",
+        "avrupa birliği üyeleri",
+        "ab ülkeleri hangileri",
+        "avrupa birliğinde olmayan ülkeler",
+        "norveç ab üyesi mi",
+        "türkiye ab üyesi mi",
+        "gürcistan ab üyesi mi",
+        "sırbistan ab üyesi mi"
+      ],
+      "year": false
+    },
+    "/rehber/almanca-konusulan-ulkeler/": {
+      "primary": "almanca kaç ülkede konuşuluyor",
+      "volume": 1300,
+      "secondary": [
+        "almanca konuşan ülkeler",
+        "resmi dili almanca olan ülkeler",
+        "almancanın resmi dil olduğu ülkeler",
+        "dili almanca olan ülkeler",
+        "almanca ülkeler ve başkentleri",
+        "dünyada almanca konuşan ülkeler",
+        "almanca resmi dil olan ülkeler",
+        "almanca ülke isimleri"
+      ],
+      "year": false
+    },
+    "/rehber/almanya-ogrenci-deneyimi/": {
+      "primary": "almanya da öğrenci olmak",
+      "volume": 0,
+      "secondary": [
+        "almanya öğrenci deneyimi",
+        "almanya nasıl bir yer"
+      ],
+      "year": false
+    },
+    "/rehber/almanya-veli-rehberi/": {
+      "primary": "çocuğumu almanyada okutmak istiyorum",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/bachelor-ne-demek/": {
+      "primary": "ba hangi bölüm",
+      "volume": 2900,
+      "secondary": [
+        "bachelor ne demek",
+        "bsc",
+        "bachelor",
+        "b sc ne demek",
+        "bsc nedir",
+        "bachelor of science",
+        "bachelor of science ne demek"
+      ],
+      "year": false
+    },
+    "/rehber/cap-nedir/": {
+      "primary": "çap ne demek",
+      "volume": 2400,
+      "secondary": [
+        "çap nasıl yapılır",
+        "çap",
+        "çift anadal nedir",
+        "çap yapmak ne demek"
+      ],
+      "year": false
+    },
+    "/rehber/cocugumu-yurtdisinda-okutmak/": {
+      "primary": "çocuğumu yurt dışında okutmak istiyorum",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/cv-ne-demek/": {
+      "primary": "cv ne demek",
+      "volume": 6600,
+      "secondary": [
+        "cv nedir",
+        "curriculum vitae",
+        "cv açılımı",
+        "cv türkçe karşılığı"
+      ],
+      "year": false
+    },
+    "/rehber/dil-okulu-konaklama/": {
+      "primary": "dil okulu konaklama",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/dil-okulu-secimi/": {
+      "primary": "dil okulu seçimi",
+      "volume": 0,
+      "secondary": [
+        "çalışma izni veren dil okulları"
+      ],
+      "year": false
+    },
+    "/rehber/dil-okulu-suresi/": {
+      "primary": "dil okulu süresi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/diploma-ingilizce/": {
+      "primary": "diploma ingilizce",
+      "volume": 590,
+      "secondary": [
+        "mezuniyet belgesi nedir",
+        "mezuniyet belgesi",
+        "geçici mezuniyet belgesi nedir"
+      ],
+      "year": false
+    },
+    "/rehber/en-kolay-vize-veren-ulkeler/": {
+      "primary": "en kolay vize veren ülkeler",
+      "volume": 2780,
+      "secondary": [
+        "en kolay schengen vizesi veren ülke",
+        "kolay vize veren ülkeler",
+        "en kolay vize veren avrupa ülkeleri",
+        "kapıda vize veren ülkeler"
+      ],
+      "year": false
+    },
+    "/rehber/erasmus/": {
+      "primary": "erasmus başvuru",
+      "volume": 5400,
+      "secondary": [
+        "erasmus şartları",
+        "erasmus plus",
+        "erasmus hibesi ne kadar",
+        "erasmus nasıl yapılır",
+        "erasmus kaç ay"
+      ],
+      "year": true
+    },
+    "/rehber/essay-nedir/": {
+      "primary": "essay nedir",
+      "volume": 2400,
+      "secondary": [
+        "essay ne demek",
+        "essay türleri",
+        "comparing ne demek",
+        "essay sınav"
+      ],
+      "year": false
+    },
+    "/rehber/gpa-nedir/": {
+      "primary": "gpa nedir",
+      "volume": 2400,
+      "secondary": [
+        "gpa",
+        "gpa hesaplama",
+        "cumulative gpa nedir",
+        "cgpa nedir"
+      ],
+      "year": false
+    },
+    "/rehber/ib-a-level-ap-karsilastirma/": {
+      "primary": "ib a-level ap karşılaştırma",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/ingiltere-ingilizcesi-amerikan-ingilizcesi/": {
+      "primary": "ingiltere ingilizcesi",
+      "volume": 2900,
+      "secondary": [
+        "amerika ingilizcesi",
+        "amerikan ingilizcesi",
+        "abd ingilizcesi",
+        "ingiltere ingilizce ne demek",
+        "ingiliz ve amerikan ingilizcesi farkı",
+        "amerikan ve ingiliz ingilizcesi",
+        "amerikan ingilizcesi nedir",
+        "amerika ingilizcesi ve ingiliz ingilizcesi arasındaki farklar"
+      ],
+      "year": false
+    },
+    "/rehber/italya-ogrenci-vizesi-evraklari/": {
+      "primary": "italya öğrenci vizesi için gerekli belgeler",
+      "volume": 70,
+      "secondary": [
+        "italya öğrenci vizesi için gerekli evraklar"
+      ],
+      "year": false
+    },
+    "/rehber/italya-ogrenci-vizesi-hesapta-para/": {
+      "primary": "italya öğrenci vizesi banka teminatı",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/italya-ogrenci-vizesi-randevusu/": {
+      "primary": "italya öğrenci vizesi randevu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/londra-havalimanlari/": {
+      "primary": "londra havaalanı",
+      "volume": 2400,
+      "secondary": [
+        "londra havalimanları",
+        "londra havalimanı",
+        "london city havaalanı",
+        "londra hangi havaalanı tercih edilmeli",
+        "lhr hangi havalimanı",
+        "londra stn havalimanı"
+      ],
+      "year": false
+    },
+    "/rehber/master-ne-demek/": {
+      "primary": "m sc ne demek",
+      "volume": 19800,
+      "secondary": [
+        "master ne demek",
+        "msc nedir",
+        "ma ne demek",
+        "ma nedir",
+        "master of science",
+        "master yapmak ne demek",
+        "master nedir",
+        "master yapmak",
+        "master yüksek lisans mı"
+      ],
+      "year": false
+    },
+    "/rehber/mezuniyet-sonrasi-calisma-izni/": {
+      "primary": "mezuniyet sonrası çalışma izni",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/niyet-mektubu-nedir/": {
+      "primary": "niyet mektubu nedir",
+      "volume": 880,
+      "secondary": [
+        "niyet mektubu",
+        "niyet mektubu nasıl yazılır",
+        "motivasyon mektubu örneği"
+      ],
+      "year": false
+    },
+    "/rehber/ogrenci-vizesi-ucretleri/": {
+      "primary": "öğrenci vize ücreti",
+      "volume": 320,
+      "secondary": [
+        "öğrenci vizesi kaç tl",
+        "öğrenci vizesi ne kadar",
+        "kanada vize ücreti",
+        "irlanda vize ücreti"
+      ],
+      "year": true
+    },
+    "/rehber/pasaport-ucretleri/": {
+      "primary": "pasaport ücretleri",
+      "volume": 74000,
+      "secondary": [
+        "pasaport ücreti",
+        "pasaport fiyatları",
+        "pasaport harcı",
+        "pasaport defter bedeli",
+        "10 yıllık pasaport ücreti",
+        "öğrenci pasaport ücreti",
+        "yurtdışı çıkış harcı kaç gün geçerli",
+        "pasaport kaç tl",
+        "bordo pasaport ücreti"
+      ],
+      "year": true
+    },
+    "/rehber/sehirler/": {
+      "primary": "yurtdışı şehirleri",
+      "volume": 90,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/sehirler/barcelona/": {
+      "primary": "barcelona şehri",
+      "volume": 2900,
+      "secondary": [
+        "barcelona ispanya",
+        "ispanya barcelona",
+        "barcelona hangi ülkede",
+        "barcelona nüfus",
+        "barcelona ülke",
+        "barcelona nerenin başkenti",
+        "barcelona ülke mi",
+        "barcelona nereye bağlı",
+        "barcelona üniversiteleri",
+        "barcelona yüzölçümü",
+        "barcelona nerenin şehri",
+        "barcelona para birimi",
+        "barcelona dili",
+        "uab barcelona"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/berlin/": {
+      "primary": "almanya berlin",
+      "volume": 4400,
+      "secondary": [
+        "berlin almanya",
+        "berlin nüfusu",
+        "berlin nerede",
+        "berlin nerenin başkenti",
+        "berlin hangi ülkede",
+        "berlin yüzölçümü",
+        "berlin nereye bağlı",
+        "berlin hangi eyalette",
+        "berlin başkenti"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/bonn/": {
+      "primary": "bonn",
+      "volume": 5400,
+      "secondary": [
+        "bonn almanya",
+        "almanya bonn",
+        "bonn germany",
+        "almanyanin baskenti bonn"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/boston/": {
+      "primary": "boston nerede",
+      "volume": 2900,
+      "secondary": [
+        "boston amerika",
+        "boston abd",
+        "boston hangi eyalette",
+        "boston hangi ülkede",
+        "boston ne demek",
+        "boston nereye bağlı",
+        "boston nerenin şehri",
+        "boston nüfusu",
+        "boston şehri",
+        "boston massachusetts"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/bristol/": {
+      "primary": "bristol",
+      "volume": 8100,
+      "secondary": [
+        "bristol nerede",
+        "bristol birleşik krallık",
+        "bristol ne demek",
+        "ingiltere bristol",
+        "bristol nereye bağlı",
+        "bristol şehri hakkında bilgi",
+        "bristol ingiltere"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/cape-town/": {
+      "primary": "cape town",
+      "volume": 33100,
+      "secondary": [
+        "cape town nerede",
+        "capetown",
+        "güney afrika cape town",
+        "cape town saat kaç",
+        "cape town saat farkı",
+        "cape town vize istiyor mu",
+        "cape town ne zaman gidilir",
+        "cape town nüfus",
+        "cape town nerenin başkenti"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/chicago/": {
+      "primary": "chicago",
+      "volume": 22200,
+      "secondary": [
+        "şikago",
+        "chicago nerede",
+        "şikago nerede",
+        "chicago hangi ülkede",
+        "chicago hangi eyalet",
+        "chicago nüfus",
+        "chicagoda saat kaç",
+        "şikago saat",
+        "şikago da saat kaç",
+        "chicago türkiye saat farkı"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/dresden/": {
+      "primary": "dresden",
+      "volume": 12100,
+      "secondary": [
+        "dresden almanya",
+        "dresden nerede",
+        "dresden nüfus"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/dublin/": {
+      "primary": "dublin",
+      "volume": 18100,
+      "secondary": [
+        "irlanda başkenti",
+        "irlanda nın başkenti",
+        "dublin nerede",
+        "dublin saat kaç",
+        "dublin nüfusu",
+        "dublin hangi ülkede"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/frankfurt/": {
+      "primary": "frankfurt am main",
+      "volume": 2400,
+      "secondary": [
+        "frankfurt almanya",
+        "almanya frankfurt",
+        "frankfurt hangi ülkede",
+        "frankfurt saat",
+        "frankfurt nüfus",
+        "frankfurt hangi eyalette",
+        "frankfurt am main ne demek"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/freiburg/": {
+      "primary": "freiburg",
+      "volume": 49500,
+      "secondary": [
+        "freiburg nerede",
+        "freiburg almanya",
+        "freiburg im breisgau almanya",
+        "almanya freiburg",
+        "freiburg nüfus"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/heidelberg/": {
+      "primary": "heidelberg",
+      "volume": 18100,
+      "secondary": [
+        "heidelberg nerede",
+        "heidelberg nüfus",
+        "heidelberg hangi eyalette",
+        "heidelberg kalesi",
+        "heidelberg şehri"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/houston/": {
+      "primary": "houston",
+      "volume": 12100,
+      "secondary": [
+        "houston nerede",
+        "houston teksas amerika birleşik devletleri",
+        "amerika houston",
+        "houston hangi eyalette",
+        "houston nüfus",
+        "houston hangi ülkede"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/krakow/": {
+      "primary": "krakow agh",
+      "volume": 140,
+      "secondary": [
+        "agh krakow",
+        "agh bilim ve teknoloji üniversitesi",
+        "agh uni",
+        "agh polonya"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/liverpool/": {
+      "primary": "liverpool hangi ülkede",
+      "volume": 4400,
+      "secondary": [
+        "liverpool nerede",
+        "liverpool şehri",
+        "liverpool ingiltere",
+        "liverpool hangi ülkenin takımı",
+        "liverpool birleşik krallık",
+        "liverpool nüfus"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/londra/": {
+      "primary": "londra",
+      "volume": 40500,
+      "secondary": [
+        "londra nerede",
+        "londra hangi ülkede",
+        "londra birleşik krallık",
+        "ingiltere londra",
+        "londra nın nüfusu",
+        "londra yerel saat"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/los-angeles/": {
+      "primary": "los angeles",
+      "volume": 40500,
+      "secondary": [
+        "los angeles nerede",
+        "los angeles hangi eyalette",
+        "los angeles nüfus",
+        "los angeles ne demek",
+        "los angeles hangi ülkede",
+        "los angeles yerel saat"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/manchester/": {
+      "primary": "manchester",
+      "volume": 27100,
+      "secondary": [
+        "manchester nerede",
+        "manchester hangi ülkede",
+        "manchester ingiltere",
+        "manchester birleşik krallık",
+        "manchester nüfus",
+        "manchester şehri"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/newcastle/": {
+      "primary": "newcastle",
+      "volume": 90500,
+      "secondary": [
+        "newcastle nerede",
+        "newcastle şehir",
+        "newcastle şehri",
+        "newcastle ne demek",
+        "newcastle birleşik krallık",
+        "newcastle upon tyne birleşik krallık",
+        "newcastle united hangi şehrin takımı"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/ottawa/": {
+      "primary": "ottawa",
+      "volume": 5400,
+      "secondary": [
+        "kanada başkenti",
+        "kanada nın başkenti",
+        "ottawa nerede",
+        "ottawa nerenin başkentidir",
+        "kanada başkenti neresidir"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/oxford/": {
+      "primary": "oxford nerede",
+      "volume": 1600,
+      "secondary": [
+        "oxford hangi ülkede",
+        "oxford ne zaman kuruldu",
+        "oxford üniversitesi ne zaman kuruldu",
+        "oxford üniversitesi bölümleri",
+        "oxford hangi şehirde",
+        "oxford ingiltere"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/salamanca/": {
+      "primary": "salamanca",
+      "volume": 2900,
+      "secondary": [
+        "salamanca üniversitesi",
+        "salamanca ispanya",
+        "ispanya salamanca"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/san-diego/": {
+      "primary": "san diego",
+      "volume": 9900,
+      "secondary": [
+        "san diego saat kaç",
+        "san diego nerede",
+        "san diego da saat kaç",
+        "san diego ne demek",
+        "amerika san diego",
+        "san diego türkiye saat farkı"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/santa-barbara/": {
+      "primary": "santa barbara",
+      "volume": 2900,
+      "secondary": [
+        "uc santa barbara",
+        "santa barbara üniversitesi",
+        "kaliforniya üniversitesi santa barbara"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/toronto/": {
+      "primary": "toronto",
+      "volume": 22200,
+      "secondary": [
+        "toronto nerede",
+        "kanada toronto saat kaç",
+        "toronto ontario kanada",
+        "toronto hangi ülkede",
+        "toronto nerenin başkenti",
+        "toronto nüfusu",
+        "toronto saat farkı"
+      ],
+      "year": false
+    },
+    "/rehber/sehirler/vancouver/": {
+      "primary": "vancouver",
+      "volume": 22200,
+      "secondary": [
+        "vancouver saat",
+        "vancouver saat kaç",
+        "kanada vancouver saat",
+        "vancouver türkiye saat farkı",
+        "vancouver nerede"
+      ],
+      "year": false
+    },
+    "/rehber/tezsiz-yuksek-lisans/": {
+      "primary": "tezsiz yüksek lisans kaç yıl",
+      "volume": 720,
+      "secondary": [
+        "tezli yüksek lisans nedir",
+        "tezsiz yüksek lisans ne işe yarar",
+        "yüksek lisans ne kadar sürer",
+        "tezsiz yüksek lisans başvuru"
+      ],
+      "year": false
+    },
+    "/rehber/transkript-nedir/": {
+      "primary": "transkript",
+      "volume": 18100,
+      "secondary": [
+        "transkript nedir",
+        "transkript ne demek",
+        "transkript belgesi nedir",
+        "transkript belgesi"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/almanya/eyaletler/": {
+      "primary": "almanya eyaletleri",
+      "volume": 3600,
+      "secondary": [
+        "almanya eyaletleri isimleri",
+        "almanya nın eyaletleri",
+        "almanya eyaletlerinin başkentleri",
+        "almanya eyalet nüfusları",
+        "almanya şehirleri",
+        "almanya nın şehirleri",
+        "almanyada kaç şehir var",
+        "almanya da kaç şehir var",
+        "almanya eyalet mi",
+        "almanyanın kaç eyaleti var"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/almanya/kultur/": {
+      "primary": "almanya kültürü",
+      "volume": 590,
+      "secondary": [
+        "alman kültürü",
+        "almanya nın kültürel özellikleri",
+        "almanya gelenek ve görenekleri",
+        "almanya gelenekleri",
+        "alman kültürü ve gelenekleri",
+        "almanya nın kültürü kısaca"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/amerika/eyaletler/": {
+      "primary": "amerika eyaletleri",
+      "volume": 8100,
+      "secondary": [
+        "abd eyaletleri",
+        "amerikada kaç eyalet var",
+        "eyalet sistemi nedir",
+        "amerika eyalet isimleri",
+        "amerika nın en büyük eyaleti",
+        "amerika eyalet nüfusları",
+        "amerika nın nüfusu"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/amerika/eyaletler/kaliforniya/": {
+      "primary": "kaliforniya",
+      "volume": 12100,
+      "secondary": [
+        "kaliforniya nerede",
+        "california",
+        "amerika kaliforniya",
+        "california yüzölçümü",
+        "kuzey kaliforniya",
+        "kaliforniya üniversitesi",
+        "california eyaleti"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/amerika/sehirler/": {
+      "primary": "amerika şehirleri",
+      "volume": 2900,
+      "secondary": [
+        "abd şehirleri",
+        "amerika da kaç şehir var",
+        "amerika eyaletleri ve şehirleri",
+        "amerika nın başkenti",
+        "amerika şehirleri isimleri",
+        "amerikanin en guzel sehri",
+        "amerika nın şehirleri"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/galler/": {
+      "primary": "galler",
+      "volume": 14800,
+      "secondary": [
+        "galler nüfusu",
+        "galler nerede",
+        "galler bayrağı",
+        "galler başkenti",
+        "galler ülkesi",
+        "wales neresi",
+        "galler nereye bağlı",
+        "cardiff",
+        "galler şehirleri",
+        "galler ingiltere farkı"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/ingiltere/": {
+      "primary": "ingiltere",
+      "volume": 165000,
+      "secondary": [
+        "ingiltere de saat kaç",
+        "ingiltere başkenti",
+        "ingiltere para birimi",
+        "ingiltere nerede",
+        "birleşik krallık resmi adı",
+        "ingiltere avrupa ülkesi midir",
+        "ingiltere gezilecek yerler",
+        "ingiltere nin nüfusu kaç"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/ingiltere/sehirler/": {
+      "primary": "ingiltere şehirleri",
+      "volume": 3600,
+      "secondary": [
+        "ingiltere nin şehirleri",
+        "ingilteredeki sehirler",
+        "ingiltere ilçeleri",
+        "ingiltere illeri",
+        "ingiltere şehir nüfusları"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/ingiltere/yonetim-sekli/": {
+      "primary": "ingiltere yönetim şekli",
+      "volume": 720,
+      "secondary": [
+        "ingiltere nin yönetim şekli",
+        "avam kamarası nedir",
+        "lordlar kamarası nedir",
+        "lordlar kamarası",
+        "ingiltere parlamentosu",
+        "ingiliz parlamentosu",
+        "birleşik krallık siyasi rejimi",
+        "birleşik krallık hükümet"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/irlanda/": {
+      "primary": "irlanda",
+      "volume": 40500,
+      "secondary": [
+        "kuzey irlanda",
+        "ireland neresi",
+        "irlanda avrupa birliğinde mi",
+        "irlanda schengen mi",
+        "kuzey irlanda başkenti",
+        "irlanda dili",
+        "irlanda bayrağı",
+        "irlanda türkiye saat farkı"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/iskocya/": {
+      "primary": "iskoçya dil okulu",
+      "volume": 70,
+      "secondary": [
+        "iskoçya ingilizce",
+        "iskoçya dil okulları",
+        "iskoçya dil eğitimi",
+        "iskoçya dil okulu fiyatları",
+        "iskoçya dili",
+        "iskoçya hangi dil",
+        "iskoçya resmi dili",
+        "iskoçya başkenti",
+        "iskoçya para birimi"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/ispanya/": {
+      "primary": "ispanya nedir",
+      "volume": 4400,
+      "secondary": [
+        "ispanya hakkında bilgi",
+        "ispanya nasıl bir ülke",
+        "ispanya ile ilgili bilgiler",
+        "ispanya hakkında ilginç bilgiler",
+        "ispanya nın önemli özellikleri",
+        "ispanyol kültürü",
+        "ispanya gelenekleri"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/italya/sehirler/": {
+      "primary": "italya şehirleri",
+      "volume": 6600,
+      "secondary": [
+        "italya nın şehirleri",
+        "italya da kaç şehir var",
+        "italya illeri",
+        "italya nın en güzel şehri",
+        "italya nın başkenti neresidir"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/italya/sicilya/": {
+      "primary": "sicilya",
+      "volume": 18100,
+      "secondary": [
+        "sicilya nerede",
+        "sicilya italya",
+        "sicilya hangi ülkede",
+        "sicilya dili",
+        "sicilya adası hangi ülkeye bağlıdır"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/kanada/sehirler/": {
+      "primary": "kanada şehirleri",
+      "volume": 2400,
+      "secondary": [
+        "kanadanin sehirleri",
+        "kanada nın en büyük şehri",
+        "kanada nüfusu",
+        "kanada resmi dili"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/malta/": {
+      "primary": "malta nerede",
+      "volume": 18100,
+      "secondary": [
+        "malta",
+        "malta adası",
+        "malta adası nerede",
+        "malta nereye bağlı",
+        "malta para birimi",
+        "malta hangi ülkede",
+        "malta başkenti",
+        "malta schengen mi",
+        "maltada hangi dil konuşuluyor",
+        "malta ab üyesi mi",
+        "malta bayrağı",
+        "malta gezilecek yerler"
+      ],
+      "year": false
+    },
+    "/rehber/ulkeler/polonya/dil/": {
+      "primary": "polonya hangi dili konuşuyor",
+      "volume": 2400,
+      "secondary": [
+        "polonya dili",
+        "lehçe",
+        "lehçe ne demek",
+        "polonya hangi dil",
+        "lehçe nerenin dili",
+        "polonya resmi dili",
+        "polonya dili nedir",
+        "polonyada hangi dil konuşuluyor",
+        "lehçe hangi ülkenin dili"
+      ],
+      "year": false
+    },
+    "/rehber/universite-basvuru-belgeleri/": {
+      "primary": "yurtdışı eğitim için gerekli belgeler",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/yok-denkligi/": {
+      "primary": "yök denkliği",
+      "volume": 2900,
+      "secondary": [
+        "denklik belgesi nedir",
+        "denklik belgesi nasıl alınır",
+        "yök denkliği olan üniversiteler"
+      ],
+      "year": false
+    },
+    "/rehber/yuksek-lisans-ingilizcesi/": {
+      "primary": "yüksek lisans ingilizcesi",
+      "volume": 1600,
+      "secondary": [
+        "lisans ingilizce",
+        "lisans derecesi ingilizce",
+        "ingilizce lisans ne demek"
+      ],
+      "year": false
+    },
+    "/rehber/yuksek-lisans-kabul-sartlari/": {
+      "primary": "yurtdışında yüksek lisans için gerekenler",
+      "volume": 110,
+      "secondary": [
+        "yurtdışında okumak için ne gerekli"
+      ],
+      "year": false
+    },
+    "/rehber/yurt-disina-nasil-gidilir/": {
+      "primary": "yurt dışına nasıl gidilir",
+      "volume": 3200,
+      "secondary": [
+        "yurt dışına nasıl gidebilirim",
+        "yurt dışına gitme yolları",
+        "yurtdışı nasıl",
+        "param yok yurtdışına nasıl giderim"
+      ],
+      "year": false
+    },
+    "/rehber/yurtdisi-lise-secimi/": {
+      "primary": "yurtdışında lise seçimi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/yurtdisi-universite-basvurusu/": {
+      "primary": "yurtdışı üniversite başvuru",
+      "volume": 260,
+      "secondary": [
+        "yurtdışı üniversite başvuru nasıl yapılır",
+        "yurtdışı okul başvuruları"
+      ],
+      "year": false
+    },
+    "/rehber/yurtdisi-universite-burslari/": {
+      "primary": "yurtdışı bursları",
+      "volume": 320,
+      "secondary": [
+        "jean monnet bursu",
+        "daad bursu"
+      ],
+      "year": true
+    },
+    "/rehber/yurtdisi-universite-denklik-sorgulama/": {
+      "primary": "yurtdışı üniversite denklik sorgulama",
+      "volume": 260,
+      "secondary": [
+        "denklik sorgulama",
+        "yök denklik sorgulama",
+        "üniversite denklik sorgulama"
+      ],
+      "year": false
+    },
+    "/rehber/yurtdisinda-dis-hekimligi-okumak/": {
+      "primary": "yurtdışı diş hekimliği okumak",
+      "volume": 110,
+      "secondary": [
+        "yurtdışı diş hekimliği",
+        "yurt dışında diş hekimliği okumak",
+        "yurtdışı diş hekimliği üniversiteleri",
+        "diş hekimliği diploması yurt dışında geçerli mi"
+      ],
+      "year": false
+    },
+    "/rehber/yurtdisinda-eczacilik-okumak/": {
+      "primary": "yurtdışı eczacılık",
+      "volume": 70,
+      "secondary": [],
+      "year": false
+    },
+    "/rehber/yurtdisinda-okumak-icin-yks-sart-mi/": {
+      "primary": "yks ile yurtdışı üniversite",
+      "volume": 170,
+      "secondary": [
+        "yks puanı ile yurtdışında okumak",
+        "yks ile alan yurtdışı üniversiteler"
+      ],
+      "year": false
+    },
+    "/rehber/yurtdisinda-tip-okumak/": {
+      "primary": "yurtdışında tıp okumak",
+      "volume": 480,
+      "secondary": [
+        "yurtdışı tıp",
+        "yurtdışı tıp fakülteleri",
+        "yurtdışında tıp okumak için şartlar",
+        "yurtdışında denkliği olan tıp fakülteleri",
+        "yurtdışı tıp eğitimi"
+      ],
+      "year": false
+    },
+    "/rehber/yurtdisinda-yuksek-lisans-nasil-yapilir/": {
+      "primary": "yurtdışında yüksek lisans nasıl yapılır",
+      "volume": 320,
+      "secondary": [],
+      "year": false
+    },
+    "/sertifika/": {
+      "primary": "yurtdışı sertifika programları",
+      "volume": 170,
+      "secondary": [
+        "sertifika programı nedir"
+      ],
+      "year": false
+    },
+    "/sertifika/amerika/": {
+      "primary": "amerika sertifika programları",
+      "volume": 320,
+      "secondary": [
+        "abd sertifika programları"
+      ],
+      "year": false
+    },
+    "/sertifika/avustralya/": {
+      "primary": "avustralya sertifika programları",
+      "volume": 30,
+      "secondary": [
+        "avustralya sertifika programları ücretleri"
+      ],
+      "year": false
+    },
+    "/sertifika/ingiltere/": {
+      "primary": "ingiltere sertifika programları",
+      "volume": 110,
+      "secondary": [
+        "londra da sertifika programları",
+        "ingiltere sertifika programları fiyatları"
+      ],
+      "year": false
+    },
+    "/sertifika/irlanda/": {
+      "primary": "irlanda sertifika programları",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/sertifika/italya/": {
+      "primary": "italya sertifika programları",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/sertifika/kanada/": {
+      "primary": "kanada sertifika programları",
+      "volume": 1300,
+      "secondary": [
+        "kanada sertifika programları çalışma izni",
+        "kanada college programları",
+        "kanada college"
+      ],
+      "year": false
+    },
+    "/sertifika/topluluk-sertifika/": {
+      "primary": "sertifika programı deneyimleri",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/sinavlar/": {
+      "primary": "yurtdışı üniversite sınavları",
+      "volume": 480,
+      "secondary": [
+        "yurtdışı sınavları",
+        "yurtdışında okumak için girilen sınav",
+        "uluslararası ingilizce sınavları"
+      ],
+      "year": false
+    },
+    "/sinavlar/ap/": {
+      "primary": "ap ne demek",
+      "volume": 5400,
+      "secondary": [
+        "ap",
+        "ap sınavı nedir",
+        "ap dersleri nedir",
+        "ap sınavı"
+      ],
+      "year": false
+    },
+    "/sinavlar/gmat/": {
+      "primary": "gmat",
+      "volume": 1300,
+      "secondary": [
+        "gmat sınavı nedir",
+        "gmat geçerlilik süresi",
+        "gmat sınavı örneği"
+      ],
+      "year": false
+    },
+    "/sinavlar/gre/": {
+      "primary": "gre sınavı",
+      "volume": 320,
+      "secondary": [
+        "gre test",
+        "gre general test"
+      ],
+      "year": false
+    },
+    "/sinavlar/ielts/": {
+      "primary": "ielts",
+      "volume": 22200,
+      "secondary": [
+        "ielts sınavı",
+        "ielts academic",
+        "ielts kaç yıl geçerli",
+        "ielts kaç üzerinden",
+        "ielts geçerlilik süresi",
+        "ielts açılımı",
+        "ielts mi toefl mı"
+      ],
+      "year": false
+    },
+    "/sinavlar/ielts/ucret-ve-tarihler/": {
+      "primary": "ielts sınav ücreti",
+      "volume": 5400,
+      "secondary": [
+        "ielts sınav tarihleri",
+        "ielts sınavı ne zaman",
+        "ielts ücreti",
+        "ielts fiyat",
+        "ielts ne kadar",
+        "ielts kaç tl",
+        "ielts sınav merkezleri"
+      ],
+      "year": true
+    },
+    "/sinavlar/imat/": {
+      "primary": "imat sınavı",
+      "volume": 2400,
+      "secondary": [
+        "imat"
+      ],
+      "year": false
+    },
+    "/sinavlar/pte-academic/": {
+      "primary": "pte academic sınavı",
+      "volume": 880,
+      "secondary": [
+        "pte academic sınav ücreti",
+        "pte sınavı nedir",
+        "pte nedir",
+        "pte sınav ücreti"
+      ],
+      "year": false
+    },
+    "/sinavlar/sat/": {
+      "primary": "sat",
+      "volume": 22200,
+      "secondary": [
+        "sat sınavı",
+        "sat açılımı",
+        "amerika sat",
+        "sat kaç üzerinden"
+      ],
+      "year": false
+    },
+    "/sinavlar/telc/": {
+      "primary": "telc sınavı",
+      "volume": 880,
+      "secondary": [
+        "telc sınavı nedir",
+        "telc almanca",
+        "telc b1 sınavı"
+      ],
+      "year": false
+    },
+    "/sinavlar/testdaf-dsh/": {
+      "primary": "testdaf",
+      "volume": 2400,
+      "secondary": [
+        "dsh",
+        "testdaf sınavı",
+        "dsh sınavı nedir"
+      ],
+      "year": false
+    },
+    "/sinavlar/toefl/": {
+      "primary": "toefl",
+      "volume": 18100,
+      "secondary": [
+        "toefl sınavı",
+        "toefl kaç üzerinden"
+      ],
+      "year": false
+    },
+    "/sinavlar/toefl/ucret-ve-tarihler/": {
+      "primary": "toefl sınavı ücreti",
+      "volume": 4400,
+      "secondary": [
+        "toefl sınav ücreti",
+        "toefl ücreti",
+        "toefl sınavı ne zaman",
+        "toefl sınav tarihleri",
+        "toefl kaç tl"
+      ],
+      "year": true
+    },
+    "/sinavlar/tolc-cent-s/": {
+      "primary": "tolc sınavı",
+      "volume": 480,
+      "secondary": [
+        "tolc"
+      ],
+      "year": false
+    },
+    "/sinavlar/udsp/": {
+      "primary": "udsp sınavı",
+      "volume": 3600,
+      "secondary": [
+        "udsp sınavı nedir",
+        "udsp yabancı dil yeterlilik sınavı",
+        "udsp sınavı kaç dakika",
+        "udsp başvuru"
+      ],
+      "year": false
+    },
+    "/sinavlar/yabanci-dil-sinavlari/": {
+      "primary": "yabancı dil sınavı",
+      "volume": 2400,
+      "secondary": [
+        "dil sınavı",
+        "ingilizce yeterlilik sınavı",
+        "dil sınavları",
+        "ingilizce sınav ne demek"
+      ],
+      "year": false
+    },
+    "/ulkeler/": {
+      "primary": "yurtdışında okunacak ülkeler",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/almanya-mi-italya-mi/": {
+      "primary": "almanya mı italya mı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/almanya/": {
+      "primary": "almanya eğitim danışmanlığı",
+      "volume": 320,
+      "secondary": [
+        "almanya üniversite danışmanlık",
+        "almanyada üniversite danışmanlık"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/asgari-ucret/": {
+      "primary": "almanya asgari ücret",
+      "volume": 8100,
+      "secondary": [
+        "almanya'da asgari ücret aylık",
+        "almanyanın asgari ücreti",
+        "almanya yıllara göre asgari ücret",
+        "almanya da asgari ücret kaç tl"
+      ],
+      "year": true
+    },
+    "/ulkeler/almanya/bloke-hesap/": {
+      "primary": "almanya bloke hesap",
+      "volume": 170,
+      "secondary": [
+        "almanya bloke hesap açma",
+        "almanya bloke hesap miktarı"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/burslar/": {
+      "primary": "daad bursu",
+      "volume": 880,
+      "secondary": [
+        "almanya burs",
+        "daad bursu nedir",
+        "daad bursu şartları",
+        "almanya yüksek lisans burs",
+        "almanya da burslu okumak"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/dil-kursu-vizesi/": {
+      "primary": "almanya dil kursu vizesi",
+      "volume": 110,
+      "secondary": [
+        "almanya dil okulu vizesi",
+        "almanya dil eğitimi vizesi"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/ogrenci-sigortasi/": {
+      "primary": "almanya öğrenci sağlık sigortası",
+      "volume": 0,
+      "secondary": [
+        "almanya öğrenci vizesi sağlık sigortası"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/ogrenciyken-calismak/": {
+      "primary": "almanya dil kursu vizesi çalışma izni",
+      "volume": 30,
+      "secondary": [
+        "almanyada öğrenciyken çalışmak",
+        "almanya öğrenci vizesi çalışma izni",
+        "almanya dil okulu ve çalışma izni"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/vize/": {
+      "primary": "almanya öğrenci vizesi",
+      "volume": 480,
+      "secondary": [
+        "almanya öğrenci vizesi kaç günde çıkar",
+        "almanya öğrenci vizesi şartları",
+        "almanya öğrenci vizesi başvurusu",
+        "almanya öğrenci vizesi için gerekli evraklar",
+        "almanya eğitim vizesi"
+      ],
+      "year": false
+    },
+    "/ulkeler/almanya/yasam-maliyeti/": {
+      "primary": "almanya da öğrenci yaşam masrafları",
+      "volume": 30,
+      "secondary": [
+        "almanya da bir öğrencinin aylık gideri",
+        "almanya da yaşam pahalı mı",
+        "almanya da geçim"
+      ],
+      "year": false
+    },
+    "/ulkeler/amerika/": {
+      "primary": "amerika eğitim danışmanlığı",
+      "volume": 110,
+      "secondary": [
+        "amerika eğitim sistemi",
+        "amerikan eğitim sistemi"
+      ],
+      "year": false
+    },
+    "/ulkeler/amerika/asgari-ucret/": {
+      "primary": "amerika asgari ücret",
+      "volume": 6600,
+      "secondary": [
+        "abd asgari ücret",
+        "amerika da asgari ücret ne kadar",
+        "amerika asgari ücret aylık",
+        "amerika saatlik asgari ücret",
+        "abd asgari ücret kaç dolar"
+      ],
+      "year": true
+    },
+    "/ulkeler/amerika/vize/": {
+      "primary": "f1 vizesi",
+      "volume": 260,
+      "secondary": [
+        "f1 vizesi nedir",
+        "amerika öğrenci vizesi",
+        "abd öğrenci vizesi",
+        "amerika f1 vizesi",
+        "amerika eğitim vizesi"
+      ],
+      "year": false
+    },
+    "/ulkeler/amerika/yasam-maliyeti/": {
+      "primary": "amerika da yaşam masrafları",
+      "volume": 30,
+      "secondary": [
+        "amerika aylık gider"
+      ],
+      "year": false
+    },
+    "/ulkeler/belcika/asgari-ucret/": {
+      "primary": "belçika asgari ücret",
+      "volume": 720,
+      "secondary": [
+        "belçika da asgari ücret ne kadar",
+        "belçika da asgari ücret",
+        "belçika asgari ücret ne kadar",
+        "brüksel asgari ücret"
+      ],
+      "year": true
+    },
+    "/ulkeler/cekya/": {
+      "primary": "çekya yurtdışı eğitim danışmanlığı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/cekya/vize/": {
+      "primary": "çekya öğrenci vizesi",
+      "volume": 20,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/danimarka/asgari-ucret/": {
+      "primary": "danimarka asgari ücret",
+      "volume": 4300,
+      "secondary": [
+        "danimarkada asgari ücret",
+        "danimarka da asgari ücret ne kadar",
+        "danimarka asgari ücret kaç euro",
+        "danimarka asgari ücret ne kadar"
+      ],
+      "year": true
+    },
+    "/ulkeler/ingiltere/": {
+      "primary": "ingiltere eğitim danışmanlığı",
+      "volume": 260,
+      "secondary": [
+        "ingiltere eğitim sistemi"
+      ],
+      "year": false
+    },
+    "/ulkeler/ingiltere/asgari-ucret/": {
+      "primary": "ingiltere asgari ücret",
+      "volume": 3600,
+      "secondary": [
+        "ingiltere de asgari ücret ne kadar",
+        "ingiltere de asgari ücret",
+        "ingiltere asgari ücret aylık",
+        "ingiltere de asgari ücret kaç pound"
+      ],
+      "year": true
+    },
+    "/ulkeler/ingiltere/vize/": {
+      "primary": "ingiltere öğrenci vizesi",
+      "volume": 260,
+      "secondary": [
+        "ingiltere öğrenci vizesi için gerekli evraklar",
+        "ingiltere dil okulu vizesi",
+        "ingiltere kısa dönem öğrenci vizesi",
+        "ingiltere dil okulu vizesi nasıl alınır",
+        "ingiltere öğrenci vizesi sağlık sigortası"
+      ],
+      "year": false
+    },
+    "/ulkeler/ingiltere/yasam-maliyeti/": {
+      "primary": "ingilterede yaşam maliyeti",
+      "volume": 0,
+      "secondary": [
+        "londra yaşam masrafları"
+      ],
+      "year": false
+    },
+    "/ulkeler/irlanda/": {
+      "primary": "irlanda eğitim",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/irlanda/asgari-ucret/": {
+      "primary": "irlanda asgari ücret",
+      "volume": 2500,
+      "secondary": [
+        "irlanda çalışma saatleri",
+        "irlanda da asgari ücret",
+        "irlanda da saatlik ücret"
+      ],
+      "year": true
+    },
+    "/ulkeler/isvec/asgari-ucret/": {
+      "primary": "isveç asgari ücret",
+      "volume": 1600,
+      "secondary": [
+        "isveç asgari ücret ne kadar",
+        "isveç aylık asgari ücret",
+        "isveç asgari ücret kaç kron",
+        "isveç de asgari ücret"
+      ],
+      "year": true
+    },
+    "/ulkeler/isvicre/asgari-ucret/": {
+      "primary": "isviçre asgari ücret",
+      "volume": 4400,
+      "secondary": [
+        "isviçre de asgari ücret ne kadar",
+        "isviçre asgari ücret ne kadar",
+        "isviçre asgari ücret kaç frank"
+      ],
+      "year": true
+    },
+    "/ulkeler/italya/": {
+      "primary": "italya eğitim danışmanlığı",
+      "volume": 110,
+      "secondary": [
+        "italyada eğitim",
+        "italya yurtdışı eğitim"
+      ],
+      "year": false
+    },
+    "/ulkeler/italya/burslar/": {
+      "primary": "italya burs",
+      "volume": 110,
+      "secondary": [
+        "italya yüksek lisans burs",
+        "italyada burslu üniversite okumak",
+        "italya devlet bursu",
+        "italya yabancı öğrenci bursları",
+        "italya da burs imkanları"
+      ],
+      "year": false
+    },
+    "/ulkeler/italya/codice-fiscale/": {
+      "primary": "codice fiscale nasıl alınır",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/italya/ogrenciyken-calismak/": {
+      "primary": "italya öğrenci vizesi çalışma izni",
+      "volume": 30,
+      "secondary": [
+        "italya da yüksek lisans yaparken çalışmak"
+      ],
+      "year": false
+    },
+    "/ulkeler/italya/vize/": {
+      "primary": "italya öğrenci vizesi",
+      "volume": 390,
+      "secondary": [
+        "italya öğrenci vizesi kaç günde çıkar",
+        "italya eğitim vizesi",
+        "italya öğrenci vizesi şartları",
+        "italya öğrenci vizesi ücreti"
+      ],
+      "year": false
+    },
+    "/ulkeler/italya/yasam-maliyeti/": {
+      "primary": "italya yaşam maliyeti",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/japonya/asgari-ucret/": {
+      "primary": "japonya asgari ücret",
+      "volume": 10090,
+      "secondary": [
+        "japonya da asgari ücret",
+        "japonya asgari ücret kaç yen",
+        "japonya da asgari ücret ne kadar",
+        "japonya aylık asgari ücret"
+      ],
+      "year": true
+    },
+    "/ulkeler/kanada/": {
+      "primary": "kanada da eğitim",
+      "volume": 110,
+      "secondary": [
+        "kanada eğitim sistemi"
+      ],
+      "year": false
+    },
+    "/ulkeler/kanada/vize/": {
+      "primary": "kanada vizesi nasıl alınır",
+      "volume": 720,
+      "secondary": [
+        "kanada vize başvurusu",
+        "kanada vizesi",
+        "kanada vize başvurusu nasıl yapılır",
+        "kanada vize istiyor mu"
+      ],
+      "year": false
+    },
+    "/ulkeler/macaristan/": {
+      "primary": "macaristan yurtdışı eğitim",
+      "volume": 20,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/macaristan/vize/": {
+      "primary": "macaristan öğrenci vizesi",
+      "volume": 40,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/okumak-icin-en-iyi-ulkeler/": {
+      "primary": "yurtdışı eğitim için en iyi ülke",
+      "volume": 20,
+      "secondary": [
+        "eğitimde en iyi ülkeler"
+      ],
+      "year": false
+    },
+    "/ulkeler/polonya-macaristan-cekya-karsilastirma/": {
+      "primary": "polonya mı macaristan mı çekya mı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/polonya/": {
+      "primary": "polonya yurtdışı eğitim danışmanlığı",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/polonya/burslar/": {
+      "primary": "polonya bursu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/ulkeler/polonya/vize/": {
+      "primary": "polonya öğrenci vizesi",
+      "volume": 110,
+      "secondary": [
+        "polonya öğrenci vizesi için gerekli evraklar",
+        "polonya öğrenci vizesi ücreti",
+        "polonya yüksek lisans vizesi"
+      ],
+      "year": false
+    },
+    "/ulkeler/ucretsiz-universite-olan-ulkeler/": {
+      "primary": "yurtdışı ücretsiz üniversite",
+      "volume": 70,
+      "secondary": [
+        "ücretsiz üniversite olan ülkeler",
+        "ücretsiz üniversiteler"
+      ],
+      "year": false
+    },
+    "/ulkeler/yurtdisinda-en-ucuz-universite/": {
+      "primary": "en ucuz yurtdışı üniversite eğitimi",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/": {
+      "primary": "yurtdışı üniversite",
+      "volume": 1600,
+      "secondary": [
+        "yurtdışında üniversite okumak",
+        "yurt dışında üniversite kazanmak",
+        "yurtdışında üniversite okumak için gerekenler",
+        "yurtdışında üniversite okumak için ne yapmalı"
+      ],
+      "year": false
+    },
+    "/universite/akis-yeni-yil/": {
+      "primary": "erken üniversite başvurusu",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/almanya/": {
+      "primary": "almanya üniversiteleri",
+      "volume": 2400,
+      "secondary": [
+        "almanyada üniversite okumak",
+        "almanya daki üniversiteler",
+        "almanyada nasıl üniversite okunur",
+        "almanya teknik üniversiteler"
+      ],
+      "year": false
+    },
+    "/universite/almanya/aachen-teknik-universitesi/": {
+      "primary": "aachen teknik üniversitesi",
+      "volume": 880,
+      "secondary": [
+        "rwth aachen üniversitesi",
+        "almanya aachen üniversitesi",
+        "aachen university"
+      ],
+      "year": false
+    },
+    "/universite/almanya/basvuru-belgeleri/": {
+      "primary": "almanya üniversite başvuru belgeleri",
+      "volume": 20,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/almanya/basvuru-takvimi/": {
+      "primary": "almanya üniversite başvuru tarihleri",
+      "volume": 210,
+      "secondary": [
+        "almanya üniversite kayıt tarihleri"
+      ],
+      "year": true
+    },
+    "/universite/almanya/basvuru/": {
+      "primary": "almanya üniversite başvuru",
+      "volume": 590,
+      "secondary": [
+        "almanya üniversite kabul şartları",
+        "almanya üniversite başvuru şartları",
+        "almanya üniversite başvurusu nasıl yapılır"
+      ],
+      "year": false
+    },
+    "/universite/almanya/bochum-universitesi/": {
+      "primary": "bochum üniversitesi",
+      "volume": 210,
+      "secondary": [
+        "bochum university",
+        "ruhr university bochum"
+      ],
+      "year": false
+    },
+    "/universite/almanya/bolumler/": {
+      "primary": "almanya üniversite bölümleri",
+      "volume": 110,
+      "secondary": [
+        "almanya da hangi bölüm okunmalı",
+        "almanyada okunacak bölümler",
+        "almanya da okunabilecek bölümler",
+        "almanya daki üniversiteler ve bölümleri"
+      ],
+      "year": false
+    },
+    "/universite/almanya/bremen/": {
+      "primary": "bremen üniversitesi",
+      "volume": 1900,
+      "secondary": [
+        "bremen üniversitesi bölümleri",
+        "bremen üniversitesi kabul şartları",
+        "bremen üniversitesi şartlı kabul",
+        "almanya bremen üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/almanya/darmstadt-teknik-universitesi/": {
+      "primary": "darmstadt teknik üniversitesi",
+      "volume": 480,
+      "secondary": [
+        "darmstadt üniversitesi",
+        "darmstadt almanya"
+      ],
+      "year": false
+    },
+    "/universite/almanya/devlet-universiteleri/": {
+      "primary": "almanya devlet üniversiteleri",
+      "volume": 320,
+      "secondary": [
+        "almanya daki devlet üniversiteleri listesi",
+        "münih devlet üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/almanya/dortmund/": {
+      "primary": "dortmund teknik üniversitesi",
+      "volume": 590,
+      "secondary": [
+        "dortmund üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/almanya/duisburg-essen-universitesi/": {
+      "primary": "duisburg essen üniversitesi",
+      "volume": 480,
+      "secondary": [
+        "essen üniversitesi",
+        "duisburg essen",
+        "university of duisburg essen",
+        "almanya essen üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/almanya/en-iyi-universiteler/": {
+      "primary": "almanya nın en iyi üniversiteleri",
+      "volume": 390,
+      "secondary": [
+        "almanya üniversite sıralaması",
+        "almanya daki en iyi üniversiteler",
+        "almanya üniversiteleri dünya sıralaması",
+        "almanya teknik üniversite sıralaması"
+      ],
+      "year": false
+    },
+    "/universite/almanya/giessen-universitesi/": {
+      "primary": "giessen üniversitesi",
+      "volume": 620,
+      "secondary": [
+        "justus liebig üniversitesi",
+        "justus liebig university giessen"
+      ],
+      "year": false
+    },
+    "/universite/almanya/ingilizce-programlar/": {
+      "primary": "almanyada ingilizce eğitim veren üniversiteler",
+      "volume": 170,
+      "secondary": [
+        "almanya ingilizce bölümler",
+        "almanya da ingilizce eğitim veren devlet üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/almanya/lise-mezunu/": {
+      "primary": "lise mezunu almanya'da okuyabilir mi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/almanya/mainz-universitesi/": {
+      "primary": "mainz üniversitesi",
+      "volume": 110,
+      "secondary": [
+        "johannes gutenberg university",
+        "mainz university",
+        "johannes gutenberg university mainz",
+        "mainz johannes gutenberg üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/almanya/mannheim-universitesi/": {
+      "primary": "mannheim üniversitesi",
+      "volume": 320,
+      "secondary": [
+        "mannheim üniversitesi kabul şartları"
+      ],
+      "year": false
+    },
+    "/universite/almanya/muhendislik/": {
+      "primary": "almanya da mühendislik okumak",
+      "volume": 90,
+      "secondary": [
+        "almanya daki mühendislik üniversiteleri",
+        "almanyada mühendislik eğitimi",
+        "almanya da mühendislik eğitimi kaç yıl",
+        "almanya nın en iyi mühendislik üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/almanya/munih-teknik-universitesi/": {
+      "primary": "münih teknik üniversitesi",
+      "volume": 1600,
+      "secondary": [
+        "münih üniversitesi",
+        "münih teknik üniversitesi bölümleri",
+        "münih teknik üniversitesi kabul şartları",
+        "münih teknik üniversitesi dünya sıralaması"
+      ],
+      "year": false
+    },
+    "/universite/almanya/nc-puani/": {
+      "primary": "numerus clausus",
+      "volume": 320,
+      "secondary": [
+        "numerus clausus nedir",
+        "almanya üniversite nc puanları"
+      ],
+      "year": false
+    },
+    "/universite/almanya/ozel-universiteler/": {
+      "primary": "almanya özel üniversite fiyatları",
+      "volume": 140,
+      "secondary": [
+        "almanya özel üniversiteler"
+      ],
+      "year": true
+    },
+    "/universite/almanya/psikoloji/": {
+      "primary": "almanya da psikoloji okumak",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/almanya/sartlar/": {
+      "primary": "almanya da üniversite okumak için gerekenler",
+      "volume": 320,
+      "secondary": [
+        "almanyada üniversite okuma şartları",
+        "almanyada üniversite okumak için ne gerekli"
+      ],
+      "year": false
+    },
+    "/universite/almanya/sartli-kabul/": {
+      "primary": "almanya şartlı kabul veren üniversiteler",
+      "volume": 260,
+      "secondary": [
+        "almanya üniversiteleri şartlı kabul",
+        "duisburg essen üniversitesi şartlı kabul",
+        "almanya da yüksek lisans şartlı kabul"
+      ],
+      "year": false
+    },
+    "/universite/almanya/studienkolleg-giris-sinavi/": {
+      "primary": "studienkolleg sınavı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/almanya/studienkolleg/": {
+      "primary": "studienkolleg",
+      "volume": 390,
+      "secondary": [
+        "studienkolleg nedir"
+      ],
+      "year": false
+    },
+    "/universite/almanya/stuttgart-universitesi/": {
+      "primary": "stuttgart üniversitesi",
+      "volume": 590,
+      "secondary": [
+        "stuttgart uni",
+        "stuttgart university",
+        "universität stuttgart ranking"
+      ],
+      "year": false
+    },
+    "/universite/almanya/tip/": {
+      "primary": "almanya da tıp okumak",
+      "volume": 170,
+      "secondary": [
+        "almanya tıp fakülteleri",
+        "almanya da tıp okumak için gerekenler",
+        "almanya da tıp kaç yıl",
+        "almanya tıp eğitimi"
+      ],
+      "year": false
+    },
+    "/universite/almanya/ucretsiz-universite/": {
+      "primary": "almanya üniversite ücretleri",
+      "volume": 170,
+      "secondary": [
+        "almanya da ücretsiz üniversite okumak",
+        "almanya ücretsiz üniversite"
+      ],
+      "year": true
+    },
+    "/universite/almanya/uni-assist/": {
+      "primary": "uni assist",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/almanya/wuppertal-universitesi/": {
+      "primary": "wuppertal üniversitesi",
+      "volume": 390,
+      "secondary": [
+        "wuppertal üniversitesi bölümleri",
+        "wuppertal üniversitesi yüksek lisans bölümleri",
+        "university of wuppertal",
+        "wuppertal university"
+      ],
+      "year": false
+    },
+    "/universite/almanya/yks-sarti/": {
+      "primary": "almanya'da üniversite okumak için yks gerekli mi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/amerika/": {
+      "primary": "amerika üniversiteleri",
+      "volume": 880,
+      "secondary": [
+        "amerika daki üniversiteler",
+        "amerikada üniversite okumak",
+        "abd üniversiteleri",
+        "amerika üniversite sınavı"
+      ],
+      "year": false
+    },
+    "/universite/amerika/boston-universiteleri/": {
+      "primary": "boston üniversiteleri",
+      "volume": 880,
+      "secondary": [
+        "bostondaki üniversiteler"
+      ],
+      "year": false
+    },
+    "/universite/amerika/community-college/": {
+      "primary": "community college",
+      "volume": 590,
+      "secondary": [
+        "community college nedir",
+        "community college fiyatları",
+        "amerikada community college okumak"
+      ],
+      "year": false
+    },
+    "/universite/amerika/harvard-universitesi/": {
+      "primary": "harvard üniversitesi",
+      "volume": 14800,
+      "secondary": [
+        "harvard",
+        "harvard üniversitesi bölümleri",
+        "harvard bölümleri",
+        "harvard üniversitesi nerede"
+      ],
+      "year": false
+    },
+    "/universite/amerika/ivy-league/": {
+      "primary": "ivy league",
+      "volume": 5400,
+      "secondary": [
+        "ivy league nedir",
+        "ivy league ne demek",
+        "ivy league üniversiteleri",
+        "ivy league okulları"
+      ],
+      "year": false
+    },
+    "/universite/amerika/los-angeles-film-school/": {
+      "primary": "los angeles film okulu",
+      "volume": 260,
+      "secondary": [
+        "amerika da sinema okumak",
+        "los angeles film",
+        "los angeles film school"
+      ],
+      "year": false
+    },
+    "/universite/amerika/michigan-universitesi/": {
+      "primary": "michigan üniversitesi",
+      "volume": 720,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/amerika/mit/": {
+      "primary": "mit nedir",
+      "volume": 3630,
+      "secondary": [
+        "mit üniversitesi",
+        "mit açılımı",
+        "massachusetts teknoloji enstitüsü",
+        "mıt university"
+      ],
+      "year": false
+    },
+    "/universite/amerika/ucla/": {
+      "primary": "ucla",
+      "volume": 8100,
+      "secondary": [
+        "ucla açılımı",
+        "ucla ne demek",
+        "ucla nedir",
+        "los angeles üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/avrupada-tip-lisans/": {
+      "primary": "avrupada tıp okumak",
+      "volume": 40,
+      "secondary": [
+        "avrupa tıp fakülteleri",
+        "avrupa nın en iyi tıp fakülteleri",
+        "ingilizce tıp okumak"
+      ],
+      "year": false
+    },
+    "/universite/avustralya/": {
+      "primary": "avustralya üniversiteleri",
+      "volume": 140,
+      "secondary": [
+        "avustralya da üniversite okumak"
+      ],
+      "year": false
+    },
+    "/universite/cekya/": {
+      "primary": "çekya da üniversite okumak",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/cekya/cekce-hazirlik/": {
+      "primary": "çekya çekçe hazırlık",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/cekya/fiyatlar/": {
+      "primary": "çekya üniversite fiyatları",
+      "volume": 90,
+      "secondary": [],
+      "year": true
+    },
+    "/universite/cekya/prag/": {
+      "primary": "prag üniversiteler",
+      "volume": 480,
+      "secondary": [
+        "prag charles üniversitesi",
+        "prag teknik üniversitesi",
+        "prag daki üniversiteler",
+        "prag da üniversite okumak"
+      ],
+      "year": false
+    },
+    "/universite/cekya/tip/": {
+      "primary": "çekya'da tıp okumak",
+      "volume": 0,
+      "secondary": [
+        "çekya tıp fakültesi ücretleri"
+      ],
+      "year": false
+    },
+    "/universite/cekya/universiteler/": {
+      "primary": "çekya üniversite",
+      "volume": 390,
+      "secondary": [
+        "çekya devlet üniversiteleri",
+        "çek cumhuriyeti üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/danismanlik-kapsam/": {
+      "primary": "yurtdışı üniversite eğitim danışmanlığı",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/dunya-universite-siralamasi/": {
+      "primary": "dünya üniversite sıralaması",
+      "volume": 1720,
+      "secondary": [
+        "dünya sıralaması üniversiteler",
+        "dünya üniversiteleri sıralaması",
+        "qs dünya üniversite sıralaması",
+        "times higher education sıralaması",
+        "arwu sıralaması",
+        "dünyanın en iyi üniversiteleri",
+        "dünyanın en iyi üniversitesi",
+        "dünyanın en iyi 5 üniversitesi",
+        "dünyanın en iyi üniversiteleri sıralaması",
+        "dünya üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/dunyanin-en-iyi-tip-fakulteleri/": {
+      "primary": "dünyanın en iyi tıp fakülteleri",
+      "volume": 480,
+      "secondary": [
+        "en iyi tıp fakülteleri",
+        "tıp için en iyi üniversiteler",
+        "tıpta en iyi üniversiteler",
+        "en iyi tıp"
+      ],
+      "year": false
+    },
+    "/universite/finlandiya/universiteler/": {
+      "primary": "finlandiya üniversite",
+      "volume": 390,
+      "secondary": [
+        "finlandiya üniversiteleri",
+        "finlandiya da üniversite okumak",
+        "finlandiya üniversite fiyatları",
+        "finlandiya üniversite kabul şartları"
+      ],
+      "year": false
+    },
+    "/universite/fransa/": {
+      "primary": "fransa üniversiteleri",
+      "volume": 480,
+      "secondary": [
+        "fransa daki üniversiteler",
+        "fransa da üniversite okumak için gerekenler",
+        "fransa da üniversite okumak",
+        "fransa üniversite sistemi"
+      ],
+      "year": false
+    },
+    "/universite/guney-kore/": {
+      "primary": "kore üniversiteleri",
+      "volume": 590,
+      "secondary": [
+        "güney kore üniversiteleri",
+        "kore de üniversite okumak",
+        "kore de üniversite okumak için ne yapmalıyım",
+        "güney kore de üniversite okumak için gerekenler"
+      ],
+      "year": false
+    },
+    "/universite/guney-kore/seul-ulusal-universitesi/": {
+      "primary": "seul ulusal üniversitesi",
+      "volume": 320,
+      "secondary": [
+        "snu hangi üniversite",
+        "seul üniversitesi",
+        "seoul national university bölümleri ve puanları"
+      ],
+      "year": false
+    },
+    "/universite/hollanda/": {
+      "primary": "hollanda üniversiteleri",
+      "volume": 1000,
+      "secondary": [
+        "hollanda da üniversite okumak",
+        "hollanda daki üniversiteler",
+        "hollanda da üniversite okumak için gerekenler",
+        "hollanda lisans eğitimi"
+      ],
+      "year": false
+    },
+    "/universite/hollanda/vrije-universiteit-amsterdam/": {
+      "primary": "vrije university",
+      "volume": 320,
+      "secondary": [
+        "vrije university of amsterdam",
+        "amsterdam vrije üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/ib-diploma-notu/": {
+      "primary": "ib diploma",
+      "volume": 480,
+      "secondary": [
+        "ib diploması nedir",
+        "ib diploması nasıl alınır"
+      ],
+      "year": false
+    },
+    "/universite/ingiltere/": {
+      "primary": "ingilterede üniversite okumak",
+      "volume": 1600,
+      "secondary": [
+        "ingiltere üniversiteleri",
+        "ingiltere deki üniversiteler",
+        "ingiltere de üniversite okumak için gerekenler",
+        "ingiltere üniversitelerine nasıl girilir",
+        "ingiltere üniversite ücretleri",
+        "ingiltere üniversite fiyatları"
+      ],
+      "year": false
+    },
+    "/universite/ingiltere/foundation/": {
+      "primary": "foundation nedir",
+      "volume": 40,
+      "secondary": [
+        "pathway programı"
+      ],
+      "year": false
+    },
+    "/universite/ingiltere/greenwich-universitesi/": {
+      "primary": "greenwich üniversitesi",
+      "volume": 260,
+      "secondary": [
+        "ingiltere greenwich"
+      ],
+      "year": false
+    },
+    "/universite/ingiltere/liverpool-universitesi/": {
+      "primary": "liverpool üniversitesi",
+      "volume": 260,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/ingiltere/ucas/": {
+      "primary": "ucas",
+      "volume": 4400,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/ingiltere/westminster-universitesi/": {
+      "primary": "westminster üniversitesi",
+      "volume": 1000,
+      "secondary": [
+        "westminster",
+        "westminster uni",
+        "westminster üniversitesi fiyatları",
+        "university of westminster bölümleri"
+      ],
+      "year": false
+    },
+    "/universite/irlanda/": {
+      "primary": "irlanda üniversiteleri",
+      "volume": 260,
+      "secondary": [
+        "irlanda da üniversite okumak",
+        "irlanda üniversite eğitimi"
+      ],
+      "year": false
+    },
+    "/universite/ispanya/": {
+      "primary": "ispanya üniversiteleri",
+      "volume": 720,
+      "secondary": [
+        "ispanyada üniversite okumak",
+        "ispanya daki üniversiteler",
+        "ispanya da üniversite okumak için gerekenler"
+      ],
+      "year": false
+    },
+    "/universite/isvicre/universiteler/": {
+      "primary": "isviçre üniversiteler",
+      "volume": 880,
+      "secondary": [
+        "isviçre üniversiteleri",
+        "isviçre de üniversite okumak için gerekenler",
+        "isviçre üniversite kabul şartları",
+        "isviçre de üniversite okumak"
+      ],
+      "year": false
+    },
+    "/universite/italya/": {
+      "primary": "italya üniversite",
+      "volume": 2400,
+      "secondary": [
+        "italyada üniversite okumak",
+        "italya daki üniversiteler",
+        "italyada üniversite okumak için gerekenler",
+        "italya üniversite sınavı",
+        "italya üniversite eğitimi"
+      ],
+      "year": false
+    },
+    "/universite/italya/accademia-italiana/": {
+      "primary": "accademia italiana",
+      "volume": 210,
+      "secondary": [
+        "academia italiana",
+        "accademia"
+      ],
+      "year": false
+    },
+    "/universite/italya/basvuru-takvimi/": {
+      "primary": "italya üniversite başvuru tarihleri",
+      "volume": 30,
+      "secondary": [],
+      "year": true
+    },
+    "/universite/italya/basvuru/": {
+      "primary": "italya üniversite başvuru",
+      "volume": 140,
+      "secondary": [
+        "italya üniversite kabul şartları",
+        "italya üniversite başvuru şartları"
+      ],
+      "year": false
+    },
+    "/universite/italya/bocconi-universitesi/": {
+      "primary": "bocconi",
+      "volume": 2900,
+      "secondary": [
+        "bocconi university",
+        "bocconi üniversitesi",
+        "bocconi üniversitesi bölümleri",
+        "bocconi university fiyat"
+      ],
+      "year": false
+    },
+    "/universite/italya/bologna/": {
+      "primary": "bologna üniversitesi",
+      "volume": 6600,
+      "secondary": [
+        "bologna üniversitesi bölümleri",
+        "italya bologna üniversitesi",
+        "bologna üniversitesi dünya sıralaması"
+      ],
+      "year": false
+    },
+    "/universite/italya/bolumler/": {
+      "primary": "italya üniversiteleri bölümleri",
+      "volume": 50,
+      "secondary": [
+        "italya da okunacak bölümler"
+      ],
+      "year": false
+    },
+    "/universite/italya/dov-cimea/": {
+      "primary": "italya dov belgesi",
+      "volume": 0,
+      "secondary": [
+        "cimea belgesi nedir"
+      ],
+      "year": false
+    },
+    "/universite/italya/dsu-bursu/": {
+      "primary": "dsu",
+      "volume": 480,
+      "secondary": [
+        "dsu bursu",
+        "dsu bursu şartları"
+      ],
+      "year": true
+    },
+    "/universite/italya/en-iyi-universiteler/": {
+      "primary": "italya nın en iyi üniversiteleri",
+      "volume": 320,
+      "secondary": [
+        "italya en iyi üniversiteler",
+        "italya daki en iyi üniversiteler",
+        "italya üniversiteleri dünya sıralaması"
+      ],
+      "year": false
+    },
+    "/universite/italya/ingilizce-programlar/": {
+      "primary": "italya da ingilizce eğitim veren üniversiteler",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/italya/isee-parificato/": {
+      "primary": "isee parificato nedir",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/italya/milano/": {
+      "primary": "milano üniversitesi",
+      "volume": 1000,
+      "secondary": [
+        "milano politeknik üniversitesi",
+        "milano üniversitesi bölümleri"
+      ],
+      "year": false
+    },
+    "/universite/italya/mimarlik/": {
+      "primary": "italya mimarlık üniversiteleri",
+      "volume": 70,
+      "secondary": [
+        "italya mimarlık sınavı",
+        "italyada mimarlık okumak",
+        "italya mimarlık okulları",
+        "italya da iç mimarlık okumak"
+      ],
+      "year": false
+    },
+    "/universite/italya/muhendislik/": {
+      "primary": "italyada mühendislik okumak",
+      "volume": 210,
+      "secondary": [
+        "italya mühendislik sınavı",
+        "italya mühendislik üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/italya/ozel-universiteler/": {
+      "primary": "italya özel üniversiteler",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/italya/padova/": {
+      "primary": "padova üniversitesi",
+      "volume": 1600,
+      "secondary": [
+        "padova üniversitesi bölümleri",
+        "italya padova üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/italya/roma/": {
+      "primary": "sapienza university of rome bölümleri",
+      "volume": 880,
+      "secondary": [
+        "roma la sapienza üniversitesi",
+        "roma üniversiteleri",
+        "romadaki üniversiteler"
+      ],
+      "year": false
+    },
+    "/universite/italya/tip/": {
+      "primary": "italyada tıp okumak",
+      "volume": 880,
+      "secondary": [
+        "italya tıp sınavı",
+        "italya tıp fakülteleri",
+        "italya tıp üniversiteleri",
+        "italya da tıp okumak için gerekenler"
+      ],
+      "year": false
+    },
+    "/universite/italya/torino/": {
+      "primary": "torino üniversitesi",
+      "volume": 1300,
+      "secondary": [
+        "torino politeknik üniversitesi",
+        "torino teknik üniversitesi",
+        "torino üniversitesi bölümleri",
+        "italya torino üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/italya/ucretsiz-universite/": {
+      "primary": "italya üniversite fiyatları",
+      "volume": 320,
+      "secondary": [
+        "italya da ücretsiz üniversite"
+      ],
+      "year": true
+    },
+    "/universite/italya/universitaly-on-kayit/": {
+      "primary": "universitaly",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/kanada/": {
+      "primary": "kanada üniversite",
+      "volume": 720,
+      "secondary": [
+        "kanada da üniversite okumak",
+        "kanada daki üniversiteler",
+        "kanada da üniversite okumak için gerekenler"
+      ],
+      "year": false
+    },
+    "/universite/kanada/toronto-universitesi/": {
+      "primary": "toronto üniversitesi bölümleri",
+      "volume": 1000,
+      "secondary": [
+        "toronto üniversitesi",
+        "toronto üniversiteleri",
+        "toronto üniversitesi kabul şartları"
+      ],
+      "year": false
+    },
+    "/universite/letonya/": {
+      "primary": "letonya üniversitesi",
+      "volume": 390,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/letonya/riga-teknik-universitesi/": {
+      "primary": "riga teknik üniversitesi",
+      "volume": 1000,
+      "secondary": [
+        "letonya riga teknik üniversitesi",
+        "letonya riga üniversitesi",
+        "riga technical university",
+        "rtu"
+      ],
+      "year": false
+    },
+    "/universite/lisans-tamamlama-avrupa/": {
+      "primary": "yurtdışında lisans tamamlama",
+      "volume": 880,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/litvanya/": {
+      "primary": "litvanya üniversiteleri",
+      "volume": 320,
+      "secondary": [
+        "litvanyada üniversite okumak"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/": {
+      "primary": "macaristanda üniversite okumak",
+      "volume": 210,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/macaristan/budapeste-uluslararasi-isletme-okulu/": {
+      "primary": "budapeşte uluslararası işletme okulu",
+      "volume": 880,
+      "secondary": [
+        "ibs macaristan",
+        "ibs budapest",
+        "ibs hungary",
+        "international business school budapest"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/budapeste/": {
+      "primary": "budapeşte üniversitesi",
+      "volume": 390,
+      "secondary": [
+        "budapeşte teknik üniversitesi",
+        "budapeşte metropolitan üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/corvinus-universitesi/": {
+      "primary": "corvinus",
+      "volume": 260,
+      "secondary": [
+        "corvinus university"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/debrecen/": {
+      "primary": "debrecen üniversitesi",
+      "volume": 320,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/macaristan/dis-hekimligi/": {
+      "primary": "macaristan'da diş hekimliği okumak",
+      "volume": 0,
+      "secondary": [
+        "macaristan diş hekimliği fiyatları"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/fiyatlar/": {
+      "primary": "macaristan üniversiteleri fiyatları",
+      "volume": 210,
+      "secondary": [
+        "macaristan üniversiteleri bölümleri fiyatları"
+      ],
+      "year": true
+    },
+    "/universite/macaristan/giris-sinavi/": {
+      "primary": "macaristan üniversite giriş sınavı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/macaristan/hazirlik-yili/": {
+      "primary": "macaristan ingilizce hazırlık",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/macaristan/nyiregyhaza-universitesi/": {
+      "primary": "nyiregyhaza",
+      "volume": 260,
+      "secondary": [
+        "university of nyíregyháza",
+        "nyiregyhaza university"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/obuda-universitesi/": {
+      "primary": "obuda university",
+      "volume": 430,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/macaristan/pecs/": {
+      "primary": "pécs üniversitesi",
+      "volume": 210,
+      "secondary": [
+        "macaristan pécs üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/stipendium-hungaricum/": {
+      "primary": "stipendium hungaricum",
+      "volume": 260,
+      "secondary": [
+        "macaristan hükümet bursu"
+      ],
+      "year": true
+    },
+    "/universite/macaristan/szeged/": {
+      "primary": "szeged üniversitesi",
+      "volume": 390,
+      "secondary": [
+        "szeged üniversitesi bölümleri"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/tip/": {
+      "primary": "macaristan tıp okumak",
+      "volume": 140,
+      "secondary": [
+        "macaristan tıp",
+        "macaristan da tıp okuma şartları",
+        "macaristan tıp fakülteleri",
+        "macaristan tıp fakültesi ücretleri"
+      ],
+      "year": false
+    },
+    "/universite/macaristan/universiteler/": {
+      "primary": "macaristan üniversiteleri",
+      "volume": 720,
+      "secondary": [
+        "macaristan üniversiteleri dünya sıralaması",
+        "macaristan en iyi üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/mavi-diploma-faq/": {
+      "primary": "mavi diploma veren üniversiteler",
+      "volume": 4400,
+      "secondary": [
+        "mavi diploma nedir",
+        "mavi diploma nasıl alınır",
+        "mavi diploma hangi ülkelerde geçerli"
+      ],
+      "year": false
+    },
+    "/universite/polonya/": {
+      "primary": "polonyada üniversite okumak",
+      "volume": 720,
+      "secondary": [
+        "polonya da üniversite okumak için gerekenler",
+        "polonyada üniversite okuma şartları",
+        "polonya lisans"
+      ],
+      "year": false
+    },
+    "/universite/polonya/dis-hekimligi/": {
+      "primary": "polonya'da diş hekimliği okumak",
+      "volume": 0,
+      "secondary": [
+        "polonya da diş hekimliği ücretleri"
+      ],
+      "year": false
+    },
+    "/universite/polonya/fiyatlar/": {
+      "primary": "polonya üniversite fiyatları",
+      "volume": 390,
+      "secondary": [
+        "polonya üniversiteleri ücretleri",
+        "polonya üniversite bölüm fiyatları"
+      ],
+      "year": true
+    },
+    "/universite/polonya/giris-sinavi/": {
+      "primary": "polonya üniversite giriş sınavı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/polonya/ingilizce-hazirlik/": {
+      "primary": "polonya ingilizce hazırlık",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/polonya/krakow/": {
+      "primary": "krakow üniversitesi",
+      "volume": 70,
+      "secondary": [
+        "krakow teknoloji üniversitesi",
+        "krakow üniversitesi bölümleri",
+        "krakow üniversitesi ücretleri"
+      ],
+      "year": false
+    },
+    "/universite/polonya/swps-universitesi/": {
+      "primary": "swps üniversitesi",
+      "volume": 110,
+      "secondary": [
+        "polonya swps üniversitesi",
+        "varşova üniversitesi psikoloji",
+        "swps üniversitesi ücretleri"
+      ],
+      "year": false
+    },
+    "/universite/polonya/tip/": {
+      "primary": "polonyada tıp okumak",
+      "volume": 140,
+      "secondary": [
+        "polonya tıp",
+        "varşova tıp üniversitesi",
+        "polonya tıp ücretleri",
+        "polonya tıp üniversiteleri"
+      ],
+      "year": false
+    },
+    "/universite/polonya/universiteler/": {
+      "primary": "polonya üniversiteleri",
+      "volume": 1900,
+      "secondary": [
+        "polonya en iyi üniversiteler",
+        "polonya üniversiteleri dünya sıralaması",
+        "polonya daki üniversiteler",
+        "polonya da en ucuz universite"
+      ],
+      "year": false
+    },
+    "/universite/polonya/varsova/": {
+      "primary": "varşova üniversitesi",
+      "volume": 1000,
+      "secondary": [
+        "varşova teknoloji üniversitesi",
+        "varşova üniversitesi bölümleri",
+        "varşova üniversitesi dünya siralamasi",
+        "polonya varşova üniversitesi"
+      ],
+      "year": false
+    },
+    "/universite/rusya/": {
+      "primary": "rusya üniversiteleri",
+      "volume": 590,
+      "secondary": [
+        "rusya da üniversite okumak",
+        "rusyadaki üniversiteler"
+      ],
+      "year": false
+    },
+    "/universite/turkiye-uni-yurtdisi/": {
+      "primary": "liseden sonra yurtdışında üniversite okumak",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/ukrayna/": {
+      "primary": "ukrayna üniversite",
+      "volume": 170,
+      "secondary": [],
+      "year": false
+    },
+    "/universite/yurtdisi-universite-fiyatlari/": {
+      "primary": "yurtdışı üniversite fiyatları",
+      "volume": 330,
+      "secondary": [
+        "üniversite fiyatları",
+        "yurtdışı üniversiteleri fiyatları",
+        "yurtdışı üniversite ücretleri"
+      ],
+      "year": false
+    },
+    "/work-and-study/": {
+      "primary": "work and study",
+      "volume": 1900,
+      "secondary": [
+        "work and study program",
+        "work and study ücretleri",
+        "work and study fiyatları"
+      ],
+      "year": false
+    },
+    "/work-and-study/avustralya/": {
+      "primary": "work and study avustralya",
+      "volume": 260,
+      "secondary": [
+        "work and study avustralya fiyatları"
+      ],
+      "year": false
+    },
+    "/work-and-study/dubai/": {
+      "primary": "dubai work and study",
+      "volume": 90,
+      "secondary": [],
+      "year": false
+    },
+    "/work-and-study/irlanda/": {
+      "primary": "irlanda work and study",
+      "volume": 210,
+      "secondary": [
+        "irlanda work and study fiyatları"
+      ],
+      "year": false
+    },
+    "/work-and-study/kanada/": {
+      "primary": "kanada work and study",
+      "volume": 30,
+      "secondary": [
+        "kanada work and study ücretleri"
+      ],
+      "year": false
+    },
+    "/work-and-study/malta/": {
+      "primary": "work and study malta",
+      "volume": 170,
+      "secondary": [],
+      "year": false
+    },
+    "/work-and-study/sartlar/": {
+      "primary": "work and study şartları",
+      "volume": 260,
+      "secondary": [],
+      "year": false
+    },
+    "/work-and-travel/": {
+      "primary": "work and travel",
+      "volume": 12100,
+      "secondary": [
+        "work and travel kaç ay",
+        "wat nedir",
+        "work and travel şirketleri"
+      ],
+      "year": false
+    },
+    "/work-and-travel/basvuru-takvimi/": {
+      "primary": "work and travel tarihleri",
+      "volume": 590,
+      "secondary": [
+        "work and travel başvuru tarihleri",
+        "work and travel son başvuru tarihi"
+      ],
+      "year": true
+    },
+    "/work-and-travel/fiyatlar/": {
+      "primary": "work and travel fiyatları",
+      "volume": 1900,
+      "secondary": [
+        "work and travel ücretleri",
+        "work and travel kaç tl",
+        "work and travel ne kadar"
+      ],
+      "year": false
+    },
+    "/work-and-travel/is-alanlari/": {
+      "primary": "work and travel iş",
+      "volume": 110,
+      "secondary": [
+        "work and travel işleri",
+        "work and travel yapılacak işler",
+        "work and travel işleri ve ücretleri"
+      ],
+      "year": false
+    },
+    "/work-and-travel/j1-vizesi/": {
+      "primary": "j1 vizesi",
+      "volume": 390,
+      "secondary": [
+        "j1 vizesi nedir",
+        "amerika j1 vizesi"
+      ],
+      "year": false
+    },
+    "/work-and-travel/sartlar/": {
+      "primary": "work and travel şartları",
+      "volume": 2900,
+      "secondary": [
+        "work and travel yaş sınırı",
+        "work and travel kaç yaşına kadar",
+        "work and travel için gerekli şartlar",
+        "work and travel kimler yapabilir",
+        "önlisans work and travel",
+        "work and travel 2 yıllık üniversite",
+        "work and travel mülakat soruları"
+      ],
+      "year": false
+    },
+    "/yaz-okulu/": {
+      "primary": "yurtdışı yaz okulu",
+      "volume": 320,
+      "secondary": [
+        "yurtdışı yaz kampları",
+        "yurtdışı gençlik kampları",
+        "ingilizce yaz kampı yurtdışı",
+        "lise yurtdışı yaz okulları",
+        "yurt dışı yaz okulları",
+        "yaz ingilizce",
+        "ingilizce yaz okulu",
+        "ingilizce yaz",
+        "yurtdışında yaz okulu fiyatları"
+      ],
+      "year": false
+    },
+    "/yaz-okulu/almanya/": {
+      "primary": "almanya yaz okulu",
+      "volume": 110,
+      "secondary": [],
+      "year": false
+    },
+    "/yaz-okulu/amerika/": {
+      "primary": "amerika yaz okulu",
+      "volume": 110,
+      "secondary": [
+        "amerika yaz okulu programları",
+        "amerika yaz okulları fiyatları"
+      ],
+      "year": false
+    },
+    "/yaz-okulu/fransa/": {
+      "primary": "fransa yaz okulu",
+      "volume": 90,
+      "secondary": [],
+      "year": false
+    },
+    "/yaz-okulu/ingiltere/": {
+      "primary": "ingiltere yaz okulu",
+      "volume": 590,
+      "secondary": [
+        "ingiltere yaz kampı",
+        "ingiltere dil kampı",
+        "oxford yaz okulu"
+      ],
+      "year": false
+    },
+    "/yaz-okulu/irlanda/": {
+      "primary": "irlanda yaz okulu",
+      "volume": 0,
+      "secondary": [
+        "irlanda yaz okulu fiyatları"
+      ],
+      "year": false
+    },
+    "/yaz-okulu/ispanya/": {
+      "primary": "ispanya yaz okulu",
+      "volume": 140,
+      "secondary": [],
+      "year": false
+    },
+    "/yaz-okulu/kanada/": {
+      "primary": "kanada yaz okulu",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/yaz-okulu/malta/": {
+      "primary": "malta yaz okulu",
+      "volume": 880,
+      "secondary": [],
+      "year": false
+    },
+    "/yaz-okulu/veli-rehberi/": {
+      "primary": "yaz okulu veli rehberi",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/": {
+      "primary": "yurtdışı yüksek lisans",
+      "volume": 1300,
+      "secondary": [
+        "yurtdışı yüksek lisans programları",
+        "yurtdışında master",
+        "yurt dışında yüksek lisans yapmak",
+        "yurtdışı yüksek lisans eğitim danışmanlığı"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/almanya/": {
+      "primary": "almanya yüksek lisans",
+      "volume": 720,
+      "secondary": [
+        "almanya master",
+        "almanyada yüksek lisans yapmak",
+        "almanya master programları",
+        "almanya yüksek lisans dil seviyesi"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/almanya/basvuru/": {
+      "primary": "almanya yüksek lisans başvuru",
+      "volume": 90,
+      "secondary": [
+        "almanya yüksek lisans kabul şartları"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/almanya/fiyatlar/": {
+      "primary": "almanya yüksek lisans ücretleri",
+      "volume": 90,
+      "secondary": [],
+      "year": true
+    },
+    "/yuksek-lisans/almanya/ingilizce/": {
+      "primary": "almanya da ingilizce yüksek lisans programları",
+      "volume": 30,
+      "secondary": [
+        "almanyada ingilizce yüksek lisans eğitim veren üniversiteler"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/almanya/sartlar/": {
+      "primary": "almanya yüksek lisans şartları",
+      "volume": 390,
+      "secondary": [
+        "almanya yüksek lisans yaş sınırı",
+        "almanya master şartları",
+        "almanyada ingilizce yüksek lisans şartları"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/amerika/": {
+      "primary": "amerika yüksek lisans",
+      "volume": 210,
+      "secondary": [
+        "amerika da master",
+        "abd yüksek lisans",
+        "amerika da yüksek lisans programları",
+        "amerika da master yapmak için gerekenler",
+        "amerikada master kaç yıl"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/amerika/basvuru/": {
+      "primary": "amerikada yüksek lisans başvurusu",
+      "volume": 0,
+      "secondary": [
+        "amerika yüksek lisans başvuru tarihleri"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/avustralya/": {
+      "primary": "avustralya yüksek lisans",
+      "volume": 110,
+      "secondary": [
+        "avustralya master",
+        "avustralya da master yapmak"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/burslar/": {
+      "primary": "yurtdışı yüksek lisans bursları",
+      "volume": 480,
+      "secondary": [
+        "tübitak yurtdışı yüksek lisans bursu",
+        "yurtdışı yüksek lisans bursu veren kurumlar",
+        "yurtdışında burslu yüksek lisans nasıl yapılır"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/burslar/ylsy/": {
+      "primary": "ylsy",
+      "volume": 12100,
+      "secondary": [
+        "ylsy başvuru",
+        "ylsy bursu",
+        "meb ylsy",
+        "ylsy nedir",
+        "ylsy başvuru şartları",
+        "ylsy başvuruları ne zaman"
+      ],
+      "year": true
+    },
+    "/yuksek-lisans/cekya/": {
+      "primary": "çekya yüksek lisans",
+      "volume": 30,
+      "secondary": [
+        "prag da yüksek lisans",
+        "çek cumhuriyeti yüksek lisans"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/dil-hazirlik/": {
+      "primary": "yüksek lisans öncesi dil hazırlık",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/en-iyi-ulkeler/": {
+      "primary": "yüksek lisans için en uygun ülkeler",
+      "volume": 30,
+      "secondary": [
+        "hangi ülkede yüksek lisans yapmalıyım"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/fransa/": {
+      "primary": "fransa da yüksek lisans",
+      "volume": 140,
+      "secondary": [
+        "fransa master programları",
+        "fransa master"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/guney-kore/": {
+      "primary": "kore de yüksek lisans",
+      "volume": 110,
+      "secondary": [
+        "güney kore yüksek lisans programları",
+        "kore yüksek lisans bursu"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/hollanda/": {
+      "primary": "hollanda yüksek lisans",
+      "volume": 260,
+      "secondary": [
+        "hollanda burslu yüksek lisans",
+        "amsterdam yüksek lisans"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/ingiltere/": {
+      "primary": "ingiltere yüksek lisans",
+      "volume": 390,
+      "secondary": [
+        "ingilterede yüksek lisans yapmak",
+        "ingiltere master",
+        "ingiltere yüksek lisans burs",
+        "ingiltere de yüksek lisans yaparken çalışmak"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/ingiltere/basvuru/": {
+      "primary": "ingiltere de yüksek lisans nasıl yapılır",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/ingiltere/chevening-bursu/": {
+      "primary": "chevening bursu",
+      "volume": 880,
+      "secondary": [
+        "chevening",
+        "chevening bursu şartları",
+        "chevening bursu nedir",
+        "chevening bursu aylık ne kadar"
+      ],
+      "year": true
+    },
+    "/yuksek-lisans/irlanda/": {
+      "primary": "irlanda yüksek lisans",
+      "volume": 210,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/ispanya/": {
+      "primary": "ispanya yüksek lisans",
+      "volume": 170,
+      "secondary": [
+        "ispanya master"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/italya/": {
+      "primary": "italya yüksek lisans",
+      "volume": 390,
+      "secondary": [
+        "italyada yüksek lisans",
+        "italya master programları",
+        "italya da yüksek lisans eğitimi"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/italya/fiyatlar/": {
+      "primary": "italya yüksek lisans ücretleri",
+      "volume": 1600,
+      "secondary": [],
+      "year": true
+    },
+    "/yuksek-lisans/italya/mimarlik/": {
+      "primary": "italya da mimarlık yüksek lisans",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/italya/psikoloji/": {
+      "primary": "italya da psikoloji yüksek lisans",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/kanada/": {
+      "primary": "kanada yüksek lisans",
+      "volume": 210,
+      "secondary": [
+        "kanadada master",
+        "kanada yüksek lisans sonrası çalışma izni",
+        "kanada burslu yüksek lisans"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/letonya/": {
+      "primary": "letonya da yüksek lisans",
+      "volume": 30,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/litvanya/": {
+      "primary": "litvanya yüksek lisans",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/macaristan/": {
+      "primary": "macaristan yüksek lisans",
+      "volume": 40,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/maliyetler/": {
+      "primary": "yurtdışı yüksek lisans ücretleri",
+      "volume": 40,
+      "secondary": [
+        "yurtdışı yüksek lisans fiyatları",
+        "yurtdışında yüksek lisans ne kadara mal olur",
+        "yurtdışı master fiyatları"
+      ],
+      "year": true
+    },
+    "/yuksek-lisans/master-karar-notu/": {
+      "primary": "yurtdışında master kararı",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/mba/": {
+      "primary": "yurtdışı mba",
+      "volume": 30,
+      "secondary": [
+        "yurtdışı mba programları",
+        "mba yurtdışı ücretleri",
+        "amerika mba"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/polonya/": {
+      "primary": "polonyada yüksek lisans",
+      "volume": 390,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/rusya/": {
+      "primary": "rusya yüksek lisans",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    },
+    "/yuksek-lisans/ucretsiz/": {
+      "primary": "yurtdışında yüksek lisans ücretsiz",
+      "volume": 140,
+      "secondary": [
+        "yurtdışında ücretsiz yüksek lisans nasıl yapılır",
+        "italya da ücretsiz yüksek lisans"
+      ],
+      "year": false
+    },
+    "/yuksek-lisans/ukrayna/": {
+      "primary": "ukrayna yüksek lisans",
+      "volume": 0,
+      "secondary": [],
+      "year": false
+    }
+  }
+}

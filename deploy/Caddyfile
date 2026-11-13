@@ -1,0 +1,40 @@
+# Caddy for the `full` profile (deploy/compose.yaml). Caddy owns ports 80 and 443, gets the HTTPS
+# certificate itself, redirects http to https and www to the apex, serves the static release and passes
+# /api/* and /yonetim/* to the Node app. Values come from deploy/.env.
+{
+	email {$ACME_EMAIL}
+}
+
+{$SITE_ADDRESS} {
+	root * {$CG_HOME}/web/current/site
+
+	# Panel: a password prompt from Caddy first (basic_auth), then the app's own login. An API client with a panel
+	# token (Authorization: Bearer cgp_..., docs/PANEL-API.md) cannot also send basic auth in the same header, so
+	# /yonetim/api/v1/* requests that carry a Bearer token skip this first lock; the app checks the token.
+	@panelGuarded {
+		path /yonetim /yonetim/*
+		not {
+			path /yonetim/api/v1/*
+			header Authorization "Bearer *"
+		}
+	}
+	basic_auth @panelGuarded {
+		{$PANEL_BASIC_USER} {$PANEL_BASIC_HASH}
+	}
+	reverse_proxy /yonetim app:8787
+	reverse_proxy /yonetim/* app:8787
+	# Caddy sets X-Forwarded-For and X-Forwarded-Proto; the app trusts them from the Docker network only.
+	reverse_proxy /api/* app:8787
+
+	# Redirects, headers, trailing slash, 404, compression: generated from the release.
+	import {$CG_HOME}/web/current/config/caddy-site.caddy
+
+	log {
+		output stdout
+		format console
+	}
+}
+
+{$WWW_ADDRESS} {
+	redir {$CANONICAL_ORIGIN}{uri} 301
+}

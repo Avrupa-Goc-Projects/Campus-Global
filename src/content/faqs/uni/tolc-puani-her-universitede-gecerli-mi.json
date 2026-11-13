@@ -1,0 +1,10 @@
+{
+  "q": "TOLC puanı her üniversitede geçerli mi?",
+  "a": "Puanın kabul şekli, geçerlilik süresi ve minimum eşik her üniversitede farklı olabilir. Aynı sınav sonucu tüm programlarda aynı anlamı taşımaz.",
+  "scope": [
+    "/universite/italya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

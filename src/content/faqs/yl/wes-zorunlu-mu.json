@@ -1,0 +1,10 @@
+{
+  "q": "WES zorunlu mu?",
+  "a": "Her okul WES veya benzeri transkript değerlendirmesi istemez. İstenen durumlarda süreç birkaç hafta sürebileceği için okul listesi netleşir netleşmez değerlendirme koşulları kontrol edilmelidir.",
+  "scope": [
+    "/yuksek-lisans/amerika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

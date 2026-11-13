@@ -1,0 +1,21 @@
+{
+  "id": "atlas-language-school-dublin",
+  "school": "atlas-language-school",
+  "country": "irlanda",
+  "city": "dublin",
+  "cityName": "Dublin",
+  "address": "Portobello House, Portobello, Dublin D02 YH79, İrlanda",
+  "pricesUrl": "https://atlaslanguageschool.com/wp-content/uploads/2026/03/Atlas-Language-School-Price-List-2026-v4-Dec-2025.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "EUR",
+  "validityNote": "Bu tablo okulun “Price List 2026” PDF’indeki normal listedir; PDF ayrı bir bitiş tarihi yazmıyor ve 2026 satışları ile promosyonları için okula yazmayı öneriyor. Okulun fiyat sayfası ayrıca 2027 başlangıçları için 31 Aralık 2026’ya kadar yüzde 10 indirim gösteriyor (notlarda). Listeyi 2026 sonuna kadar geçerli sayıyoruz, bu bizim çıkarımımız. 2027’de başlayan GE20 kursları için okulun normal fiyatı 1-8 hafta 335, 9-16 hafta 305, 17 hafta ve üzeri 275 EUR; 31 Aralık 2026’ya kadar yapılan rezervasyonlarda yüzde 10 indirimle 300, 275 ve 250 EUR. Tablodaki tutarlar yalnızca 2026’da başlayan kurslar içindir.",
+  "notes": [
+    "Tutarlar okulun “Price List 2026” PDF’indeki Atlas Dublin sayfasından alındı; euro cinsindendir, kişi başıdır. PDF fiyatların yanına birim yazmıyor; okulun fiyat sayfasında GE20 için aynı 1-8 hafta tutarı “p/w” (haftalık) diye geçtiği için haftalık girdik. Bir ders 50 dakikadır, sınıf mevcudu en fazla 15’tir. Okul GE20 derslerinin sabah ve öğleden sonra aynı fiyata verildiğini yazıyor; yoğun dönemlerde öğrenci müsaitliğe ve seviyesine göre sabah ya da öğleden sonra sınıfına yerleştirilebilir ve ek bir merkezde de ders görebilir.",
+    "Okulun fiyat sayfası, Dublin için 2027’de başlayacak kurslara 31 Aralık 2026’ya kadar yapılan rezervasyonlarda yüzde 10 indirim gösteriyor: GE20 için 1-8 hafta €300 (üstü çizili €335), 9-16 hafta €275 (€305), 17 hafta ve üzeri €250 (€275). Sayfa kayıt ücretinin ve ders kitabının haftalık fiyata dahil olmadığını yazıyor. Bu 2027 rakamlarını tabloya almadık; PDF’teki 2026 listesi normal listedir.",
+    "Kayıt ücreti €75’tir ve hesaplayıcının toplamına eklenir. AB dışından gelen öğrenciler için PEL (öğrenci koruma) ücreti €50’dir ve toplama eklendi. Okul “Course materials” kalemini €40 yazıyor; kurs kitabı zorunlu ve ilk faturaya ilk kitap giriyor, bu yüzden ilk kitap toplama eklendi. Yeni dönem başında ya da seviye değişiminde gereken sonraki kitaplar (kitap başına €40) süreye ve seviyeye bağlı olduğu için toplamda yok. Konaklama yerleştirme ücreti €75’tir (aile yanı ve rezidans), seçersen eklenir.",
+    "GE26 (haftada 20 grup dersi ve 6 öğleden sonra grup dersi) için öğleden sonra sınıfında 3 ya da daha fazla öğrenci varsa 6 ders, 2 öğrenci varsa 4 ders, 1 öğrenci varsa 2 ders yapılıyor. Her kursta okul 4 seçmeli dersi isteğe bağlı olarak yazıyor. Okul mutlak başlangıç düzeyi için kurs olmadığını yazıyor; sitesindeki sık sorulan sorular ise A1 düzeyinden öğrenci kabul ettiğini söylüyor, seviyeni okula sor.",
+    "Konaklama için de PDF birim yazmıyor; aile yanı için ayrıca “Extra night in homestay 45/night” satırı olduğundan öbür satırlar haftalık sayıldı. Bu bizim okumamız; kayıt öncesinde okuldan teyit et. Okul ikili oda fiyatlarını (Atlas Rathmines €295, Brickfield Lane €330) kişi başı mı oda başı mı olduğunu yazmadan listeliyor, tabloya alınmadı. Yaz ek ücreti (13 Haziran - 6 Eylül) €40, kış ek ücreti (19 Aralık 2026 - 2 Ocak 2027) €50, özel yemek isteği ek ücreti €35, aile yanında özel banyo ya da en-suite oda ek ücreti (müsaitliğe göre) €80’dir.",
+    "Okul 21 Aralık 2026 - 1 Ocak 2027 arasında kapalı. Akademik Yıl Programları (25, 33, 35 hafta), Erasmus+ öğretmen eğitimi, gençlik yaz programları, sınav ücretleri, sigorta ve havalimanı transferi (tek yön €100) bu tabloya alınmadı."
+  ]
+}

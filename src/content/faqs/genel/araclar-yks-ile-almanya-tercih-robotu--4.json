@@ -1,0 +1,10 @@
+{
+  "q": "Listenin tamamını görmek için neden ad ve telefon istiyorsunuz?",
+  "a": "İlk üç üniversite ve listenin sayıları kişisel bilgi istemeden görünür. Tamamını açtığında adın, telefonun, girdiğin puan ve seçtiğin alanlar danışmana iletilir; danışman listeni seninle birlikte okumak için arar. Bilgilerini göndererek KVKK aydınlatma metnini okuduğunu kabul edersin; formu göndermezsen hiçbir bilgin bize ulaşmaz.",
+  "scope": [
+    "/araclar/yks-ile-almanya-tercih-robotu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Predicted grades kesin sonuç mu?",
+  "a": "Hayır. Başvuruda kullanılan okul tahminidir. Final sonuçlar conditional offer şartlarını kapatmak için ayrıca değerlendirilir.",
+  "scope": [
+    "/universite/ib-diploma-notu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

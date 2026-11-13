@@ -1,0 +1,10 @@
+{
+  "q": "Bologna üniversitesi ücretli mi?",
+  "a": "Evet. 2026/27 için lisans ücreti 157,04 euro sabit kalem ve ailenin ekonomik durumuna (ISEE) göre hesaplanan değişken bir kalemden oluşuyor. Değişken kalemin üst sınırı programa göre farklı ve üniversite bunu bir tabloda yayımlıyor.",
+  "scope": [
+    "/universite/italya/bologna/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

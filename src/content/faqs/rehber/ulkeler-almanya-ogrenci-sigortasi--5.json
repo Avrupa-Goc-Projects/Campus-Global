@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da yüksek lisans öğrencisi için sağlık sigortası farklı mı?",
+  "a": "Hayır, yüksek lisans öğrencileri de lisans öğrencileriyle aynı yasal öğrenci sigortasına tabidir. Dikkat edilecek nokta yaş: TK ve Barmer’e göre öğrenci tarifesi en geç 30 yaşına girdiğin dönemin sonunda bitiyor, sonrasında gelir durumuna bağlı gönüllü sigorta devreye giriyor.",
+  "scope": [
+    "/ulkeler/almanya/ogrenci-sigortasi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

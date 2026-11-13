@@ -1,0 +1,10 @@
+{
+  "q": "Tüm krediler transfer olur mu?",
+  "a": "Hayır. Her ders içerik, kredi, saat, not ve kurum politikası üzerinden ayrı değerlendirilir. Bazı dersler sayılabilir, bazıları tekrar alınabilir.",
+  "scope": [
+    "/universite/lisans-tamamlama-avrupa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

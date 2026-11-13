@@ -1,0 +1,11 @@
+{
+  "q": "Minimum kaç hafta dil okulunda kalmak mantıklı?",
+  "a": "Hedefine bağlı. 2-4 haftalık kısa programlar çoğunlukla tazeleme ve konuşma özgüveni için uygundur. Kalıcı bir seviye artışı istiyorsan daha uzun bir plan gerekir; süreyi başlangıç seviyen, haftalık ders sayın ve ders dışında İngilizceyi ne kadar kullandığın belirler. Seviye testinden sonra süreyi hedef seviyene göre birlikte planlarız.",
+  "scope": [
+    "/dil-okullari/kurslar/genel-ingilizce/",
+    "/dil-okullari/kurslar/"
+  ],
+  "source": "live",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

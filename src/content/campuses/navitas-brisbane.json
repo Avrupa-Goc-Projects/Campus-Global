@@ -1,0 +1,22 @@
+{
+  "id": "navitas-brisbane",
+  "school": "navitas",
+  "country": "avustralya",
+  "city": "brisbane",
+  "cityName": "Brisbane",
+  "address": "Level 8, 333 Ann Street, Brisbane City QLD 4000, Avustralya",
+  "pricesUrl": "https://www.navitasenglish.edu.au/apply/fees/",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "AUD",
+  "validityNote": "Okul GELI için 2026 ve 2027 tablolarını yan yana yayımlıyor ve GELI bloğunda hangisinin başvuru, hangisinin başlangıç tarihine göre uygulandığını yazmıyor. Aynı sayfada Sydney ve Perth için 2026 ücretlerinin 31 Aralık 2026’ya kadar yapılan başvurulara uygulandığı yazıyor; 2026 içinde başvurursan GELI’nin 2026 tablosu (kayıt 230 AUD, ders 25 haftaya kadar 470 AUD, 26 hafta ve üzeri 440 AUD) geçerli olabilir. Hangi tablonun uygulanacağını okuldan yazılı teyit et.",
+  "notes": [
+    "Navitas sayfasındaki Griffith English Language Institute (GELI) fiyat bloğunda tutarların yanında yalnızca “$” işareti var. GELI’nin kendi sitesi (griffithenglish.edu.au) ücret tablolarının Avustralya doları olduğunu, konaklama PDF’i ise “AUD$” yazdığını belirttiği için tutarlar AUD olarak girildi. Fiyatlar haftalık ve kişi başıdır. GELI, Griffith Üniversitesi’nin İngilizce enstitüsüdür ve okul Ekim 2026’dan itibaren programlarını Griffith Üniversitesi adına Navitas English’in yürüttüğünü yazıyor.",
+    "Aynı blokta 2026 tablosu da duruyor: kayıt ücreti 230 AUD, ders ücreti 25 haftaya kadar haftada 470 AUD ve 26 hafta ve üzeri haftada 440 AUD, materyal haftada 20 AUD (20 hafta ve üzeri toplam 400 AUD). Tabloda 2027 kullanıldı, çünkü okulun takviminde 2026 için geriye yalnızca 16 Kasım 2026 başlangıcı (5 haftalık blok) kalıyor; 2027 için 4 Ocak 2027 ve 8 Şubat 2027’den itibaren her pazartesi başlangıç var.",
+    "Okul haftalık ücretin kayıtlı toplam hafta sayısına göre değiştiğini yazıyor. Genel İngilizce 1 ile 60 hafta arasında alınıyor: 1-10 hafta için haftada 512 AUD, 11-30 hafta için 490 AUD, 31 hafta ve üzeri için 480 AUD. Academic English için okul süreye bakmadan haftada 512 AUD yazıyor; her seviye 10 hafta sürüyor ve dört seviye var, bu yüzden tabloda üst sınır olarak 40 hafta kullanıldı (bu üst sınır bizim çıkarımımız, okul böyle bir sınır yazmıyor).",
+    "Ücret bloğunun başlığı Genel İngilizce’nin yanında IELTS ve Cambridge hazırlığını da sayıyor, ancak Navitas sitesindeki GELI kurs sayfaları ve kurs takvimi Brisbane için yalnızca General English ve Academic English’i gösteriyor; tabloda yalnızca bu ikisi var. GELI’nin kendi sitesi IELTS ve Cambridge hazırlık sayfalarını hâlâ yayımlıyor, bu kurslar için okula yazılı sor. Blokta bir de “Part-time” satırı var (haftada 437 AUD); hangi kursa ait olduğu ve haftada kaç ders içerdiği yazılmadığı için tabloya alınmadı.",
+    "Kayıt ücreti 250 AUD’dir (2027 tablosu) ve toplamdadır. Materyal haftada 20 AUD; hesaplayıcı bunu hafta sayısıyla çarpar ve okulun 20 hafta ve üzeri için yazdığı toplam 400 AUD’ye denk gelen 20. haftada keser.",
+    "Konaklama tutarları GELI’nin “Homestay & Accommodation Service Fees” PDF’inin Brisbane sütunundandır; okul bunların 1 Ocak 2027’den itibaren başlayan kalışlar için geçerli olduğunu yazıyor. Standart aile yanı okulun kendi sitesine göre yarım pansiyon (hafta içi kahvaltı ve akşam yemeği, hafta sonu üç öğün), kablosuz internet dahil ve okula ortalama 60 dakika; VIP aile yanı standart tek kişilik odaya özel banyo ekliyor; kendi yemeğini yapacağın seçenek 18 yaş üstü içindir ve PDF’te yalnızca Brisbane için fiyatlı. Ortak (shared) konaklama için PDF fiyat vermiyor, talep üzerine ve müsaitliğe bağlı düzenlendiğini yazıyor; bu satır tabloda yok.",
+    "Hesaplayıcının toplamında olmayan konaklama kalemleri: yerleştirme ücreti 390 AUD, havalimanı transferi tek yön 180 AUD, 18 yaş altı için haftada 65 AUD (PDF’te “Under 18 career” yazıyor; günlük 10 AUD) ve özel diyet gereksiniminde Brisbane’de haftada 60 AUD ek ücret. Okul, ev yerleştirmesinin ancak tercih formu ve tam ödeme kalıştan en az 4 hafta önce okula ulaşırsa yapıldığını yazıyor. Zorunlu OSHC sağlık sigortası fiyatlara dahil değil; okul bunu ayrı bir sayfada anlatıyor."
+  ]
+}

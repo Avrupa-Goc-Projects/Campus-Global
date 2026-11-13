@@ -1,0 +1,10 @@
+{
+  "q": "Mavi diploma her IB okulunda aynı mı?",
+  "a": "Hayır. Okul statüsü, verilen belge türü ve müfredat yapısı değişebilir. Full IB Diploma ile course certificate ayrımı dikkatle okunmalıdır.",
+  "scope": [
+    "/universite/mavi-diploma-faq/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

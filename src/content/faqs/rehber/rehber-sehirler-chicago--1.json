@@ -1,0 +1,10 @@
+{
+  "q": "Chicago hangi eyalette?",
+  "a": "Chicago, ABD’nin Illinois eyaletinde. Eyaletin başkenti Chicago değil Springfield; Chicago ise Cook County’nin merkezi ve Illinois’in en büyük şehri.",
+  "scope": [
+    "/rehber/sehirler/chicago/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

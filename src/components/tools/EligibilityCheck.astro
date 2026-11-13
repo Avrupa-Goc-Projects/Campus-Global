@@ -1,0 +1,56 @@
+---
+// Eligibility check island (plan 11.5): the live UniMatchTool rebuilt on mock C parts. Left: the
+// `.poll` card with one question at a time (step 1 is server rendered, eligibility.ts takes over).
+// Right: the result (appears first, no personal data asked) and, under it, the tool's own
+// LeadForm (variant `eligibility`). Without JS the form is visible and the questions are replaced
+// by a note, so the page still reaches CG.
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { getCollection } from 'astro:content';
+import { ELIGIBILITY_REVIEWED, PRIORITY_COUNTRY_ID, emptyAnswers } from '@/data/uniMatch';
+import { pageIsBuilt } from '@/lib/gates';
+import { isProd, need } from '@/lib/placeholder';
+import ToolShell from './ToolShell.astro';
+import { stepsHtml } from './eligibility-view';
+
+interface Props {
+  title?: string;
+  lead?: string;
+  /** Page template id for the lead payload. */
+  template?: string;
+}
+
+const {
+  title = 'Altı kısa soru, size uygun ülkeler',
+  lead,
+  template = 'T10',
+} = Astro.props;
+
+// TODO(client) Q10: an advisor reviews the rules and the country texts. Recorded as a gap until then.
+if (!ELIGIBILITY_REVIEWED) need(null, 'eligibility-review');
+
+// Result cards of the priority countries link their university page (or the country page), only when
+// that page is built in this environment (production drops pages that carry dataGaps).
+const builtPaths = new Set((await getCollection('pages')).filter((p) => pageIsBuilt(p.data)).map((p) => p.data.path));
+const countryLinks: Record<string, string> = {};
+for (const id of Object.values(PRIORITY_COUNTRY_ID)) {
+  const path = [`/universite/${id}/`, `/ulkeler/${id}/`].find((candidate) => builtPaths.has(candidate));
+  if (path) countryLinks[id] = path;
+}
+---
+<ToolShell tool="/araclar/uygunluk-kontrolu/" cg="eligibility" title={title} lead={lead}>
+  <div class="poll" data-el-links={JSON.stringify(countryLinks)}>
+    <div data-el-steps set:html={stepsHtml({ ...emptyAnswers })} />
+    <div data-el-action></div>
+    <noscript><p class="micro mt-4">Sorular için tarayıcınızda JavaScript açık olmalı. Dilerseniz yan taraftaki formu doldurun, danışmanımız sizin yerinize değerlendirsin.</p></noscript>
+  </div>
+  <div slot="aside">
+    <LeadForm variant="eligibility" program="uni" template={template}>
+      <div slot="calc" class="tool-aside mb-6">
+        <p class="note-card micro" data-el-hint>Sorulara yanıt verdikçe soru sayısı azalır; sonuç tek tıkla bu alanda görünür. Önce sonucu görürsünüz, ardından isterseniz danışmanla değerlendirirsiniz.</p>
+        <div data-el-result aria-live="polite" hidden></div>
+        {!isProd && !ELIGIBILITY_REVIEWED && <p><Ph key="eligibility-review" label="danışman incelemesi: ülke metinleri ve kurallar" /></p>}
+      </div>
+    </LeadForm>
+  </div>
+</ToolShell>

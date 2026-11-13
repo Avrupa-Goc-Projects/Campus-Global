@@ -1,0 +1,10 @@
+{
+  "q": "Sonuçta Polonya, Macaristan ya da Çekya çıkarsa ücretsiz okuyabilir miyim?",
+  "a": "Kendiliğinden hayır. Resmî sayfalara göre Çekçe yürütülen programlar Çekya’daki kamu üniversitelerinde ücretsizdir, ancak çoğu program B2 düzeyinde Çekçe ister. Polonya’da yabancı dilde yürütülen programlar devlet üniversitelerinde bile ücretli olabilir. Macaristan’da Stipendium Hungaricum gibi burslar belirli ülkelere ve kurallara bağlıdır.",
+  "scope": [
+    "/araclar/uygunluk-kontrolu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

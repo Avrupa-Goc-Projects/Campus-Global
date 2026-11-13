@@ -1,0 +1,36 @@
+---
+// Mini NC converter in the tools hub hero (user 2026-11-05: "make the tools entry realistic and
+// interactive"). The same rule as /araclar/nc-hesaplama/ (nc-math.ts, modified Bavarian formula):
+// three numbers in, the German grade out at once. It opens with the full tool's own illustrative
+// example (10 / 5 / 8, not any country's reference values) and says so. Behaviour: src/scripts/nc-mini.ts.
+import { convert, formatGrade } from './nc-math';
+import { ILLU_FOOT, illuSrc } from '@/components/sections/topic-art';
+import { resolveLink } from '@/data/nav';
+
+const EXAMPLE = { nmax: 10, nmin: 5, nd: 8 };
+const first = convert(EXAMPLE);
+const tool = resolveLink('/araclar/nc-hesaplama/', true);
+const fields = [
+  { key: 'nmax', label: 'En yüksek not', value: EXAMPLE.nmax },
+  { key: 'nmin', label: 'Geçme notu', value: EXAMPLE.nmin },
+  { key: 'nd', label: 'Senin ortalaman', value: EXAMPLE.nd },
+];
+const art = 'kabul';
+---
+<div class="ncm" data-cg="nc-mini">
+  <span class="illu-bg ncm-art" aria-hidden="true"><img src={illuSrc(art)} data-illu={art} alt="" width="200" height="150" decoding="async" style={`margin-bottom:-${ILLU_FOOT[art]}%`} /></span>
+  <div class="ncm-card" role="group" aria-labelledby="ncm-t">
+    <p class="ncm-t" id="ncm-t">Notun Almanya’da kaç eder?</p>
+    <div class="ncm-fields">
+      {fields.map((f) => (
+        <label class="ncm-f"><span>{f.label}</span><input type="text" inputmode="decimal" autocomplete="off" data-ncm={f.key} value={String(f.value)} /></label>
+      ))}
+    </div>
+    <p class="ncm-res" aria-live="polite">
+      <span>Alman notu</span>
+      <b data-ncm-out>{first.ok ? formatGrade(first.result.grade) : ''}</b>
+      <small data-ncm-band>{first.ok ? `${first.result.band.de} (${first.result.band.tr})` : ''}</small>
+    </p>
+    <p class="ncm-note">Örnek değerlerle açıldı; kendi diplomanın değerlerini yaz.{tool && <> <a href={tool} data-astro-prefetch>Formül ve tam araç</a></>}</p>
+  </div>
+</div>

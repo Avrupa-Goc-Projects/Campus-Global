@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da tıp için lisede hangi dersler önemli?",
+  "a": "Üniversiteler genellikle biyoloji ve kimya gibi fen derslerini arar. Varşova Tıp Üniversitesi biyoloji ve kimyayı, ayrıca fizik ya da matematikten birini ister; Lodz Tıp Üniversitesi biyoloji, kimya, fizik veya matematikten iki dersi arar. Hangi derslerin sayıldığı kuruma göre değişir.",
+  "scope": [
+    "/universite/polonya/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

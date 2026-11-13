@@ -1,0 +1,84 @@
+{
+  "topic": "cift-anadal",
+  "title": "Çift anadal (ÇAP) ve yandal: YÖK yönetmeliğindeki not ortalaması ve sıralama şartları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "application-gno",
+      "label": "ÇAP başvurusu için anadal programında gereken en düşük genel not ortalaması",
+      "value": "100 üzerinden 70",
+      "amount": 70,
+      "unit": "points/100",
+      "sourceName": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik (mevzuat.gov.tr güncel metin), madde 17/2",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13948&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "Başvuru anında anadal diploma programındaki genel not ortalaması en az 100 üzerinden 70 olan ve anadal diploma programının ilgili sınıfında başarı sıralaması itibari ile en üst %20’sinde bulunan öğrenciler ikinci anadal diploma programına başvurabilirler.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-rank",
+      "label": "ÇAP başvurusu için anadal sınıfında başarı sıralaması şartı",
+      "value": "sınıfın en üst yüzde 20’si",
+      "amount": 20,
+      "unit": "percent",
+      "sourceName": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik (mevzuat.gov.tr güncel metin), madde 17/2",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13948&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "anadal diploma programının ilgili sınıfında başarı sıralaması itibari ile en üst %20’sinde bulunan öğrenciler ikinci anadal diploma programına başvurabilirler.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "graduation-gno",
+      "label": "ÇAP’tan mezun olmak için anadal programında gereken genel not ortalaması",
+      "value": "100 üzerinden 70",
+      "amount": 70,
+      "unit": "points/100",
+      "sourceName": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik (mevzuat.gov.tr güncel metin), madde 17/4",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13948&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "Öğrencinin çift anadal programından mezun olabilmesi için anadal programındaki genel not ortalamasının en az 100 üzerinden 70 olması gerekir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "one-time-drop",
+      "label": "ÇAP süresince anadal ortalamasının bir defaya mahsus düşebileceği sınır",
+      "value": "100 üzerinden 65",
+      "amount": 65,
+      "unit": "points/100",
+      "sourceName": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik (mevzuat.gov.tr güncel metin), madde 17/4",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13948&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "Tüm çift anadal öğrenimi süresince öğrencinin anadal programındaki genel not ortalaması bir defaya mahsus olmak üzere 100 üzerinden 65’e kadar düşebilir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "minor-application-gno",
+      "label": "Yandal başvurusu için anadal programında gereken en düşük genel not ortalaması",
+      "value": "100 üzerinden 65",
+      "amount": 65,
+      "unit": "points/100",
+      "sourceName": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik (mevzuat.gov.tr güncel metin), madde 19/3",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13948&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "Öğrencinin başvuru sırasında anadal programındaki genel not ortalamasının en az 100 üzerinden 65 olması gerekir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "minor-continue-gno",
+      "label": "Yandala devam için anadal programında gereken not ortalaması",
+      "value": "100 üzerinden 60",
+      "amount": 60,
+      "unit": "points/100",
+      "sourceName": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik (mevzuat.gov.tr güncel metin), madde 20/2",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13948&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "Yandal programına devam edebilmesi için öğrencinin anadal programındaki not ortalamasının en az 100 üzerinden 60 olması şarttır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yok-2-72",
+      "label": "YÖK dönüşüm tablosunda 4’lük 2,72 ve 2,71 notlarının 100’lük karşılığı",
+      "value": "2,72 = 70,13 (2,71 = 69,90)",
+      "amount": 70.13,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "3.64 91.60 3.18 80.86 2.72 70.13 2.26 59.40",
+      "checked": "2026-11-12"
+    }
+  ]
+}

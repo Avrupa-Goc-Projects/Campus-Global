@@ -1,0 +1,16 @@
+{
+  "q": "Ofise gelmeden online görüşebilir miyim?",
+  "a": "Evet. İlk görüşmeyi online da yapabiliriz. Randevu gününü arama sırasında birlikte seçersin.",
+  "scope": [
+    "/ofisler/",
+    "/ofisler/istanbul/",
+    "/ofisler/ankara/",
+    "/ofisler/izmir/",
+    "/ofisler/bursa/",
+    "/ofisler/antalya/",
+    "/ofisler/adana/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

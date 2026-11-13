@@ -1,0 +1,10 @@
+{
+  "q": "Uygunluk kontrolünde ülkeler hangi sırayla listelenir?",
+  "a": "Sonuçlar Campus Global’ın ülke önceliğine göre sıralanır: İtalya, Almanya, Polonya, Macaristan, Çekya, İngiltere ve Amerika üstte, diğer ülkeler altta yer alır. Sıra bir kalite ya da uygunluk puanı değildir; kartta gördüğün her ülke, verdiğin cevaplarla çelişen bir koşula takılmamış demektir.",
+  "scope": [
+    "/araclar/uygunluk-kontrolu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

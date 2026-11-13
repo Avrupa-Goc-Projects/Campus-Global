@@ -1,0 +1,22 @@
+{
+  "id": "london-school-of-english-londra",
+  "school": "london-school-of-english",
+  "country": "ingiltere",
+  "city": "londra",
+  "cityName": "Londra",
+  "address": "15 Holland Park Gardens, London W14 8DZ, İngiltere",
+  "pricesUrl": "https://www.londonschool.com/information/fees/",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Tutarlar okulun 2027 haftalık ücretleridir ve kişi başıdır. Okul aynı sayfada 2026 sütununu da yayımlıyor; 2026 için haftada 24 saatlik genel İngilizce 1-4 hafta £695, 5-12 hafta £650, 13 hafta ve üzeri £620 olarak yazılı.",
+    "Okul listeyi “2026” ve “2027” fiyat sütunları olarak yayımlıyor ve ayrıca başlangıç ya da bitiş tarihi yazmıyor; sayfadaki 1 Ocak - 31 Aralık 2027 aralığı bu etikete dayanan bizim çıkarımımızdır.",
+    "Haftada 24 saatlik kursta okul 2027 için 13 hafta ve üzeri £649, 26 hafta ve üzeri £595 yazıyor; tabloda iki ayrı satır olarak 13-25 hafta ve 26 hafta ve üzeri gösterildi.",
+    "Haftada 12 saatlik genel İngilizce ile haftada 15 saatlik iş ve profesyonel İngilizce sabah ve öğleden sonra seçenekleri için ayrı fiyatlandırılır; tabloda ayrı satırlardır. İş ve profesyonel İngilizce kursları 1-8 hafta arası verilir.",
+    "Kayıt ücreti online rezervasyon sisteminden yapılan kayıtta £95, e-postayla yapılan kayıtta £125 olarak yazılı; toplamlara £95 dahildir.",
+    "Konaklama yerleştirme ücreti £80 ayrıca eklenir. Okuldaki üç çeşit öğle yemeği isteğe bağlıdır ve 2027 için haftalık £68 (2026 için £65) olarak yazılı.",
+    "Konaklama tutarları 2027 haftalık fiyatlarıdır. 13 Haziran - 21 Ağustos 2027 arası konaklama için haftalık £30 yaz ek ücreti yazıyor.",
+    "Birebir ve birleşik programlar (2027 listesindeki genel İngilizce + Business English dahil), hukuk İngilizcesi, IELTS hazırlığı, 30+ ve 50+ programları, yaz programı ve diğer sabit fiyatlı kurslar bu tabloya alınmadı."
+  ]
+}

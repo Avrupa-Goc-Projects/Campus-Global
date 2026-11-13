@@ -1,0 +1,11 @@
+{
+  "slug": "telc",
+  "name": "telc Deutsch",
+  "officialUrl": "https://www.telc.net/",
+  "cgOffersCourse": null,
+  "cgOffersMock": null,
+  "relatedLines": [
+    "dil",
+    "uni"
+  ]
+}

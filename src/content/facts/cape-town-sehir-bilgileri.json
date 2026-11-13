@@ -1,0 +1,31 @@
+{
+  "topic": "cape-town-sehir-bilgileri",
+  "title": "Cape Town şehir bilgileri: Census 2022 nüfusu",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2022",
+      "label": "City of Cape Town (büyükşehir belediyesi) nüfusu, Census 2022",
+      "value": "4.772.846 kişi",
+      "amount": 4772846,
+      "unit": "persons",
+      "validFrom": "Census 2022 (2022 sayımı)",
+      "sourceName": "Statistics South Africa, Census 2022 Municipal fact sheet (Report 03-01-82)",
+      "sourceUrl": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_Municipal_factsheet-Web.pdf",
+      "quote": "City of Cape Town 3 740 031 4 772 846",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "population-2011",
+      "label": "City of Cape Town (büyükşehir belediyesi) nüfusu, Census 2011 (karşılaştırma)",
+      "value": "3.740.031 kişi",
+      "amount": 3740031,
+      "unit": "persons",
+      "validFrom": "Census 2011 (2011 sayımı)",
+      "sourceName": "Statistics South Africa, Census 2022 Municipal fact sheet (Report 03-01-82)",
+      "sourceUrl": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_Municipal_factsheet-Web.pdf",
+      "quote": "City of Cape Town 3 740 031 4 772 846",
+      "checked": "2026-11-12"
+    }
+  ]
+}

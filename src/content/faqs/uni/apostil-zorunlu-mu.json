@@ -1,0 +1,10 @@
+{
+  "q": "Apostil zorunlu mu?",
+  "a": "Birçok resmî belge için apostil istenebilir. Kesin gereklilik hedef kurumun belge listesine göre kontrol edilmelidir.",
+  "scope": [
+    "/universite/polonya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,113 @@
+{
+  "campus": "oxford-international-londra",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Oxford International English Schools, Global Adult English Gross Price List 2027, London Greenwich sayfası (sayfa 6): English Language Courses, Accommodation, Ancillary Fees",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti (Enrolment Fee, rezervasyon başına)",
+      "amount": 80
+    }
+  ],
+  "notIncluded": [
+    "Ders materyali ücreti (iade edilmez): 1-6 hafta için toplam 60 GBP, 7 hafta ve üzeri için haftada 10 GBP",
+    "Konaklama yerleştirme ücreti (VITA ve McMillan Student Village için, iade edilmez): 70 GBP",
+    "Yüksek sezon konaklama ek ücreti (Temmuz-Ağustos ve 21 Aralık - 1 Ocak): haftada 35 GBP"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, kendi yemeğini hazırlama (okula 45-60 dk)",
+      "perWeek": 255
+    },
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, kahvaltı dahil (okula 45-60 dk)",
+      "perWeek": 265
+    },
+    {
+      "type": "Aile yanı (16+), iki kişilik oda, ortak olanaklar, kahvaltı dahil (yalnızca birlikte seyahat eden iki öğrenci, okula 45-60 dk)",
+      "perWeek": 250
+    },
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, yarım pansiyon (okula 45-60 dk)",
+      "perWeek": 290
+    },
+    {
+      "type": "Aile yanı (16+), iki kişilik oda, ortak olanaklar, yarım pansiyon (yalnızca birlikte seyahat eden iki öğrenci, okula 45-60 dk)",
+      "perWeek": 275
+    },
+    {
+      "type": "VITA yurdu (18+), tek kişilik en suite oda (okula toplu taşımayla 15 dk)",
+      "perWeek": 385
+    },
+    {
+      "type": "VITA yurdu (18+), tek kişilik stüdyo oda (okula toplu taşımayla 15 dk)",
+      "perWeek": 450
+    },
+    {
+      "type": "McMillan Student Village yurdu (18+), tek kişilik stüdyo oda (okula 15 dk yürüyüş)",
+      "perWeek": 400
+    }
+  ],
+  "courses": [
+    {
+      "course": "Morning 20 (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 325
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 310
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 290
+        }
+      ]
+    },
+    {
+      "course": "Intensive 30 (haftada 30 ders: 20 sabah dersi ve 10 öğleden sonra seçmeli ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 405
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 385
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 355
+        }
+      ]
+    },
+    {
+      "course": "General English + IELTS (haftada 30 ders: 20 sabah dersi ve 10 öğleden sonra IELTS dersi)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 405
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 385
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 355
+        }
+      ]
+    }
+  ]
+}

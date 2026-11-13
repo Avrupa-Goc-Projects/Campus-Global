@@ -1,0 +1,10 @@
+{
+  "q": "AB’de kaç ülke var?",
+  "a": "Avrupa Birliği’nde 27 üye ülke var. Bunların 21’i euro kullanıyor ve 25’i Schengen bölgesinde; İrlanda ve Kıbrıs AB üyesi olup Schengen’in sınır kontrolü olmayan alanında değil.",
+  "scope": [
+    "/rehber/ab-uyesi-olmayan-ulkeler/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

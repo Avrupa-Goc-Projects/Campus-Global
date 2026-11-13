@@ -1,0 +1,12 @@
+---
+// The discreet "örnek" label for sample (isSample) data, decision D5. chip: `.cg-ornek`;
+// ring: `.ring-badge` on story rings. It always carries `data-sample`, so a sample that leaks
+// into a production build is caught by check-placeholders. Render it only for isSample data.
+interface Props {
+  variant?: 'chip' | 'ring';
+  class?: string;
+}
+
+const { variant = 'chip', class: className } = Astro.props;
+---
+<span class:list={[variant === 'ring' ? 'ring-badge' : 'cg-ornek', className]} data-sample>örnek</span>

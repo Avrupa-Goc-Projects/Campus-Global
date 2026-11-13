@@ -1,0 +1,10 @@
+{
+  "q": "Ulaşım kartı almak önemli mi?",
+  "a": "Evet. Kampüs, konaklama ve şehir merkezi arasında düzenli ulaşım için öğrenci indirimli kartlar bütçeyi rahatlatabilir. Güncel şartlar yerel kaynaklardan kontrol edilmelidir.",
+  "scope": [
+    "/universite/cekya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

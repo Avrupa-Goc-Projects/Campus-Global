@@ -1,0 +1,10 @@
+{
+  "q": "İrlanda sertifikasıyla üniversiteye geçiş yapılabilir mi?",
+  "a": "Bazı programlar üniversite başvurularında destekleyici olabilir veya belirli geçiş yolları sunabilir. Ancak geçiş hakkı otomatik değildir; hedef üniversite ve bölüm koşulları ayrıca incelenmelidir.",
+  "scope": [
+    "/sertifika/irlanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

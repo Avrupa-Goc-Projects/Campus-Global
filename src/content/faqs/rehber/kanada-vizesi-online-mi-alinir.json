@@ -1,0 +1,10 @@
+{
+  "q": "Kanada vizesi online mı alınıyor?",
+  "a": "Öğrenim izni için evet: IRCC, öğrenim izni başvurusunun, Kanada’nın dışında da içinde de olsan çevrimiçi yapılması gerektiğini yazıyor; kâğıt başvuru yalnızca çevrimiçi başvuruyu engelleyen bir engel durumu ya da mülteci ve vatansız seyahat belgesi gibi sınırlı hallerde mümkün. Ziyaretçi vizesinde de çevrimiçi başvururken portal sana kişiye özel bir belge listesi veriyor.",
+  "scope": [
+    "/ulkeler/kanada/vize/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

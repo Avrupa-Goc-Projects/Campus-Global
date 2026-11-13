@@ -1,0 +1,48 @@
+{
+  "key": "de_yl",
+  "sub": "Almanya, yüksek lisans",
+  "place": "Almanya",
+  "flag": "de",
+  "railLabel": "Almanya",
+  "railSub": "Yüksek lisans",
+  "homeOrder": 3,
+  "formProgram": "yl",
+  "formCountry": "Almanya",
+  "parent": false,
+  "slides": [
+    {
+      "video": "DY-f-3xCsso",
+      "alt": "Öğrencimiz Fırat, Almanya’da bir parkta Campus Global mikrofonuyla konuşuyor",
+      "kicker": "Başlarken",
+      "title": "A1 Almanca ile üç kabul",
+      "text": "Ekonomi mezunu, 25 yaşında. Bremen, Duisburg-Essen ve Konstanz’dan master kabulü aldı; dil okulundan sonra başlayacak.",
+      "end": false
+    },
+    {
+      "video": "DZ8EJBlgEHS",
+      "alt": "Öğrencimiz Fırat, aynı parkta röportajın devamında konuşuyor",
+      "kicker": "Süreçte",
+      "title": "Bir süre takip etti, sonra yola çıktı",
+      "text": "Belli bir aşamadan sonra yalnızca haber beklediğini, hiç yorulmadığını anlatıyor.",
+      "end": false
+    },
+    {
+      "video": "DYSmWe0Ab6E",
+      "alt": "Öğrencimiz Atacan, Almanya’da ağaçların önünde Campus Global mikrofonuyla konuşuyor",
+      "kicker": "Şimdi",
+      "title": "Atacan master’a başladı",
+      "text": "Her hafta buluşmalar, çarşamba günleri online toplantılar var; soruları her zaman yanıtlanıyor.",
+      "end": true
+    }
+  ],
+  "card": {
+    "quote": "Aslında hiç yorulmadım.",
+    "byline": "Fırat, 25"
+  },
+  "consent": {
+    "written": true,
+    "date": "2026-11-12",
+    "ref": "owner confirmation 2026-11-12: consent obtained by Campus Global"
+  },
+  "isSample": false
+}

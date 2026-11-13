@@ -1,0 +1,10 @@
+{
+  "q": "Almanya üniversite başvurusu için hangi belgeler gerekir?",
+  "a": "uni-assist’in Türkiye listesine göre standart bir Lise Diploması ile başvuran aday diplomayı, YKS yerleştirme sonucunu ve varsa üniversite transkriptini yükler. Lise türüne göre (teknik, imam hatip, açık lise, YÖS, önlisans) ek belgeler istenir. Hedef üniversite program için ayrıca belge isteyebilir.",
+  "scope": [
+    "/universite/almanya/basvuru-belgeleri/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

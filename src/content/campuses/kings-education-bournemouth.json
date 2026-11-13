@@ -1,0 +1,22 @@
+{
+  "id": "kings-education-bournemouth",
+  "school": "kings-education",
+  "country": "ingiltere",
+  "city": "bournemouth",
+  "cityName": "Bournemouth",
+  "address": "51 Braidley Road, Bournemouth BH2 6JY, İngiltere",
+  "pricesUrl": "https://www.kingseducation.com/learn-english/fees",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "validityNote": "Okul fiyat sayfasında 2026 ve 2027 sütunlarını yan yana yayımlıyor ve 2027 sütununun hangi başlangıç ya da rezervasyon tarihinden itibaren geçerli olduğunu yazmıyor. Tabloda 2027 sütununu kullandık: bugün yapılan bir kayıt pratikte 2027 başlangıçlı oluyor, okul da Belaton House konaklamasını 3 Ocak - 26 Aralık 2027 için yazıyor (bu bizim çıkarımımız). 2026 sütunu notlarda duruyor.",
+  "notes": [
+    "Tutarlar okulun fiyat sayfasındaki Bournemouth tablosunun 2027 sütunundan alındı; kişi başı, haftalık ve sterlin cinsindendir. Okul en az 2 hafta kayıt istiyor. General English haftada 20 ders (15 saat), Intensive English haftada 28 ders (21 saat); okulun Diploma kursları 24-48 hafta sürüyor ve fiyat tablosunda “40+ hafta” satırı olarak geçiyor.",
+    "Okulun 2026 sütunu (2026 başlangıçları): General English 2-11 hafta £300, 12-23 hafta £275; Intensive English 2-11 hafta £370, 12-23 hafta £340; IELTS Preparation 2-11 hafta £370, 12-23 hafta £340; Diploma of General English 24-31 hafta £245, 32-39 hafta £240, 40+ hafta £235; Diploma of Intensive English 24-31 hafta £300, 32-39 hafta £295, 40+ hafta £290; kayıt ücreti £85.",
+    "Kayıt ücreti £85’tir ve hesaplayıcının toplamına eklenir. Okul, Birleşik Krallık ücretlerinin devlet vergilerini (örneğin KDV) kapsamadığını, ileride bir vergi çıkarsa faturalara ekleneceğini yazıyor.",
+    "IELTS Preparation Bournemouth’ta haftada 28 ders (21 saat), bunların 8’i IELTS odaklı. Okulun 32 derslik Intensive IELTS seçeneği yalnızca Oxford’da.",
+    "Konaklama tutarları haftalıktır. Aile yanı için yüksek sezon 13 Haziran - 8 Ağustos 2027’dir: tek kişilik yarım pansiyon £250, ikili oda £220, Homestay Extra £365. Düşük sezonda ikili odalar yalnızca gruplara verilir, birlikte kalmak isteyen çiftler ya da arkadaşlar istek üzerine istisnadır; düşük sezon ikili oda £195’tir ve tabloya alınmadı. Madeira Hall rezidansı yalnızca 27 Haziran - 8 Ağustos 2027 için £460’tır (tek kişilik en-suite, yarım pansiyon) ve tabloya alınmadı. Aile yanı Noel ek ücreti haftada £90, özel diyet ek ücreti haftada £55’tir.",
+    "Okulun listesindeki diğer kalemler toplamda yok: ön ödemeli öğle yemeği haftada £50 (en az 4 hafta), Certificate of Acceptance to Study £25 (gerekirse vize için), birebir ders 45 dakikalık seansta £85 (yaz yüksek sezonunda verilmiyor), transferler (Heathrow £235, Gatwick £275, Stansted £375, Luton £310, Bournemouth £65, tek yön).",
+    "Academic Study Programme (dönem başına £8.400), IELTS sınav ücreti (okul “TBC” yazıyor) ve diğer okulların tabloları bu sayfaya alınmadı."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da tıp okumak için sınav var mı?",
+  "a": "Evet. Semmelweis yazılı test ve görüşme, Szeged çevrimiçi yazılı test ve sözlü görüşme uygular; ikisinde de biyoloji, kimya ve İngilizce temel alandır. Merkezi bir ulusal sınav yoktur, her üniversite kendi değerlendirmesini yapar.",
+  "scope": [
+    "/universite/macaristan/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

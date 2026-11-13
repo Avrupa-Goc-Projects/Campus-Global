@@ -1,0 +1,10 @@
+{
+  "q": "İsviçre asgari ücret kaç frank?",
+  "a": "Tek bir tutar yok; kantona göre değişiyor. Örneğin Basel-Stadt’ta 2026’da saatte 22,20 frank (2027’de 22,50), Jura’da 1 Temmuz 2024’ten beri saatte 21,40 frank.",
+  "scope": [
+    "/ulkeler/isvicre/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

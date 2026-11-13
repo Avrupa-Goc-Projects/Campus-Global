@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da not sistemi nasıl işler, 1,0 mı 4,0 mı iyi?",
+  "a": "Alman ölçeğinde 1,0 en iyi nottur, 4,0 ise geçme sınırıdır. 1,0 ile 1,5 arası çok iyi, 1,6 ile 2,5 arası iyi, 2,6 ile 3,5 arası orta, 3,6 ile 4,0 arası yeterli sayılır.",
+  "scope": [
+    "/araclar/nc-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

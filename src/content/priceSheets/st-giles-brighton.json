@@ -1,0 +1,47 @@
+{
+  "campus": "st-giles-brighton",
+  "validFrom": "2026-12-29",
+  "validUntil": "2027-12-24",
+  "source": "St Giles International, Course Dates and Prices 2027, Brighton bölümü (basılı sayfa 8-11)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 88 }],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, 18 yaş ve üstü", "perWeek": 244 },
+    { "type": "Aile yanı, çift kişilik oda, ortak banyo, yarım pansiyon, 18 yaş ve üstü", "perWeek": 196 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yalnızca kahvaltı, 18 yaş ve üstü", "perWeek": 192 },
+    { "type": "George Street Residence, tek kişilik oda, özel banyo, kendi yemeğini yapma, 18 yaş ve üstü", "perWeek": 375, "weeksMin": 1, "weeksMax": 11 },
+    { "type": "George Street Residence, tek kişilik oda, özel banyo, kendi yemeğini yapma, 18 yaş ve üstü", "perWeek": 340, "weeksMin": 12 },
+    { "type": "Pavilion Point Residence, mutfaklı stüdyo, özel banyo, kendi yemeğini yapma, 18 yaş ve üstü", "perWeek": 410 }
+  ],
+  "courses": [
+    {
+      "course": "Intensive Course (haftada 28 ders, 09.00-15.40)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 541 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 489 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 460 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 433 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 367 }
+      ]
+    },
+    {
+      "course": "Peak Morning Course (haftada 20 ders, 09.00-13.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 428 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 388 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 364 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 343 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 302 }
+      ]
+    },
+    {
+      "course": "Off-Peak Afternoon Course (haftada 20 ders, 13.45-17.40)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 343 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 310 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 291 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 275 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 241 }
+      ]
+    }
+  ]
+}

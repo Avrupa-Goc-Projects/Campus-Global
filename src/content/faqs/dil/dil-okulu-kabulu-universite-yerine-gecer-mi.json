@@ -1,0 +1,10 @@
+{
+  "q": "Dil okulu kabulü üniversite yerine geçer mi?",
+  "a": "Hayır; üniversite ayrı başvuru ve şartname ister. Dil okulu genelde dil yeterliliği veya pathway adımıdır.",
+  "scope": [
+    "/dil-okullari/universiteye-hazirlik/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

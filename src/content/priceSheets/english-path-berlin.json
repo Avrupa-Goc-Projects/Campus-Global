@@ -1,0 +1,64 @@
+{
+  "campus": "english-path-berlin",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP Berlin sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 70 }],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 50 EUR, 5-11 hafta 100 EUR, 12-23 hafta 150 EUR, 24 hafta ve üzeri 200 EUR",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 45 EUR",
+    "Berlin şehir vergisi (city tax): tüm konaklamalara yüzde 7,5 ek, tabloda yok",
+    "Banka havalesi ücreti: Türkiye’den ödemede 50 EUR, diğer tüm ülkelerden 30 EUR (TransferMate ile ödemede alınmıyor)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 305 },
+    { "type": "Hostel, ortak oda (4-8 yataklı), yemeksiz, 1 Kasım - 30 Nisan", "perWeek": 178 },
+    { "type": "Hostel, ortak oda (4-8 yataklı), yemeksiz, 1 Mayıs - 31 Ekim", "perWeek": 282 },
+    { "type": "Hostel, özel tek kişilik oda, yemeksiz, 1 Kasım - 30 Nisan", "perWeek": 524 },
+    { "type": "Hostel, özel tek kişilik oda, yemeksiz, 1 Mayıs - 31 Ekim", "perWeek": 725 },
+    { "type": "Premium otel, tek kişilik oda, kahvaltı dahil, 1 Kasım - 28 Mart", "perWeek": 556 },
+    { "type": "Premium otel, tek kişilik oda, kahvaltı dahil, 29 Mart - 31 Ekim", "perWeek": 693 },
+    { "type": "Premium otel, iki kişilik oda, kahvaltı dahil, kişi başı (iki öğrenci birlikte), 1 Kasım - 28 Mart", "perWeek": 331 },
+    { "type": "Premium otel, iki kişilik oda, kahvaltı dahil, kişi başı (iki öğrenci birlikte), 29 Mart - 31 Ekim", "perWeek": 399 },
+    { "type": "Aparthotel, tek kişilik stüdyo, kendi yemeğini yapma", "perWeek": 596, "weeksMin": 1, "weeksMax": 3 },
+    { "type": "Aparthotel, tek kişilik stüdyo, kendi yemeğini yapma", "perWeek": 483, "weeksMin": 4 },
+    { "type": "Aparthotel, çift kişilik stüdyo, kişi başı (iki öğrenci birlikte), kendi yemeğini yapma", "perWeek": 322, "weeksMin": 1, "weeksMax": 3 },
+    { "type": "Aparthotel, çift kişilik stüdyo, kişi başı (iki öğrenci birlikte), kendi yemeğini yapma", "perWeek": 278, "weeksMin": 4 },
+    { "type": "Aparthotel, Studio XL, kendi yemeğini yapma", "perWeek": 814, "weeksMin": 1, "weeksMax": 3 },
+    { "type": "Aparthotel, Studio XL, kendi yemeğini yapma", "perWeek": 717, "weeksMin": 4 }
+  ],
+  "courses": [
+    {
+      "course": "Almanca Classic Morning (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 320 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 285 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 265 }
+      ]
+    },
+    {
+      "course": "Almanca Semi-intensive Morning (haftada 25 ders, Skill dersi dahil, 09:00-13:30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 360 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 325 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 310 }
+      ]
+    },
+    {
+      "course": "İngilizce Classic Afternoon (haftada 20 ders, 13:45-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 320 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 285 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 265 }
+      ]
+    },
+    {
+      "course": "İngilizce Semi-intensive Afternoon (haftada 25 ders, Skill dersi dahil, 12:30-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 360 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 325 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 310 }
+      ]
+    }
+  ]
+}

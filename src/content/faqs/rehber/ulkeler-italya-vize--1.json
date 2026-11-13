@@ -1,0 +1,10 @@
+{
+  "q": "İtalya öğrenci vizesi nasıl alınır, hangi sırayla ilerlenir?",
+  "a": "Önce üniversiteye Universitaly üzerinden ön kayıt yapılır ve üniversite başvuruyu doğrular. Ardından belgelerle konsolosluğa, İstanbul için iDATA ofisi üzerinden başvurulur. Üniversite ön kaydı doğrulamadan vize işlemi ilerlemez.",
+  "scope": [
+    "/ulkeler/italya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

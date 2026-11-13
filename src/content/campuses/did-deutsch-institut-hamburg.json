@@ -1,0 +1,22 @@
+{
+  "id": "did-deutsch-institut-hamburg",
+  "school": "did-deutsch-institut",
+  "country": "almanya",
+  "city": "hamburg",
+  "cityName": "Hamburg",
+  "address": "Esplanade 6, 20354 Hamburg, Almanya",
+  "pricesUrl": "https://www.did.de/fileadmin/downloads/pdf/pricelists/2027/did_deutsch-institut_Prices_2027_Adults_EN.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve euro cinsindendir; bir ders 45 dakikadır. Okul ders ücretini toplam olarak veriyor: Standard kursta 1, 2, 3 ve 4 hafta için 200, 400, 600 ve 800 EUR; 5 ile 8. haftalar için her hafta 200 EUR eklenir; 9. haftadan itibaren eklenen tutar haftada 100 EUR’dur (Intensive: 250 ve 150 EUR, Premium: 300 ve 200 EUR). Okulun hesap örneği: 12 haftalık Standard kurs = 8 x 200 + 4 x 100 = 2.000 EUR. Aynı liste Berlin, Frankfurt, Hamburg ve Münih’i kapsıyor; ders ücretleri dört şubede aynı.",
+    "Tablonun ilk sütunu 1-8 hafta için haftalık tutardır (okulun toplamları hafta sayısına tam bölünüyor). “9. haftadan itibaren her ek hafta” sütunu yalnızca dokuzuncu haftadan sonrası için geçerlidir ve ilk sekiz haftanın toplamına eklenir; hesaplayıcı bu kuralı uygular. Örnek: Intensive, 20 hafta = 8 x 250 + 12 x 150 = 3.800 EUR. Okul 9. haftadan sonrası için üst sınır yazmıyor; genel Almanca sayfası 1-48, Hamburg sayfası 1-52 hafta diyor. Hesaplayıcı 52 haftaya kadar hesaplıyor, daha uzun süre için bize yaz.",
+    "Kayıt ücreti 50 EUR, iade edilmez ve hesaplayıcının toplamında yer alır. Okul ders materyalini fiyata katmıyor: fiyat listesi düzeye göre ayda yaklaşık 30 EUR, Hamburg sayfası yaklaşık 25 EUR yazıyor. Yüksek sezonda (5 Temmuz - 13 Ağustos 2027) 9 haftadan kısa rezervasyonlarda ders ücretine haftada 35 EUR eklenir. İkisi de toplamda yok.",
+    "Konaklama fiyatları kişi başı ve pazardan cumartesiye haftalıktır. Okul Hamburg sütununda belediye turizm katkısı yazmıyor (Berlin ve Frankfurt sütunlarında var); bunu kayıt öncesinde okuldan teyit et. Aile yanı ve özel odada yaz (4 Temmuz - 14 Ağustos 2027) için haftada 35 EUR, kış (19 Aralık 2027 - 1 Ocak 2028) için 100 EUR ek ücret var; öğrenci yurdunda yaz ek ücreti haftada 35 EUR.",
+    "Çift kişilik odalar (okulda “Come2gether”) birlikte seyahat eden iki kişi içindir. Öğrenci yurdu Borgfelder Allee 10 adresinde ve 18 yaş ve üzeri içindir; yurdun haftalık fiyatı toplam kalış süresine göre belirlenir ve tüm haftalara uygulanır (okulun örnek paketi bunu doğruluyor: 8 hafta Standard + yurt = 1.600 + 8 x 325 = 4.200 EUR). Yurtta tek seferlik 150 EUR hizmet bedeli ile hasar çıkmazsa iade edilen 300 EUR depozito rezervasyonda ödenir; ikisi de toplamda yok.",
+    "Listede şu kalemler de var ve toplamda yok: etkinlik programı (fiyat listesinde yaklaşık haftada 25 EUR, Hamburg sayfasında ulaşım ve giriş ücretleri için haftada 15-25 EUR), sorumluluk, kaza ve sağlık sigortası (haftada 12 EUR), havalimanı transferi (HAM, tek yön 150 EUR) ve ana tren istasyonu transferi (tek yön 125 EUR).",
+    "Birebir ders (45 dakikalık ders 65 EUR, yalnızca grup dersiyle birlikte), iş Almancası, telc ve Goethe sınav hazırlığı, TestDaF hazırlığı, öğretmen eğitimi, staj ve üniversite yerleştirme paketleri bu tabloya alınmadı.",
+    "Okulun 2026 listesinde de ders ücretleri aynı; ders materyali ayda yaklaşık 25 EUR, gençlik oteli tek kişilik oda 350 EUR ve çift kişilik oda 255 EUR görünüyor. 2026’da başlamak istersen güncel tutarı bize sor."
+  ]
+}

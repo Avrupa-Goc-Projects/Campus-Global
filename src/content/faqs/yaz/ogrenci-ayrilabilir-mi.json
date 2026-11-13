@@ -1,0 +1,10 @@
+{
+  "q": "Öğrenci ayrılabilir mi?",
+  "a": "Genç gruplarda öğrencinin tek başına ayrılması genellikle kısıtlıdır. İstisna varsa yazılı veli izni, buluşma noktası, dönüş saati ve acil iletişim bilgisi önceden belirlenmelidir.",
+  "scope": [
+    "/yaz-okulu/veli-rehberi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

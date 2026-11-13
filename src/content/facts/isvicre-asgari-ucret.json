@@ -1,0 +1,103 @@
+{
+  "topic": "isvicre-asgari-ucret",
+  "title": "İsviçre: ulusal asgari ücret yok; kanton asgari ücretleri, öğrenci çalışma sınırı ve federal halkoylaması",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "geneva-2026",
+      "label": "Cenevre kanton asgari ücreti, saatlik brüt (2026)",
+      "value": "saatte 24,59 frank",
+      "amount": 24.59,
+      "unit": "CHF/hour",
+      "validFrom": "1 Ocak 2026’dan beri",
+      "sourceName": "République et canton de Genève, Montant et calcul du salaire minimum",
+      "sourceUrl": "https://www.ge.ch/appliquer-salaire-minimum-genevois/montant-calcul-du-salaire-minimum",
+      "quote": "Depuis le 1er janvier 2026, le montant du salaire minimum genevois est de 24.59 fr. de l'heure. Il s'agit d'un salaire horaire brut.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "geneva-2027",
+      "label": "Cenevre kanton asgari ücreti, saatlik brüt (2027)",
+      "value": "saatte 24,73 frank",
+      "amount": 24.73,
+      "unit": "CHF/hour",
+      "validFrom": "1 Ocak 2027’den itibaren",
+      "sourceName": "République et canton de Genève, Montant et calcul du salaire minimum",
+      "sourceUrl": "https://www.ge.ch/appliquer-salaire-minimum-genevois/montant-calcul-du-salaire-minimum",
+      "quote": "Il s'élèvera à 24.73 fr. en 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "geneva-agriculture-2026",
+      "label": "Cenevre, tarım ve çiçekçilik sektörlerinde saatlik brüt asgari ücret (2026)",
+      "value": "saatte 18,07 frank",
+      "amount": 18.07,
+      "unit": "CHF/hour",
+      "validFrom": "2026 (2027’de 18,17 frank)",
+      "sourceName": "République et canton de Genève, Qui bénéficie du salaire minimum et qui doit l'appliquer ?",
+      "sourceUrl": "https://www.ge.ch/appliquer-salaire-minimum-genevois/qui-beneficie-du-salaire-minimum-qui-doit-appliquer",
+      "quote": "Le salaire horaire minimum brut dans ces deux secteurs est de 18.07 fr. en 2026.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "basel-2026",
+      "label": "Basel-Stadt kanton asgari ücreti, saatlik brüt (2026)",
+      "value": "saatte 22,20 frank",
+      "amount": 22.2,
+      "unit": "CHF/hour",
+      "validFrom": "2026 (31 Aralık 2026’ya kadar)",
+      "sourceName": "Kanton Basel-Stadt, Medienmitteilung 26.10.2026: Kantonaler Mindestlohn steigt 2027 auf 22.50 Franken pro Stunde",
+      "sourceUrl": "https://www.bs.ch/medienmitteilungen/wsu/2026-kantonaler-mindestlohn-steigt-2027-auf-2250-franken-pro-stunde",
+      "quote": "Der kantonale Mindestlohn in Basel-Stadt steigt per 1. Januar 2027 von 22.20 auf 22.50 Franken brutto pro Arbeitsstunde.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "basel-2027",
+      "label": "Basel-Stadt kanton asgari ücreti, saatlik brüt (2027)",
+      "value": "saatte 22,50 frank",
+      "amount": 22.5,
+      "unit": "CHF/hour",
+      "validFrom": "1 Ocak 2027’den itibaren",
+      "sourceName": "Kanton Basel-Stadt, Medienmitteilung 26.10.2026: Kantonaler Mindestlohn steigt 2027 auf 22.50 Franken pro Stunde",
+      "sourceUrl": "https://www.bs.ch/medienmitteilungen/wsu/2026-kantonaler-mindestlohn-steigt-2027-auf-2250-franken-pro-stunde",
+      "quote": "Der kantonale Mindestlohn in Basel-Stadt steigt per 1. Januar 2027 von 22.20 auf 22.50 Franken brutto pro Arbeitsstunde.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "jura",
+      "label": "Jura kanton asgari ücreti, saatlik brüt (tatil ve resmî tatil ekleri hariç)",
+      "value": "saatte 21,40 frank",
+      "amount": 21.4,
+      "unit": "CHF/hour",
+      "validFrom": "1 Temmuz 2024’ten beri (kantonun sayfasında daha yeni bir tutar yok)",
+      "sourceName": "République et Canton du Jura, Salaire minimum",
+      "sourceUrl": "https://www.jura.ch/fr/Autorites/Administration/DES/Economie-et-Emploi-SEE/Conditions-de-travail/Conditions-de-travail/Salaires-minimaux.html",
+      "quote": "Depuis le 1er juillet 2024, le salaire horaire minimum brut impératif, sans les suppléments pour vacances et jours fériés payés, est fixé à CHF 21.40.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-weekly-hours",
+      "label": "AB/EFTA dışından öğrencinin dönem içinde haftalık çalışma sınırı",
+      "value": "tatil dönemleri dışında haftada en fazla 15 saat",
+      "amount": 15,
+      "unit": "hours/week",
+      "validFrom": "derslerin başlamasından en erken 6 ay sonra, kanton onayıyla",
+      "sourceName": "Devlet Göç Sekreterliği (SEM), FAQ: Arbeit",
+      "sourceUrl": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
+      "quote": "Beginning no sooner than six months after the start of their course, foreign students may work for a maximum of 15 hours a week outside of the holidays.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "referendum-valid-signatures",
+      "label": "AVEG değişikliğine (GAV asgari ücretlerinin kanton asgari ücretinin altında kalabilmesi) karşı halkoylaması için geçerli imza",
+      "value": "66.006 geçerli imza",
+      "amount": 66006,
+      "unit": "signatures",
+      "validFrom": "Federal Şansölye açıklaması, 23 Ekim 2026",
+      "sourceName": "Schweizerische Bundeskanzlei, Medienmitteilung 23.10.2026: Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen: Referendum zustande gekommen",
+      "sourceUrl": "https://www.admin.ch/de/newnsb/-t2rtlvDYznI",
+      "quote": "Die Überprüfung durch die Bundeskanzlei hat ergeben, dass 66 006 der eingereichten Unterschriften gültig sind.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

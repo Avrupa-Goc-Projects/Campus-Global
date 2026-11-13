@@ -1,0 +1,113 @@
+{
+  "campus": "bayswater-liverpool",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Bayswater, Global Price List 2027, Liverpool sayfaları 6 ve 7 (PDF sayfa numarası): Course fees, Accommodation, Other charges",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti",
+      "amount": 95
+    }
+  ],
+  "weeklyFees": [
+    {
+      "label": "Materyal ücreti (tüm dil kurslarında)",
+      "amount": 8
+    }
+  ],
+  "notIncluded": [
+    "Konaklama rezervasyon ücreti (konaklama alırsan): 50 GBP"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı, tek kişilik oda, ortak banyo, kahvaltı dahil",
+      "perWeek": 180
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon",
+      "perWeek": 205
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, ortak banyo, kahvaltı dahil",
+      "perWeek": 170
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, ortak banyo, yarım pansiyon",
+      "perWeek": 195
+    },
+    {
+      "type": "Yurt, Standard Single En suite, self-catering (okula 10-15 dk)",
+      "perWeek": 185
+    },
+    {
+      "type": "Yurt, Premium Single En suite, self-catering (okula 10-15 dk)",
+      "perWeek": 215
+    },
+    {
+      "type": "Yurt, Studio (en suite banyo ve küçük mutfak), self-catering (okula 10-15 dk)",
+      "perWeek": 265
+    }
+  ],
+  "courses": [
+    {
+      "course": "Standard (haftada 20 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 300
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 265
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 240
+        }
+      ]
+    },
+    {
+      "course": "Intensive (haftada 25 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 330
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 300
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 265
+        }
+      ]
+    },
+    {
+      "course": "Super Intensive (haftada 30 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 370
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 355
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 315
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da dil okulu için kaç bölgelik yol planlamalıyım?",
+  "a": "Bu, okul ile konaklama arasındaki mesafeye bağlı. Transport for London haftalık tavanı bölge sayısına göre belirliyor; Kasım 2026’da yetişkin tarifesinde 1-2. bölge £44,70, 1-3. bölge £52,50. Daha fazla bölge, daha yüksek ulaşım bütçesi demek.",
+  "scope": [
+    "/dil-okullari/ingiltere/londra/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

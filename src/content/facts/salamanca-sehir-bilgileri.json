@@ -1,0 +1,31 @@
+{
+  "topic": "salamanca-sehir-bilgileri",
+  "title": "Salamanca: belediye nüfusu (INE) ve Cursos Internacionales öğrenci sayısı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Salamanca belediyesi nüfusu",
+      "value": "146.110 kişi",
+      "amount": 146110,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2025 itibarıyla (belediye nüfus kütüğü resmî rakamı)",
+      "sourceName": "INE (İspanya Ulusal İstatistik Enstitüsü), Cifras oficiales del padrón por municipio (tablo 29005; Revisión del Padrón Municipal a 1 de enero)",
+      "sourceUrl": "https://www.ine.es/jaxiT3/Tabla.htm?t=29005&L=0",
+      "quote": "\"Nombre\":\"Salamanca. Total. Total habitantes. Personas. \", \"FK_Unidad\":3, \"FK_Escala\":1, \"Data\":[{\"Fecha\":1735686000000, \"FK_TipoDato\":1, \"FK_Periodo\":28, \"Anyo\":2025, \"Valor\":146110.0",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cursos-internacionales-students",
+      "label": "Salamanca Üniversitesi Cursos Internacionales’teki yabancı öğrenci sayısı",
+      "value": "7.000’den fazla yabancı öğrenci",
+      "amount": 7000,
+      "unit": "persons",
+      "validFrom": "sayfada “nowadays” (tarihsiz; her yıl değişebilir)",
+      "sourceName": "Universidad de Salamanca, Cursos Internacionales today",
+      "sourceUrl": "https://cursosinternacionales.usal.es/en/cursos-internacionales-today",
+      "quote": "The number of pupils continues to grow - nowadays there are more than 7,000 foreign students.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

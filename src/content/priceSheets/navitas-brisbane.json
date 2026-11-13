@@ -1,0 +1,30 @@
+{
+  "campus": "navitas-brisbane",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Navitas English, Fees sayfası, Griffith English Language Institute bloğu (2027 tablosu) ve GELI Homestay & Accommodation Service Fees, 1 Ocak 2027’den geçerli (Brisbane sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti (Enrolment Fee)", "amount": 250 }],
+  "weeklyFees": [{ "label": "Ders materyali", "amount": 20, "maxWeeks": 20 }],
+  "notIncluded": ["Konaklama yerleştirme ücreti (konaklama seçersen): 390 AUD"],
+  "accommodation": [
+    { "type": "Standart aile yanı, tek kişilik oda, yarım pansiyon", "perWeek": 400 },
+    { "type": "Standart aile yanı, 18 yaş altı, tek kişilik oda, yarım pansiyon", "perWeek": 430 },
+    { "type": "VIP aile yanı, tek kişilik oda, özel banyo", "perWeek": 470 },
+    { "type": "VIP aile yanı, 18 yaş altı, tek kişilik oda, özel banyo", "perWeek": 500 },
+    { "type": "Kendi yemeğini yapacağın aile yanı, tek kişilik oda (18 yaş üstü)", "perWeek": 330 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 saat, 1-60 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 10, "pricePerWeek": 512 },
+        { "weeksMin": 11, "weeksMax": 30, "pricePerWeek": 490 },
+        { "weeksMin": 31, "weeksMax": 60, "pricePerWeek": 480 }
+      ]
+    },
+    {
+      "course": "Academic English (haftada 20 saat, her seviye 10 hafta)",
+      "bands": [{ "weeksMin": 10, "weeksMax": 40, "pricePerWeek": 512 }]
+    }
+  ]
+}

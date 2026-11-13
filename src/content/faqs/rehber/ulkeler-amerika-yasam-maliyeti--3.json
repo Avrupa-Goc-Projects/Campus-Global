@@ -1,0 +1,10 @@
+{
+  "q": "New York yaşam maliyeti diğer şehirlerden daha mı yüksek?",
+  "a": "Büyük şehirlerde kira ve ulaşım genellikle kampüs şehirlerinden yüksek olur. Şehir bazlı kira için güvenilir bir resmî rakam yayımlanmadığından sayı vermiyoruz. Hedef okulun tahmini konaklama giderini ve kampüs dışı ilanları karşılaştırarak kendi senaryonu kurmanı öneririz.",
+  "scope": [
+    "/ulkeler/amerika/yasam-maliyeti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

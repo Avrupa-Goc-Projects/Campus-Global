@@ -1,0 +1,10 @@
+{
+  "q": "Oxford Üniversitesi’nin kaç koleji var?",
+  "a": "Üniversiteye göre 36 kolej ve üç “society” (Kellogg, Reuben, St Cross) var; ayrıca dört permanent private hall bulunuyor. Lisans öğrencileri bunlardan 32’sine kabul ediliyor.",
+  "scope": [
+    "/rehber/sehirler/oxford/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

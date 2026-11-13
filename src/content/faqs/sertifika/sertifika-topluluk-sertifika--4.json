@@ -1,0 +1,10 @@
+{
+  "q": "İş arama süresi bütçeye eklenmeli mi?",
+  "a": "Evet. Program bitiminden sonra iş, staj veya üst eğitim planı varsa konaklama, ulaşım ve günlük yaşam için ek bütçe tamponu bırakmak daha gerçekçi olur.",
+  "scope": [
+    "/sertifika/topluluk-sertifika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

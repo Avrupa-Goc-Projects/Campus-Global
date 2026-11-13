@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da hangi şehirlerde üniversite okunur?",
+  "a": "İngilizce programlar Budapeşte, Debrecen, Szeged ve Pécs gibi şehirlerde bulunur. Tıp ve diş hekimliği için Semmelweis, Debrecen, Szeged ve Pécs öne çıkar. Şehir seçimi ücreti, kira ve yaşam tarzını etkiler.",
+  "scope": [
+    "/universite/macaristan/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

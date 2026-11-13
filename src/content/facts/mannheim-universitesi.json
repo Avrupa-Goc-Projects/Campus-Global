@@ -1,0 +1,107 @@
+{
+  "topic": "mannheim-universitesi",
+  "title": "Mannheim Üniversitesi: dönem ücreti, başvuru dönemleri ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "semester-fee-ss2027",
+      "label": "Genel dönem ücreti, 2027 bahar dönemi (idari ücret, Studierendenwerk ve öğrenci birliği), öğrenim harcı hariç",
+      "value": "194 euro",
+      "amount": 194,
+      "unit": "EUR/semester",
+      "validFrom": "2027 bahar (Spring semester 2027) dönemi için",
+      "validUntil": "2027-07-31",
+      "sourceName": "Universität Mannheim, Fees",
+      "sourceUrl": "https://www.uni-mannheim.de/en/academics/during-your-studies/organizing-your-studies/fees/",
+      "quote": "In the spring semester 2027, the semester fee amounts to EUR 194.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students",
+      "label": "Öğrenci sayısı (üniversitenin rakamlar sayfası)",
+      "value": "11.972 öğrenci",
+      "amount": 11972,
+      "validFrom": "Temmuz 2026 itibarıyla",
+      "sourceName": "Universität Mannheim, Facts and Figures",
+      "sourceUrl": "https://www.uni-mannheim.de/en/about/profile/facts-and-figures/",
+      "quote": "Students: 11.972",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-fall",
+      "label": "Lisans, 2027/28 güz dönemi başvuru aralığı (planlanan)",
+      "value": "1 Haziran - 15 Temmuz / 31 Ağustos 2027",
+      "validFrom": "üniversitenin planlanan tarihleri; program tablosuna göre bitiş 15 Temmuz ya da 31 Ağustos",
+      "sourceName": "Universität Mannheim, Application Deadlines",
+      "sourceUrl": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+      "quote": "The application deadline for our bachelor's programs for the fall semester 2027/2028 is planned to start on 1 June and end on 15 July / 31 August 2027.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-fall",
+      "label": "Master, 2027/28 güz dönemi başvuru aralığı",
+      "value": "1 Nisan - 15 Mayıs / 31 Mayıs ya da 15 Temmuz 2027",
+      "validFrom": "bitiş tarihi seçilen programa göre",
+      "sourceName": "Universität Mannheim, Application Deadlines",
+      "sourceUrl": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+      "quote": "The application deadline for the fall semester 2027/2028 will start on 1 April and end on 15 May / 31 May or 15 July 2027 depending on the study program of your interest",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-spring-2027",
+      "label": "Master, 2027 bahar dönemi başvuru aralığı (planlanan; yalnızca bahar girişi olan programlar)",
+      "value": "15 Ekim - 15 Kasım 2026",
+      "validFrom": "üniversitenin planlanan tarihleri, 2027 bahar dönemi",
+      "validUntil": "2026-11-15",
+      "sourceName": "Universität Mannheim, Application Deadlines",
+      "sourceUrl": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+      "quote": "The application deadline for the spring semester 2027 is planned to begin on 15 October and end on 15 November 2026.",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "dorm-places",
+      "label": "Studierendenwerk Mannheim yurt kapasitesi (üniversitenin uluslararası öğrenci sayfası)",
+      "value": "yaklaşık 3.000 oda, 17 yurt",
+      "sourceName": "Universität Mannheim, Housing in Mannheim",
+      "sourceUrl": "https://www.uni-mannheim.de/en/academics/coming-to-mannheim/international-students/prior-to-your-arrival/housing-in-mannheim/",
+      "quote": "The Studierendenwerk Mannheim has about 3,000 fully furnished rooms available in 17 different student residence halls.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "224. sırada (eşit sıra)",
+      "sourceName": "Times Higher Education, University of Mannheim profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-mannheim",
+      "quote": "World University Rankings 2027 =224th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "qs-social-sciences-2026",
+      "label": "QS konu sıralaması 2026, Social Sciences and Management (üniversitenin sıralamalar sayfası)",
+      "value": "dünyada 105. sırada",
+      "sourceName": "Universität Mannheim, Rankings",
+      "sourceUrl": "https://www.uni-mannheim.de/en/about/profile/rankings/",
+      "quote": "In the “Social Sciences and Management” category, the University of Mannheim ranks 105th worldwide.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-business-2026",
+      "label": "THE konu sıralaması 2026, işletme ve iktisat",
+      "value": "33. sırada",
+      "sourceName": "Times Higher Education, University of Mannheim profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-mannheim",
+      "quote": "Business and Economics 2026 33rd",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-psychology-2026",
+      "label": "THE konu sıralaması 2026, psikoloji",
+      "value": "73. sırada",
+      "sourceName": "Times Higher Education, University of Mannheim profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-mannheim",
+      "quote": "Psychology 2026 73rd",
+      "checked": "2026-11-12"
+    }
+  ]
+}

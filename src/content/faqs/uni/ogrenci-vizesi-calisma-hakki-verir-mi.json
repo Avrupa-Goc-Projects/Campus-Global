@@ -1,0 +1,10 @@
+{
+  "q": "Öğrenci vizesi çalışma hakkı verir mi?",
+  "a": "Evet, ama sınırlı. Avustralya öğrenci vizesiyle ders dönemlerinde, sınav haftaları dahil, iki haftada en fazla 48 saat çalışabilirsin; planlı dönem aralarında saat sınırı yok. Koşullar kişiye göre değişebildiği için kendi çalışma hakkını VEVO’dan ya da vize onay mektubundan kontrol et.",
+  "scope": [
+    "/universite/avustralya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

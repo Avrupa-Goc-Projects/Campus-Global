@@ -1,0 +1,10 @@
+{
+  "q": "Work and Travel ücretleri hangi kalemlerden oluşur?",
+  "a": "Program paketi, vize başvuru harcı ve SEVIS ödemesi, uçuş, konaklama (depozito ve ilk kira modele göre), yaşam ve ulaşım giderleri ile ilk haftalar için nakit tampon ayrı kalemlerdir. Vize harcı ve SEVIS program ücretinden ayrı olabilir. Paketin kapsamı sponsora göre değişir; sözleşmedeki dahil, opsiyonel ve iade edilebilir alanlar ayrı okunmalıdır.",
+  "scope": [
+    "/work-and-travel/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-10"
+}

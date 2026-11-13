@@ -1,0 +1,40 @@
+{
+  "campus": "global-village-calgary",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Global Village, Adult Fees 2026 Victoria & Calgary (fiyat kitapçığı, güncelleme 14 Nisan 2026): Tuition sayfası ve Accommodation sayfası, Calgary sütunu",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 175 }],
+  "weeklyFees": [{ "label": "Materyal ve teknoloji ücreti (GV Online öğrenme lisansı dahil)", "amount": 15 }],
+  "accommodation": [
+    { "type": "Aile yanı, 18 yaş ve üstü, tek kişilik oda, tam pansiyon", "perWeek": 305 },
+    { "type": "Aile yanı, 18 yaş ve üstü, tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 290 },
+    { "type": "Premium aile yanı, özel banyolu tek oda, tam pansiyon, 25 yaş ve üstü", "perWeek": 360 },
+    { "type": "Yemeksiz tek oda (self-catering roomstay), 25 yaş ve üstü", "perWeek": 225 }
+  ],
+  "courses": [
+    {
+      "course": "General English Standard (haftada 20 ders, Pzt-Cum 08.45-12.20)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 395 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 375 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 355 }
+      ]
+    },
+    {
+      "course": "General English Intensive (haftada 25 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 415 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 390 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 375 }
+      ]
+    },
+    {
+      "course": "General English Super Intensive (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 440 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 415 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 395 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+---
+// Mini logo mark of a process step (gen-c/process.py, mock index.html step-mark SVGs).
+// viewBox 84 72 332 356: dashed slots underneath, then pieces 1..n filled; the newest piece
+// carries `is-new` and its offset (--dx/--dy) for the assembly animation (assembly.ts).
+// Step 5 adds the charcoal dot and the `step-mark--done` class. Colours come from cg-extra.css.
+interface Props {
+  /** 1-based step number. */
+  step: number;
+}
+
+const PIECES = [
+  { cls: 'p1', points: '250,81 94,165.5 250,249.5', dx: -40, dy: -60 },
+  { cls: 'p2', points: '94,165.5 94,334.5 250,249.5', dx: -70, dy: 0 },
+  { cls: 'p3', points: '94,334.5 250,418 250,249.5', dx: -40, dy: 60 },
+  { cls: 'p4', points: '250,418 406,334.5 250,249.5', dx: 40, dy: 60 },
+];
+const { step } = Astro.props;
+const done = step >= 5;
+const shown = PIECES.slice(0, Math.min(step, 4));
+const offset = (dx: number, dy: number) => `--i:0;--dx:${dx}px;--dy:${dy}px`;
+---
+<svg class:list={['step-mark', done && 'step-mark--done']} viewBox="84 72 332 356" width="40" height="43" aria-hidden="true" focusable="false"><g class="slots"><polygon points="250,81 94,165.5 250,249.5" /><polygon points="94,165.5 94,334.5 250,249.5" /><polygon points="94,334.5 250,418 250,249.5" /><polygon points="250,418 406,334.5 250,249.5" /><circle cx="328" cy="165.5" r="35" /></g>{shown.map((p, i) => {
+  const isNew = !done && i === shown.length - 1;
+  return isNew
+    ? <polygon class:list={['pc', p.cls, 'is-new']} style={offset(p.dx, p.dy)} points={p.points} />
+    : <polygon class:list={['pc', p.cls]} points={p.points} />;
+})}{done && <circle class="pc pd is-new" style={offset(0, -90)} cx="328" cy="165.5" r="35" />}</svg>

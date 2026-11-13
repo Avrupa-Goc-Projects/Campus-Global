@@ -1,0 +1,10 @@
+{
+  "q": "Studienkolleg sınavı nedir, kaç sınav var?",
+  "a": "İki sınav var: girişte Almanca (ve kursa göre alan dersleri) testi, hazırlık yılının sonunda ise Feststellungsprüfung. Giriş testi Studienkolleg’e kabul için, Feststellungsprüfung lisansa başvurma hakkı için yapılır. İçerik ve tarihler Studienkolleg’e göre değişir.",
+  "scope": [
+    "/universite/almanya/studienkolleg-giris-sinavi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

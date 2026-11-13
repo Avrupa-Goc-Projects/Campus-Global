@@ -1,0 +1,10 @@
+{
+  "q": "CIMEA nedir?",
+  "a": "CIMEA, İtalya’nın diploma tanıma bilgi merkezidir ve ENIC-NARIC ağının İtalya üyesidir. Yabancı diplomalar için karşılaştırılabilirlik ve doğrulama belgeleri düzenler. Bu belgeler kurumları bağlamaz; kabul kararı üniversitenindir.",
+  "scope": [
+    "/universite/italya/dov-cimea/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

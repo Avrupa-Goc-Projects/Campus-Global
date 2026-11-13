@@ -1,0 +1,11 @@
+{
+  "q": "Grup dersi mi özel ders mi seçmeliyim?",
+  "a": "Sosyal pratik, sınıf içi etkileşim ve maliyet dengesi için grup dersi avantajlıdır. Telaffuz, sunum, writing veya sınav hedefi gibi net zayıf alanlar varsa özel ders daha hedefli destek sağlar. Çoğu öğrenci için kombinasyon daha dengelidir.",
+  "scope": [
+    "/dil-okullari/kurslar/birebir/",
+    "/dil-okullari/kurslar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da tıp gibi kontenjanlı bölümlerde YKS puanı sıralamayı belirler mi?",
+  "a": "Büyükelçilik notuna göre bu bölümlerde seçim lise bitirme notu, üniversite sınavı ve varsa üniversite başarısına göre yapılır. Ağırlıkların nasıl hesaplandığı ve yabancı kontenjanı üniversiteden üniversiteye değişebilir; hedef bölümün resmî sayfasına bak.",
+  "scope": [
+    "/universite/almanya/yks-sarti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

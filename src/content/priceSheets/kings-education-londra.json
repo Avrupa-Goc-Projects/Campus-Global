@@ -1,0 +1,55 @@
+{
+  "campus": "kings-education-londra",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Kings Education, Kings English Prices sayfası, Kings Central London bölümü (Tuition, Accommodation, Supplements and other charges tabloları, 2027 sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 85 }],
+  "accommodation": [
+    { "type": "Aile yanı “Host Family 45” (en fazla 45 dakika, 2-3. bölge), tek kişilik oda, yarım pansiyon, 18 yaş ve üzeri (yüksek sezon eki haftada 40 GBP)", "perWeek": 375 },
+    { "type": "Aile yanı “Host Family 45” (en fazla 45 dakika, 2-3. bölge), tek kişilik oda, kahvaltı dahil (bed and breakfast), 18 yaş ve üzeri (yüksek sezon eki haftada 40 GBP)", "perWeek": 345 },
+    { "type": "Aile yanı “Host Family 45” (en fazla 45 dakika, 2-3. bölge), tek kişilik oda, kendi yemeğini yapma, 18 yaş ve üzeri (yüksek sezon eki haftada 40 GBP)", "perWeek": 315 },
+    { "type": "Aile yanı “Host Family 60” (en fazla 60 dakika, 4-5. bölge), tek kişilik oda, yarım pansiyon, 18 yaş ve üzeri (yüksek sezon eki haftada 40 GBP)", "perWeek": 285 },
+    { "type": "Aile yanı “Host Family 60” (en fazla 60 dakika, 4-5. bölge), tek kişilik oda, kahvaltı dahil (bed and breakfast), 18 yaş ve üzeri (yüksek sezon eki haftada 40 GBP)", "perWeek": 260 },
+    { "type": "Aile yanı “Host Family 60” (en fazla 60 dakika, 4-5. bölge), tek kişilik oda, kendi yemeğini yapma, 18 yaş ve üzeri (yüksek sezon eki haftada 40 GBP)", "perWeek": 235 },
+    { "type": "The Stay Club Camden rezidansı (2. bölge), stüdyo, tek kişilik kullanım, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 565 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 385 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 340 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 28 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 475 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 420 }
+      ]
+    },
+    {
+      "course": "IELTS Preparation (haftada 28 ders, 8’i IELTS odaklı)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 475 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 420 }
+      ]
+    },
+    {
+      "course": "Diploma of General English (haftada 20 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 305 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 300 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 295 }
+      ]
+    },
+    {
+      "course": "Diploma of Intensive English (haftada 28 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 365 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 360 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 355 }
+      ]
+    }
+  ]
+}

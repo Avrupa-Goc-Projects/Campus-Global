@@ -1,0 +1,19 @@
+{
+  // Review preview of the Campus Global Astro site (plus the mock directions under their own prefixes).
+  // Served on a kadiray.com subdomain because *.pages.dev / *.workers.dev do not open from Turkish networks.
+  // Static assets, with the /api/lead Worker in sink mode (logs only, no CRM).
+  "name": "campusglobal-onizleme",
+  "main": "../worker/index.ts",
+  "compatibility_date": "2026-10-19",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": { "LEAD_MODE": "sink", "DEPLOY_ENV": "preview" },
+  "routes": [{ "pattern": "campusglobal.kadiray.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

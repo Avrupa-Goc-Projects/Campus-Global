@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da tıp için İngilizce belgesi gerekir mi?",
+  "a": "Semmelweis resmî bir dil belgesi aramaz, seviyeyi sınavda ölçer. Debrecen en az B2 düzeyinde standart bir belge ister; ana dili İngilizce olanlar ve eğitimini İngilizce görenler muaftır. Hedef üniversitenin güncel kuralını ayrıca okumak gerekir.",
+  "scope": [
+    "/universite/macaristan/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

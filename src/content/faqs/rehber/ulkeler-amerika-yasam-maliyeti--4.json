@@ -1,0 +1,10 @@
+{
+  "q": "SEVIS ücreti bütçeye dahil mi?",
+  "a": "Hayır, SEVIS ücreti okul ücretinden ve vize ücretinden ayrıdır. ICE’in yayımladığı tutar F ya da M vizesi için 350 dolardır ve vize başvurusundan önce ödenir.",
+  "scope": [
+    "/ulkeler/amerika/yasam-maliyeti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,11 @@
+{
+  "q": "Çalışma hakkı her öğrenci için aynı mıdır?",
+  "a": "Hayır; pasaport, kurs uzunluğu ve güncel düzenlemelere göre değişir. Resmî göçmenlik kaynakları ve okul öğrenci işleri yönlendirmesi esas alınmalıdır.",
+  "scope": [
+    "/dil-okullari/irlanda/",
+    "/dil-okullari/irlanda/dublin/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

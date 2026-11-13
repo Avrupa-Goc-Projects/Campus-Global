@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da dil okulundan üniversiteye geçebilir miyim?",
+  "a": "Mümkün olabilir, ama kabul kararını üniversite verir. İngilizce yürütülen lisans programlarında hangi dil belgesinin ve skorun kabul edildiğini hedef üniversitenin sayfasından teyit et.",
+  "scope": [
+    "/dil-okullari/polonya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

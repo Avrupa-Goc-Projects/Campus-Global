@@ -1,0 +1,56 @@
+{
+  "topic": "niyet-mektubu",
+  "title": "Niyet mektubu (motivasyon mektubu, statement of purpose, personal statement): resmî uzunluk ve değerlendirme örnekleri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "ucas-total-chars",
+      "label": "UCAS personal statement: üç sorunun toplam karakter sınırı (boşluklar dahil)",
+      "value": "4.000 karakter",
+      "amount": 4000,
+      "unit": "characters",
+      "sourceName": "UCAS, How to write your personal statement",
+      "sourceUrl": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement",
+      "quote": "The 4,000 overall character limit (including spaces) remains the same, as does what you're expected to include.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ucas-min-chars",
+      "label": "UCAS personal statement: her cevap için en az karakter",
+      "value": "350 karakter",
+      "amount": 350,
+      "unit": "characters",
+      "sourceName": "UCAS, How to write your personal statement",
+      "sourceUrl": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement",
+      "quote": "Each answer will have a minimum character count of 350 characters, which is clearly labelled on the question boxes",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tum-default-length",
+      "label": "TUM başvuru belgeleri rehberi: statement of purpose için genel uzunluk önerisi",
+      "value": "genellikle bir sayfadan uzun değil",
+      "sourceName": "TUM, Style guide for application documents",
+      "sourceUrl": "https://www.tum.de/en/studies/application/application-info-portal/document-requirements/tum-style-guide",
+      "quote": "A statement of purpose should generally be no longer than one page .",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tum-physics-length",
+      "label": "TUM Fizik yüksek lisans: motivasyon mektubu uzunluğu",
+      "value": "en fazla iki sayfa (400 ile 800 kelime)",
+      "sourceName": "TUM School of Natural Sciences, Application Requirements and Procedure for the Master Programs in Physics",
+      "sourceUrl": "https://academics.nat.tum.de/en/msc/ph/apply",
+      "quote": "Describe in not more than two pages (400 to 800 words) your reasons for the choice of the desired physics master's program at TUM",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tum-physics-grading",
+      "label": "TUM Fizik yüksek lisans: motivasyon mektubunun puanlanması",
+      "value": "iki komisyon üyesi tarafından ayrı ayrı 0-20 puan",
+      "sourceName": "TUM School of Natural Sciences, Application Requirements and Procedure for the Master Programs in Physics",
+      "sourceUrl": "https://academics.nat.tum.de/en/msc/ph/apply",
+      "quote": "The letter of motivation is graded on a scale from 0 to 20 (maximum value) independently by two members of the committee.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

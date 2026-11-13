@@ -1,0 +1,10 @@
+{
+  "q": "Almanya NC hesaplama nasıl yapılır?",
+  "a": "Alman notu, KMK kararındaki modifiye Bayern formülüyle hesaplanır: 1 + 3 × (Nmax − Nd) / (Nmax − Nmin). Nmax not sistemindeki en iyi not, Nmin geçme notu, Nd senin ortalamandır. Araç bu üç sayıyı alır ve sonucu virgülden sonra tek basamakla gösterir.",
+  "scope": [
+    "/araclar/nc-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

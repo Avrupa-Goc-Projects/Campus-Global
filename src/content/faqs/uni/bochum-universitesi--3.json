@@ -1,0 +1,10 @@
+{
+  "q": "Bochum Üniversitesi’nde İngilizce bölüm var mı?",
+  "a": "Evet, ağırlıklı olarak master düzeyinde. İngilizce master programları için Almanca belgesi gerekmiyor ama İngilizce yeterlik belgesi isteniyor; lisans ve devlet sınavı programları için ise Almanca belgesi gerekiyor.",
+  "scope": [
+    "/universite/almanya/bochum-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

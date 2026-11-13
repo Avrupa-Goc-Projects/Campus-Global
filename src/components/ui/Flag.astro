@@ -1,0 +1,15 @@
+---
+// Country flag in the mock's own markup (flag-icons 1x1 set, vendored in src/styles/flags.css).
+// round: destination tiles, `.flag-round` (40px circle). chip: ticker and proof strip, `.cg-flag` (20px).
+import { isFlagCode, type FlagCode } from './flag-codes';
+
+interface Props {
+  code: FlagCode;
+  variant?: 'round' | 'chip';
+  class?: string;
+}
+
+const { code, variant = 'round', class: className } = Astro.props;
+if (!isFlagCode(code)) throw new Error(`Unknown flag code: ${String(code)}`);
+---
+<span class:list={['fi', 'fis', variant === 'round' ? 'flag-round' : 'cg-flag', `fi-${code}`, className]} aria-hidden="true"></span>

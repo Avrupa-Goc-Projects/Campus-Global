@@ -1,0 +1,22 @@
+{
+  "id": "navitas-gold-coast",
+  "school": "navitas",
+  "country": "avustralya",
+  "city": "gold-coast",
+  "cityName": "Gold Coast",
+  "address": "International Building (G52), Griffith University Gold Coast, Parklands Drive, Southport QLD 4215, Avustralya",
+  "pricesUrl": "https://www.navitasenglish.edu.au/apply/fees/",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "AUD",
+  "validityNote": "Okul GELI için 2026 ve 2027 tablolarını yan yana yayımlıyor ve GELI bloğunda hangisinin başvuru, hangisinin başlangıç tarihine göre uygulandığını yazmıyor. Aynı sayfada Sydney ve Perth için 2026 ücretlerinin 31 Aralık 2026’ya kadar yapılan başvurulara uygulandığı yazıyor; 2026 içinde başvurursan GELI’nin 2026 tablosu (kayıt 230 AUD, ders 25 haftaya kadar 470 AUD, 26 hafta ve üzeri 440 AUD) geçerli olabilir. Hangi tablonun uygulanacağını okuldan yazılı teyit et.",
+  "notes": [
+    "Okulun Navitas sitesindeki Griffith English Language Institute (GELI) bloğu tutarları yalnızca “$” ile yazıyor. GELI’nin kendi sitesi (griffithenglish.edu.au) ücretlerin Avustralya doları olduğunu, konaklama PDF’i ise “AUD$” yazdığını söylüyor, bu yüzden AUD girildi. Tutarlar haftalık ve kişi başıdır. Ekim 2026’dan itibaren GELI’nin İngilizce programlarını Griffith Üniversitesi adına Navitas English veriyor.",
+    "Ders ücreti tablosu Brisbane ve Gold Coast için ortaktır; okul iki şube için ayrı ders ücreti yazmıyor. 2026 tablosu da blokta duruyor: kayıt ücreti 230 AUD, ders ücreti 25 haftaya kadar haftada 470 AUD, 26 hafta ve üzeri haftada 440 AUD, materyal haftada 20 AUD (20 hafta ve üzeri toplam 400 AUD). Tabloda 2027 kullanıldı; okulun takviminde 2026’dan geriye yalnızca 16 Kasım başlangıcı kalıyor, 2027’de ise 4 Ocak ve 8 Şubat’tan itibaren her pazartesi başlangıç var.",
+    "Genel İngilizce 1-60 hafta sürüyor ve haftalık ücret toplam kayıtlı haftaya göre düşüyor: 1-10 hafta 512 AUD, 11-30 hafta 490 AUD, 31 hafta ve üzeri 480 AUD. Academic English için okul süre belirtmeden haftada 512 AUD yazıyor. Her seviye 10 hafta sürdüğü ve dört seviye olduğu için tabloda 40 haftaya kadar gösterildi; bu üst sınır bizim çıkarımımız.",
+    "Okulun ücret başlığında IELTS ve Cambridge hazırlığı da geçiyor, fakat Navitas’ın GELI kurs sayfaları ve takvimi Gold Coast için yalnızca General English ve Academic English’i listeliyor; tabloda da yalnızca bunlar var. GELI’nin kendi sitesi IELTS ve Cambridge hazırlık sayfalarını göstermeye devam ediyor, bu kursları almak istersen okula yazılı sor. Blokta haftada 437 AUD’lik bir “Part-time” satırı da var, ama hangi kursa ait olduğu ve ders saati yazılmadığı için tabloya alınmadı.",
+    "Kayıt ücreti 250 AUD (2027 tablosu) ve toplamdadır. Materyal ücreti haftada 20 AUD; hesaplayıcı bunu hafta sayısıyla çarpıp 20. haftada durdurur, çünkü okul 20 hafta ve üzeri için toplam 400 AUD yazıyor.",
+    "Konaklama tutarları GELI’nin konaklama PDF’inin Gold Coast sütunundandır ve 1 Ocak 2027’den itibaren başlayan kalışlar için geçerlidir. Gold Coast’ta aile yanı Brisbane’den haftada 10 AUD pahalı. Standart aile yanı okulun sitesine göre yarım pansiyon (hafta içi kahvaltı ve akşam yemeği, hafta sonu üç öğün) ve kablosuz internet içeriyor, okula ortalama 60 dakika yol var; VIP seçenek özel banyo ekliyor. Kendi yemeğini yapacağın aile yanı PDF’te Gold Coast için “N/A”, yani yok. Ortak konaklama için fiyat yazılmamış, talep üzerine düzenleniyor.",
+    "Toplamda olmayan kalemler: yerleştirme ücreti 390 AUD, havalimanı transferi tek yön 180 AUD, 18 yaş altı için haftada 65 AUD (PDF’te “Under 18 career”, günlük 10 AUD) ve özel diyet için Gold Coast’ta haftada 75 AUD. Okul, tercih formunun ve tam ödemenin kalıştan en az 4 hafta önce kendisine ulaşması gerektiğini yazıyor. Zorunlu OSHC sağlık sigortası ayrı bir sayfada anlatılıyor ve bu fiyatlara dahil değil."
+  ]
+}

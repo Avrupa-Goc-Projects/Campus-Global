@@ -1,0 +1,10 @@
+{
+  "q": "Danimarka’da asgari ücret var mı?",
+  "a": "Hayır, Danimarka’da kanunla belirlenmiş bir asgari ücret yok. Eurostat 1 Temmuz 2026 itibarıyla ulusal asgari ücret olmadığını, asgari ücretlerin belirli sektörler için toplu sözleşmelerle konduğunu yazıyor; Çalışma Bakanlığı da ücretin kural olarak toplu sözleşmeyle ya da bireysel anlaşmayla belirlendiğini belirtiyor.",
+  "scope": [
+    "/ulkeler/danimarka/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

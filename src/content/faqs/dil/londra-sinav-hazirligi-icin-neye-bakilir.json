@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da sınav hazırlığı için neye bakmalıyım?",
+  "a": "Sınav hedefin varsa sınav merkezi ve deneme sınavı programı değerlendirmeye eklenmeli. Tarihi kurs bitişine kilitlemeden önce merkez kontenjanını kontrol etmek gerekir.",
+  "scope": [
+    "/dil-okullari/ingiltere/londra/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

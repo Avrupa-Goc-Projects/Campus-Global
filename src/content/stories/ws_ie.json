@@ -1,0 +1,44 @@
+{
+  "key": "ws_ie",
+  "sub": "İrlanda, Work & Study",
+  "place": "İrlanda",
+  "flag": "ie",
+  "railLabel": "İrlanda",
+  "railSub": "Work & Study",
+  "homeOrder": null,
+  "formProgram": "ws",
+  "formCountry": "İrlanda",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-ie2.jpg",
+      "alt": "Örnek görsel: Renkli bayraklarla süslü, kafeleri olan tarihi bir sokak",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-ie1.jpg",
+      "alt": "Örnek görsel: Gün batımında Dublin’de Ha’penny Köprüsü ve Liffey Nehri",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: okul, konaklama ve çalışma planı]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-ie3.jpg",
+      "alt": "Örnek görsel: Sütunlu tarihi bir bina ve önündeki çimenlik",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

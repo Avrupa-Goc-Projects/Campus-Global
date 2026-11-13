@@ -1,0 +1,48 @@
+{
+  "key": "ie_dil",
+  "sub": "İrlanda, dil okulu",
+  "place": "İrlanda",
+  "flag": "ie",
+  "railLabel": "İrlanda",
+  "railSub": "Dil okulu",
+  "homeOrder": 6,
+  "formProgram": "dil",
+  "formCountry": "İrlanda",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-ie1.jpg",
+      "alt": "Örnek görsel: Gün batımında Dublin’de Ha’penny Köprüsü ve Liffey Nehri",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "sampleText": "Dublin dışında bir şehir seçmek aklıma gelmemişti.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-ie2.jpg",
+      "alt": "Örnek görsel: Renkli bayraklarla süslü, kafeleri olan tarihi bir sokak",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: dil okulu, konaklama ve vize adımları]",
+      "sampleText": "Okul, konaklama ve vize evrakı tek takvimde toplandı.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-ie3.jpg",
+      "alt": "Örnek görsel: Sütunlu tarihi bir bina ve önündeki çimenlik",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "sampleText": "Sabah ders, akşam şehir; İngilizcem her gün ilerliyor.",
+      "end": true
+    }
+  ],
+  "sampleMention": "Burak Y., 22, Antalya",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

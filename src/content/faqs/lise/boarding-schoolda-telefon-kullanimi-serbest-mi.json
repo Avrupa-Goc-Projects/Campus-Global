@@ -1,0 +1,10 @@
+{
+  "q": "Boarding school’da telefon kullanımı serbest mi?",
+  "a": "Telefon ve dijital cihaz kullanımı okul politikasına göre değişir. Bazı okullar özellikle küçük yaş gruplarında akşam saatlerinde telefonları sınırlandırabilir. Ailelerin bu kuralları başvuru öncesinde net biçimde okuması gerekir.",
+  "scope": [
+    "/lise/yatili-okullar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

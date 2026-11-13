@@ -1,0 +1,52 @@
+---
+// Generic content route (plan 9.2, WP-08): every `pages` entry whose template has no dedicated page
+// file and that passes the gates (getBuiltPages: dataGaps drop a page in production). Dedicated
+// files own T01 (/), T10/T10H (/araclar/), T11/T11H (/ofisler/), T12 and T13 (core and utility
+// pages); T14 (campus page) and T15 (school lists) come from the school database through one `pages`
+// file per URL. `prerenderConflictBehavior: 'error'` fails the build if a path is claimed twice.
+// params.slug = path without the outer slashes ("/dil-okullari/malta/" -> "dil-okullari/malta").
+import type { GetStaticPaths } from 'astro';
+import LineHubPage from '@/templates/LineHubPage.astro';
+import DetailPage from '@/templates/DetailPage.astro';
+import PricePage from '@/templates/PricePage.astro';
+import GuidePage from '@/templates/GuidePage.astro';
+import ExamPage from '@/templates/ExamPage.astro';
+import SchoolPage from '@/templates/SchoolPage.astro';
+import SchoolListPage from '@/templates/SchoolListPage.astro';
+import { applyPageGates, getBuiltPages } from '@/lib/gates';
+import { SLUG_TEMPLATES, type PageEntry } from '@/templates/page-data';
+
+export const getStaticPaths = (async () => {
+  await applyPageGates();
+  const routed = new Set<string>(SLUG_TEMPLATES);
+  const pages = await getBuiltPages();
+  return pages
+    .filter((entry) => routed.has(entry.data.template))
+    .map((entry) => {
+      const slug = entry.data.path.slice(1, -1);
+      return { params: { slug: slug === '' ? undefined : slug }, props: { entry } };
+    });
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: PageEntry;
+}
+
+const { entry } = Astro.props;
+const COMPONENTS = {
+  T02: LineHubPage,
+  T03H: LineHubPage,
+  T03: DetailPage,
+  T04: DetailPage,
+  T05: DetailPage,
+  T07: DetailPage,
+  T06: PricePage,
+  T08: ExamPage,
+  T09: GuidePage,
+  T14: SchoolPage,
+  T15: SchoolListPage,
+} as const;
+const Template = COMPONENTS[entry.data.template as keyof typeof COMPONENTS];
+if (!Template) throw new Error(`[...slug]: no template for ${entry.data.template} (${entry.data.path})`);
+---
+<Template entry={entry} />

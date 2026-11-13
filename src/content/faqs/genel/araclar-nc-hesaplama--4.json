@@ -1,0 +1,10 @@
+{
+  "q": "Bu sonuç benim NC puanım mı, kabul alır mıyım?",
+  "a": "Hayır. Sonuç yalnızca notunun Alman ölçeğindeki karşılığıdır. NC sınırı her dönem programa göre değişir ve bazı programlar ek ölçüt arar. Araç kabul, burs ya da vize hakkında bir şey söylemez.",
+  "scope": [
+    "/araclar/nc-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Lise mezunu Almanya’ya gidebilir mi?",
+  "a": "Evet, lise mezunu Almanya’da lisans başvurusu yapabilir. Alman Büyükelçiliği’nin bilgi notuna göre 12 yıllık genel lise mezunları, YKS’de notta belirtilen puanı aşıp Türkiye’de bir yükseköğretim programına yerleştiklerini belgelerse, yerleştikleri ya da benzer bir dalda doğrudan kabul edilebilir. Bunu sağlamayanlar için DAAD Studienkolleg yolunu gösteriyor. Nihai karar hedef üniversitenindir.",
+  "scope": [
+    "/universite/almanya/lise-mezunu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "iels-sliema",
+  "school": "iels",
+  "country": "malta",
+  "city": "sliema",
+  "cityName": "Sliema",
+  "address": "20 Mattew Pulis Street, Sliema SLM 3052, Malta",
+  "pricesUrl": "https://www.iels.school/_files/ugd/85ca0e_9c5a593aa85f4df4a671fa6e728ffb7a.pdf",
+  "pricesChecked": "2026-11-10",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır, euro cinsindendir ve vergileri içerir (okulun listesi böyle yazıyor). Bir ders 45 dakikadır.",
+    "21 Haziran - 3 Eylül 2027 arasında 1-7 haftalık kurslara haftada €50 yüksek sezon ek ücreti eklenir; bu tutar tabloya eklenmedi.",
+    "Ders kitabı ve materyal için okul her 8 haftalık çalışma başına €35 yazıyor; konaklama istersen €30 konaklama yerleştirme ücreti de var. İkisi de hesaplayıcının toplamına dahil değil.",
+    "Konaklama tutarları okulun “1-7 weeks” ve “8+ weeks” sütunlarından girildi; hesaplayıcı seçtiğin süreye uyan sütunu kullanır (örneğin Days Inn otel odası, çift kişilik: 1-7 hafta €266, 8 hafta ve üzeri €252). 29 Mayıs - 5 Eylül arasında yüksek sezon ek ücreti uygulanır.",
+    "Days Inn ve IELS Lodge fiyatları yalnızca odadır: kahvaltı haftada €63, akşam yemeği haftada €168 ek ücretlidir. Tabloya alınmayan seçenekler: Days Inn stüdyo (çift kişilik €308, tek kişilik €490) ve Executive Host Home (tek kişilik, özel banyo €525). Aile yanı yarım pansiyondur.",
+    "Business English için okul yalnızca 1-7 hafta sütununa tutar yazıyor; daha uzun süreler için listede tutar yok. Tamamlayıcı kurslar, Cambridge hazırlık, öğretmen yetiştirme ve özel ders programları tabloya alınmadı.",
+    "Konaklayanlardan gecelik €1,5 çevre vergisi alınır, kişi başı en fazla €22,5.",
+    "Okulun 2026 fiyat listesi de yayında; bu sayfadaki tutarlar 2027 listesine aittir."
+  ]
+}

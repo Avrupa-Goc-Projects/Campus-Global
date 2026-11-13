@@ -1,0 +1,10 @@
+{
+  "q": "Sadece İngilizce ile Almanya’da okumak mümkün mü?",
+  "a": "Evet, İngilizce yürütülen programlarda mümkün. Bu programlar Almanca belge yerine genellikle IELTS ya da TOEFL gibi bir İngilizce yeterlilik belgesi ister; TestDaF ve DSH ise Almanca yürütülen programlar içindir. Kabul edilen belgeyi ve skoru hedef programın sayfasından kontrol et.",
+  "scope": [
+    "/sinavlar/testdaf-dsh/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

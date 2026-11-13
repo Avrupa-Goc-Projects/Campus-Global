@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da devlet üniversitesine başvuru için ücret ödenir mi?",
+  "a": "Kanala göre değişir. uni-assist üzerinden başvuruda ilk program için 75, her ek program için 30 euro değerlendirme ücreti vardır. Doğrudan başvuruda ayrı bir ücret olup olmadığını ve güncel tutarı üniversitenin başvuru sayfasından kontrol et.",
+  "scope": [
+    "/universite/almanya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "st-giles-londra",
+  "school": "st-giles",
+  "country": "ingiltere",
+  "city": "londra",
+  "cityName": "Londra",
+  "address": "154 Southampton Row, London WC1B 5JX, İngiltere",
+  "pricesUrl": "https://www.stgiles-international.com/wp-content/uploads/2026/11/2027-CDP-06-Nov-2026_compressed.pdf",
+  "pricesChecked": "2026-11-10",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır; bir ders 50 dakikadır.",
+    "21 Haziran - 20 Ağustos arasında bu kursların hepsine haftalık £31 yüksek sezon ek ücreti eklenir.",
+    "Konaklama tutarları sezon dışı haftalık fiyatlardır. 20 Haziran - 22 Ağustos arasında daha yüksektir (örneğin aile yanı, yarım pansiyon, tek kişilik oda £323).",
+    "Konaklama istersen okul £52 tutarında ayrı bir konaklama yerleştirme ücreti alır; bu tutar hesaplayıcının toplamına dahil değildir.",
+    "Ders kitapları ayrıca satın alınır (kitap başına yaklaşık £35-£50).",
+    "Sabit başlangıç tarihli Cambridge sınav hazırlığı, Pre-A1 başlangıç kursu, birebir ve Platinum programlar bu tabloya alınmadı."
+  ]
+}

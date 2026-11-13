@@ -1,0 +1,10 @@
+{
+  "q": "Çekya’da tıp için giriş sınavı var mı?",
+  "a": "Evet, fakülteler kendi sınavını yapar. Charles 1. Tıp Fakültesi’nde yazılı test (biyoloji, kimya, genel fen) ve çevrimiçi mini mülakatlar vardır; Masaryk’ta kimya, biyoloji ve fizik testleri uygulanır. Biçim ve tarihler her yıl yeniden duyurulur.",
+  "scope": [
+    "/universite/cekya/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

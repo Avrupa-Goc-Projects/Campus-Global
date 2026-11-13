@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışında lise eğitimine hangi yaşta başlanabilir?",
+  "a": "Başlangıç yaşı ülkeye, okul türüne ve öğrencinin akademik geçmişine göre değişir. Birçok aile lise başlangıcı veya lise ortası dönemi değerlendirir; yatılı okullarda ise öğrencinin sosyal olgunluğu, dil seviyesi ve aileden ayrı yaşama hazırlığı mutlaka birlikte ele alınmalıdır.",
+  "scope": [
+    "/lise/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

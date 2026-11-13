@@ -1,0 +1,52 @@
+{
+  "key": "gb_yl",
+  "sub": "İngiltere, yüksek lisans",
+  "place": "İngiltere",
+  "flag": "gb",
+  "railLabel": "İngiltere",
+  "railSub": "Yüksek lisans",
+  "homeOrder": null,
+  "formProgram": "yl",
+  "formCountry": "İngiltere",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-gb1.jpg",
+      "alt": "Örnek görsel: Londra’da Millennium Köprüsü’nde sırt çantalı bir öğrenci",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "sampleText": "Hangi programın bana uyduğunu bilmiyordum açıkçası.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb2.jpg",
+      "alt": "Örnek görsel: Kalabalık bir kütüphane okuma salonunda çalışan öğrenciler",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: IELTS hedefi, başvuru ve essay turları]",
+      "sampleText": "Essay taslaklarımı birkaç tur birlikte toparladık.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb3.jpg",
+      "alt": "Örnek görsel: Londra’da kırmızı çift katlı otobüs ve Big Ben",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "sampleText": "Kabul mektubu geldiğinde vize listem zaten hazırdı.",
+      "end": true
+    }
+  ],
+  "card": {
+    "quote": "[veri: öğrenci yorumu]",
+    "byline": "[veri: öğrenci adı, yaşı, şehri]"
+  },
+  "sampleMention": "Mert A., 24, Ankara",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

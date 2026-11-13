@@ -1,0 +1,226 @@
+{
+  "topic": "rwth-aachen-bilgi",
+  "title": "RWTH Aachen: başvuru dönemleri, dil şartları, program sayısı ve sıralama",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "master-window-winter-non-eu",
+      "label": "Master (NC’siz), kış yarıyılı başvuru dönemi, AB dışı ülkeler",
+      "value": "1 Aralık - 1 Mart",
+      "sourceName": "RWTH Aachen, Application and Enrollment Deadlines",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bsottx/lidx/1/",
+      "quote": "Other Countries : December 1 until March 1",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "master-window-summer-non-eu",
+      "label": "Master (NC’siz), yaz yarıyılı başvuru dönemi, AB dışı ülkeler",
+      "value": "1 Haziran - 1 Eylül",
+      "sourceName": "RWTH Aachen, Application and Enrollment Deadlines",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bsottx/lidx/1/",
+      "quote": "Other Countries: June 1 until September 1",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-window-winter-open",
+      "label": "Lisans (NC’siz), kış yarıyılı başvuru dönemi",
+      "value": "1 Mayıs - 20 Ekim",
+      "sourceName": "RWTH Aachen, Application and Enrollment Deadlines",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bsottx/lidx/1/",
+      "quote": "May 1 until October 20",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-window-winter-nc",
+      "label": "Lisans (NC’li), kış yarıyılı başvuru dönemi",
+      "value": "1 Mayıs - 15 Temmuz",
+      "sourceName": "RWTH Aachen, Application and Enrollment Deadlines",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bsottx/lidx/1/",
+      "quote": "May 1 until July 15",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "courses-of-study",
+      "label": "RWTH’nin kendi sayfasında program sayısı",
+      "value": "yaklaşık 190 program",
+      "amount": 190,
+      "sourceName": "RWTH Aachen, Degree Programs",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/efv/lidx/1",
+      "quote": "With about 190 courses of study, the ten RWTH Aachen faculties",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-grade",
+      "label": "Lisans için denklik notu şartı (Alman notu olarak)",
+      "value": "2,5 ya da daha iyi",
+      "amount": 2.5,
+      "sourceName": "RWTH Aachen, Admission Requirements for International Bachelor and Staatsexamen Applicants",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/drar/lidx/1",
+      "quote": "The overall average grade of your HZB must be at least equivalent to the German grade 2.5.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-german",
+      "label": "Lisans için Almanca düzeyi (kayıt sırasında)",
+      "value": "Almanca C1",
+      "sourceName": "RWTH Aachen, Admission Requirements for International Bachelor and Staatsexamen Applicants",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/drar/lidx/1",
+      "quote": "RWTH currently only offers Bachelor and Staatsexamen courses of study in German. You must therefore provide proof of German language skills at C1 level when you enroll.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "german-dsh",
+      "label": "Almanca programlar için kabul edilen DSH",
+      "value": "DSH-2",
+      "sourceName": "RWTH Aachen, Language requirements (PDF)",
+      "sourceUrl": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+      "quote": "a) Certificate of the German Language Examination for university entrance for foreign applicants (DSH), stage 2",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "german-testdaf",
+      "label": "Almanca programlar için kabul edilen TestDaF",
+      "value": "TestDaF, her bölümde 4",
+      "sourceName": "RWTH Aachen, Language requirements (PDF)",
+      "sourceUrl": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+      "quote": "b) TestDaF (in all four sections at level 4 minimum)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-b2-ielts",
+      "label": "İngilizce B2 için kabul edilen IELTS (en düşük)",
+      "value": "IELTS 6,0",
+      "amount": 6,
+      "sourceName": "RWTH Aachen, Language requirements (PDF)",
+      "sourceUrl": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+      "quote": "b) IELTS test with a score of at least 6.0",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-b2-toefl",
+      "label": "İngilizce B2 için kabul edilen TOEFL (en düşük)",
+      "value": "TOEFL iBT 90",
+      "amount": 90,
+      "sourceName": "RWTH Aachen, Language requirements (PDF)",
+      "sourceUrl": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+      "quote": "a) Test of English as Foreign Language (TOEFL) Internet-based Test (IBT) with a result of at least 90 points or a total score of 4,5",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-c1-ielts",
+      "label": "İngilizce C1 isteyen programlarda kabul edilen IELTS (en düşük)",
+      "value": "IELTS 7,0",
+      "amount": 7,
+      "sourceName": "RWTH Aachen, Language requirements (PDF)",
+      "sourceUrl": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+      "quote": "b) IELTS test with a score of at least 7.0",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-c1-toefl",
+      "label": "İngilizce C1 isteyen programlarda kabul edilen TOEFL (en düşük)",
+      "value": "TOEFL iBT 100",
+      "amount": 100,
+      "sourceName": "RWTH Aachen, Language requirements (PDF)",
+      "sourceUrl": "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1",
+      "quote": "a) Test of English as Foreign Language (TOEFL) Internet-based Test (IBT) with a result of at least 100 points or a total score of 5",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ftba-places",
+      "label": "FTBA programında 2027/28 kış yarıyılı için ayrılan yer",
+      "value": "en çok 60 kontenjan",
+      "amount": 60,
+      "sourceName": "RWTH Aachen, Information for Prospective FTBA Students",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bmtbkf/lidx/1/",
+      "quote": "RWTH Aachen University is offering up to 60 admissions for the 2027/28 winter semester as part of the FTBA mentoring program.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ftba-testas",
+      "label": "FTBA için Almanca TestAS puanı (mühendislik ya da matematik, bilişim, doğa bilimleri modülü)",
+      "value": "yüzde 80 ile 100 arası",
+      "sourceName": "RWTH Aachen, Information for Prospective FTBA Students",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bmtbkf/lidx/1/",
+      "quote": "You have taken the TestAS in German and scored between 80 and 100 percent on the engineering or mathematics/computer science/natural sciences modules.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ftba-german-level",
+      "label": "FTBA için istenen Almanca düzeyi",
+      "value": "B1.2 ile C1 arası",
+      "sourceName": "RWTH Aachen, Information for Prospective FTBA Students",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bmtbkf/lidx/1/",
+      "quote": "You have very good German language skills (B1.2 to C1).",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ftba-deadline",
+      "label": "FTBA başvurusu, 2027/28 kış yarıyılı için son gün (diğer adaylar)",
+      "value": "31 Mayıs 2027’ye kadar",
+      "sourceName": "RWTH Aachen, Information for Prospective FTBA Students",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/bmtbkf/lidx/1/",
+      "quote": "Other applicants: May 31, 2027",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "new-students-winter",
+      "label": "RWTH’nin her kış yarıyılında karşıladığı yeni öğrenci sayısı",
+      "value": "9.000’den fazla yeni öğrenci",
+      "amount": 9000,
+      "sourceName": "RWTH Aachen, Wohnen in Aachen (Housing)",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/egp/lidx/1",
+      "quote": "Each winter semester, RWTH welcomes over 9,000 new students, as well as hundreds of new employees and visiting researchers.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "housing-lead-time",
+      "label": "RWTH’nin önerdiği konut arama süresi",
+      "value": "varıştan 2-3 ay önce",
+      "sourceName": "RWTH Aachen, Wohnen in Aachen (Housing)",
+      "sourceUrl": "https://www.rwth-aachen.de/go/id/egp/lidx/1",
+      "quote": "We strongly recommend starting your housing search 2-3 months before your planned arrival.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "90. sırada",
+      "amount": 90,
+      "sourceName": "Times Higher Education, RWTH Aachen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/rwth-aachen-university",
+      "quote": "90th in World University Rankings 2027",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "qs-2027",
+      "label": "QS Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "104. sırada",
+      "amount": 104,
+      "sourceName": "QS TopUniversities, RWTH Aachen profili",
+      "sourceUrl": "https://www.topuniversities.com/universities/rwth-aachen-university",
+      "quote": "It is ranked #104 in QS World University Rankings 2027.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-engineering-2026",
+      "label": "THE konu sıralaması 2026, mühendislik",
+      "value": "35. sırada",
+      "amount": 35,
+      "sourceName": "Times Higher Education, RWTH Aachen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/rwth-aachen-university",
+      "quote": "Engineering 2026 35th",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-computer-science-2026",
+      "label": "THE konu sıralaması 2026, bilgisayar bilimleri",
+      "value": "62. sırada",
+      "amount": 62,
+      "sourceName": "Times Higher Education, RWTH Aachen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/rwth-aachen-university",
+      "quote": "Computer Science 2026 62nd",
+      "checked": "2026-11-11"
+    }
+  ]
+}

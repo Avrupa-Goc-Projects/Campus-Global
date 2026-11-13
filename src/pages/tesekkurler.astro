@@ -1,0 +1,49 @@
+---
+// "/tesekkurler/" (WP-07, plan 9.1 [C#16], R 03 section 7.1 P5). noindex, out of the sitemap, no
+// lead form. Shows what happens next (the lead form's own "Formu gönderince ne olur?" steps), a
+// WhatsApp follow-up that opens the same sheet (data-wa; the href is the no-JS fallback) and
+// "bu arada" links to three hubs and the tools. The always-on chrome loads here, so a parked
+// generate_lead event is pushed after consent (consent.ts). Content: core/tesekkurler.md.
+import UtilityPage from '@/templates/UtilityPage.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { site } from '@/data/site';
+import { waLink } from '@/data/whatsapp';
+import { corePage, knownRelated } from '@/templates/core-data';
+
+const entry = await corePage('/tesekkurler/');
+const wa = waLink('genel');
+const related = knownRelated(
+  [
+    { path: '/dil-okullari/', icon: 'languages', title: 'Dil okulları', text: 'Ülke ve kurs türlerine genel bakış.' },
+    { path: '/universite/', icon: 'graduation-cap', title: 'Üniversite', text: 'Ülke ülke giriş rehberi.' },
+    { path: '/yuksek-lisans/', icon: 'book-open', title: 'Yüksek lisans', text: 'Master, MBA ve graduate programları.' },
+    { path: '/araclar/', icon: 'wrench', title: 'Araçlar', text: 'Fiyat hesaplama ve uygunluk kontrolü.' },
+  ],
+  'page /tesekkurler/',
+);
+---
+<UtilityPage entry={entry} leadForm={false} cta={{ label: 'Şimdi ne olacak?', href: '#sonra-ne-olacak' }} micro="Beklemek istemezsen WhatsApp’tan da yazabilirsin.">
+  <section id="sonra-ne-olacak" class="section" aria-labelledby="next-title" data-hide-cta>
+    <div class="mx-auto grid max-w-[1200px] items-start gap-10 px-5 md:px-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-16">
+      <div>
+        <h2 id="next-title" class="h2">Şimdi ne olacak?</h2>
+        <ol class="next-steps mt-6">
+          <li><span class="step-num">1</span><div><p class="font-bold">Danışmanın seni arar.</p><p class="text-[0.98rem] text-ink-700">Hedefini ve takvimini kısaca konuşursunuz.</p></div></li>
+          <li><span class="step-num">2</span><div><p class="font-bold">Ön görüşme gününü seçersin.</p><p class="text-[0.98rem] text-ink-700">{site.officeCount} şehirden birinde ofiste ya da online.</p></div></li>
+          <li><span class="step-num">3</span><div><p class="font-bold">Planın yazılı olarak sende olur.</p><p class="text-[0.98rem] text-ink-700">Kalem kalem bütçe, okul listesi ve başvuru takvimi.</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <figure class="illu-bg ty-illu"><img src="/illu/kabul-teal.svg" alt="" width="440" height="330" decoding="async" /></figure>
+        <a class="btn btn-soft btn-lg" href={wa} data-wa><Icon name="message-circle" class="text-teal-700" />WhatsApp’tan yaz</a>
+        <div class="alt-contact mt-6">
+          <p class="text-sm font-semibold text-ink-700">Beklemek istemiyor musun?</p>
+          <a href={`tel:${site.phone.tel}`}><Icon name="phone" />Ara: {site.phone.display}</a>
+          <a href={`mailto:${site.email}`}><Icon name="mail" />{site.email}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <RelatedCards items={related} title="Bu arada göz at" lead="Program sayfaları ve araçlar, görüşmeye hazırlıklı gelmen için." where="/tesekkurler/" />
+</UtilityPage>

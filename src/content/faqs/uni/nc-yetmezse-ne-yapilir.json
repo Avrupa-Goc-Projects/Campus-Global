@@ -1,0 +1,10 @@
+{
+  "q": "NC yetmezse ne yapılır?",
+  "a": "Farklı eyalet, farklı bölüm, özel üniversite, Studienkolleg, hazırlık yılı veya alternatif ülke seçenekleri birlikte değerlendirilebilir.",
+  "scope": [
+    "/universite/almanya/nc-puani/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da her üniversiteye uni-assist ile mi başvurulur?",
+  "a": "Hayır. Bazı üniversiteler başvuruları uni-assist’e devreder, bazıları kendi portalını kullanır. Hangi yöntemin geçerli olduğunu hedef üniversitenin sayfasından ya da uni-assist’in üniversite listesinden kontrol edebilirsin.",
+  "scope": [
+    "/universite/almanya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

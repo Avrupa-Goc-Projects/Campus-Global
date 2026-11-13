@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışı lise danışmanı okul kabulünü garanti edebilir mi?",
+  "a": "Hayır. Nihai kabul kararı her zaman başvuru yapılan okulun değerlendirmesine bağlıdır. Danışman, öğrencinin profiline uygun okul listesi oluşturabilir, dosyayı güçlendirebilir ve süreci doğru yönetebilir; ancak kabul sonucunu garanti eden ifadeler dikkatle değerlendirilmelidir.",
+  "scope": [
+    "/lise/danisman-secimi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

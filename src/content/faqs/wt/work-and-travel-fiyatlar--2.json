@@ -1,0 +1,10 @@
+{
+  "q": "Work and Travel ne kadar tutar, kaç TL gerekir?",
+  "a": "Bu sayfada tek bir rakam vermiyoruz; toplam maliyet şehre, işverene, konaklama modeline ve sezona göre değişir. Program paketi, resmî harçlar, uçuş, konaklama, yaşam giderleri ve nakit tampon ayrı hesaplanır; güncel tutarlar sponsor ya da danışmanlık teklifinde ve resmî ödeme sayfalarında doğrulanır. Dövizle ödenen kalemlerin TL karşılığı kura göre değişir.",
+  "scope": [
+    "/work-and-travel/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-10"
+}

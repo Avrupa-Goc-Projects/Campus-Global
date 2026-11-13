@@ -1,0 +1,10 @@
+{
+  "q": "Almanya dil okulu için sağlık sigortası gerekli mi?",
+  "a": "Evet, sigorta herkes için zorunlu. Yalnızca dil kursu vizesiyle gidiyorsan Türkiye’deki temsilciliklerin 44F notu, vize süresinin tamamında (365 gün) geçerli, ayakta ve yatarak tedaviyi karşılayan ve yalnızca acil durumlarla sınırlı olmayan bir özel sağlık sigortası istiyor; seyahat sigortası kural olarak yetmiyor.",
+  "scope": [
+    "/ulkeler/almanya/ogrenci-sigortasi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

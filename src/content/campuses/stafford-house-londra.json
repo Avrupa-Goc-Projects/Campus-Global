@@ -1,0 +1,23 @@
+{
+  "id": "stafford-house-londra",
+  "school": "stafford-house",
+  "country": "ingiltere",
+  "city": "londra",
+  "cityName": "Londra",
+  "address": "2 Southampton Place, London WC1A 2DA, İngiltere",
+  "pricesUrl": "https://www.staffordhouse.com/wp-content/uploads/2026/05/price-list.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "GBP",
+  "validityNote": "Okulun fiyat listesi “Price List 2026” başlığını taşıyor ve ayrı bir geçerlilik tarihi yazmıyor; okulun fiyat sayfasında hâlâ bu liste indirilebiliyor ve 2027 için ayrı bir liste bulamadık. Biz listeyi 2026 sonuna kadar geçerli sayıyoruz (bu bizim çıkarımımız); 2027 başlangıçları için güncel fiyatı okuldan teyit et.",
+  "notes": [
+    "Tutarlar okulun “Price List 2026” PDF’indeki Londra sayfasından alındı; kişi başı, haftalık ve sterlin cinsindendir. Bir ders 45 dakikadır: okul 20 dersi haftada 15 saat, 25 dersi 19 saat, 30 dersi 23 saat, 35 dersi 27 saat olarak hesaplıyor. Listenin başında asgari yaş 16 yazıyor (Business English için 18); okul sınıf mevcudunu en fazla 15 yazıyor.",
+    "Kayıt ücreti £80’dir ve hesaplayıcının toplamına eklenir. Okulun listesi ayrıca banka masrafı £12, sigorta haftada £9 ve özel diyet ek ücreti haftada £25 gibi kalemleri sayıyor; bunlar toplamda yok.",
+    "Okul bir “Materials Fee” kalemi yazıyor: 1-4 hafta için haftada £10, 5-12 hafta £50, 13-24 hafta £100, 25-36 hafta £150, 37 hafta ve üzeri £200. Süreye göre değiştiği için hesaplayıcının toplamında yok; listede zorunlu ya da isteğe bağlı olduğu ayrıca yazılı değil, kayıt öncesinde okula sor.",
+    "Okulun Londra tablosunda Cambridge CAE hazırlığı (en az ileri seviye, her pazartesi başlıyor) General English ile aynı satırda ve aynı tutarlarla yazılı; Cambridge FCE (belirli başlangıç tarihleri, 2026’da 29 Haziran - 27 Ağustos, 9 hafta) ve Business English (18 yaş ve üzeri, en az orta seviye) IELTS ile aynı satırda ve yalnızca Intensive ile Super Intensive yoğunluklarında yazılı. Tabloda CAE için ayrı bir satır yok (General English satırlarındaki tutarlar geçerli), FCE ve Business English ise IELTS satırında duruyor. Okul ayrıca Super Intensive’e haftada 5 ders ekleyen “Super Intensive Plus” için haftada £28 yazıyor (toplam 35 ders, 27 saat); bu ek tabloya alınmadı. Cambridge sınav ücretleri (kâğıt tabanlı FCE £215, CAE £220; kursla birlikte önceden rezerve edilirse FCE £175, CAE £180; dijital sınav £250) toplamda yok.",
+    "Konaklama tutarları haftalıktır. Okulun Londra aile yanı seçenekleri 3-4. bölgede; 18 yaş ve üzeri için 2. bölge ek ücreti haftada £30’dur. Aile yanında ikili oda yalnızca birlikte kalan iki arkadaş için, 16-17 yaşındakiler 18 yaş üstü biriyle oda paylaşamıyor. Aile yanı için yaz ek ücreti (28 Haziran - 15 Ağustos 2026) haftada £25, Noel ek ücreti (20-26 Aralık 2026) haftada £50’dir. Rezidanslar için yaz ek ücreti (28 Haziran - 1 Ağustos 2026) haftada £25’tir ve 12 hafta ve üzeri kalanlar bu ücretten muaftır. Konaklama rezervasyon ücreti £70 ayrıca alınır.",
+    "Tabloya alınmayan konaklama: Premium Residence Studio Camden’da ikili kullanım (okulun “Twin” sütununda haftada £325; yalnızca birlikte seyahat eden iki kişiye veriliyor), Temmuz ve Ağustos’ta açılan “Standard Summer Residence” (18 yaş ve üzeri, kendi yemeğini yapma, haftada £410) ve 16-17 yaş için “U18’s Summer Residence” (tam pansiyon, haftada £515; tek ya da ikili oda, tipi garanti edilmiyor).",
+    "Havalimanı ve şehir transferleri tek yön olarak yazılı: Heathrow £170, Gatwick, Stansted ve Luton £190, City £150, St Pancras £125; paylaşımlı taksi için ek kişi başına £25. Toplamda yoklar.",
+    "Birebir ders (ders başına £80), Unlimited Package (12 hafta £4.980, 24 hafta £8.040, 36 hafta £12.060), Explore Programme (1-2 hafta, 50 yaş üstü için önerilen, 2 hafta £1.460), Professional Certificate kursları (2-4 hafta, belirli başlangıç tarihleri, £935-£2.165), Bloomberg Market Concepts (4 hafta yarı zamanlı, £730), Academic & Creative short courses ve öğretmen eğitimi bu tabloya alınmadı."
+  ]
+}

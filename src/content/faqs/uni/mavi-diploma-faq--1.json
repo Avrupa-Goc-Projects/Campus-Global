@@ -1,0 +1,10 @@
+{
+  "q": "Mavi diploma resmi bir belge adı mı?",
+  "a": "Günlük kullanımda farklı anlamlara gelebilir. Resmi işlemlerde okulun verdiği diploma, transkript ve program adı esas alınmalıdır.",
+  "scope": [
+    "/universite/mavi-diploma-faq/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

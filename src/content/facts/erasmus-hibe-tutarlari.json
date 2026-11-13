@@ -1,0 +1,127 @@
+{
+  "topic": "erasmus-hibe-tutarlari",
+  "title": "Erasmus+ öğrenci hareketliliği: aylık hibe tutarları (2026 sözleşme dönemi)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "g12-study",
+      "label": "1. ve 2. grup ülkeler (Almanya, Fransa, İtalya, İspanya, Hollanda ve diğerleri): aylık öğrenim hibesi",
+      "value": "600 euro",
+      "amount": 600,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "1. ve 2. Grup Ülkeler Almanya, Avusturya, Belçika, Çek Cumhuriyeti, Danimarka, Estonya, Finlandiya, Fransa, Güney Kıbrıs Rum Yönetimi, Hollanda, İrlanda, İspanya, İsveç, İtalya, İzlanda, Letonya, Lihtenştayn, Lüksemburg, Malta, Norveç, Portekiz, Slovakya, Slovenya, Yunanistan 600 750",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "g12-traineeship",
+      "label": "1. ve 2. grup ülkeler: aylık staj hibesi",
+      "value": "750 euro",
+      "amount": 750,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "1. ve 2. Grup Ülkeler Almanya, Avusturya, Belçika, Çek Cumhuriyeti, Danimarka, Estonya, Finlandiya, Fransa, Güney Kıbrıs Rum Yönetimi, Hollanda, İrlanda, İspanya, İsveç, İtalya, İzlanda, Letonya, Lihtenştayn, Lüksemburg, Malta, Norveç, Portekiz, Slovakya, Slovenya, Yunanistan 600 750",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "g3-study",
+      "label": "3. grup ülkeler (Polonya, Macaristan, Bulgaristan, Litvanya, Romanya ve diğerleri): aylık öğrenim hibesi",
+      "value": "450 euro",
+      "amount": 450,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "3. Grup Ülkeler Bulgaristan, Hırvatistan, Kuzey Makedonya, Litvanya, Macaristan, Polonya, Romanya, Sırbistan, Türkiye 450 600",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "g3-traineeship",
+      "label": "3. grup ülkeler: aylık staj hibesi",
+      "value": "600 euro",
+      "amount": 600,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "3. Grup Ülkeler Bulgaristan, Hırvatistan, Kuzey Makedonya, Litvanya, Macaristan, Polonya, Romanya, Sırbistan, Türkiye 450 600",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "nonprogramme-r1-3-r5-12",
+      "label": "Programla ilişkili olmayan ülkeler, 1-3. ve 5-12. bölge (ABD ve Kanada 12. bölgede): aylık öğrenim ve staj hibesi",
+      "value": "700 euro",
+      "amount": 700,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "1. – 3. Bölge Ülkeleri ve 5. – 12. Bölge Ülkeleri* 700 700",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "nonprogramme-r13-14-study",
+      "label": "Programla ilişkili olmayan ülkeler, 13. ve 14. bölge (Birleşik Krallık ve İsviçre 14. bölgede): aylık öğrenim hibesi",
+      "value": "600 euro",
+      "amount": 600,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "13. ve 14. Bölge Ülkeleri* 600 750",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "nonprogramme-r13-14-traineeship",
+      "label": "Programla ilişkili olmayan ülkeler, 13. ve 14. bölge: aylık staj hibesi",
+      "value": "750 euro",
+      "amount": 750,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "13. ve 14. Bölge Ülkeleri* 600 750",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "short-day-1-14",
+      "label": "Kısa dönem fiziksel hareketlilik, faaliyetin 14. gününe kadar: günlük hibe",
+      "value": "79 euro",
+      "amount": 79,
+      "unit": "EUR/day",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Faaliyetin 14’üncü gününe kadar Günlük 79 Avro",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "short-day-15-30",
+      "label": "Kısa dönem fiziksel hareketlilik, faaliyetin 15. ile 30. günü arası: günlük hibe",
+      "value": "56 euro",
+      "amount": 56,
+      "unit": "EUR/day",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Faaliyetin 15’inci gününden 30’uncu gününe kadar Günlük 56 Avro",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "extra-disadvantaged-monthly",
+      "label": "İmkânı kısıtlı öğrenciler için ilave hibe, 2-12 ay arası öğrenci hareketliliği: aylık",
+      "value": "250 euro",
+      "amount": 250,
+      "unit": "EUR/month",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "2 – 12 ay arası öğrenci hareketliliği Aylık 250 €",
+      "checked": "2026-11-10"
+    }
+  ]
+}

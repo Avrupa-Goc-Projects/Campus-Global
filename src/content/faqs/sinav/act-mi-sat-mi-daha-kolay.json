@@ -1,0 +1,10 @@
+{
+  "q": "ACT mi SAT mı daha kolay?",
+  "a": "Kişiye bağlıdır. Matematik, okuma temposu, zaman yönetimi ve soru formatına göre deneme sınavı karşılaştırması yapmak daha doğru olur.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

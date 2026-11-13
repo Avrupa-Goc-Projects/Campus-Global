@@ -1,0 +1,10 @@
+{
+  "q": "Polonya üniversitelerine başvuru merkezi bir sistemden mi yapılır?",
+  "a": "Hayır, başvuru her üniversitenin kendi online sistemine yapılır. Son tarihler ve istenen belgeler kurumdan kuruma değişir, bu yüzden hedef listendeki her üniversitenin takvimini ayrı not etmelisin.",
+  "scope": [
+    "/universite/polonya/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

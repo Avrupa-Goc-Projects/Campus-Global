@@ -1,0 +1,69 @@
+---
+// Tool page template (T10, plan 9.1): Breadcrumbs > Hero(inner, no rail) > tool island (its own
+// LeadForm inside) > "Nasıl hesaplıyoruz" TopicCards > body text (the page's Markdown) > Faq >
+// RelatedCards. One LeadForm per page: the island's (variant calc or eligibility), so no full
+// LeadForm at the bottom.
+// JSON-LD: WebApplication + FAQPage (the same FAQ items the page shows) + the graph's WebPage and
+// BreadcrumbList. `tool` picks the island; the dedicated pages under src/pages/araclar/ pass it.
+import { render } from 'astro:content';
+import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import HeroCalm from '@/components/sections/HeroCalm.astro';
+import ToolPreview from '@/components/sections/ToolPreview.astro';
+import TopicCards from '@/components/blocks/TopicCards.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import EligibilityCheck from '@/components/tools/EligibilityCheck.astro';
+import PriceCalculator from '@/components/tools/PriceCalculator.astro';
+import { formatDate, formatIsoDate } from '@/lib/format';
+import { applyPageGates } from '@/lib/gates';
+import { faqPage, webApplication } from '@/lib/jsonld';
+import { resolveSeo } from '@/lib/seo';
+import { headsOf, loadFaqItems, type PageEntry, type RelatedInput } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+  /** 'eligibility' | 'price', or the slug of an island src/components/tools/tool-<slug>.astro. */
+  tool: string;
+}
+
+const { entry, tool } = Astro.props;
+// Islands of tools added after WP-15 (one file per tool, so parallel tool work never edits this file).
+// Contract: default-exported Astro component, props { entry, template }; it renders its own LeadForm.
+const islands = import.meta.glob<{ default: AstroComponentFactory }>('../components/tools/tool-*.astro', { eager: true });
+const Island = tool === 'eligibility' || tool === 'price' ? null : islands[`../components/tools/tool-${tool}.astro`]?.default;
+if (tool !== 'eligibility' && tool !== 'price' && !Island) {
+  throw new Error(`ToolPage: no island src/components/tools/tool-${tool}.astro for ${entry.data.path}`);
+}
+const program = tool === 'eligibility' ? 'uni' : tool === 'price' ? 'dil' : entry.data.line && entry.data.line !== 'arac' ? entry.data.line : undefined;
+await applyPageGates();
+const data = entry.data;
+const s = data.sections;
+const where = `tool page ${data.path}`;
+const heads = headsOf(data);
+const faqs = await loadFaqItems(s.faqs, where);
+const { Content } = await render(entry);
+const graphPage = { title: data.title, description: data.description, path: data.path, breadcrumb: data.breadcrumb };
+const name = data.breadcrumb[data.breadcrumb.length - 1][0];
+const seo = resolveSeo(entry, { jsonld: [webApplication(graphPage, name), faqPage(data.path, faqs)] });
+// The robot's hero CTA jumps to its own form (UX pass A13); other tools keep the lead form CTA.
+// Calm hero (2026-11-05): the button goes straight to the tool; the lead form is inside the tool.
+const cta = tool === 'yks-ile-almanya-tercih-robotu' ? { label: 'Puanını gir', href: '#tercih-robotu' } : { label: 'Hesaplamaya başla', href: '#hesaplama' };
+---
+<BaseLayout seo={seo} page={program ? { program } : {}} nav="arac">
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <HeroCalm pill={data.pill} h1={data.h1} lead={data.lead} cta={cta}><ToolPreview slot="side" tool={tool} /></HeroCalm>
+  {Island ? <Island entry={entry} template={data.template} /> : tool === 'eligibility' ? <EligibilityCheck template={data.template} /> : <PriceCalculator updated={data.updatedDate} template={data.template} />}
+  {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
+  <section class="section" aria-label="Aracın kapsamı ve sınırları">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="prose-cg" id="icerik" data-cg="mfold" data-mfold-h="560"><Content /></div>
+      <p class="micro mt-8">Son güncelleme: <time datetime={formatIsoDate(data.updatedDate)}>{formatDate(data.updatedDate)}</time></p>
+    </div>
+  </section>
+  <Faq items={faqs} title={heads.faq?.title} lead={heads.faq?.lead} />
+  <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
+</BaseLayout>

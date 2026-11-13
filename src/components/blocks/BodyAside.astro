@@ -1,0 +1,19 @@
+---
+// Sticky side card next to a long body at desktop. Since 2026-11-05 (user: duplicate buttons) it is
+// a reading aid, "Bu sayfada" with the body's H2s, instead of repeating the hero's CTA and WhatsApp
+// buttons. Hidden below lg (phones keep the sticky bottom bar). Used by GuidePage and ProseBody.
+interface Props {
+  /** Depth-2 headings of the body (tocOf). Nothing renders without at least two. */
+  toc?: { id: string; text: string }[];
+}
+
+const { toc = [] } = Astro.props;
+---
+<aside class="hidden lg:block" aria-label="Bu sayfada">
+  {toc.length > 1 && (
+    <nav class="sticky top-28 body-toc" aria-labelledby="body-toc-t">
+      <p class="body-toc-t" id="body-toc-t">Bu sayfada</p>
+      <ol>{toc.map((t) => <li><a href={`#${t.id}`}>{t.text}</a></li>)}</ol>
+    </nav>
+  )}
+</aside>

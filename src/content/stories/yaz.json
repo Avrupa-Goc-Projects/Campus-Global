@@ -1,0 +1,48 @@
+{
+  "key": "yaz",
+  "sub": "Yaz okulu",
+  "place": "Yaz okulu",
+  "flag": "",
+  "railLabel": "Yaz okulu",
+  "railSub": "Yaz dönemi",
+  "homeOrder": 4,
+  "formProgram": "yaz",
+  "formCountry": null,
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-su1.jpg",
+      "alt": "Örnek görsel: Yan yana oturup gülümseyen bir grup genç",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "sampleText": "Ailemden ilk kez bu kadar uzun ayrı kalacaktım.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-su2.jpg",
+      "alt": "Örnek görsel: Sınıfta kitaplarını taşıyan gülümseyen bir öğrenci",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: okul, konaklama ve günlük program]",
+      "sampleText": "Günlük programı önceden görmek içimi rahatlattı.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-su3.jpg",
+      "alt": "Örnek görsel: Kamp ateşi başında gitar çalıp gülen gençler",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "sampleText": "Yeni arkadaşlarla her akşam İngilizce konuştuk.",
+      "end": true
+    }
+  ],
+  "sampleMention": "Defne M., 15, Bursa",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

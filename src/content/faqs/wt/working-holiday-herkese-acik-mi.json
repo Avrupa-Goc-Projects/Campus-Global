@@ -1,0 +1,10 @@
+{
+  "q": "Working Holiday herkese açık mı?",
+  "a": "Hayır. Yaş, pasaport, kontenjan, sağlık, mali yeterlilik ve ülke anlaşmaları gibi kriterler olabilir. Güncel resmî şartlar kontrol edilmelidir.",
+  "scope": [
+    "/work-and-travel/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

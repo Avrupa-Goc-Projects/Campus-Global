@@ -1,0 +1,90 @@
+{
+  "topic": "houston-sehir-bilgileri",
+  "title": "Houston şehir bilgileri: nüfus, alan, kira ve toplu taşıma ücreti",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Houston şehri nüfusu (tahmin)",
+      "value": "2.397.315 kişi",
+      "amount": 2397315,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Houston city, Texas; Harris County, Texas",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/houstoncitytexas,harriscountytexas/PST045224",
+      "quote": "Population estimates, July 1, 2025, (V2025) 2,397,315 5,045,026",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "county-population-2025",
+      "label": "Harris County nüfusu (tahmin)",
+      "value": "5.045.026 kişi",
+      "amount": 5045026,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Houston city, Texas; Harris County, Texas",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/houstoncitytexas,harriscountytexas/PST045224",
+      "quote": "Population estimates, July 1, 2025, (V2025) 2,397,315 5,045,026",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "land-area",
+      "label": "Houston şehri kara alanı",
+      "value": "640,44 mil kare",
+      "amount": 640.44,
+      "unit": "square miles",
+      "validFrom": "2020 sayımı",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Houston city, Texas; Harris County, Texas",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/houstoncitytexas,harriscountytexas/PST045224",
+      "quote": "Land area in square miles, 2020 640.44 1,706.96",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foreign-born",
+      "label": "Yurt dışında doğanların oranı (Houston şehri)",
+      "value": "yüzde 29,3",
+      "amount": 29.3,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Houston city, Texas; Harris County, Texas",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/houstoncitytexas,harriscountytexas/PST045224",
+      "quote": "Foreign-born persons, percent, 2020-2024 29.3% 26.8%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "non-english-home",
+      "label": "Evde İngilizce dışında bir dil konuşanların oranı (5 yaş ve üstü, Houston şehri)",
+      "value": "yüzde 47,1",
+      "amount": 47.1,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Houston city, Texas; Harris County, Texas",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/houstoncitytexas,harriscountytexas/PST045224",
+      "quote": "Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 47.1% 45.0%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "median-rent",
+      "label": "Şehir genelinde medyan aylık brüt kira (tüm kiracılar, öğrenci konaklaması değil)",
+      "value": "1.361 dolar",
+      "amount": 1361,
+      "unit": "USD/month",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Houston city, Texas; Harris County, Texas",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/houstoncitytexas,harriscountytexas/PST045224",
+      "quote": "Median gross rent, 2020-2024 $1,361 $1,401",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "metro-local-fare",
+      "label": "METRO yerel otobüs ve METRORail tek biniş ücreti",
+      "value": "1,25 dolar",
+      "amount": 1.25,
+      "unit": "USD/ride",
+      "sourceName": "METRO (Metropolitan Transit Authority of Harris County), All About Fares",
+      "sourceUrl": "https://www.ridemetro.org/fares/all-about-fares",
+      "quote": "Local Bus Fares are the same on all local routes. n/a $1.25 $0.60 METRORail Fares are the same on all METRORail lines. n/a $1.25 $0.60",
+      "checked": "2026-11-11"
+    }
+  ]
+}

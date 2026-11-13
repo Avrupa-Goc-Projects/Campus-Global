@@ -1,0 +1,13 @@
+[
+  { "id": "dil", "title": "Dil okulu", "navLabel": "Dil okulu", "icon": "languages", "hubPath": "/dil-okullari/", "legacyHubPath": "/dil-okullari/hub/", "whatsappLine": "dil", "navOrder": 1, "inMoreMenu": false, "mockKey": "dil" },
+  { "id": "uni", "title": "Üniversite (lisans)", "navLabel": "Üniversite", "icon": "graduation-cap", "hubPath": "/universite/", "legacyHubPath": "/universite/hub/", "whatsappLine": "uni", "navOrder": 2, "inMoreMenu": false, "mockKey": "universite" },
+  { "id": "yl", "title": "Yüksek lisans", "navLabel": "Yüksek lisans", "icon": "book-open", "hubPath": "/yuksek-lisans/", "legacyHubPath": "/yuksek-lisans/hub/", "whatsappLine": "uni", "navOrder": 3, "inMoreMenu": false, "mockKey": "yukseklisans" },
+  { "id": "lise", "title": "Yurtdışında lise", "navLabel": "Lise", "icon": "school", "hubPath": "/lise/", "legacyHubPath": "/lise/overview/", "whatsappLine": "uni", "navOrder": 4, "inMoreMenu": false, "mockKey": "lise" },
+  { "id": "yaz", "title": "Yaz okulu", "navLabel": "Yaz okulu", "icon": "sun", "hubPath": "/yaz-okulu/", "legacyHubPath": "/yaz-okulu/dil-genel/", "whatsappLine": "dil", "navOrder": 5, "inMoreMenu": false, "mockKey": "yazokulu" },
+  { "id": "wt", "title": "Work & Travel", "navLabel": "Work & Travel", "icon": "plane", "hubPath": "/work-and-travel/", "legacyHubPath": "/work-travel/overview/", "whatsappLine": "dil", "navOrder": 6, "inMoreMenu": false, "mockKey": "workandtravel" },
+  { "id": "ws", "title": "Work & Study", "navLabel": "Work & Study", "icon": "briefcase", "hubPath": "/work-and-study/", "legacyHubPath": "/work-study/overview/", "whatsappLine": "dil", "navOrder": 7, "inMoreMenu": true, "mockKey": "workandstudy" },
+  { "id": "sertifika", "title": "Diploma & sertifika", "navLabel": "Diploma & sertifika", "icon": "file-text", "hubPath": "/sertifika/", "legacyHubPath": "/sertifika/hub/", "whatsappLine": "uni", "navOrder": 8, "inMoreMenu": true, "mockKey": "diploma" },
+  { "id": "sinav", "title": "Sınav hazırlık", "navLabel": "Sınav hazırlık", "icon": "clipboard-check", "hubPath": "/sinavlar/", "legacyHubPath": null, "whatsappLine": "sinav", "navOrder": 9, "inMoreMenu": true, "mockKey": null },
+  { "id": "rehber", "title": "Rehber", "navLabel": "Rehber", "icon": "book-marked", "hubPath": "/rehber/", "legacyHubPath": null, "whatsappLine": "genel", "navOrder": 10, "inMoreMenu": false, "mockKey": null },
+  { "id": "arac", "title": "Araçlar", "navLabel": "Araçlar", "icon": "wrench", "hubPath": "/araclar/", "legacyHubPath": null, "whatsappLine": "genel", "navOrder": 11, "inMoreMenu": false, "mockKey": null }
+]

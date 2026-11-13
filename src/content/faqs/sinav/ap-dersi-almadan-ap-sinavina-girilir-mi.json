@@ -1,0 +1,10 @@
+{
+  "q": "AP dersi almadan AP sınavına girilir mi?",
+  "a": "Girilir. College Board önce dersi almayı öneriyor ama şart koşmuyor; kendi başına çalışıp sınava, sınav yapan bir okulun AP koordinatörü üzerinden ya da İstanbul’daki Prometric test merkezinden kaydolabilirsin.",
+  "scope": [
+    "/sinavlar/ap/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

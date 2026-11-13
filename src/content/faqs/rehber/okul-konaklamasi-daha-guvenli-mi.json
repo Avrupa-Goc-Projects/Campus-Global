@@ -1,0 +1,10 @@
+{
+  "q": "Okul konaklaması daha güvenli mi?",
+  "a": "Okul anlaşmalı konaklamalar belirli tedarikçi ve kontrol süreçlerinden geçebilir; bu öğrencinin ilk adaptasyonunu kolaylaştırabilir. Yine de mesafe, oda tipi, yemek planı, iptal koşulu ve depozito maddeleri yazılı olarak incelenmelidir.",
+  "scope": [
+    "/rehber/dil-okulu-konaklama/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Uni assist nedir?",
+  "a": "Uni assist, uluslararası adayların başvurularını Alman üniversiteleri adına değerlendiren hizmettir. Kendi tanıtımına göre 180 Alman üniversitesi için çalışır. Belgelerin çevrim içi değerlendirilir; kabul kararını ise başvurduğun üniversite verir.",
+  "scope": [
+    "/universite/almanya/uni-assist/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

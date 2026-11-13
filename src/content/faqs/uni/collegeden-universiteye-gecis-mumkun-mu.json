@@ -1,0 +1,10 @@
+{
+  "q": "College’den üniversiteye geçiş mümkün mü?",
+  "a": "Bazı kurum anlaşmaları ve kredi transferleriyle mümkün olabilir; ancak hedef üniversitenin kabul edeceği kredi sayısı baştan netleştirilmelidir.",
+  "scope": [
+    "/universite/kanada/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Bölgesel harç farkı var mı?",
+  "a": "Evet, kamu/özel okul, bölge ve program türü maliyeti etkileyebilir. Bütçe her okul için ayrı çıkarılmalıdır.",
+  "scope": [
+    "/yuksek-lisans/ispanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

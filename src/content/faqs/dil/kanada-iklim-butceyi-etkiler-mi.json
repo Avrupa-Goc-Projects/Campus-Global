@@ -1,0 +1,11 @@
+{
+  "q": "Kanada’da iklim bütçeyi etkiler mi?",
+  "a": "Evet. Ulaşım kartları, kış ekipmanı ve konaklamanın merkeze uzaklığı şehre göre değişir. Teklifi okurken bu kalemleri kurs ve konaklama ücretinin yanına eklemek gerekir.",
+  "scope": [
+    "/dil-okullari/kanada/",
+    "/dil-okullari/kanada/toronto/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

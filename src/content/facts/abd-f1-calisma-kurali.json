@@ -1,0 +1,30 @@
+{
+  "topic": "abd-f1-calisma-kurali",
+  "title": "ABD F-1 öğrencisi çalışma kuralları (DHS ve USCIS)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "oncampus-weekly-hours",
+      "label": "F-1 öğrencisi, kampüs içi çalışma: dönem içinde haftalık üst sınır",
+      "value": "dönem sırasında kampüs içinde haftada en fazla 20 saat",
+      "amount": 20,
+      "unit": "hours/week",
+      "validFrom": "Sayfa 28 Kasım 2023 tarihli (Last updated: November 28, 2023)",
+      "sourceName": "U.S. Department of Homeland Security, Study in the States, Working in the United States (sayfa 28 Kasım 2023 tarihli)",
+      "sourceUrl": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states",
+      "quote": "If you participate in on-campus employment, you may not work more than 20 hours per week when school is in session.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "off-campus-ban-period",
+      "label": "F-1 öğrencisi: kampüs dışında çalışma yasağının süresi",
+      "value": "ilk akademik yıl boyunca kampüs dışında",
+      "unit": "academic year",
+      "validFrom": "Sayfa 20 Kasım 2025 tarihli (Last Reviewed/Updated: 11/20/2025)",
+      "sourceName": "USCIS, Students and Employment (son gözden geçirme 20 Kasım 2025)",
+      "sourceUrl": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+      "quote": "F-1 students may not work off-campus during the first academic year, but may accept on-campus employment subject to certain conditions and restrictions.",
+      "checked": "2026-11-10"
+    }
+  ]
+}

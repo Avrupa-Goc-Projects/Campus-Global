@@ -1,0 +1,10 @@
+{
+  "q": "Robottaki bölüm ve üniversite listesi nereden geliyor?",
+  "a": "Türkiye’deki YKS bölümleriyle Alman programları arasındaki eşleştirme, Almanya üniversiteleri için hazırlanmış bir tercih rehberi tablosundan gelir. Üniversitelerin sıralama etiketleri MyGermanUniversity’nin herkese açık listesinin 2 Ağustos 2026 tarihli anlık görüntüsünden alınır. Etiketler bilgi amaçlıdır, kabul koşulu değildir.",
+  "scope": [
+    "/araclar/yks-ile-almanya-tercih-robotu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

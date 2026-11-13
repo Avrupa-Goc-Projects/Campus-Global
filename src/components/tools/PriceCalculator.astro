@@ -1,0 +1,92 @@
+---
+// Language-school price calculator island (plan 11.5, AG T1 UX): chips for country, city, school
+// ("Fark etmez" = cheapest partner), course intensity and accommodation, a week slider, then the
+// live total with its lines, "Son güncelleme" and the validity date. The total shows before any
+// personal data is asked; the tool's own LeadForm (variant `calc`) carries the calculation as `calc`.
+//
+// Data: the school database (src/lib/schools/load.ts: priceMatrix rows plus the expanded priceSheets).
+// Without a city, school or campus pin the rows are not inlined (they reach ~2 MB): the page JSON names
+// a static rows file (model.rowsSrc, src/pages/data/price-rows/[key].json.ts) that the client fetches.
+// Preview sample (price-sample.ts, labelled "ÖRNEK VERİ") is decided per country: a country without a
+// real row still shows it on preview, production never does (src/components/tools/price-rows.ts).
+// `country` (a countries.json id) limits the calculator to one country, as on /dil-okullari/malta/fiyatlar/.
+// `campus`, `school` and `city` pin it further; a campus page passes its campus id and the calculator then
+// offers only that campus's courses, weeks and accommodation.
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import Ph from '@/components/ui/Ph.astro';
+import countries from '@/data/countries.json';
+import { isProd, need } from '@/lib/placeholder';
+import ToolShell from './ToolShell.astro';
+import { calculatorRows, rowsVersion } from './price-data';
+import { normalizeSelection, quote } from './price-math';
+import { allSample, pinRows, priceGaps, rowsKey, rowsPath } from './price-rows';
+import { controlsHtml, resultHtml, type PriceModel } from './price-view';
+
+interface Props {
+  title?: string;
+  lead?: string;
+  country?: string;
+  /** City display name as in the rows ("Londra"). */
+  city?: string;
+  /** School name as in the rows ("St Giles International"). */
+  school?: string;
+  /** Campus id (src/content/campuses), the exact pin for a campus page. */
+  campus?: string;
+  /** Page `updatedDate`, printed as "Son güncelleme". */
+  updated?: Date;
+  template?: string;
+  /** Section id (unique per page). */
+  id?: string;
+}
+
+const {
+  title = 'Süreyi seçin, tahmini toplamı görün',
+  lead,
+  country,
+  city,
+  school,
+  campus,
+  updated,
+  template = 'T10',
+  id = 'hesaplama',
+} = Astro.props;
+
+const iso = (d: Date | string) => (typeof d === 'string' ? d : d.toISOString().slice(0, 10));
+const { stored, all } = await calculatorRows();
+const pin = { country, city, school, campus };
+const rows = pinRows(all, pin);
+for (const key of priceGaps(stored, all, rows, country)) need(null, key);
+
+const labels = Object.fromEntries((countries as Array<{ id: string; nameTr: string }>).map((c) => [c.id, c.nameTr]));
+const model: PriceModel = { rows, labels, sample: allSample(rows), updated: updated ? iso(updated) : null, today: iso(new Date()) };
+const sel = normalizeSelection(rows, country ? { country } : {});
+const first = quote(rows, sel);
+// Unpinned and country-only calculators fetch their rows from /data/price-rows/<key>.json (same rows,
+// see price-data.ts) instead of inlining them; the controls and the first result are still rendered here.
+const rowsFile = rowsKey(pin);
+const pageModel: PriceModel = rowsFile && rows.length > 0 ? { ...model, rows: [], rowsSrc: `${rowsPath(rowsFile)}?v=${rowsVersion(rows)}` } : model;
+const modelJson = JSON.stringify(pageModel).replace(/</g, '\\u003c');
+const countryName = country ? labels[country] : undefined;
+---
+<ToolShell tool="/araclar/dil-okulu-fiyat-hesaplama/" id={id} cg="price-calc" title={title} lead={lead}>
+  {rows.length > 0 ? (
+    <div class="lead-card" data-pc-root data-pc-country={country}>
+      <script type="application/json" data-price-model set:html={modelJson} />
+      <div data-pc-controls set:html={controlsHtml(model, sel)} />
+      <noscript><p class="micro mt-4">Hesaplama için tarayıcınızda JavaScript açık olmalı. Dilerseniz yan taraftaki formu doldurun, fiyatı biz hesaplayıp gönderelim.</p></noscript>
+    </div>
+  ) : (
+    <div class="note-card">
+      <h3 class="h3">Fiyat listesi hazırlanıyor</h3>
+      <p class="mt-2 text-[0.98rem] text-ink-700">Güncel okul fiyatlarını bu araca eklediğimizde hesaplama burada açılacak. Şimdilik danışmanımızdan, seçeceğiniz okullar için yazılı ve güncel bir teklif isteyebilirsiniz.</p>
+      {!isProd && <p class="mt-2"><Ph key="price-matrix" label="okul fiyat matrisi" /></p>}
+    </div>
+  )}
+  <div slot="aside">
+    <LeadForm variant="calc" program="dil" country={countryName} template={template}>
+      <div slot="calc" class="tool-aside mb-6">
+        <div data-pc-result aria-live="polite" set:html={rows.length > 0 ? resultHtml(model, first, sel) : ''} />
+      </div>
+    </LeadForm>
+  </div>
+</ToolShell>

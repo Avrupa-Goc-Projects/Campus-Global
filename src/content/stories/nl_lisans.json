@@ -1,0 +1,48 @@
+{
+  "key": "nl_lisans",
+  "sub": "Hollanda, lisans",
+  "place": "Hollanda",
+  "flag": "nl",
+  "railLabel": "Hollanda",
+  "railSub": "Lisans",
+  "homeOrder": 5,
+  "formProgram": "uni",
+  "formCountry": "Hollanda",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-nl1.jpg",
+      "alt": "Örnek görsel: Kanal kenarındaki evlerin önünde bisiklet süren iki genç",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "sampleText": "Research ve UAS farkını hiç bilmiyordum başta.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-nl2.jpg",
+      "alt": "Örnek görsel: Amsterdam’da kanal üzerindeki köprüye park edilmiş bisikletler",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: Studielink başvurusu, research ya da UAS seçimi]",
+      "sampleText": "Studielink başvurusunu adım adım birlikte yaptık.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-nl3.jpg",
+      "alt": "Örnek görsel: Şehirde bisikletle giden insanlar",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "sampleText": "Okul seçimimden eminim, dersler beklediğim gibi.",
+      "end": true
+    }
+  ],
+  "sampleMention": "Elif S., 18, Adana",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

@@ -1,0 +1,10 @@
+{
+  "q": "SEVIS ödemesini kim yapar?",
+  "a": "Başvuru sahibi ya da süreci yöneten kişi ödemeyi yapabilir; önemli olan doğru SEVIS ID ile ödeme yapılması ve makbuzun vize dosyasında saklanmasıdır.",
+  "scope": [
+    "/work-and-travel/j1-vizesi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

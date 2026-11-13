@@ -1,0 +1,10 @@
+{
+  "q": "Çekya vizesi için gereken belgeler nelerdir?",
+  "a": "Dışişleri Bakanlığı pasaport, başvuru formu, iki fotoğraf, kabul belgesi, konaklama belgesi, mali kaynak kanıtı ve 15 yaşından büyükler için sabıka kaydı ister; reşit olmayanlar için ebeveyn izni de gerekir. Sağlık sigortası vize onaylanınca gösterilir. Destekleyici belgeler Çekçe olmalı ya da resmî Çekçe tercümeyle sunulmalıdır.",
+  "scope": [
+    "/ulkeler/cekya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

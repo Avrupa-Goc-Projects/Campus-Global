@@ -1,0 +1,10 @@
+{
+  "q": "Öğrenci deneyimleri karar vermek için yeterli mi?",
+  "a": "Tek başına yeterli değildir. Mezun yorumları faydalıdır; ancak programın resmi içeriği, kurum statüsü, güncel vize koşulları, bütçe ve hedef uyumu ayrıca kontrol edilmelidir.",
+  "scope": [
+    "/sertifika/topluluk-sertifika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "İsveç’te asgari ücret var mı?",
+  "a": "Hayır, İsveç’te kanunla belirlenmiş bir asgari ücret yok. Ücretleri işveren örgütleri ile sendikalar toplu sözleşmelerle belirliyor ve birçok sözleşme yeni başlayanlar ya da belirli yaşlar için en düşük ücret içeriyor.",
+  "scope": [
+    "/ulkeler/isvec/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

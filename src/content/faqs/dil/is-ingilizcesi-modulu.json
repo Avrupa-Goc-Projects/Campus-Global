@@ -1,0 +1,10 @@
+{
+  "q": "Dubai’deki dil okullarında iş İngilizcesi modülü var mı?",
+  "a": "Birçok okul genel İngilizcenin yanında iş İngilizcesi modülü sunar; bu modüller çoğu zaman haftanın bir bölümünde, seçmeli ders olarak işlenir. Modülün hangi seviyeden itibaren açıldığını, haftada kaç saat sürdüğünü ve kontenjanın sınırlı olup olmadığını kayıttan önce sor; talep yüksek dönemlerde erken kayıt yer bulmanı kolaylaştırır.",
+  "scope": [
+    "/dil-okullari/dubai/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

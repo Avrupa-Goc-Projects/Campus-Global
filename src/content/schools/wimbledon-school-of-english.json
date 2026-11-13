@@ -1,0 +1,8 @@
+{
+  "id": "wimbledon-school-of-english",
+  "name": "Wimbledon School of English",
+  "site": "https://wimbledon-school.ac.uk/",
+  "accreditations": ["British Council akreditasyonu", "English UK üyeliği", "Quality English üyeliği", "IALC üyeliği"],
+  "partner": false,
+  "summary": "Wimbledon School of English, Londra’nın Wimbledon semtinde yetişkinlere genel İngilizce, iş İngilizcesi ve sınav hazırlık kursları veren, British Council akreditasyonlu bir dil okuludur."
+}

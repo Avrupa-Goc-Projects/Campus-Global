@@ -1,0 +1,22 @@
+{
+  "id": "frances-king-londra",
+  "school": "frances-king",
+  "country": "ingiltere",
+  "city": "londra",
+  "cityName": "Londra",
+  "address": "77 Gloucester Road, London SW7 4SS, İngiltere",
+  "pricesUrl": "https://francesking.com/school-of-english-london/next-year-course-prices/",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır; bir ders 50 dakikadır. Tablodaki liste okulun “Course Prices 2027” sayfasındandır. Okul, 2026 fiyatlarını 2027’de başlayan kurslara da 31 Aralık 2026’ya kadar kayıt olup ücretin tamamını ödersen uyguladığını, sonrasında 2027 fiyatlarının geçerli olduğunu yazıyor. Okulun “Course Prices 2026” sayfasında Standard General English Morning (E20) için 1-3 hafta 447 GBP, 4-11 hafta 402 GBP, 12-23 hafta 379 GBP, 24 hafta ve üzeri 335 GBP yazıyor.",
+    "Kayıt ücreti okulun 2027 sayfasında kişi başı 95 GBP, aile için 130 GBP’dir; tabloya 95 GBP girildi. Okulun 2026 sayfasında kişi başı 105 GBP yazıyor; 31 Aralık kuralıyla yapılan bir başvuruda hangi kayıt ücretinin uygulanacağını okuldan teyit et.",
+    "Kurs ücretine yerleştirme testi ve değerlendirme, karşılama paketi, çalışma rehberi, etkinlik programı (giriş ücretleri hariç) ve okul sertifikası dahildir; banka masrafları, seyahat ve geziler ile sınav ücretleri dahil değildir. Okulun 2027 sayfası IELTS sınavı için “from £260” (rehber fiyat) yazıyor; vize belgesi kurye ücreti 50 GBP’dir.",
+    "Tabloya yıl boyu her pazartesi başlayan kurslar alındı: Standard General English Morning (E20), Intensive General English (E30), Intensive with IELTS (EI30) ve okulun “Part-Time” dediği iki öğleden sonra kursu (E10 ve I10). Business English, Extra Pronunciation ve standart IELTS (I20, I30) kursları belirli tarih aralıklarında açılıyor (okul örneğin 2027 yazı için 5 Temmuz - 27 Ağustos yazıyor); Academic Year, 30+, 50+, aile programları, özel dersler ve Noel programı tabloya alınmadı.",
+    "“24 hafta ve üzeri” sütunu okulun sayfasında “24+ Weeks” olarak geçiyor; kurs sayfaları bu kursları 1-24 hafta için gösteriyor, 25-52 hafta için ise E20 ile aynı haftalık fiyatlı Academic Year kursları var (2027 sayfasında E20 ve Academic Year için 345 GBP). Hesaplayıcıda 24+ satırı 52 haftaya kadar uygulanır.",
+    "Konaklama haftalık tutarları okulun 2027 konaklama sayfasındandır. Okul 31 Aralık kuralını kurs fiyatları sayfasında yazıyor; konaklama sayfalarında böyle bir kural görmedik. 2026’da başlayacak kalışlar için okulun 2026 konaklama sayfasında farklı tutarlar var (örneğin Standard Homestay tek kişilik kahvaltılı: 2026’da 213 GBP).",
+    "Konaklama rezervasyon ücreti kişi başı ya da aile başına 50 GBP’dir (2027 konaklama sayfası), yalnızca konaklama seçersen alınır ve toplamda yoktur. 2027 listesinde yaz (19 Haziran - 29 Ağustos 2027) haftada 32 GBP, özel diyet haftada 50 GBP ve 18 Aralık 2027 - 2 Ocak 2028 arası haftada 43 GBP ek ücret var. Öğrenci yurtları, stüdyolar, apartmanlar ve Deluxe ev sahibi aile tabloya alınmadı."
+  ],
+  "validityNote": "2027’de başlayan bir kurs için 31 Aralık 2026’ya kadar kayıt olup ücretin tamamını ödersen okul 2026 kurs fiyatlarını uyguluyor. Bu tablodaki 2027 fiyatları ondan sonraki kayıtlar için; okul listeye ayrı bir bitiş tarihi yazmıyor, listeyi 2027 takvim yılı için geçerli saymamız bizim çıkarımımız."
+}

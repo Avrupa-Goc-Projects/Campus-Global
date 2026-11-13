@@ -1,0 +1,10 @@
+{
+  "q": "Berlin hangi eyalette?",
+  "a": "Hiçbirinde, çünkü Berlin kendisi bir eyalet. Berlin Anayasası’nın 1. maddesi Berlin’i “bir Alman eyaleti ve aynı zamanda bir şehir” olarak tanımlıyor.",
+  "scope": [
+    "/rehber/sehirler/berlin/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

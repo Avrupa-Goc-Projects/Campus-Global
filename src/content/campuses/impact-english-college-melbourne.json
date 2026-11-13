@@ -1,0 +1,22 @@
+{
+  "id": "impact-english-college-melbourne",
+  "school": "impact-english-college",
+  "country": "avustralya",
+  "city": "melbourne",
+  "cityName": "Melbourne",
+  "address": "Level 5, 595 Little Collins Street, Melbourne VIC 3000, Avustralya",
+  "pricesUrl": "https://www.impactenglish.edu.au/2026-intake-dates--fees.html",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "AUD",
+  "notes": [
+    "Okulun fiyat listesinde tutarların yanında yalnızca “$” işareti var; okul ödeme ve şartlar sayfalarında ücretlerin Avustralya doları (AUD) olarak havale edilmesini istediğini yazıyor, bu yüzden tutarlar AUD olarak girildi. Fiyatlar haftalık ve kişi başıdır.",
+    "Okul ders ücretini tüm kurslar için tek bir haftalık tutar olarak yazıyor; süreye göre değişen bir basamak yok. Tabloda her kursun okulun yazdığı en kısa kayıt süresi kullanıldı: General English 4 hafta (okul 4-60 hafta yazıyor), Business English ve IELTS/EAP 5 hafta. Hesaplayıcının teknik üst sınırı 52 haftadır, tabloda “+” olarak görünür; Business English için okul bir üst süre yazmıyor; IELTS/EAP için okulun kurs sayfası 5-30 hafta yazıyor (tabloda 5-30 hafta).",
+    "Ders kitabı ve materyal ücreti zorunludur: haftada 15 AUD, kurs başına en az 60 AUD. Okulun en kısa kayıt süreleri 4 ve 5 hafta olduğu için haftalık 15 AUD her zaman bu alt sınırın üstündedir; hesaplayıcı bunu hafta sayısıyla çarpıp toplama ekler. Başvuru ücreti 200 AUD’dir, tek seferliktir ve toplamdadır.",
+    "Hesaplayıcının toplamında olmayan kalemler: konaklama yerleştirme ücreti 350 AUD, öğrenci vizesi sahipleri için zorunlu OSHC sağlık sigortası (okul tek kişi için ayda 54 AUD, çift için ayda 488 AUD, aile için ayda 866 AUD yazıyor ve toplamın kalış süresine ve vizeye göre değişebileceğini söylüyor), geç ödeme ücreti 200 AUD, öğrenci yurdundan çıkışta temizlik ücreti 250 AUD ve Melbourne havalimanı karşılama (Tullamarine 200 AUD, Avalon 300 AUD). 19 Aralık 2026 - 2 Ocak 2027 arasında konaklamaya giriş ve havalimanı karşılama rezervasyonu yapılamıyor.",
+    "Konaklamada okulun listesindeki ev sahibi ailede tek kişilik oda (hafta içi 2, hafta sonu 3 öğün) ve Melbourne öğrenci yurtları (Iglu Flagstaff Gardens ve Iglu Melbourne City, tek kişilik) girildi. Okul çift kişilik ev sahibi aile odası için 780 AUD yazıyor ama bunun kişi başı mı oda başı mı olduğunu belirtmiyor; bu satır girilmedi.",
+    "Tabloya alınmayan kurslar: Extreme English (her seviye 10 hafta, kapalı sınıf), Barista/Café English (5 hafta, ayrıca 450 AUD Barista eğitim ücreti), Cambridge FCE ve CAE hazırlık (10-12 hafta, sınav ve posta ücreti 450 AUD) ve Demi Pair. Okul listede bütün kurslar için aynı haftalık ders ücretini yazıyor.",
+    "Okulun 2027 sayfasında şimdilik yalnızca kurs tarihleri var, fiyat yok. Fiyat listesi PDF’i “Updated Sep 2026” olarak işaretli."
+  ],
+  "validityNote": "Okul, 2026 ders ücretinin 31 Aralık 2026’ya kadar yapılan tüm başvurular için geçerli olduğunu, ancak bu ücretten yararlanmak için ödemenin 31 Ocak 2027’den önce okula ulaşması gerektiğini yazıyor. Fiyatların haber verilmeden değişebileceğini de belirtiyor."
+}

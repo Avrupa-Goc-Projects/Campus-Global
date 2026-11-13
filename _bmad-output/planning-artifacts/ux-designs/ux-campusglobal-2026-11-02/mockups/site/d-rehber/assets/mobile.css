@@ -1,0 +1,137 @@
+/* D · Rehber mobile pass 2 (new file; site.css and brand.css are untouched).
+   Goal: shorter phone page (rails and accordions instead of stacks), lead capture earlier, sticky bar only after the hero CTA.
+   Everything that changes layout is inside max-width: 639px, so desktop is unchanged. */
+
+/* Footer link columns: look like plain h4 lists on desktop; accordions on phones (mobile-ux.js closes them there) */
+.fcol > summary { list-style: none; cursor: default; display: block; }
+.fcol > summary::-webkit-details-marker { display: none; }
+.fcol > summary h4 { margin: 0 0 14px; }
+.preview-note { font-size: .8125rem; color: var(--ink-700); }
+.preview-note > summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; color: var(--ink-800); }
+.preview-note > p { margin: 6px 0 0; }
+
+/* Compact callback block: phones only */
+.m-lead { display: none; }
+
+/* Sticky bar gate: JS adds html.sb-gated when it can see the hero CTA; the bar shows only once that CTA has scrolled away */
+.sb-gated .sticky-bar:not(.m-on) { transform: translateY(110%); visibility: hidden; pointer-events: none; }
+.sticky-bar { transition: transform .3s var(--ease), visibility 0s linear 0s; }
+.sb-gated .sticky-bar:not(.m-on) { transition: transform .3s var(--ease), visibility 0s linear .3s; }
+
+@media (max-width: 639px) {
+  /* K2: review ribbon is one line (tap to read it all) so the H1 starts higher */
+  .ribbon-row { align-items: center; padding-block: 3px; gap: 8px; }
+  .ribbon-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; font-size: .78125rem; }
+  .ribbon.open .ribbon-text { white-space: normal; }
+  .ribbon.open .ribbon-row { align-items: flex-start; padding-block: 6px; }
+
+  /* D1: tighter rhythm */
+  .sec { padding: 36px 0; }
+  .sec-h { margin-bottom: 18px; }
+  .sec-h h2 { font-size: 1.5rem; line-height: 1.2; }
+  .sec-h .eyebrow { margin-bottom: 6px; }
+  .sec-h .lede { margin-top: 6px; font-size: .9375rem; line-height: 1.5; }
+  [style*="margin-top:64px"] { margin-top: 28px !important; }
+  .hero-grid { padding-bottom: 36px; }
+
+  /* Compact callback block */
+  .m-lead { display: block; padding: 0 0 36px; scroll-margin-top: -40px; background: var(--ink-50); }
+  .m-lead-card { padding: 20px 18px; box-shadow: var(--shadow-md); border: 1px solid var(--ink-100); }
+  .m-lead-card .eyebrow { margin-bottom: 6px; }
+  .m-lead-card h2 { font-size: 1.5rem; margin-bottom: 4px; }
+  .m-lead-card .sub { margin-bottom: 14px; }
+  .m-lead-form .form-grid { gap: 12px; }
+  .m-lead-form .btn { min-height: 52px; }
+  .m-lead-more { margin-top: 10px; }
+  .m-lead-more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--teal-700); }
+
+  /* Rails: same pattern as brand.css rails (--g is the .wrap gutter) */
+  .stats, .svc, .stage-list, .disc, .more-countries, .office-tabs, .trending {
+    --g: 16px; display: flex; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; overscroll-behavior-x: contain; scrollbar-width: none;
+  }
+  .stats::-webkit-scrollbar, .svc::-webkit-scrollbar, .stage-list::-webkit-scrollbar, .disc::-webkit-scrollbar, .more-countries::-webkit-scrollbar, .office-tabs::-webkit-scrollbar, .trending::-webkit-scrollbar { display: none; }
+
+  /* Stats: one swipeable row */
+  .stats, .svc { gap: 10px; margin-inline: -16px; padding: 4px 16px 12px; scroll-snap-type: x mandatory; }
+  .stats > * { flex: 0 0 min(42vw, 164px); scroll-snap-align: start; scroll-margin-inline: 16px; padding: 16px 14px; }
+  .js .stats > .rv, .js .svc > .rv { opacity: 1; transform: none; }
+  .stat .big { font-size: 2rem; margin-bottom: 6px; }
+  .stat .big .ph { font-size: .8125rem; }
+  .stat h3 { font-size: .875rem; margin-bottom: 0; }
+  .stat p { display: none; }
+
+  /* Student services: one swipeable row (copy stays) */
+  .svc > * { flex: 0 0 min(62vw, 240px); scroll-snap-align: start; scroll-margin-inline: 16px; }
+  .svc-card { padding: 16px; }
+
+  /* "Üç fırsat" and tool cards: shorter text blocks */
+  .more-card p, .tool p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+  .tiles > *, .more > *, .tools > * { flex-basis: min(76vw, 290px); }
+
+  /* Journey: six stage buttons become a chip row; the panel sits right under it */
+  .stage-list { position: relative; gap: 8px; margin-inline: -16px; padding: 2px 16px 6px; }
+  .stage-list > * { flex: 0 0 min(64vw, 240px); scroll-snap-align: start; scroll-margin-inline: 16px; min-height: 58px; }
+  .journey { gap: 12px; }
+
+  /* Countries: "diğer ülkeler" and discipline pills in one or two swipeable rows */
+  .more-countries { margin-inline: -16px; padding: 4px 16px 8px; gap: 8px; align-items: center; }
+  .more-countries > * { flex: none; scroll-snap-align: start; }
+  .disc { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-auto-columns: max-content; gap: 8px; margin-inline: -16px; padding: 2px 16px 8px; }
+  .disc .pill { min-height: 44px; white-space: nowrap; }
+  .trending { margin-inline: -18px; padding: 2px 18px 6px; gap: 8px; flex-wrap: nowrap; }
+  .trending > * { flex: none; }
+  .trending .pill { min-height: 44px; white-space: nowrap; }
+
+  /* Offices: city tabs as a row */
+  .office-tabs { gap: 8px; margin-inline: -16px; padding: 2px 16px 6px; }
+  .office-tab { flex: 0 0 auto; min-height: 52px; gap: 10px; white-space: nowrap; scroll-snap-align: start; }
+  .offices { gap: 12px; }
+
+  /* Touch targets (K5 / D6) and 12px minimum text */
+  .ribbon-btn { min-width: 40px; min-height: 40px; margin-block: -8px; }
+  .logo { min-height: 44px; display: inline-flex; align-items: center; }
+  .check { align-items: center; min-height: 44px; }
+  .check a, .footer p a, .office-lines a { display: inline-block; padding-block: 12px; margin-block: -12px; }
+  .preview-note > summary { min-height: 44px; }
+  .ph, .photo-tag { font-size: max(.86em, 12px); }
+  .photo-tag, .hero .hero-photo .photo-tag { font-size: .75rem; }
+  .tile-lanes a { min-height: 40px; }
+  .pill, .link-arrow, .office-tab, .quiz-opt { min-height: 44px; }
+  .tile-img { aspect-ratio: 16/7; }
+  .tile-body { gap: 8px; padding-bottom: 14px; }
+  .tile-body p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+  .more-card { gap: 8px; }
+  .stage-panel { padding: 18px 16px; }
+  .stage-panel ul { gap: 8px; margin: 12px 0 18px; }
+  .tab { min-height: 56px; }
+  .hero-trust span { min-height: 28px; }
+  .lead-alt a { min-height: 44px; }
+  .faq summary { padding: 14px 16px; min-height: 52px; }
+  .faq .ans { padding: 0 16px 16px; }
+  .drawer .dl a, .drawer summary, .drawer-plain { min-height: 48px; }
+  .footer a { min-height: 44px; }
+  .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* Lead section on phones: a little tighter */
+  .lead .lede { margin: 10px 0 16px; font-size: 1rem; }
+  .lead-points { gap: 8px; margin-bottom: 16px; }
+  .lead-grid { gap: 22px; }
+  .lead-alt { gap: 2px 18px; }
+
+  /* Footer: link lists as accordions */
+  .callback { padding: 28px 0; }
+  .cb-grid { gap: 10px; }
+  .cb { padding: 12px 14px; }
+  .cb .ico { width: 40px; height: 40px; }
+  .foot-grid { grid-template-columns: 1fr; gap: 0; }
+  .foot-grid > div:first-child { padding-bottom: 18px; }
+  .foot-grid > div:last-child { padding-top: 18px; }
+  .fcol { border-top: 1px solid var(--ink-100); }
+  .fcol > summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; }
+  .fcol > summary h4 { margin: 0; }
+  .fcol > summary::after { content: ""; width: 10px; height: 10px; border-right: 2px solid var(--ink-700); border-bottom: 2px solid var(--ink-700); transform: rotate(45deg); transition: transform .2s; margin-right: 4px; flex: none; }
+  .fcol[open] > summary::after { transform: rotate(-135deg); }
+  .fcol > ul { padding-bottom: 10px; }
+  .footer li a { padding: 10px 0; }
+  .foot-bottom { margin-top: 14px; padding-top: 14px; }
+}

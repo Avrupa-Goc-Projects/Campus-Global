@@ -1,0 +1,37 @@
+# build output
+dist/
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# environment variables
+.env
+.env.production
+
+# macOS-specific files
+.DS_Store
+
+# jetbrains setting folder
+.idea/
+
+# wrangler local state
+.wrangler/
+.env*
+
+# content engine run folders and log (seo-engine plan 3)
+.engine/
+
+# self-hosted server: local settings and npm cache of the Docker builder
+!deploy/.env.example
+.npm-cache/
+release-out/
+.release-build/

@@ -1,0 +1,67 @@
+{
+  "topic": "frankfurt-sehir-bilgileri",
+  "title": "Frankfurt am Main şehir bilgileri: nüfus, Goethe Üniversitesi ve dönem katkı payı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2026-06",
+      "label": "Frankfurt am Main nüfusu (nüfus kaydına göre, 30 Haziran 2026)",
+      "value": "776.835 kişi",
+      "amount": 776835,
+      "unit": "persons",
+      "validFrom": "30 Haziran 2026 (şehrin nüfus kaydı, Melderegister)",
+      "sourceName": "Stadt Frankfurt am Main, Statistik.Portal, Frankfurter Statistik Aktuell 10/2026",
+      "sourceUrl": "https://statistikportal.frankfurt.de/statistik_aktuell/2026/FSA_2026_10.html",
+      "quote": "Mit 776.835 Personen zum 30.06.2026 ist sie um 4.502 (-0.6%) Einwohnerinnen und Einwohner auf einen Stand ähnlich wie Ende 2024 gesunken. Die Statistik basiert auf dem Melderegister.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "population-2025-12",
+      "label": "Frankfurt am Main nüfusu (nüfus kaydına göre, 2025 sonu)",
+      "value": "781.337 kişi",
+      "amount": 781337,
+      "unit": "persons",
+      "validFrom": "31 Aralık 2025 (şehrin nüfus kaydı)",
+      "sourceName": "Stadt Frankfurt am Main, Statistik.Portal, Frankfurter Statistik Aktuell 04/2026",
+      "sourceUrl": "https://statistikportal.frankfurt.de/statistik_aktuell/2026/fsa_2026_04.html",
+      "quote": "Ende 2025 waren 781.337 Einwohnerinnen und Einwohner mit Hauptwohnung hier gemeldet.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "goethe-students",
+      "label": "Goethe Üniversitesi öğrenci sayısı (resmî istatistik)",
+      "value": "40.684 öğrenci",
+      "amount": 40684,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Goethe-Universität Frankfurt, Facts and Figures",
+      "sourceUrl": "https://www.uni-frankfurt.de/en/ueber-die-universitaet/zahlen-fakten",
+      "quote": "40,684 Student numbers according to official statistics (Winter Semester 2025/26)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "goethe-semester-fee",
+      "label": "Goethe Üniversitesi dönem katkı payı, toplam",
+      "value": "408,28 euro",
+      "amount": 408.28,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi (tablo başlığı: Semester fee for the winter semester 2026/2027; her dönem yeniden hesaplanıyor)",
+      "sourceName": "Goethe-Universität Frankfurt, Semester Fee and Semester Ticket",
+      "sourceUrl": "https://www.uni-frankfurt.de/124930939/Semester_Fee_and_Semester_Ticket",
+      "quote": "Total amount: €408.28",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "goethe-semester-ticket",
+      "label": "Dönem katkı payının içindeki Almanya geneli dönem bileti (Deutschlandsemesterticket) payı",
+      "value": "226,80 euro",
+      "amount": 226.8,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi",
+      "sourceName": "Goethe-Universität Frankfurt, Semester Fee and Semester Ticket",
+      "sourceUrl": "https://www.uni-frankfurt.de/124930939/Semester_Fee_and_Semester_Ticket",
+      "quote": "€226.80 Fee to Germany-wide semester ticket and to environmentally friendly student mobility",
+      "checked": "2026-11-12"
+    }
+  ]
+}

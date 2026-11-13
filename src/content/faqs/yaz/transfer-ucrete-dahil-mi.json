@@ -1,0 +1,11 @@
+{
+  "q": "Transfer ücrete dahil mi?",
+  "a": "Transfer her pakette otomatik dahil olmayabilir. Tek yön, çift yön, grup transferi, özel araç, gece varış ve bekleme süresi gibi kalemler ayrı ücretlendirilebilir; fatura öncesi yazılı kontrol gerekir.",
+  "scope": [
+    "/yaz-okulu/veli-rehberi/",
+    "/yaz-okulu/malta/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

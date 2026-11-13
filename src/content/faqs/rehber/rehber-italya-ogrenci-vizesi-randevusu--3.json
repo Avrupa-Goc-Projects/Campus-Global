@@ -1,0 +1,10 @@
+{
+  "q": "İtalya öğrenci vizesi için iData randevusunu kendim mi alıyorum?",
+  "a": "Üniversite kaydı olan programlarda önce Universitaly doğrulaması gerekir; sonrasında iData e-postayla randevu bilgisini gönderiyor. Universitaly akışı olmayan kurslar, staj ya da ihtisas gibi başvurularda randevu doğrudan iData üzerinden alınır.",
+  "scope": [
+    "/rehber/italya-ogrenci-vizesi-randevusu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

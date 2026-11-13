@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da mühendislik okumak için hangi sınavlara girilir?",
+  "a": "Politecnico di Torino kendi TIL-I testini, Politecnico di Milano kendi TOL testini uyguluyor. Milano ayrıca TOLC-I, CEnT-S ve SAT sonuçlarını alternatif olarak sayıyor. Torino 2027/28’den itibaren CISIA testlerine geçecek.",
+  "scope": [
+    "/universite/italya/muhendislik/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

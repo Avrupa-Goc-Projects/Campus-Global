@@ -1,0 +1,221 @@
+{
+  "topic": "tum-munih-bilgi",
+  "title": "TUM: başvuru dönemleri, dil sınavları, program sayıları ve sıralama",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "bachelor-window-winter",
+      "label": "Lisans başvuru dönemi, kış yarıyılı (Informatics B.Sc. sayfasında)",
+      "value": "15 Mayıs - 15 Temmuz",
+      "sourceName": "TUM, Informatics B.Sc. program sayfası",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
+      "quote": "Application period for the winter semester: 15.05. – 15.07.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "vpd-winter",
+      "label": "uni-assist ön belge (VPD) başvurusu, kış yarıyılı için son gün",
+      "value": "15 Temmuz’a kadar",
+      "sourceName": "TUM, How to apply: Bachelor",
+      "sourceUrl": "https://www.tum.de/en/studies/application/bachelor/application-bachelor",
+      "quote": "Apply for your preliminary documentation via uni-assist before 15.07. (application for winter semester) or 15.01. (application for summer semester)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "vpd-summer",
+      "label": "uni-assist ön belge (VPD) başvurusu, yaz yarıyılı için son gün",
+      "value": "15 Ocak’a kadar",
+      "sourceName": "TUM, How to apply: Bachelor",
+      "sourceUrl": "https://www.tum.de/en/studies/application/bachelor/application-bachelor",
+      "quote": "Apply for your preliminary documentation via uni-assist before 15.07. (application for winter semester) or 15.01. (application for summer semester)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "master-window-winter-informatics",
+      "label": "Master başvuru dönemi, kış yarıyılı (Informatics M.Sc. sayfasında)",
+      "value": "1 Şubat - 31 Mayıs",
+      "sourceName": "TUM, Informatics M.Sc. program sayfası",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+      "quote": "Application period for the winter semester: 01.02. – 31.05.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "master-window-summer-informatics",
+      "label": "Master başvuru dönemi, yaz yarıyılı (Informatics M.Sc. sayfasında)",
+      "value": "1 Ekim - 30 Kasım",
+      "sourceName": "TUM, Informatics M.Sc. program sayfası",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+      "quote": "Application period for the summer semester: 01.10. – 30.11.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "master-window-winter-mechanical",
+      "label": "Master başvuru dönemi, kış yarıyılı (Mechanical Engineering M.Sc. sayfasında)",
+      "value": "1 Nisan - 31 Mayıs",
+      "sourceName": "TUM, Mechanical Engineering M.Sc. program sayfası",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-master-of-science-msc",
+      "quote": "Application period for the winter semester: 01.04. – 31.05.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-ielts",
+      "label": "İngilizce programlar için kabul edilen IELTS (en düşük genel puan)",
+      "value": "IELTS Academic 6,5",
+      "amount": 6.5,
+      "sourceName": "TUM, Language certificates",
+      "sourceUrl": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+      "quote": "IELTS Academic with a minimum overall band score of 6.5.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-toefl",
+      "label": "İngilizce programlar için kabul edilen TOEFL (en düşük puan)",
+      "value": "TOEFL iBT 88",
+      "amount": 88,
+      "sourceName": "TUM, Language certificates",
+      "sourceUrl": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+      "quote": "Internet based Test (iBT): 88. Only the Test Date Score is valid, MyBest Score will not be accepted.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "german-testdaf",
+      "label": "Almanca programlar için kabul edilen TestDaF",
+      "value": "TestDaF, her bölümde 4",
+      "sourceName": "TUM, Language certificates",
+      "sourceUrl": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+      "quote": "Test of German as a foreign language for foreign students (TestDaF) with a result that demonstrates having reached level 4 in all sections.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "german-dsh",
+      "label": "Almanca programlar için kabul edilen DSH",
+      "value": "DSH-2",
+      "sourceName": "TUM, Language certificates",
+      "sourceUrl": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+      "quote": "A DSH passed with an overall result of at least DSH-2 is considered proof of linguistic study ability for admission or enrollment to all degree programs and degrees.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-rooms",
+      "label": "Münih Öğrenci Birliği’nin işlettiği yurtlarda oda sayısı (TUM’un anlatımı)",
+      "value": "10.000’den fazla oda",
+      "amount": 10000,
+      "sourceName": "TUM, Student halls of residence",
+      "sourceUrl": "https://www.tum.de/en/studies/during-your-studies/living-and-working/accommodations/student-halls-of-residence",
+      "quote": "Most are run by the Munich Student Union, with over 10,000 rooms available.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "degree-programs",
+      "label": "TUM’un kendi rakamlarında program sayısı",
+      "value": "180 program",
+      "amount": 180,
+      "sourceName": "TUM, TUM in figures",
+      "sourceUrl": "https://www.tum.de/en/about-tum/facts-and-figures/tum-in-figures",
+      "quote": "180 degree programs",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "students",
+      "label": "Öğrenci sayısı (2025/26 kış yarıyılı, TUM)",
+      "value": "51.954 öğrenci",
+      "amount": 51954,
+      "validFrom": "1 Aralık 2025 itibarıyla",
+      "sourceName": "TUM, TUM in figures",
+      "sourceUrl": "https://www.tum.de/en/about-tum/facts-and-figures/tum-in-figures",
+      "quote": "51,954 students (winter semester 2025/26)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "international-share",
+      "label": "Uluslararası öğrenci oranı (TUM)",
+      "value": "%45",
+      "amount": 45,
+      "validFrom": "1 Aralık 2025 itibarıyla",
+      "sourceName": "TUM, TUM in figures",
+      "sourceUrl": "https://www.tum.de/en/about-tum/facts-and-figures/tum-in-figures",
+      "quote": "45% international students",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "search-bachelor",
+      "label": "TUM program aramasında Bachelor filtresinin gösterdiği sonuç",
+      "value": "53 sonuç",
+      "amount": 53,
+      "sourceName": "TUM, program arama sayfası (Bachelor filtresi)",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs?tx_solr%5Bq%5D=&graduation=Bachelor",
+      "quote": "53 results found",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "search-bachelor-english",
+      "label": "Aynı aramada gerekli dil olarak yalnızca İngilizce seçilince Bachelor sonucu",
+      "value": "7 sonuç",
+      "amount": 7,
+      "sourceName": "TUM, program arama sayfası (Bachelor + dil: English)",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs?tx_solr%5Bq%5D=&graduation=Bachelor&languageProficiency=English",
+      "quote": "7 results found",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "search-master",
+      "label": "TUM program aramasında Master filtresinin gösterdiği sonuç",
+      "value": "115 sonuç",
+      "amount": 115,
+      "sourceName": "TUM, program arama sayfası (Master filtresi)",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs?tx_solr%5Bq%5D=&graduation=Master",
+      "quote": "115 results found",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "search-master-english",
+      "label": "Aynı aramada gerekli dil olarak yalnızca İngilizce seçilince Master sonucu",
+      "value": "71 sonuç",
+      "amount": 71,
+      "sourceName": "TUM, program arama sayfası (Master + dil: English)",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs?tx_solr%5Bq%5D=&graduation=Master&languageProficiency=English",
+      "quote": "71 results found",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "25. sırada",
+      "amount": 25,
+      "sourceName": "Times Higher Education, TUM profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/technical-university-munich",
+      "quote": "25th in World University Rankings 2027",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "qs-2027",
+      "label": "QS Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "25. sırada",
+      "amount": 25,
+      "sourceName": "QS TopUniversities, TUM profili",
+      "sourceUrl": "https://www.topuniversities.com/universities/technical-university-munich",
+      "quote": "It is ranked #25 in QS World University Rankings 2027.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-computer-science-2026",
+      "label": "THE konu sıralaması 2026, bilgisayar bilimleri",
+      "value": "15. sırada",
+      "amount": 15,
+      "sourceName": "Times Higher Education, TUM profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/technical-university-munich",
+      "quote": "Computer Science 2026 15th",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-engineering-2026",
+      "label": "THE konu sıralaması 2026, mühendislik",
+      "value": "19. sırada",
+      "amount": 19,
+      "sourceName": "Times Higher Education, TUM profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/technical-university-munich",
+      "quote": "Engineering 2026 19th",
+      "checked": "2026-11-11"
+    }
+  ]
+}

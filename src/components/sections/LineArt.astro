@@ -1,0 +1,191 @@
+---
+// Route hero art (user decision 2026-11-05, approved mocks in mockups/site/oneri/hero-*.html):
+// every line gets its own visual in the inner hero's right column, fed by the page's own stories
+// and country, so child pages carry their line's identity with their own photos.
+//   dil: postcard deck + greeting bubble    uni: Europe map (UniMap); the /universite/ hub: a real story photo
+//   yl: self-typing motivation letter        lise: 9-12 staircase with a climbing student
+//   yaz: polaroids + season ribbon (+ sun)   wt / ws: boarding-pass card with a stamp
+// Renders nothing when the art needs photos and the page has none (production ships no stock
+// photos, D5): the hero then falls back to its earlier right column.
+// Behaviour: src/scripts/line-art.ts (data-cg="line-art"); styles: src/styles/line-art.css.
+// Every image here (and in UniMap) is inside the hero, so none is loading="lazy": a lazy hero image
+// delays the LCP (claude-seo trial 2026-11-12). The big framed photo is the LCP on phones, so it also
+// asks for fetchpriority="high" (the phone and desktop copies share one URL, so it is one request).
+import Icon from '@/components/ui/Icon.astro';
+import type { LineId } from '@/data/nav';
+import type { StoryRef } from './stories';
+import { artPeople, lineArtKind } from './line-art';
+import UniMap from './UniMap.astro';
+import { isProd } from '@/lib/placeholder';
+
+interface Props {
+  line: LineId;
+  stories: StoryRef[];
+  /** ISO alpha-2 code of the page's country ("gb"), when the page is about one country. */
+  flag?: string;
+  /** Turkish country name of the page ("İngiltere"). */
+  country?: string;
+}
+
+const { line, stories, flag, country } = Astro.props;
+
+const kind = lineArtKind(line, stories);
+
+// Story index in the page's story array = the viewer's data-story value.
+const people = artPeople(stories);
+const photo = (s: StoryRef) => s.slides[0].img;
+
+const ENGLISH = new Set(['gb', 'ie', 'mt', 'us', 'ca', 'au', 'nz', 'za', 'ae']);
+const HELLO: Record<string, string> = {
+  gb: 'Alright?', ie: 'Howya!', mt: 'Hello!', us: 'Hey there!', ca: 'Hello!', au: 'G’day!', nz: 'Kia ora!', za: 'Howzit!',
+  de: 'Hallo!', it: 'Ciao!', fr: 'Bonjour!', es: '¡Hola!', ch: 'Grüezi!', pl: 'Cześć!', hu: 'Szia!', cz: 'Ahoj!', nl: 'Hoi!', kr: 'Annyeong!',
+};
+const hello = (code?: string) => (code && HELLO[code]) || 'Hello!';
+
+const render = kind !== null;
+// University hub (owner choice 2026-11-12, "Fotoğraf"): the photo of our first real story instead of
+// the map, on preview and in production. Samples never qualify, so a build without a real story
+// keeps the map. Other university pages keep the map (it preselects their country).
+const hubPhoto = kind === 'map' && Astro.url.pathname === '/universite/' ? people.find(({ s }) => !s.isSample) : undefined;
+const anySample = people.some(({ s }) => s.isSample);
+
+const deck = people.slice(0, 3);
+const english = ENGLISH.has(flag ?? people[0]?.s.flag ?? '');
+const letter = english
+  ? { label: 'Personal statement · örnek taslak', lines: ['Dear Admissions Committee,', 'I am applying for this programme.', 'My goal is clear and close.'] }
+  : { label: 'Motivasyon mektubu · örnek taslak', lines: ['Sayın Kabul Komitesi,', 'Bu programı seçmemin üç nedeni var.', 'Birincisi, hedefimi netleştirdim.'] };
+const climber = people[0];
+const ticketTo = country ?? (people[0]?.s.place || 'ABD');
+---
+{render && kind === 'deck' && (
+  <div class="la la-deck-wrap" data-cg="line-art" data-art="deck">
+    <div class="rg-deck" data-deck>
+      <span class="rg-bubble" data-bubble aria-hidden="true">{hello(flag ?? deck[0].s.flag)}</span>
+      <span class="rg-bubble2" aria-hidden="true"></span>
+      {deck.map(({ s, i }, k) => (
+        <figure class="rg-card" data-pos={k} data-hello={hello(flag ?? s.flag)}>
+          <img src={photo(s)} alt="" width="720" height="1280" decoding="async" />
+          <div class="rg-card-top">
+            <span class="rg-flagpill">{s.flag && <span class={`fi fis fi-${s.flag} rg-fi`} aria-hidden="true"></span>}{s.place || s.railLabel}</span>
+            {s.isSample && <span class="rg-sample" data-sample><Icon name="camera" />örnek</span>}
+          </div>
+          <div class="rg-card-bot">
+            <div><b>{s.railLabel}</b><span>{s.railSub}</span></div>
+            <button type="button" class="rg-play" data-story={i} aria-label={`${s.sub}: hikâyeyi izle`}><Icon name="play" />Hikâyeyi izle</button>
+          </div>
+        </figure>
+      ))}
+    </div>
+  </div>
+)}
+
+{render && kind === 'map' && (hubPhoto ? (
+  <div class="la la-photo la-photo-hub" data-cg="line-art" data-art="photo">
+    <span class="lp-shape lp-hex" aria-hidden="true"></span>
+    <span class="lp-shape lp-tri1" aria-hidden="true"></span>
+    <span class="lp-shape lp-tri2" aria-hidden="true"></span>
+    <figure class="lp-frame"><img src={photo(hubPhoto.s)} alt="" width="720" height="1280" decoding="async" fetchpriority="high" /></figure>
+    <button type="button" class="lp-card" data-story={hubPhoto.i} aria-label={`${hubPhoto.s.sub}: hikâyeyi izle`}>
+      <span class="lp-ring"><img src={hubPhoto.s.thumb} alt="" width="44" height="44" /></span>
+      <span><b>{hubPhoto.s.railLabel}</b><small>{hubPhoto.s.railSub}</small></span>
+      <Icon name="play" />
+    </button>
+  </div>
+) : <UniMap flag={flag} />)}
+
+{render && kind === 'letter' && (
+  <div class="la rg-paper-wrap" data-cg="line-art" data-art="letter" aria-hidden="true">
+    <div class="rg-paper">
+      <small>{letter.label}</small>
+      {letter.lines.map((t, k) => <span class={`rg-type l${k + 1}`} style={`--n:${t.length}`}>{t}</span>)}
+      <div class="rg-lines"><i></i><i></i><i></i></div>
+      <svg class="rg-sign" viewBox="0 0 120 44"><path d="M4 30 C14 6 22 40 30 20 S46 8 52 26 S70 38 78 18 S100 10 116 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" /></svg>
+    </div>
+    {climber && <figure class="rg-polaroid"><img src={photo(climber.s)} alt="" width="200" height="200" decoding="async" />{climber.s.isSample && <span data-sample>örnek</span>}</figure>}
+  </div>
+)}
+
+{render && kind === 'stairs' && (
+  <div class="la-alts" data-cg="line-art" data-art="alts">
+    <div data-alt="stairs">
+      <div class="la rg-stairs" data-cg="line-art" data-art="stairs" aria-hidden="true">
+        {[9, 10, 11, 12].map((n) => <div class="rg-step"><b>{n}</b><span>sınıf</span></div>)}
+        <span class="rg-flag">{flag ? <span class={`fi fis fi-${flag} rg-fi`}></span> : <Icon name="graduation-cap" />}Üniversite</span>
+        {climber && <img class="rg-climber" src={photo(climber.s)} alt="" width="54" height="54" decoding="async" />}
+      </div>
+    </div>
+    {!isProd && people.length > 0 && (
+      <>
+        {/* Preview-only lise alternatives (user 2026-11-05: "give versions, more realistic"). */}
+        <div data-alt="photo" hidden>
+          <div class="la la-photo">
+            <span class="lp-shape lp-hex" aria-hidden="true"></span>
+            <span class="lp-shape lp-tri1" aria-hidden="true"></span>
+            <span class="lp-shape lp-tri2" aria-hidden="true"></span>
+            <figure class="lp-frame"><img src={photo(people[0].s)} alt="" width="720" height="1280" decoding="async" fetchpriority="high" />{people[0].s.isSample && <span class="rg-sample lp-tag" data-sample><Icon name="camera" />örnek</span>}</figure>
+            <button type="button" class="lp-card" data-story={people[0].i}>
+              <span class="lp-ring"><img src={people[0].s.thumb} alt="" width="44" height="44" /></span>
+              <span><b>{people[0].s.railLabel}</b><small>{people[0].s.railSub}</small></span>
+              <Icon name="play" />
+            </button>
+          </div>
+        </div>
+        <div data-alt="cards" hidden>
+          <div class="la la-deck-wrap" data-art="deck">
+            <div class="rg-deck rg-deck-uni" data-deck>
+              {people.slice(0, 3).map(({ s, i }, k) => (
+                <figure class="rg-card" data-pos={k}>
+                  <img src={photo(s)} alt="" width="720" height="1280" decoding="async" />
+                  <div class="rg-card-top"><span class="rg-flagpill">{s.flag && <img class="um-chip-flag" src={`/flags/${s.flag}.svg`} alt="" width="20" height="20" />}{s.place || s.railLabel}</span>{s.isSample && <span class="rg-sample" data-sample><Icon name="camera" />örnek</span>}</div>
+                  <div class="rg-card-bot"><div><b>{s.railLabel}</b><span>{s.railSub}</span></div><button type="button" class="rg-play" data-story={i}><Icon name="play" />Hikâyeyi izle</button></div>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </div>
+        {/* "Aile masası": the hero copy says the decision is taken at the family table, so the photo
+            carries one parent question and one student question (questions only, no promises). */}
+        <div data-alt="family" hidden>
+          <div class="la la-photo la-family">
+            <span class="lp-shape lp-hex" aria-hidden="true"></span>
+            <span class="lp-shape lp-tri1" aria-hidden="true"></span>
+            <figure class="lp-frame"><img src={photo(people[0].s)} alt="" width="720" height="1280" decoding="async" fetchpriority="high" />{people[0].s.isSample && <span class="rg-sample lp-tag" data-sample><Icon name="camera" />örnek</span>}</figure>
+            <p class="lf-b lf-parent"><span class="lf-av" aria-hidden="true">Veli</span><span>Yatılı okulda hafta sonları ne oluyor?</span></p>
+            <p class="lf-b lf-student"><span class="lf-av" aria-hidden="true">Sen</span><span>IB mi A-Level mı, üniversite için hangisi?</span></p>
+          </div>
+        </div>
+        <div class="la-switch" role="group" aria-label="Önizleme: lise görseli" data-sample>
+          <span>Önizleme:</span>
+          <button type="button" data-show="stairs" aria-pressed="true">Merdiven</button>
+          <button type="button" data-show="photo" aria-pressed="false">Fotoğraf</button>
+          <button type="button" data-show="cards" aria-pressed="false">Kartpostal</button>
+          <button type="button" data-show="family" aria-pressed="false">Aile masası</button>
+        </div>
+      </>
+    )}
+  </div>
+)}
+
+{render && kind === 'pols' && (
+  <div class="la" data-cg="line-art" data-art="pols">
+    <div class="rg-pols">
+      {people.slice(0, 3).map(({ s, i }) => (
+        <figure class="rg-pol"><button type="button" data-story={i} aria-label={`${s.sub}: hikâyeyi izle`}><img src={photo(s)} alt="" width="360" height="390" decoding="async" /></button><figcaption>{s.railLabel}</figcaption></figure>
+      ))}
+    </div>
+    <p class="rg-season-t">Yaz dönemi{anySample && <span class="rg-sample" data-sample><Icon name="camera" />görseller örnek</span>}</p>
+    <div class="rg-season" aria-hidden="true"><span>Haziran</span><span>Temmuz</span><span>Ağustos</span></div>
+  </div>
+)}
+
+{render && kind === 'ticket' && (
+  <div class="la rg-ticket" data-cg="line-art" data-art="ticket" aria-hidden="true">
+    <div class="rg-t-main">
+      <div class="rg-t-bar"><span>{line === 'ws' ? 'WORK & STUDY' : 'WORK & TRAVEL'}</span><span>PROGRAM KARTI</span></div>
+      <div class="rg-t-route"><div><small>NEREDEN</small><strong>Türkiye</strong></div><Icon name="plane" /><div><small>NEREYE</small><strong>{ticketTo}</strong></div></div>
+      <ul class="rg-t-grid">{(line === 'ws' ? ['Okul', 'İş izni', 'Vize', 'Bütçe'] : ['Sponsor', 'İş', 'Vize', 'Bütçe']).map((t) => <li><b><Icon name="check" /></b>{t}</li>)}</ul>
+    </div>
+    <div class="rg-t-stub">{climber && <img src={photo(climber.s)} alt="" width="200" height="360" decoding="async" />}</div>
+    <span class="rg-stamp">{line === 'ws' ? 'ÖNCE EĞİTİM' : 'TATİL DEĞİL, PROGRAM'}</span>
+  </div>
+)}

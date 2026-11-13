@@ -1,0 +1,10 @@
+{
+  "q": "Öğrenci vizesiyle çalışarak masrafları karşılayabilir miyim?",
+  "a": "Student visa ile çalışma hakkı programın düzeyine ve dönemine bağlı olarak sınırlıdır. Bu yüzden çalışma gelirini bütçenin güvenli bir parçası sayma. Güncel saat sınırları ve koşullar vize rehberinde ve GOV.UK sayfalarında yer alıyor.",
+  "scope": [
+    "/ulkeler/ingiltere/yasam-maliyeti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

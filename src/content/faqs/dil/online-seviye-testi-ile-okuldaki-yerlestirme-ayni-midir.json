@@ -1,0 +1,11 @@
+{
+  "q": "Online seviye testi ile okuldaki yerleştirme aynı mıdır?",
+  "a": "Hayır, ön test bir tahmindir. Sınıf atamasını ilk gün okulda yapılan yazılı ya da sözlü yerleştirme sınavı veya görüşme kesinleştirir. Hedef seviyeni (ör. B1 sonu) danışmanınla paylaşırsan süre ve haftalık ders yükü daha gerçekçi planlanır.",
+  "scope": [
+    "/dil-okullari/kurslar/genel-ingilizce/",
+    "/dil-okullari/kurslar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

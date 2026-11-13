@@ -1,0 +1,139 @@
+{
+  "topic": "yok-denklik-kurallari",
+  "title": "YÖK tanıma ve denklik: sıralama ölçütleri, sınav ve süre kuralları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "direct-top400",
+      "label": "Doğrudan denklik: dünya sıralamalarında yer alma ölçütü",
+      "value": "en az üç sıralamada ilk dört yüzlük dilim",
+      "validFrom": "yükseköğrenime başlanılan yıl esas alınıyor",
+      "sourceName": "YÖK, 15 Mart 2024 tarihli Yönetmelik değişikliğinin uygulanmasına ilişkin Usul ve Esaslar",
+      "sourceUrl": "https://denklik.yok.gov.tr/documentFiles/1752873314973.15%20mart.pdf",
+      "quote": "sıralama kuruluşlarınca yapılan dünya üniversite sıralamalarının en az üçünde ilk dört yüzlük dilim içerisinde yer alan yurtdışı yükseköğretim kurumlarının tüm programlarından alınan diplomalara doğrudan denklik işlemi yapılır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tip-top1000",
+      "label": "Tıp, diş hekimliği, eczacılık ve hukuk: sıralama ölçütü",
+      "value": "en az iki sıralamada ilk 1000",
+      "amount": 1000,
+      "unit": "rank",
+      "validFrom": "yükseköğrenime başlanılan yıl esas alınıyor",
+      "sourceName": "YÖK, 15 Mart 2024 tarihli Yönetmelik değişikliğinin uygulanmasına ilişkin Usul ve Esaslar",
+      "sourceUrl": "https://denklik.yok.gov.tr/documentFiles/1752873314973.15%20mart.pdf",
+      "quote": "adayın mezun olduğu yurtdışı yükseköğretim kurumu Yükseköğretim Kurulu tarafından kabul edilen dünya üniversite sıralama kuruluşlarının en az ikisinde ilk 1000'de yer alıyorsa ilgili kişinin başvurusu, YKS şartı aranmaksızın denklik incelemesine tabi tutulur.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tip-top1000-yonetmelik",
+      "label": "Tıp, diş hekimliği, eczacılık ve hukuk: ilk binde yer alanların başvurusu",
+      "value": "kabul edilir ve tek tek incelenir",
+      "sourceName": "YÖK, Yurtdışı Yükseköğretim Diplomaları Tanıma ve Denklik Yönetmeliği (mevzuat.gov.tr, birleştirilmiş metin)",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24138&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "en az ikisinde ilk binde yer alan üniversitelerden mezun olanların denklik başvuruları kabul edilir ve münferiden inceleme yapılır ve inceleme sonucunda kişilere almış oldukları dersler, uygulamalar ve projeler gibi hususlar göz önünde tutularak SYBS işlemleri gerektiren kararlar alınabilir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tip-outside-reject",
+      "label": "Tıp, diş hekimliği, eczacılık ve hukuk: ilk binde yer almayan kurum",
+      "value": "ilk binde yer almayan kurumdan mezun olanların başvurusu reddediliyor (YKS istisnası hariç)",
+      "sourceName": "YÖK, Yurtdışı Yükseköğretim Diplomaları Tanıma ve Denklik Yönetmeliği (mevzuat.gov.tr, birleştirilmiş metin)",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24138&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "ilk binde yer almayan bir yurtdışı yükseköğretim kurumundan mezun olanların Türkiye’de başarı sıralaması şartı aranan tıp, diş hekimliği, eczacılık ve hukuk programlarına",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tip-yks-exception",
+      "label": "Ortaöğrenimini Türkiye’de tamamlayanlar için YKS başarı sırası şartı",
+      "value": "öğrenime başladığın yılın YKS’sinde programın puan türünde aranan asgari başarı sırası",
+      "sourceName": "YÖK, Yurtdışı Yükseköğretim Diplomaları Tanıma ve Denklik Yönetmeliği (mevzuat.gov.tr, birleştirilmiş metin)",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24138&MevzuatTur=7&MevzuatTertip=5",
+      "quote": "Ortaöğrenimlerini Türkiye’de tamamlayanların; Türkiye’de başarı sıralaması şartı aranan tıp, diş hekimliği, eczacılık ve hukuk programlarına denklik müracaatlarında, beşinci fıkrada belirtilen sıralamaya giremeyen yurtdışı yükseköğretim kurumuna kayıt olmaları halinde ilgili yılda ÖSYM’nin yapmış olduğu merkezi yerleştirme sınavında, denklik müracaatında bulunulan programın puan türünde asgari başarı sıralaması şartını sağlamayanların başvuruları reddedilir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "accepted-rankings",
+      "label": "YÖK’ün kabul ettiği dünya sıralama kuruluşları",
+      "value": "ARWU, CWTS Leiden Ranking, QS ve THE",
+      "sourceName": "YÖK Tanıma ve Denklik, 15 Mart 2024 değişikliği Soru-Cevap",
+      "sourceUrl": "https://denklik.yok.gov.tr/documentFiles/17528717445.soru%20cevap.pdf",
+      "quote": "ARWU (Academic Ranking of World Universities), CWTS Leiden Ranking, QS World University Rankings ve THE (Times Higher Education) kuruluşlarınca yapılan sıralamalar kabul edilmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pre-change-exempt",
+      "label": "15 Mart 2024 değişikliğinden önce kayıt yaptıranlar (Soru-Cevap); ret kuralları (7/6-g, ğ) için yönetmelikteki tarih 24 Mayıs 2024",
+      "value": "değişiklikten önce kayıt yaptıranlar yeni düzenlemeden muaf",
+      "sourceName": "YÖK Tanıma ve Denklik, 15 Mart 2024 değişikliği Soru-Cevap",
+      "sourceUrl": "https://denklik.yok.gov.tr/documentFiles/17528717445.soru%20cevap.pdf",
+      "quote": "Değişiklikten önce başvuruya esas diploma programına veya hazırlık programına kayıt yaptırmış olanlar yeni düzenlemeden muaftır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sts-frequency",
+      "label": "Seviye Tespit Sınavı (tıp ve diş hekimliği) sıklığı",
+      "value": "yılda iki kez, tıp ve diş hekimliğinde",
+      "sourceName": "YÖK Tanıma ve Denklik Hizmetleri, Sıkça Sorulan Sorular",
+      "sourceUrl": "https://denklik.yok.gov.tr/tr/page/81",
+      "quote": "Seviye Tespit Sınavları Tıp Doktorluğu ve Diş Hekimliği alanında yılda iki kez, Eczacılık ve Öğretmenlik alanlarında ise yılda bir kez ÖSYM tarafından yapılır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sts-pass",
+      "label": "Seviye Tespit Sınavı geçme puanı",
+      "value": "100 üzerinden 40",
+      "amount": 40,
+      "unit": "points/100",
+      "sourceName": "YÖK Tanıma ve Denklik Hizmetleri, Sıkça Sorulan Sorular",
+      "sourceUrl": "https://denklik.yok.gov.tr/tr/page/81",
+      "quote": "Seviye tespit sınavlarında başarılı sayılabilmek için 100 üzerinden 40 ve üzeri puan, Yabancı Dil Bilgisi Seviye Tespit Sınavından 100 üzerinden en az 80 puan alınması gereklidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "missing-docs-days",
+      "label": "Eksik evrak tamamlama süresi",
+      "value": "30 günlük süre",
+      "amount": 30,
+      "unit": "days",
+      "sourceName": "YÖK Tanıma ve Denklik Hizmetleri, Sıkça Sorulan Sorular",
+      "sourceUrl": "https://denklik.yok.gov.tr/tr/page/81",
+      "quote": "Belirtilen eksik belgelerin 30 gün içinde Başkanlığımıza ibraz edilmesi gerekmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "language-min-60",
+      "label": "Program dili ÖSYM’nin sınav yaptığı bir dilse istenen asgari puan",
+      "value": "asgari 60 puan",
+      "amount": 60,
+      "unit": "points/100",
+      "sourceName": "YÖK Tanıma ve Denklik, Denklik Başvurusu (başvuruya esas yabancı dil sınavları)",
+      "sourceUrl": "https://denklik.yok.gov.tr/tr/page/663",
+      "quote": "Öğrenim görülen program dili ÖSYM tarafından sınavı yapılan bir dil ise; sınavdan asgari 60 puan alındığına ilişkin doğrulama kodlu ÖSYM sonuç belgesinin ya da ilgili dildeki YDS'ye ÖSYM'ce eş değerliği kabul edilmiş bir sınavdan",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "language-doc-deadline",
+      "label": "Dil belgesini ibraz süresi",
+      "value": "başvuru tarihinden itibaren 2 yıl",
+      "amount": 2,
+      "unit": "years",
+      "sourceName": "YÖK Tanıma ve Denklik, Denklik Başvurusu (başvuruya esas yabancı dil sınavları)",
+      "sourceUrl": "https://denklik.yok.gov.tr/tr/page/663",
+      "quote": "Bu belgeyi başvuru tarihinden itibaren 2 (iki) yıl içinde Kuruma ibraz etmeyenlerin başvurusu reddedilir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "petition-fee-2026",
+      "label": "Bilgi veya belge talebi içeren dilekçe ücreti (2026)",
+      "value": "300 TL",
+      "amount": 300,
+      "unit": "TRY",
+      "validFrom": "01.01.2026 - 31.12.2026 arasında geçerli",
+      "sourceName": "YÖK Tanıma ve Denklik, Denklik Başvurusu (başvuruya esas yabancı dil sınavları)",
+      "sourceUrl": "https://denklik.yok.gov.tr/tr/page/663",
+      "quote": "Bilgi veya belge talebi içeren diğer konulardaki dilekçeler için 300 TL,",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "ankara",
+  "cityName": "Ankara",
+  "district": "Çankaya",
+  "isHeadquarters": null,
+  "address": {
+    "street": "Barbaros, Tunalı Hilmi Cad. No:81 Yavuz İş Merkezi 5. Kat D:9",
+    "postalCode": "06660",
+    "locality": "Çankaya",
+    "region": "Ankara"
+  },
+  "geo": null,
+  "phone": null,
+  "openingHours": null,
+  "mapUrl": null,
+  "googleBusinessUrl": null,
+  "photo": null,
+  "consultants": [],
+  "mapPin": {
+    "left": 37.04,
+    "top": 35.7,
+    "label": "t"
+  },
+  "verified": true
+}

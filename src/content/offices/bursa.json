@@ -1,0 +1,20 @@
+{
+  "slug": "bursa",
+  "cityName": "Bursa",
+  "district": "Nilüfer",
+  "isHeadquarters": null,
+  "address": null,
+  "geo": null,
+  "phone": null,
+  "openingHours": null,
+  "mapUrl": null,
+  "googleBusinessUrl": null,
+  "photo": null,
+  "consultants": [],
+  "mapPin": {
+    "left": 17.62,
+    "top": 31.5,
+    "label": "l"
+  },
+  "verified": false
+}

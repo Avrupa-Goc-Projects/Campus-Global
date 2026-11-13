@@ -1,0 +1,10 @@
+{
+  "q": "Konaklama maliyeti neden değişir?",
+  "a": "Şehir, oda tipi, işyeri mesafesi, depozito, faturalar ve sezon yoğunluğu maliyeti etkiler. İşveren konaklama sağlıyorsa bile kurallar, kesintiler ve iptal koşulları yazılı olarak okunmalıdır.",
+  "scope": [
+    "/work-and-travel/fiyatlar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

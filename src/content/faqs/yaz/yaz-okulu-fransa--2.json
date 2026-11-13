@@ -1,0 +1,10 @@
+{
+  "q": "Müze girişleri dahil mi?",
+  "a": "Müze, atölye ve şehir turu ücretleri her pakette otomatik dahil olmayabilir. Özellikle Paris gibi şehirlerde premium gezi ve ulaşım kalemleri ayrı yazılabilir; dahil/opsiyonel liste yazılı istenmelidir.",
+  "scope": [
+    "/yaz-okulu/fransa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

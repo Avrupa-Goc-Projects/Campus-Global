@@ -1,0 +1,159 @@
+---
+// List of school pages (T14 campuses): the country hubs, city pages, the "other schools" block of a campus
+// page and the T15 index and brand pages all use it. Each entry links the campus page (href() throws for a
+// page that is not built, so a missing campus page fails the build) and shows the cheapest weekly tuition
+// with its price year. Groups carry an optional heading (country and city on the index). Nothing renders
+// without items, so a hub with no campus yet stays unchanged. `indexLink` adds the link to the full list.
+// Groups with a `country` (the index, 2026-11-12) are wrapped per country in a <details>: on phones
+// (mfold.ts) it closes to one row per country (flag, school count, cheapest weekly price) and a tap opens
+// its cities and schools; from 768px the row is hidden and the list looks as before. Every link stays in
+// the HTML, and without JS every country stays open.
+import Icon from '@/components/ui/Icon.astro';
+import { isFlagCode } from '@/components/ui/flag-codes';
+import { formatMoney } from '@/components/tools/price-math';
+import { resolveLink } from '@/data/nav';
+import { href } from '@/lib/urls';
+import { INDEX_PATH, type SchoolListItem } from '@/lib/schools/model';
+
+interface Group {
+  title?: string;
+  items: SchoolListItem[];
+  /** Country of the group (index): groups of one country share a phone fold. */
+  country?: { id: string; name: string; flag?: string };
+  /** City name, shown alone on phones inside the country fold (the title repeats the country). */
+  cityName?: string;
+}
+
+interface Props {
+  title: string;
+  lead?: string;
+  groups: Group[];
+  indexLink?: boolean;
+  id?: string;
+}
+
+const { title, lead, groups, indexLink = false, id = 'okullar' } = Astro.props;
+const shown = groups.filter((g) => g.items.length > 0);
+const indexHref = indexLink ? resolveLink(INDEX_PATH, true) : null;
+
+// Country folds: consecutive groups of one country, in the given order.
+const folds: Array<{ country: NonNullable<Group['country']>; groups: Group[] }> = [];
+for (const g of shown) {
+  if (!g.country) continue;
+  const last = folds[folds.length - 1];
+  if (last && last.country.id === g.country.id) last.groups.push(g);
+  else folds.push({ country: g.country, groups: [g] });
+}
+const byCountry = folds.length > 0 && folds.reduce((n, f) => n + f.groups.length, 0) === shown.length;
+/** "12 okul · en düşük haftalık €115": the cheapest price only when every priced school shares a currency. */
+const foldMeta = (gs: Group[]) => {
+  const items = gs.flatMap((g) => g.items);
+  const prices = items.flatMap((i) => (i.from ? [i.from] : []));
+  const one = prices.length > 0 && prices.every((p) => p.currency === prices[0].currency);
+  const min = one ? prices.reduce((m, p) => (p.amount < m.amount ? p : m)) : null;
+  return { count: `${items.length} okul`, price: min ? formatMoney(min.amount, min.currency) : null };
+};
+---
+{shown.length > 0 && (
+  <section id={id} class="section" aria-labelledby={`${id}-title`} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={`${id}-title`} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      {byCountry ? (
+        <div class="sl-folds">
+          {folds.map((fold) => {
+            const meta = foldMeta(fold.groups);
+            const flag = fold.country.flag;
+            return (
+              <details class="sl-country" open data-cg="mfold">
+                <summary class="sl-sum">
+                  {flag && isFlagCode(flag) && <span class:list={['fi', 'fis', 'sl-flag', `fi-${flag}`]} aria-hidden="true"></span>}
+                  <span class="sl-sum-t"><b>{fold.country.name}</b><small>{meta.count}{meta.price && <> · en düşük haftalık {meta.price}</>}</small></span>
+                  <Icon name="chevron-down" class="sl-sum-i" />
+                </summary>
+                {fold.groups.map((group) => (
+                  <div class="sl-group mt-8">
+                    <h3 class="h3">{group.cityName ? <><span class="sl-h3-c">{fold.country.name}, </span>{group.cityName}</> : group.title}</h3>
+                    <ul class="sl-list mt-4">
+                      {group.items.map((item) => (
+                        <li>
+                          <a class="sl-item" href={href(item.path)}>
+                            <span class="sl-name">{item.name}</span>
+                            <span class="sl-city">{item.cityName}, {item.countryName}</span>
+                            <span class="sl-price">
+                              {item.from
+                                ? <>Haftalık <b>{formatMoney(item.from.amount, item.from.currency)}</b> <small>({item.priceYear} listesinde en düşük)</small></>
+                                : <>Fiyat için bize yaz</>}
+                            </span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </details>
+            );
+          })}
+        </div>
+      ) : shown.map((group) => (
+        <div class="mt-8">
+          {group.title && <h3 class="h3">{group.title}</h3>}
+          <ul class:list={['sl-list', group.title && 'mt-4']} data-cg="mfold" data-mfold-items="4" data-mfold-label="{n} okul daha gör">
+            {group.items.map((item) => (
+              <li>
+                <a class="sl-item" href={href(item.path)}>
+                  <span class="sl-name">{item.name}</span>
+                  <span class="sl-city">{item.cityName}, {item.countryName}</span>
+                  <span class="sl-price">
+                    {item.from
+                      ? <>Haftalık <b>{formatMoney(item.from.amount, item.from.currency)}</b> <small>({item.priceYear} listesinde en düşük)</small></>
+                      : <>Fiyat için bize yaz</>}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      {indexHref && <p class="mt-6"><a class="link" href={indexHref}>Tüm okulları ve fiyatları gör</a></p>}
+    </div>
+  </section>
+)}
+
+<style>
+  .sl-list { display: grid; gap: 0.75rem; }
+  @media (min-width: 700px) { .sl-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .sl-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .sl-item { display: grid; gap: 0.2rem; min-height: 44px; height: 100%; padding: 1rem 1.15rem; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px var(--color-teal-100); text-decoration: none; color: inherit; }
+  .sl-item:hover { box-shadow: 0 0 0 2px var(--color-teal-500); }
+  .sl-name { font-weight: 750; font-size: 1.0625rem; color: var(--color-ink-950); }
+  .sl-city { font-size: 0.9375rem; color: var(--color-ink-700); }
+  .sl-price { margin-top: 0.25rem; font-size: 0.9375rem; color: var(--color-teal-800); }
+  .sl-price small { color: var(--color-ink-700); }
+  /* Country folds: from 768px the summary row is hidden and the list reads exactly as before. */
+  .sl-sum { display: none; }
+  @media (max-width: 767px) {
+    .sl-folds { display: grid; gap: 0.6rem; margin-top: 1.5rem; }
+    .sl-sum { display: flex; align-items: center; gap: 0.8rem; min-height: 64px; padding: 0.7rem 1rem; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px var(--color-teal-100); cursor: pointer; list-style: none; }
+    .sl-sum::-webkit-details-marker { display: none; }
+    .sl-sum:focus-visible { outline: 3px solid var(--color-teal-400); outline-offset: 2px; }
+    .sl-flag { flex: none; width: 32px; height: 32px; border-radius: 50%; background-size: cover; box-shadow: 0 0 0 1px var(--color-ink-100); }
+    .sl-sum-t { display: grid; flex: 1; min-width: 0; gap: 0.1rem; }
+    .sl-sum-t b { font-size: 1.0625rem; font-weight: 750; color: var(--color-ink-950); }
+    .sl-sum-t small { font-size: 0.875rem; color: var(--color-ink-700); }
+    .sl-sum :global(.sl-sum-i) { flex: none; width: 20px; height: 20px; color: var(--color-teal-700); transition: transform 0.2s; }
+    .sl-country[open] > .sl-sum { box-shadow: 0 0 0 2px var(--color-teal-500); }
+    .sl-country[open] > .sl-sum :global(.sl-sum-i) { transform: rotate(180deg); }
+    .sl-country > .sl-group { margin-top: 1rem; padding-inline: 0.25rem; }
+    .sl-country > .sl-group:last-child { margin-bottom: 0.75rem; }
+    .sl-country .h3 { font-size: 1rem; }
+    .sl-h3-c, .sl-country .sl-city { display: none; }
+    .sl-country .sl-list { gap: 0.5rem; margin-top: 0.5rem; }
+    .sl-country .sl-item { padding: 0.75rem 1rem; border-radius: 16px; }
+    .sl-country .sl-name { font-size: 1rem; }
+    .sl-country .sl-price { margin-top: 0; font-size: 0.875rem; }
+  }
+  @media (max-width: 767px) and (prefers-reduced-motion: reduce) { .sl-sum :global(.sl-sum-i) { transition: none; } }
+</style>

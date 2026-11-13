@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan öğrenci vizesi için hangi belgeler gerekir?",
+  "a": "Göç makamının öğrenim izni sayfasına göre geçim kaynağı kanıtı, Macaristan’da geçerli bir adres, sağlık hizmetini karşılayabileceğini gösteren belge ve kayıt ya da kabul belgesi istenir. Pasaport ve başvuru formu gibi standart evrak da temsilcilik listesinde yer alır. Liste değişebildiği için temsilciliğin güncel sayfasına bak.",
+  "scope": [
+    "/ulkeler/macaristan/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

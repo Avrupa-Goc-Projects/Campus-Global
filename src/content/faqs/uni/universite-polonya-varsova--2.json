@@ -1,0 +1,10 @@
+{
+  "q": "Varşova’da öğrenci yurdu bulmak kolay mı?",
+  "a": "Üniversite yurtları genellikle en ekonomik seçenek ama kontenjan sınırlıdır ve her öğrenciye garanti edilmez. Yurt başvuru tarihini kabulden hemen sonra öğrenmek ve yedek olarak özel kiralama seçeneklerine de bakmak iyi olur.",
+  "scope": [
+    "/universite/polonya/varsova/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

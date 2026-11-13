@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da tıp okuma şartları nelerdir?",
+  "a": "Her üniversite kendi giriş değerlendirmesini yapar; Semmelweis ve Szeged yazılı test ile görüşme uygular, temel alanlar biyoloji, kimya ve İngilizcedir. İngilizce belgesi üniversiteye göre değişir: Semmelweis resmî belge aramaz, Debrecen en az B2 düzeyinde belge ister. Altyapın eksikse Szeged Foundation Year sunar; Pécs’in hazırlık kursları ise dil odaklıdır ve eksik ön eğitimin yerine geçmez. Hiçbiri ana programa otomatik geçiş sağlamaz.",
+  "scope": [
+    "/universite/macaristan/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,69 @@
+---
+// Office template T11 (plan 9.1, WP-11). Not designed in mock C, so it is assembled from existing
+// blocks only: Breadcrumbs > Hero(inner, pill "Ofis · {city}", no rail) > Facts > OfficeCards
+// (one wide card) > Faq > LeadForm(variant office). No new visual language.
+// Rules (plan 7, gates.ts): an office with `verified: false` is built with noindex, stays out of the
+// sitemap and gets no LocalBusiness node; the address is printed only when the seed has one.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import OfficeCards from '@/components/blocks/OfficeCards.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { site } from '@/data/site';
+import { applyPageGates } from '@/lib/gates';
+import { faqPage, localBusiness } from '@/lib/jsonld';
+import { resolveSeo } from '@/lib/seo';
+import { loadFaqItems, type PageEntry } from './page-data';
+import { inCity, isIndexable, localBusinessInput, officeFacts, toCardData, type OfficeEntry } from './office-data';
+
+interface Props {
+  entry: PageEntry;
+  office: OfficeEntry;
+}
+
+const { entry, office: officeEntry } = Astro.props;
+await applyPageGates();
+const data = entry.data;
+const office = officeEntry.data;
+const where = `office page ${data.path}`;
+if (data.path !== `/ofisler/${office.slug}/`) throw new Error(`${where}: path does not match office "${office.slug}"`);
+
+const faqs = await loadFaqItems(entry.data.sections.faqs, where);
+const lb = localBusinessInput(office);
+const seo = resolveSeo(entry, {
+  noindex: !isIndexable(office, data.noindex),
+  jsonld: [lb ? localBusiness(lb) : null, faqPage(data.path, faqs)],
+});
+const card = toCardData(office);
+const hasAddress = office.address !== null;
+const trust = [
+  { icon: 'phone' as const, text: `${site.phone.display}, ${site.hours.label}` },
+];
+---
+<BaseLayout seo={seo} page={{}}>
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" pill={data.pill ?? `Ofis · ${office.cityName}`} h1={data.h1} lead={data.lead} trust={trust} />
+  <Facts
+    items={officeFacts(office)}
+    title={`${office.cityName} ofisine ulaşmanın yolları`}
+    lead={`${inCity(office.slug)} ofiste ya da online, ücretsiz ön görüşme yapabiliriz.`}
+    gapKey={`office.${office.slug}.facts`}
+  />
+  <OfficeCards
+    offices={[card]}
+    title={`${office.cityName} ofisi`}
+    lead={hasAddress
+      ? 'Adres, telefon ve çalışma saatleri.'
+      : 'Bu ofisin adresi henüz sayfamıza eklenmedi. Gelmeden önce bizi arayıp teyit etmeni öneririz.'}
+  />
+  <Faq items={faqs} title="İlk görüşmeden önce" lead="Ofis ziyareti ve ön görüşme için sık sorulanlar." />
+  <LeadForm
+    variant="office"
+    office={office.slug}
+    template={data.template}
+    title={`${office.cityName} ofisiyle görüşelim`}
+    intro="Dört kısa soru. Ofise gelmek istiyorsan tercih ettiğin günü de yazabilirsin."
+  />
+</BaseLayout>

@@ -1,0 +1,10 @@
+{
+  "q": "Açık lise mezunu Almanya’da üniversite okuyabilir mi?",
+  "a": "Başvuru yapılabilir ve uni-assist açık lise mezunlarından son dört yılın not kayıtlarını ve “Tasdikname ile Getirdiği Dersler” listesini istiyor. Girişin doğrudan mı yoksa Studienkolleg ile mi olacağı bu kaynaklarda açıkça yazmıyor. Bu yüzden DAAD kabul veritabanına ve hedef üniversiteye danışmak gerekir.",
+  "scope": [
+    "/universite/almanya/lise-mezunu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Homestay güvenli midir?",
+  "a": "Okul veya district tarafından organize edilen homestay aileleri belirli kontrollerden geçebilir; ancak aile profili, ev kuralları, ulaşım mesafesi, yemek düzeni ve acil iletişim prosedürü başvuru öncesinde netleştirilmelidir.",
+  "scope": [
+    "/lise/kanada/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

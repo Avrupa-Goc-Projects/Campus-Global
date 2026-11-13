@@ -1,0 +1,10 @@
+{
+  "q": "IELTS kaç olmalı?",
+  "a": "Bölüm ve üniversiteye göre değişir. Overall skor kadar alt skor şartları da kontrol edilmelidir.",
+  "scope": [
+    "/universite/avustralya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

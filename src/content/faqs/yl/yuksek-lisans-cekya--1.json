@@ -1,0 +1,10 @@
+{
+  "q": "Çekya’da yüksek lisans için hangi diploma gerekir?",
+  "a": "Lisans sonrası yüksek lisans programlarına başlamak için tamamlanmış bir lisans diploması gerekir. Önceki eğitimin tanınması nostrifikasyonla ya da başvuru sırasında üniversiteye özgü bir tanınmayla yapılabilir; hangisinin istendiğini üniversite belirler.",
+  "scope": [
+    "/yuksek-lisans/cekya/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

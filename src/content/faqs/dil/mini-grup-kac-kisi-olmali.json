@@ -1,0 +1,10 @@
+{
+  "q": "Mini grup kaç kişi olmalı?",
+  "a": "Mini grup tanımı okuldan okula değişebilir. 2–4 kişilik sınıflar daha fazla konuşma süresi sunabilir; ancak sözleşmede maksimum öğrenci sayısı, seviye dengesi ve ders içeriği açıkça görülmelidir.",
+  "scope": [
+    "/dil-okullari/kurslar/birebir/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

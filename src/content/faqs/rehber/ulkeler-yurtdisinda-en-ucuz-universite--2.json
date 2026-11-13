@@ -1,0 +1,10 @@
+{
+  "q": "Avrupa’da en ucuz üniversite eğitimi hangisi?",
+  "a": "Tek bir en ucuz üniversite yoktur; en düşük toplam, ülkenin harçsız yolunu kullanabilmene bağlıdır. Çekya’da Çekçe programlar ücretsizdir, Macaristan’da Stipendium Hungaricum harcı karşılar, Almanya’da çoğu devlet üniversitesi lisansta harç almaz. Her birinin koşulu (dil, burs, eyalet) toplamı değiştirir.",
+  "scope": [
+    "/ulkeler/yurtdisinda-en-ucuz-universite/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

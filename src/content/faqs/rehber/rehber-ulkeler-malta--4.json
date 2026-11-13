@@ -1,0 +1,10 @@
+{
+  "q": "Malta ile Türkiye arasındaki saat farkı kaç saat?",
+  "a": "Kış döneminde 2 saat: Malta Orta Avrupa Saati’nde (UTC+1), Türkiye yıl boyu UTC+3’te. Malta Mart’ın son pazarı yaz saatine geçince fark 1 saate iniyor; 2027’de bu tarih 28 Mart.",
+  "scope": [
+    "/rehber/ulkeler/malta/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

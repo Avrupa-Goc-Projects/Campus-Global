@@ -1,0 +1,10 @@
+{
+  "q": "Geziler şehir dışına çıkar mı?",
+  "a": "Pakete göre değişir. Şehir dışı geziler varsa ulaşım süresi, refakat, yemek, giriş ücretleri ve güvenlik brifingi yazılı programda yer almalıdır.",
+  "scope": [
+    "/yaz-okulu/ispanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

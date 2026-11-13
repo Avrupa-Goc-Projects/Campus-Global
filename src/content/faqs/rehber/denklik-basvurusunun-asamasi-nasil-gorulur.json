@@ -1,0 +1,10 @@
+{
+  "q": "Denklik başvurumun hangi aşamada olduğunu nasıl görürüm?",
+  "a": "Başvuruyu online yaptıysan, başvuruda kullandığın kimlik numarasıyla e-Devlet’teki “Denklik Başvurusu Sorgulama” ekranından dosyanı izleyebiliyorsun. Okul Tanıma, Ön İnceleme, İnceleme, Eksik Evrakta, BAD Komisyonu, Komisyon ve SYBS gibi aşamaların anlamını sayfamızdaki tabloda topladık.",
+  "scope": [
+    "/rehber/yurtdisi-universite-denklik-sorgulama/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

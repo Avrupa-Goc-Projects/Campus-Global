@@ -1,0 +1,44 @@
+{
+  "key": "us_yl",
+  "sub": "Amerika, yüksek lisans",
+  "place": "Amerika",
+  "flag": "us",
+  "railLabel": "Amerika",
+  "railSub": "Yüksek lisans",
+  "homeOrder": null,
+  "formProgram": "yl",
+  "formCountry": "Amerika",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-us3.jpg",
+      "alt": "Örnek görsel: New York’ta Empire State binasına bakıp kollarını açan iki genç kadın",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb2.jpg",
+      "alt": "Örnek görsel: Kalabalık bir kütüphane okuma salonunda çalışan öğrenciler",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: SOP, GRE / GMAT ve burs adımları]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-us2.jpg",
+      "alt": "Örnek görsel: Arkada New York silüeti, iskelede duran gençler",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

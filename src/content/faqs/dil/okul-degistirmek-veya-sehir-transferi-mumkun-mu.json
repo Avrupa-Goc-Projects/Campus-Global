@@ -1,0 +1,10 @@
+{
+  "q": "Okul değiştirmek veya şehir transferi mümkün mü?",
+  "a": "Bazı zincir okullar şubeler arası transfer imkânı sunabilir; koşullar okul sözleşmesine bağlıdır. Transfer planı vize, konaklama ve kurs takvimi açısından etki yaratabileceği için karar baştan sorulmalı ve yazılı teyit alınmalıdır.",
+  "scope": [
+    "/dil-okullari/ingiltere/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

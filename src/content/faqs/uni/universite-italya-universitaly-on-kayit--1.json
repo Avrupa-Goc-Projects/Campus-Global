@@ -1,0 +1,10 @@
+{
+  "q": "Universitaly nedir, kullanmak ücretli mi?",
+  "a": "Universitaly, İtalya Üniversite ve Araştırma Bakanlığı’nın resmî ön kayıt portalıdır. Bakanlık genelgesi onu tek resmî ve ücretsiz erişim portalı olarak tanımlıyor. Portal için sana ücret yansıtan bir aracı olursa resmî kaynaktan kontrol et.",
+  "scope": [
+    "/universite/italya/universitaly-on-kayit/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

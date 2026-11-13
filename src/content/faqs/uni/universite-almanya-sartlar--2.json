@@ -1,0 +1,10 @@
+{
+  "q": "Almanya üniversite kabul şartları her üniversitede aynı mı?",
+  "a": "Hayır. Giriş yeterliliği için genel çerçeve ortaktır, ama dil seviyesi, staj, NC ya da başvuru takvimi gibi ayrıntılar üniversiteye ve programa göre değişir. Nihai kararı her zaman kurum verir, bu yüzden hedef bölümün kendi sayfası esas alınmalıdır.",
+  "scope": [
+    "/universite/almanya/sartlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

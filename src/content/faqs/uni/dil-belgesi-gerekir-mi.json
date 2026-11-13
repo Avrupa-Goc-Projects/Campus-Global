@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da üniversite için dil belgesi gerekir mi?",
+  "a": "İngilizce programların çoğu İngilizce yeterlilik kanıtı ister. Bazı üniversiteler IELTS ya da TOEFL gibi belgeleri kabul eder, bazıları dil seviyesini kendi giriş sınavında ya da görüşmede ölçer. Hangi belgenin hangi puanla kabul edildiğini programın sayfasından kontrol et.",
+  "scope": [
+    "/universite/macaristan/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

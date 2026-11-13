@@ -1,0 +1,39 @@
+{
+  "topic": "ab-ve-schengen-uyelik",
+  "title": "AB, Schengen ve İsviçre: üye sayıları ve durum",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "eu-members",
+      "label": "Avrupa Birliği üye ülke sayısı",
+      "value": "27 ülke",
+      "amount": 27,
+      "unit": "countries",
+      "sourceName": "Avrupa Komisyonu, Enlargement policy",
+      "sourceUrl": "https://enlargement.ec.europa.eu/enlargement-policy_en",
+      "quote": "The EU is a unique economic and political partnership between 27 European countries that together cover much of the continent.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "schengen-countries",
+      "label": "Schengen bölgesindeki ülke sayısı",
+      "value": "29 ülke (25 AB üyesi ve 4 AB dışı ülke)",
+      "amount": 29,
+      "unit": "countries",
+      "validFrom": "1 Ocak 2025’ten beri (Bulgaristan ve Romanya’nın katılımı)",
+      "sourceName": "Avrupa Komisyonu, Schengen Area",
+      "sourceUrl": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "quote": "The Schengen area is composed of 29 countries : 25 EU Member States and 4 non-EU countries (Iceland, Norway, Switzerland and Liechtenstein).",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ch-erasmus-status",
+      "label": "İsviçre’nin Erasmus+ (2021-2027) durumu",
+      "value": "İsviçre şu an Erasmus+ 2021-2027 programına ortak (associated) ülke değil; 2027’den itibaren katılım hedefleniyor",
+      "sourceName": "SBFI/SERI (İsviçre Devlet Eğitim, Araştırma ve İnovasyon Sekreterliği), International mobility and cooperation in education",
+      "sourceUrl": "https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education",
+      "quote": "At this time, Switzerland is not associated to the Erasmus+ 2021–2027 programme.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

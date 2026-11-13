@@ -1,0 +1,85 @@
+{
+  "topic": "isvicre-universiteler",
+  "title": "İsviçre üniversiteleri: Türkiye için kabul şartları, ETH ve EPFL harçları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "turkey-swiss-university-admission",
+      "label": "Türkiye’den gelen adaylar için kantonal üniversitelerin kabul şartı (örnek: Zürih)",
+      "value": "lise diploması + 4 yıllık bir Türk üniversite programına kabul belgesi",
+      "validFrom": "2026/27 akademik yılı (swissuniversities listesi)",
+      "sourceName": "swissuniversities, Admission requirements by country (2026/27)",
+      "sourceUrl": "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1",
+      "quote": "Zürich Upper secondary school-leaving certificate + certificate of university admission to a 4 year programme in the desired academic subject provided by a recognised Turkish university",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-eth-admission",
+      "label": "Türkiye’den gelen adaylar için ETH Zürih kabul şartı",
+      "value": "lise diploması + Türk üniversitesinden kabul belgesi + indirimli ETH giriş sınavı; aksi halde kapsamlı giriş sınavı",
+      "validFrom": "2026/27 akademik yılı (swissuniversities listesi)",
+      "sourceName": "swissuniversities, Admission requirements by country (2026/27)",
+      "sourceUrl": "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1",
+      "quote": "ETHZ Upper secondary school-leaving certificate + certificate of university admission in the desired academic subject provided by a recognised Turkish university + reduced Entrance Examination ETHZ. Otherwise: Comprehensive Entrance Examination ETHZ",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-epfl-admission",
+      "label": "Türkiye’den gelen adaylar için EPFL kabul şartı",
+      "value": "lise diploması + EPFL giriş sınavı",
+      "validFrom": "2026/27 akademik yılı (swissuniversities listesi)",
+      "sourceName": "swissuniversities, Admission requirements by country (2026/27)",
+      "sourceUrl": "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1",
+      "quote": "EPFL Upper secondary school-leaving certificate + Entrance Examination EPFL",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eth-fee-simple",
+      "label": "ETH Zürih dönemlik öğrenim ücreti, 'basit' grup (İsviçre vatandaşları ve belirli oturum koşullarını sağlayanlar)",
+      "value": "730 frank",
+      "amount": 730,
+      "unit": "CHF/semester",
+      "validFrom": "2025 güz dönemi (Autumn Semester 2025) itibarıyla",
+      "sourceName": "ETH Zürich, Tuition fees",
+      "sourceUrl": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+      "quote": "Simple tuition fee: CHF 730 / semester",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "eth-fee-threefold",
+      "label": "ETH Zürih dönemlik öğrenim ücreti, 'üç katı' grup (basit grup şartlarını sağlamayan yabancı öğrenciler)",
+      "value": "2.190 frank",
+      "amount": 2190,
+      "unit": "CHF/semester",
+      "validFrom": "2025 güz dönemi (Autumn Semester 2025) itibarıyla",
+      "sourceName": "ETH Zürich, Tuition fees",
+      "sourceUrl": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+      "quote": "Threefold tuition fee: CHF 2190 / semester",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "epfl-fee-tripled",
+      "label": "EPFL dönemlik öğrenim ücreti, üç katına çıkarılan grup",
+      "value": "2.190 frank",
+      "amount": 2190,
+      "unit": "CHF/semester",
+      "validFrom": "2025 güz dönemi itibarıyla",
+      "sourceName": "EPFL, Tuition fee and other fees",
+      "sourceUrl": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+      "quote": "only the CHF 730 semester tuition fee is tripled by this measure (it is thus raised to CHF 2190 per semester)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "epfl-invoice-tripled",
+      "label": "EPFL dönem faturası toplamı, üç kat harç ödeyen grup (öğrenim ücreti ve diğer zorunlu kalemler)",
+      "value": "2.240 frank",
+      "amount": 2240,
+      "unit": "CHF/semester",
+      "validFrom": "2025 güz dönemi itibarıyla",
+      "sourceName": "EPFL, Tuition fee and other fees",
+      "sourceUrl": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/",
+      "quote": "The total amount due per semester invoice is CHF 780 (CHF 2240 for some students from the fall semester, 2025; see above)",
+      "checked": "2026-11-12"
+    }
+  ]
+}

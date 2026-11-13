@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da üniversite ücretsiz mi?",
+  "a": "Hayır. İtalya’daki devlet üniversiteleri de harç alır; tutar üniversiteye, programa ve öğrencinin gelir belgesine göre değişir. Bazı öğrenciler için muafiyet mümkündür ama Türkiye’den başvuran öğrenci için varsayılan değildir.",
+  "scope": [
+    "/universite/italya/ucretsiz-universite/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

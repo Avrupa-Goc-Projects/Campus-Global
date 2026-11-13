@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan'da burslu okursam yine de para öder miyim?",
+  "a": "Stipendium Hungaricum öğrenim ücretini karşılar; ancak aylık harçlık ve konaklama katkısı yaşam giderinin yalnızca bir bölümünü kapsar. Büyük şehirlerde kendi bütçenle tamamlaman gerekir. Burs sonucu da kesin değildir.",
+  "scope": [
+    "/universite/macaristan/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

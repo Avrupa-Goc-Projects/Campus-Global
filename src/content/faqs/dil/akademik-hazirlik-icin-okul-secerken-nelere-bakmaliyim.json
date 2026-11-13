@@ -1,0 +1,10 @@
+{
+  "q": "Okul seçerken nelere bakmalıyım?",
+  "a": "Okulun akreditasyonunu, haftalık programda akademik beceri (academic skills) derslerinin payını ve üniversite başvurusu için ayrılan danışmanlık saatlerini sor. Bu üç bilgiyi okuldan yazılı istemek okulları karşılaştırmanı kolaylaştırır.",
+  "scope": [
+    "/dil-okullari/akademik-yil/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

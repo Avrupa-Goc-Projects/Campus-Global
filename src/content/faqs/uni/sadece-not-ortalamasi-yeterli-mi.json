@@ -1,0 +1,10 @@
+{
+  "q": "Sadece not ortalaması yeterli mi?",
+  "a": "Genellikle hayır. Program şartları, dil seviyesi, ek sınav, TestAS, Studienkolleg veya mülakat gibi unsurlar devreye girebilir.",
+  "scope": [
+    "/universite/almanya/nc-puani/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

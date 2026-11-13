@@ -1,0 +1,10 @@
+{
+  "q": "Codice fiscale ile oturum izni aynı şey mi?",
+  "a": "Hayır. Codice fiscale vergi numarasıdır; oturum izni ise İtalya’da kalış hakkını gösteren belgedir. Oturum izni için varıştan sonra sekiz iş günü içinde başvurulur; bazı listeler (ör. Study in Italy’nin bursiyer listesi) kit için codice fiscale kopyası da ister.",
+  "scope": [
+    "/ulkeler/italya/codice-fiscale/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

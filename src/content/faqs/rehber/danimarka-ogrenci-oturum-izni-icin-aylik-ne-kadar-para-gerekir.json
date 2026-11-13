@@ -1,0 +1,10 @@
+{
+  "q": "Danimarka öğrenci oturum izni için ayda ne kadar para gerekir?",
+  "a": "SIRI’nin sayfasında 2026 düzeyinde ayda 7.426 Danimarka kronu karşılığında kullanılabilir tutar isteniyor; bu tutar Danimarka’da okuyacağın ay sayısıyla çarpılıyor. Bir yıldan uzun okuyacaksan en fazla 12 ay için, yani 2026 düzeyinde en fazla 89.112 kron gösteriyorsun. SIRI tutarı her yıl güncelliyor, başvurmadan önce nyidanmark.dk sayfasından kontrol et.",
+  "scope": [
+    "/ulkeler/danimarka/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

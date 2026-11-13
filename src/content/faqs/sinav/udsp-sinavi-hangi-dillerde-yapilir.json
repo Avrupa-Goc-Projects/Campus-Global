@@ -1,0 +1,10 @@
+{
+  "q": "UDSP sınavı hangi dillerde yapılır?",
+  "a": "İngilizce ve Almanca. MEB’in 2026 kılavuzuna göre sınav öğrencinin tercih ettiği bu iki dilden birinde, yazılı olarak yapılıyor.",
+  "scope": [
+    "/sinavlar/udsp/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,42 @@
+---
+// Mock `.btn` (pill, min-height 48px). primary = red-600 CTA, soft = white with teal-200 outline,
+// light = translucent white (mock .btn-light, for photo/ink backgrounds). Renders <a> with href,
+// otherwise <button>. Extra attributes (data-wa, data-ask, data-program, data-who, ...) pass through.
+import type { HTMLAttributes } from 'astro/types';
+import Icon from './Icon.astro';
+import type { IconName } from '@/data/icons';
+
+type Shared = {
+  variant?: 'primary' | 'soft' | 'light';
+  size?: 'sm' | 'md' | 'lg';
+  icon?: IconName;
+  iconEnd?: IconName;
+  /** Extra class on the icons, for example `text-teal-700` as in the mock soft buttons. */
+  iconClass?: string;
+  class?: string;
+};
+type Props = Shared &
+  (
+    | ({ href: string } & Omit<HTMLAttributes<'a'>, 'href' | 'class'>)
+    | ({ href?: undefined } & Omit<HTMLAttributes<'button'>, 'class'>)
+  );
+
+const {
+  href,
+  variant = 'primary',
+  size = 'md',
+  icon,
+  iconEnd,
+  iconClass,
+  class: className,
+  ...rest
+} = Astro.props as Shared & { href?: string } & Record<string, unknown>;
+const classes = ['btn', `btn-${variant}`, size !== 'md' && `btn-${size}`, className];
+type ButtonType = 'button' | 'submit' | 'reset';
+const buttonType = (rest.type as ButtonType | undefined) ?? 'button';
+---
+{href !== undefined ? (
+  <a class:list={classes} {...rest} href={href}>{icon && <Icon name={icon} class={iconClass} />}<slot />{iconEnd && <Icon name={iconEnd} class={iconClass} />}</a>
+) : (
+  <button class:list={classes} {...rest} type={buttonType}>{icon && <Icon name={icon} class={iconClass} />}<slot />{iconEnd && <Icon name={iconEnd} class={iconClass} />}</button>
+)}

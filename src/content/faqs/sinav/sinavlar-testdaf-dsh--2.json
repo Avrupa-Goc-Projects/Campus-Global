@@ -1,0 +1,10 @@
+{
+  "q": "TestDaF hangi seviye istenir, TDN 4 ne demek?",
+  "a": "Sonuç her bölüm için TDN 3, 4 ya da 5 olarak yazılır. HRK ve KMK çerçevesine göre dört bölümün hepsinde en az TDN 4 tüm programlara başvuru için yeterlidir. Bazı programlar bir ya da daha fazla bölümde TDN 3’ü kabul edebilir; programın şartına bak.",
+  "scope": [
+    "/sinavlar/testdaf-dsh/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

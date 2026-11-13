@@ -1,0 +1,73 @@
+{
+  "campus": "university-language-school-msida",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "University Language School Malta, General English Course sayfası: “2027 Price List” tablosu ve Other Fees",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 45 },
+    { "name": "Ders kitabı ücreti (kitap başına; uzun kurslarda ek kitap gerekebilir)", "amount": 55 }
+  ],
+  "notIncluded": [
+    "Yaz ek ücreti (14 Haziran - 27 veya 28 Ağustos 2027, okulun iki sayfası farklı yazıyor): haftada 35 EUR",
+    "Campus Hub yüksek sezon ek ücreti (14 Haziran - 27 Ağustos 2027 arası kalışlar): haftada 45 EUR",
+    "Campus Hub çevre vergisi (18 yaş ve üstü): gecelik 1,50 EUR, kalış başına en fazla 22,50 EUR"
+  ],
+  "accommodation": [
+    { "type": "Campus Hub, tek kişilik oda (Social), ortak banyo ve ortak mutfak", "perWeek": 308, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, tek kişilik oda (Social), ortak banyo ve ortak mutfak", "perWeek": 294, "weeksMin": 9, "weeksMax": 52 },
+    { "type": "Campus Hub, tek kişilik oda (Social), özel banyolu (en-suite), ortak mutfak", "perWeek": 336, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, tek kişilik oda (Social), özel banyolu (en-suite), ortak mutfak", "perWeek": 322, "weeksMin": 9, "weeksMax": 52 },
+    { "type": "Campus Hub, iki kişilik oda (Social), ortak banyo ve ortak mutfak, kişi başı", "perWeek": 224, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, iki kişilik oda (Social), ortak banyo ve ortak mutfak, kişi başı", "perWeek": 210, "weeksMin": 9, "weeksMax": 52 },
+    { "type": "Campus Hub, iki kişilik oda (Social), özel banyolu (en-suite), ortak mutfak, kişi başı", "perWeek": 238, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, iki kişilik oda (Social), özel banyolu (en-suite), ortak mutfak, kişi başı", "perWeek": 224, "weeksMin": 9, "weeksMax": 52 },
+    { "type": "Campus Hub, tek kişilik oda (Cosy), paylaşımlı daire", "perWeek": 336, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, tek kişilik oda (Cosy), paylaşımlı daire", "perWeek": 322, "weeksMin": 9, "weeksMax": 52 },
+    { "type": "Campus Hub, iki kişilik oda (Cosy), paylaşımlı daire, kişi başı", "perWeek": 238, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, iki kişilik oda (Cosy), paylaşımlı daire, kişi başı", "perWeek": 224, "weeksMin": 9, "weeksMax": 52 },
+    { "type": "Campus Hub, stüdyo (Solo), özel banyo ve mutfak", "perWeek": 504, "weeksMin": 1, "weeksMax": 8 },
+    { "type": "Campus Hub, stüdyo (Solo), özel banyo ve mutfak", "perWeek": 462, "weeksMin": 9, "weeksMax": 52 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 15 saat grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 180 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 170 },
+        { "weeksMin": 8, "weeksMax": 12, "pricePerWeek": 165 },
+        { "weeksMin": 13, "weeksMax": 24, "pricePerWeek": 155 },
+        { "weeksMin": 25, "weeksMax": 50, "pricePerWeek": 140 }
+      ]
+    },
+    {
+      "course": "Intensive English (15 saat genel İngilizce + haftada 5 saat grup konuşma dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 240 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 230 },
+        { "weeksMin": 8, "weeksMax": 12, "pricePerWeek": 225 },
+        { "weeksMin": 13, "weeksMax": 24, "pricePerWeek": 215 },
+        { "weeksMin": 25, "weeksMax": 50, "pricePerWeek": 210 }
+      ]
+    },
+    {
+      "course": "Business English (15 saat genel İngilizce + 7,5 saat iş İngilizcesi mini grubu)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 340 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 325 },
+        { "weeksMin": 8, "weeksMax": 12, "pricePerWeek": 315 },
+        { "weeksMin": 13, "weeksMax": 24, "pricePerWeek": 305 },
+        { "weeksMin": 25, "weeksMax": 50, "pricePerWeek": 300 }
+      ]
+    },
+    {
+      "course": "Combination General & One to One (15 saat genel İngilizce + 5 saat birebir ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 355 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 345 },
+        { "weeksMin": 8, "weeksMax": 12, "pricePerWeek": 335 },
+        { "weeksMin": 13, "weeksMax": 24, "pricePerWeek": 320 },
+        { "weeksMin": 25, "weeksMax": 50, "pricePerWeek": 310 }
+      ]
+    }
+  ]
+}

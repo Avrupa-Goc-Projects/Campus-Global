@@ -1,0 +1,20 @@
+{
+  "id": "humboldt-institut-berlin",
+  "school": "humboldt-institut",
+  "country": "almanya",
+  "city": "berlin",
+  "cityName": "Berlin",
+  "address": "Invalidenstraße 19, 10115 Berlin, Almanya",
+  "pricesUrl": "https://cdn.humboldt-institut.org/wp-content/uploads/pdf/2027_Dates_and_fees-adults.pdf",
+  "pricesChecked": "2026-11-10",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır; bir ders 45 dakikadır. Okulun 2027 listesi (basım tarihi 09/2026) 3 Ocak 2027’den itibaren başlayan kurslar içindir; okul 2026 listesini ayrı yayımlıyor ve 2026 başlangıçları için o liste geçerli (örneğin konaklamasız Intensive 30: 2-9 hafta 390 EUR, 10 hafta ve üzeri 350 EUR).",
+    "Konaklamasız kurslarda fiyata ders, ders materyali ve sertifika dahildir. Konaklamalı paketlerin fiyatı ayrıca konaklamayı, yurtta tam pansiyonu ya da aile yanında yarım pansiyonu, günlük boş zaman programını ve haftalık gezileri (giriş ücretleri hariç) kapsar.",
+    "Konaklamalı paketlerde 13 Haziran - 21 Ağustos 2027 arasında, yalnızca 10 haftadan kısa kurslara haftada 50 EUR yaz ek ücreti eklenir. Havalimanı transferi (BER) tek yön 90 EUR’dur ve toplamda yoktur.",
+    "Okulun 2027 listesinde ayrı bir kayıt ücreti satırı görünmüyor.",
+    "Birebir kurslar (haftada 25, 30 ve 40 ders) konaklamasız haftada 1.655, 1.965 ve 2.625 EUR; konaklamalı (yurt ve tam pansiyon) haftada 2.365, 2.675 ve 3.335 EUR olarak listeleniyor ve tabloya alınmadı.",
+    "Okul 19 Aralık 2027 - 1 Ocak 2028 arasında Noel nedeniyle kapalı. Akşam ve cumartesi kurslarında Berlin resmî tatillerinde, Paskalya haftasında (21-27 Mart) ve yaz aylarında (11 Temmuz - 28 Ağustos) ders yapılmaz."
+  ]
+}

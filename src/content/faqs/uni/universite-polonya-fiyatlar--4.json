@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da tıp ücretleri üniversiteden üniversiteye değişir mi?",
+  "a": "Evet. 2026/27 için Varşova Tıp Üniversitesi tıp programını yılda 18.800 EUR, Lodz Tıp Üniversitesi ilk yıl 15.100 EUR, sonraki yıllarda yılda 14.900 EUR olarak duyurur. Wroclaw’da yıllık ücret 67.900 PLN’dir. Her üniversitenin ödeme planı ve iade koşulları da farklıdır.",
+  "scope": [
+    "/universite/polonya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

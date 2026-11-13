@@ -1,0 +1,38 @@
+---
+// "/nasil-calisiyoruz/" (WP-07, T12). The home chat-style process (C13 full, report 04 wave 2:
+// "lift the home process"), then `#veliler`, the target of every "Veliler için" link on pages
+// without a process section (WP-05 hand-off), then the lead form. Service promises and the
+// parent guarantees are mock copy, TODO(client) Q9. Content: core/nasil-calisiyoruz.md.
+import UtilityPage from '@/templates/UtilityPage.astro';
+import Process from '@/components/sections/Process.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { homeProcessSteps, parentGuarantees } from '@/components/sections/defaults';
+import { localHref, localTargets } from '@/data/nav';
+import { isProd } from '@/lib/placeholder';
+import { corePage } from '@/templates/core-data';
+
+const entry = await corePage('/nasil-calisiyoruz/');
+const leadHref = localHref('lead');
+---
+<UtilityPage entry={entry}>
+  <Fragment slot="before">
+    <Process variant="full" steps={homeProcessSteps} />
+    <section id="veliler" class="section" aria-labelledby="veli-title" data-cg="reveal">
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="sec-head">
+          <h2 id="veli-title" class="h2">Veliler için güvenceler</h2>
+          <p class="lead mt-3">Kararı birlikte veriyoruz. İlk görüşmeye birlikte gelebilir, sorularınızı ayrıca sorabilirsiniz.</p>
+        </div>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {parentGuarantees.filter((g) => !g.pending || !isProd).map((g) => (
+            <div class="topic">
+              <span class="done-icon"><Icon name={g.icon} /></span>
+              <p class="mt-3 text-[0.98rem] text-ink-700">{g.text}</p>
+            </div>
+          ))}
+        </div>
+        <a href={leadHref} data-local-anchor={localTargets.lead.anchor} class="btn btn-primary mt-8" data-who="parent">Veli olarak görüşme isteyin</a>
+      </div>
+    </section>
+  </Fragment>
+</UtilityPage>

@@ -1,0 +1,49 @@
+{
+  "campus": "wimbledon-school-of-english-londra",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Wimbledon School of English, Course Dates & Fees 2027 (PDF, son güncelleme 23/10/26), s. 6-9: Course Fees tablosu (Intensive, Standard, Essential), Materials Fee ve Homestay tablosu",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 65 }],
+  "notIncluded": [
+    "Ders materyali ücreti (2027’de tüm öğrenciler için): 1-3 hafta 45 GBP, 4-8 hafta 55 GBP, 9-12 hafta 70 GBP, 13-23 hafta 85 GBP, 24-35 hafta 95 GBP, 36 hafta ve üzeri 110 GBP",
+    "Konaklamada ilk hafta için ek ücret: 60 GBP (tüm konaklama seçeneklerinde)"
+  ],
+  "accommodation": [
+    { "type": "Standard aile yanı, tek kişilik oda, ortak banyo, kahvaltı ve akşam yemeği (tam hafta), 16 yaş ve üzeri", "perWeek": 280 },
+    { "type": "Standard aile yanı, tek kişilik oda, ortak banyo, kahvaltı ve akşam yemeği (pazar-perşembe), 18 yaş ve üzeri", "perWeek": 255 },
+    { "type": "Standard aile yanı, tek kişilik oda, ortak banyo, yalnızca kahvaltı, 18 yaş ve üzeri", "perWeek": 230 },
+    { "type": "Standard aile yanı, tek kişilik oda, ortak banyo, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 205 },
+    { "type": "Standard aile yanı (Zone 5 ve 6), tek kişilik oda, kahvaltı ve akşam yemeği (tam hafta), 16 yaş ve üzeri", "perWeek": 260 },
+    { "type": "Standard Plus aile yanı, tek kişilik oda, özel banyo ya da en-suite, kahvaltı ve akşam yemeği (tam hafta), 16 yaş ve üzeri", "perWeek": 330 },
+    { "type": "Superior aile yanı, tek kişilik oda, özel banyo ya da en-suite, kahvaltı ve akşam yemeği (tam hafta), 16 yaş ve üzeri", "perWeek": 375 }
+  ],
+  "courses": [
+    {
+      "course": "Intensive (haftada 24,5 saat; Standard artı bir seçmeli ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 513 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 486 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 408 },
+        { "weeksMin": 24, "weeksMax": 36, "pricePerWeek": 357 }
+      ]
+    },
+    {
+      "course": "Standard (haftada 21 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 455 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 430 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 377 },
+        { "weeksMin": 24, "weeksMax": 36, "pricePerWeek": 326 }
+      ]
+    },
+    {
+      "course": "Essential (haftada 17,5 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 397 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 374 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 346 },
+        { "weeksMin": 24, "weeksMax": 36, "pricePerWeek": 295 }
+      ]
+    }
+  ]
+}

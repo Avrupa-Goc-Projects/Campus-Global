@@ -1,0 +1,10 @@
+{
+  "q": "Çekya öğrenci vizesi için hangi izin gerekir?",
+  "a": "90 günden uzun öğrenim için uzun dönemli vize ya da öğrenim amaçlı oturum izni gerekir. Study in Czechia’ya göre öğrenim amaçlı uzun dönemli vize en fazla bir yıl geçerlidir; Dışişleri Bakanlığı da oturum iznini genellikle bir yıldan uzun süren programlar için tanımlar. Hangisine başvuracağın programın süresine ve kabul belgene bağlıdır.",
+  "scope": [
+    "/ulkeler/cekya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Masaryk Üniversitesi’nde tıp okumak için Çekçe bilmek gerekir mi?",
+  "a": "Dersler İngilizce yürütülür; ancak öğrenciler birinci, ikinci, üçüncü ve dördüncü yılın sonunda Çekçe eğitim alır ve Çekçe sınavlara girer. Bu yük, öğrenim planına baştan dahil edilmelidir.",
+  "scope": [
+    "/universite/cekya/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

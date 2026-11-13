@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da her üniversite uni-assist kullanıyor mu?",
+  "a": "Hayır. uni-assist 180 Alman üniversitesi adına uluslararası başvuruları değerlendirdiğini yazıyor, ama bazı üniversiteler başvuruyu kendi portalından alır. Kanalı üniversitenin kendi sayfasından teyit et.",
+  "scope": [
+    "/yuksek-lisans/almanya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

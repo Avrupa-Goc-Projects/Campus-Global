@@ -1,0 +1,137 @@
+{
+  "topic": "duisburg-essen-universitesi",
+  "title": "Duisburg-Essen Üniversitesi: harç, dönem katkı payı, başvuru dönemleri ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "tuition",
+      "label": "AB dışı öğrenci için öğrenim harcı (UDE’nin AB dışı adaylar sayfası)",
+      "value": "Öğrenim harcı yok",
+      "sourceName": "Universität Duisburg-Essen, Admission and enrolment for applicants from non-EU countries",
+      "sourceUrl": "https://www.uni-due.de/international/international-admissions-en.php",
+      "quote": "The University of Duisburg-Essen does not charge tuition fees. However, all students must pay the student services and student body fees each semester.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-fee",
+      "label": "Sosyal ve öğrenci birliği katkı payı (dönem katkı payı), toplam",
+      "value": "367,80 euro",
+      "amount": 367.8,
+      "unit": "EUR/semester",
+      "validFrom": "2027 yaz dönemi için; 2026/27 kış dönemiyle aynı",
+      "sourceName": "Universität Duisburg-Essen, Sozial- und Studierendenschaftsbeitrag",
+      "sourceUrl": "https://www.uni-due.de/studierendensekretariat/sozial_studierendenschaftsbeitrag.shtml",
+      "quote": "Der Sozial- und Studierendenschaftsbeitrag beträgt für das Sommersemester 2027 insgesamt 367,80 € und bleibt damit unverändert im direkten Vergleich zum Wintersemester 2026/27.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-ticket",
+      "label": "Katkı payının içindeki Deutschlandsemesterticket (ulaşım) payı",
+      "value": "226,80 euro",
+      "amount": 226.8,
+      "unit": "EUR/semester",
+      "validFrom": "2027 yaz dönemi için",
+      "sourceName": "Universität Duisburg-Essen, Sozial- und Studierendenschaftsbeitrag",
+      "sourceUrl": "https://www.uni-due.de/studierendensekretariat/sozial_studierendenschaftsbeitrag.shtml",
+      "quote": "Mobilitätsbeitrag (Deutschlandsemesterticket): 226,80 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students",
+      "label": "Toplam öğrenci sayısı (31 Aralık 2025 itibarıyla)",
+      "value": "37.298 öğrenci",
+      "amount": 37298,
+      "sourceName": "Universität Duisburg-Essen, Overview (Zahlen)",
+      "sourceUrl": "https://www.uni-due.de/en/university/overview.php",
+      "quote": "Students in total Total: 37,298 Women: 50 % International Students: 21 %",
+      "checked": "2026-11-12",
+      "validFrom": "31 Aralık 2025"
+    },
+    {
+      "key": "international-share",
+      "label": "Uluslararası öğrencilerin payı (UDE’nin rakamlar sayfası)",
+      "value": "%21",
+      "amount": 21,
+      "sourceName": "Universität Duisburg-Essen, Overview (Zahlen)",
+      "sourceUrl": "https://www.uni-due.de/en/university/overview.php",
+      "quote": "Students in total Total: 37,298 Women: 50 % International Students: 21 %",
+      "checked": "2026-11-12",
+      "validFrom": "31 Aralık 2025"
+    },
+    {
+      "key": "programmes",
+      "label": "Program sayısı (öğretmenlik programları dahil)",
+      "value": "315 program",
+      "amount": 315,
+      "sourceName": "Universität Duisburg-Essen, Overview (Zahlen)",
+      "sourceUrl": "https://www.uni-due.de/en/university/overview.php",
+      "quote": "Study Programmes 315 Including Teacher Training Courses 184",
+      "checked": "2026-11-12",
+      "validFrom": "31 Aralık 2025"
+    },
+    {
+      "key": "window-winter-nc",
+      "label": "Kış dönemi başvuru aralığı, kontenjanlı (NC) programlar, AB dışı adaylar",
+      "value": "1 Mayıs - 15 Haziran",
+      "sourceName": "Universität Duisburg-Essen, Admission and enrolment for applicants from non-EU countries",
+      "sourceUrl": "https://www.uni-due.de/international/international-admissions-en.php",
+      "quote": "For courses with admission restrictions (NC): 01 May – 15 June",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-winter-open",
+      "label": "Kış dönemi başvuru aralığı, kontenjansız programlar, AB dışı adaylar",
+      "value": "1 Mayıs - 31 Temmuz",
+      "sourceName": "Universität Duisburg-Essen, Admission and enrolment for applicants from non-EU countries",
+      "sourceUrl": "https://www.uni-due.de/international/international-admissions-en.php",
+      "quote": "For courses without admission restrictions: 01 May – 31 July",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-summer-nc",
+      "label": "Yaz dönemi başvuru aralığı, kontenjanlı (NC) programlar, AB dışı adaylar",
+      "value": "1 Kasım - 15 Aralık",
+      "sourceName": "Universität Duisburg-Essen, Admission and enrolment for applicants from non-EU countries",
+      "sourceUrl": "https://www.uni-due.de/international/international-admissions-en.php",
+      "quote": "For courses with admission restrictions (NC): 01 November – 15 December",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-summer-open",
+      "label": "Yaz dönemi başvuru aralığı, kontenjansız programlar, AB dışı adaylar",
+      "value": "1 Kasım - 31 Ocak",
+      "sourceName": "Universität Duisburg-Essen, Admission and enrolment for applicants from non-EU countries",
+      "sourceUrl": "https://www.uni-due.de/international/international-admissions-en.php",
+      "quote": "For courses without admission restrictions: 01 November – 31 January",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "292. sırada (paylaşılan sıra)",
+      "amount": 292,
+      "sourceName": "Times Higher Education, University of Duisburg-Essen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-duisburg-essen",
+      "quote": "=292nd in World University Rankings 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-medical-2026",
+      "label": "THE konu sıralaması 2026, tıp ve sağlık",
+      "value": "201-250 aralığında",
+      "sourceName": "Times Higher Education, University of Duisburg-Essen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-duisburg-essen",
+      "quote": "Medical and Health 2026 201-250th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-engineering-2026",
+      "label": "THE konu sıralaması 2026, mühendislik",
+      "value": "301-400 aralığında",
+      "sourceName": "Times Higher Education, University of Duisburg-Essen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-duisburg-essen",
+      "quote": "Engineering 2026 301-400th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

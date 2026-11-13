@@ -1,0 +1,10 @@
+{
+  "q": "Budapeşte’de hangi üniversiteler İngilizce eğitim veriyor?",
+  "a": "Semmelweis, ELTE, BME, Corvinus ve Budapest Metropolitan University sık anılan okullar. Her birinin kendi sitesinde İngilizce program listesi var. Alanına göre okulun sayfasından programı ve şartları kontrol et.",
+  "scope": [
+    "/universite/macaristan/budapeste/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,31 @@
+{
+  "campus": "impact-english-college-melbourne",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Impact English College, 2026 Intake Dates & Fees sayfası ve 2026 Impact English College Price List (Tuition Fees, Administration Fees, Textbook Fees, Homestay ve Student Residence ücretleri)",
+  "extraFees": [{ "name": "Başvuru ücreti", "amount": 200 }],
+  "weeklyFees": [{ "label": "Ders kitabı ve materyal ücreti (kurs başına en az 60 AUD)", "amount": 15 }],
+  "notIncluded": [
+    "Konaklama yerleştirme ücreti (konaklama seçersen): 350 AUD",
+    "OSHC sağlık sigortası (öğrenci vizesi için zorunlu): tek kişi ayda 54 AUD"
+  ],
+  "accommodation": [
+    { "type": "Ev sahibi aile, tek kişilik oda (hafta içi 2, hafta sonu 3 öğün)", "perWeek": 410 },
+    { "type": "Öğrenci yurdu, Iglu Flagstaff Gardens, tek kişilik", "perWeek": 500 },
+    { "type": "Öğrenci yurdu, Iglu Melbourne City, tek kişilik", "perWeek": 550 }
+  ],
+  "courses": [
+    {
+      "course": "General English (altı seviye, en az 4 hafta)",
+      "bands": [{ "weeksMin": 4, "weeksMax": 52, "pricePerWeek": 410 }]
+    },
+    {
+      "course": "IELTS/EAP (Upper Intermediate ve üzeri, 5-30 hafta)",
+      "bands": [{ "weeksMin": 5, "weeksMax": 30, "pricePerWeek": 410 }]
+    },
+    {
+      "course": "Business English (Upper Intermediate, en az 5 hafta)",
+      "bands": [{ "weeksMin": 5, "weeksMax": 52, "pricePerWeek": 410 }]
+    }
+  ]
+}

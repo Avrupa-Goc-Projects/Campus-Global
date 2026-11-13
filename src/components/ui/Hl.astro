@@ -1,0 +1,8 @@
+---
+// Signature white line-box highlight (`.hl`, box-decoration-break: clone), used inside H1/H2.
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+<span class:list={['hl', className]}><slot /></span>

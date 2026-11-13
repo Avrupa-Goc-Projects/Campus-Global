@@ -1,0 +1,10 @@
+{
+  "q": "Giessen Üniversitesi’ne başvurmak için hangi Almanca seviyesi gerekiyor?",
+  "a": "Almanca bir programa başvurmak için çoğu bölümde B2 düzeyi (örneğin DSH-1 ya da B2 sertifikası) yetiyor. Kabul alırsan kayıt için DSH-2, her bölümü TDN 4 olan TestDaF ya da telc Deutsch C1 Hochschule gibi daha yüksek bir belge gerekiyor. Tıp, diş hekimliği ve veteriner hekimliğine uni-assist ile başvuruyorsan bu yüksek belgeyi başvuru süresi bitmeden vermen gerekiyor.",
+  "scope": [
+    "/universite/almanya/giessen-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

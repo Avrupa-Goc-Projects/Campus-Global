@@ -1,0 +1,10 @@
+{
+  "q": "Frankfurt hangi eyalette?",
+  "a": "Frankfurt am Main, Almanya’nın Hessen eyaletinde. Hessen’in başkenti Frankfurt değil, Wiesbaden.",
+  "scope": [
+    "/rehber/sehirler/frankfurt/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

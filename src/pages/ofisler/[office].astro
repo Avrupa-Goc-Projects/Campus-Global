@@ -1,0 +1,23 @@
+---
+// /ofisler/<slug>/ (T11, WP-11): one static page per office. The office record comes from the
+// `offices` collection, the page copy (title, h1, lead, faqs) from `pages/offices/<slug>.md`.
+// A missing page file for an office throws, so adding an office JSON without its page fails the build.
+import type { GetStaticPaths } from 'astro';
+import OfficePage from '@/templates/OfficePage.astro';
+import { applyPageGates, getBuiltPages } from '@/lib/gates';
+import { getOffices, officePath } from '@/templates/office-data';
+
+export const getStaticPaths = (async () => {
+  await applyPageGates();
+  const pages = new Map((await getBuiltPages()).map((p) => [p.data.path, p]));
+  return (await getOffices()).map((office) => {
+    const entry = pages.get(officePath(office.data.slug));
+    if (!entry) throw new Error(`[ofisler/[office]]: no page file for office "${office.data.slug}" (expected path ${officePath(office.data.slug)})`);
+    if (entry.data.template !== 'T11') throw new Error(`${entry.data.path}: office pages use template T11, got ${entry.data.template}`);
+    return { params: { office: office.data.slug }, props: { entry, office } };
+  });
+}) satisfies GetStaticPaths;
+
+const { entry, office } = Astro.props;
+---
+<OfficePage entry={entry} office={office} />

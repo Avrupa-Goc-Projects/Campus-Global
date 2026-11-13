@@ -1,0 +1,40 @@
+{
+  "campus": "els-melbourne-fl",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ELS Language Centers, Tuition & Fees sayfası, 2027 bloğu: General Fees, Tuition Fees ve Melbourne (Florida) Housing Fees",
+  "extraFees": [{ "name": "Kayıt ücreti (iade edilmez)", "amount": 200 }],
+  "weeklyFees": [
+    { "label": "Materyal ve teknoloji ücreti", "amount": 27.5 },
+    { "label": "Öğrenci sağlık sigortası", "amount": 50 },
+    { "label": "Tesis ücreti", "amount": 20 }
+  ],
+  "accommodation": [
+    {"type": "Aile yanı, tek kişilik oda, haftada 14 öğün", "perWeek": 440},
+    {"type": "FIT Campus Residences, çift kişilik oda, ortak koridor banyosu", "perWeek": 485}
+  ],
+  "courses": [
+    {
+      "course": "Intensive English (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 585 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 545 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 520 }
+      ]
+    },
+    {
+      "course": "Semi-Intensive English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 520 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 480 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 450 }
+      ]
+    },
+    {
+      "course": "American Explorer (haftada 15 ders, en fazla 12 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 420 }
+      ]
+    }
+  ]
+}

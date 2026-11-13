@@ -1,0 +1,10 @@
+{
+  "q": "Deniz aktiviteleri dahil mi?",
+  "a": "Deniz aktiviteleri her pakette otomatik dahil olmayabilir. Su sporları, tekne turu veya özel plaj etkinliği varsa ücret, sigorta kapsamı, yaş sınırı ve veli onayı baştan sorulmalıdır.",
+  "scope": [
+    "/yaz-okulu/malta/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

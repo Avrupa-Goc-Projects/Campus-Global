@@ -1,0 +1,19 @@
+{
+  "topic": "santa-barbara-sehir-bilgileri",
+  "title": "Santa Barbara şehir bilgileri: nüfus tahmini (Census Bureau)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Santa Barbara şehri nüfusu (tahmin, sıra 419)",
+      "value": "86.422 kişi",
+      "amount": 86422,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini",
+      "sourceName": "U.S. Census Bureau, SUB-IP-EST2025-ANNRNK: 20.000 ve üzeri nüfuslu şehirler, 1 Temmuz 2025 nüfusuna göre sıralı (Mayıs 2026)",
+      "sourceUrl": "https://www2.census.gov/programs-surveys/popest/tables/2020-2025/cities/totals/SUB-IP-EST2025-ANNRNK.xlsx",
+      "quote": "419 Santa Barbara city, California 88785 88753 88218 87472 86984 86849 86422",
+      "checked": "2026-11-12"
+    }
+  ]
+}

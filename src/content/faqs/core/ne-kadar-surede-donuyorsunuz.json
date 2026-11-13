@@ -1,0 +1,10 @@
+{
+  "q": "Ne kadar sürede dönüyorsunuz?",
+  "a": "Formu gönderdiğinde danışmanın seni arar; dönüş süresi o günkü yoğunluğa göre değişebilir. Beklemek istemezsen bu sayfadaki telefon ya da WhatsApp hattından da ulaşabilirsin.",
+  "scope": [
+    "/iletisim/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

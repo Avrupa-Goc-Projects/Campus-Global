@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan öğrenci vizesi ücreti ne kadar?",
+  "a": "Göç makamının ücret tablosunda, temsilcilikte yapılan oturum izni ve oturum izni teslim alma hakkı veren vize başvurusu için işlem ücreti 110 euro olarak yer alır. Tutarlar güncellenebilir ve temsilcilik ek masraf isteyebilir; başvurudan önce resmî tabloyu kontrol et.",
+  "scope": [
+    "/ulkeler/macaristan/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

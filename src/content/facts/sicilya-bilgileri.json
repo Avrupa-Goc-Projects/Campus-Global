@@ -1,0 +1,127 @@
+{
+  "topic": "sicilya-bilgileri",
+  "title": "Sicilya: bölge ve büyük şehirlerin nüfusu (ISTAT)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "region-population",
+      "label": "Sicilya bölgesi nüfusu, 1 Ocak 2026 tahmini",
+      "value": "4.775.194 kişi",
+      "amount": 4775194,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Regioni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Regioni.zip",
+      "quote": "\"19\";\"Sicilia\";999;2334463;2440731;4775194",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-palermo",
+      "label": "Palermo belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "626.273 kişi",
+      "amount": 626273,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"082053\";\"Palermo\";999;299720;326553;626273",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-catania",
+      "label": "Catania belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "296.984 kişi",
+      "amount": 296984,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"087015\";\"Catania\";999;143549;153435;296984",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-messina",
+      "label": "Messina belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "216.458 kişi",
+      "amount": 216458,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"083048\";\"Messina\";999;104268;112190;216458",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-siracusa",
+      "label": "Siracusa belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "115.515 kişi",
+      "amount": 115515,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"089017\";\"Siracusa\";999;56764;58751;115515",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-ragusa",
+      "label": "Ragusa belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "74.122 kişi",
+      "amount": 74122,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"088009\";\"Ragusa\";999;36524;37598;74122",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-agrigento",
+      "label": "Agrigento belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "55.118 kişi",
+      "amount": 55118,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"084001\";\"Agrigento\";999;27032;28086;55118",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-caltanissetta",
+      "label": "Caltanissetta belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "57.922 kişi",
+      "amount": 57922,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"085004\";\"Caltanissetta\";999;28223;29699;57922",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-trapani",
+      "label": "Trapani belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "54.636 kişi",
+      "amount": 54636,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"081021\";\"Trapani\";999;26569;28067;54636",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "comune-enna",
+      "label": "Enna belediyesi (comune) nüfusu, 1 Ocak 2026 tahmini",
+      "value": "24.884 kişi",
+      "amount": 24884,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2026 tahmini (stima)",
+      "sourceName": "ISTAT, Popolazione residente per età e sesso al 1° gennaio 2026 (stima), Comuni",
+      "sourceUrl": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "quote": "\"086009\";\"Enna\";999;11884;13000;24884",
+      "checked": "2026-11-12"
+    }
+  ]
+}

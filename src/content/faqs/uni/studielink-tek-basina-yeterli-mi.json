@@ -1,0 +1,10 @@
+{
+  "q": "Studielink tek başına yeterli mi?",
+  "a": "Çoğu başvuru Studielink ile başlar; ancak okul portalında ek belge, sınav veya mülakat adımları olabilir.",
+  "scope": [
+    "/universite/hollanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

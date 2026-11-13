@@ -1,0 +1,31 @@
+{
+  "topic": "ottawa-sehir-bilgileri",
+  "title": "Ottawa şehir bilgileri: nüfus tahmini",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Ottawa şehri (census subdivision) nüfusu, 1 Temmuz 2025 tahmini",
+      "value": "1.188.114 kişi",
+      "amount": 1188114,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (2021 sınırları; tablo 14 Ocak 2026’da yayımlandı)",
+      "sourceName": "Statistics Canada, Table 17-10-0155-01, Population estimates, July 1, by census subdivision, 2021 boundaries. Statistics Canada Open Licence",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710015501",
+      "quote": "{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":1188114.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "population-2024",
+      "label": "Ottawa şehri (census subdivision) nüfusu, 1 Temmuz 2024 tahmini",
+      "value": "1.157.503 kişi",
+      "amount": 1157503,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2024 tahmini (2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0155-01, Population estimates, July 1, by census subdivision, 2021 boundaries. Statistics Canada Open Licence",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710015501",
+      "quote": "{\"refPer\":\"2024-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2024-07-01\",\"refPerRaw2\":\"\",\"value\":1157503.0",
+      "checked": "2026-11-13"
+    }
+  ]
+}

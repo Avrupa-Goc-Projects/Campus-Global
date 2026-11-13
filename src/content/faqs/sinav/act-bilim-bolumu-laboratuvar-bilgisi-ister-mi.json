@@ -1,0 +1,10 @@
+{
+  "q": "ACT bilim bölümü laboratuvar bilgisi ister mi?",
+  "a": "Genellikle hayır. ACT’nin bilim bölümü grafik, tablo ve deney açıklamalarını yorumlama becerisini ölçer; okuma hızı ve dikkat önemlidir. Güncel ACT’de bilim bölümü isteğe bağlıdır ve Composite puana dahil edilmez, bu yüzden hedef okulunun bu bölümü isteyip istemediğine bak.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

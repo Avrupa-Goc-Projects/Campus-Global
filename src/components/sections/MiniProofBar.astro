@@ -1,0 +1,30 @@
+---
+// C16 home mini proof bar before the lead form (mock index.html lines 1080-1092). The acceptance
+// rate and the Google rating are samples, so production renders nothing (plan 8.3). ICEF is left
+// to the top bar and the proof panel (user 2026-11-10: not on every block).
+import Icon from '@/components/ui/Icon.astro';
+import SampleBadge from '@/components/ui/SampleBadge.astro';
+import { homeCounters } from '@/data/proof';
+import { showSamples } from '@/lib/gates';
+import { countAttrs, figureText, type Figure } from './proof-format';
+
+const samples = showSamples();
+const figures: { fig: Figure; label: string }[] = samples
+  ? [
+      { fig: homeCounters.acceptance, label: 'kabul oranı' },
+      { fig: homeCounters.googleRating, label: 'Google puanı' },
+    ]
+  : [];
+---
+{figures.length > 0 && (
+<section class="cg-mini" aria-label={samples ? 'Göndermeden önce (örnek rakamlar)' : 'Göndermeden önce'} data-cg="counters reveal">
+  <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+    <div class="cg-mini-box">
+      <p class="cg-mini-t"><Icon name="shield-check" /><span>Göndermeden önce, arkanda kimin olduğunu bil.</span>{samples && <SampleBadge />}</p>
+      <ul class="cg-mini-list">
+        {figures.map((f) => <li><b><span {...countAttrs(f.fig)}>{figureText(f.fig)}</span></b><span>{f.label}</span></li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+)}

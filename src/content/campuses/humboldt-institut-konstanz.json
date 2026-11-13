@@ -1,0 +1,20 @@
+{
+  "id": "humboldt-institut-konstanz",
+  "school": "humboldt-institut",
+  "country": "almanya",
+  "city": "konstanz",
+  "cityName": "Konstanz",
+  "address": "Mainaustraße 172, 78464 Konstanz, Almanya",
+  "pricesUrl": "https://cdn.humboldt-institut.org/wp-content/uploads/pdf/2027_Dates_and_fees-adults.pdf",
+  "pricesChecked": "2026-11-10",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır; bir ders 45 dakikadır. Okulun 2027 listesi (basım tarihi 09/2026) 3 Ocak 2027’den itibaren başlayan kurslar içindir; okulun sitesi 2026 başlangıçları için de ayrı tarih listeliyor ve 2026 başlangıçları için bu liste geçerli değil.",
+    "Konaklamasız kurslarda fiyata ders, ders materyali ve sertifika dahildir. Konaklamalı paketin fiyatı ayrıca okulun yurdunda kalmayı, tam pansiyonu (günde üç öğün), günlük boş zaman programını ve haftalık gezileri (giriş ücretleri hariç) kapsar.",
+    "Havalimanı transferi tek yön Zürih (ZRH) için 110 EUR, Friedrichshafen (FDH) için 95 EUR’dur ve toplamda yoktur.",
+    "Okulun 2027 listesinde ayrı bir kayıt ücreti satırı görünmüyor.",
+    "Birebir kurslar (haftada 25, 30 ve 40 ders) konaklamasız haftada 1.655, 1.965 ve 2.625 EUR; konaklamalı (yurt ve tam pansiyon) haftada 2.365, 2.675 ve 3.335 EUR olarak listeleniyor; Berlin-Konstanz kombinasyon kursu ve Almanca + üniversite paketi de tabloya alınmadı.",
+    "Okul 19 Aralık 2027 - 1 Ocak 2028 arasında Noel nedeniyle kapalı. Yoğun kurslarda 26 Mart, 17 Mayıs ve 1 Kasım 2027 resmî tatillerinde ders yapılmaz."
+  ]
+}

@@ -1,0 +1,230 @@
+---
+// C07 hero (mock index.html lines 577-651; inner pages lib.py hero()). Keeps
+// section[aria-labelledby="hero-title"], h1#hero-title, #hero-cta and #hero-player because the
+// phone CSS and the scripts key on them (invariant 7).
+// - home: eyebrow, phone photo cards `.cg-hv` (samples, preview only), lead hidden on phones.
+// - inner / contact: pill, lead visible on phones, 2-4 rings.
+// D7 (one string per block): the mock's hidden duplicates `.cg-hero-proof` and `.cg-l-short`
+// are not rendered as copy. Two EMPTY, hidden marker elements stay on the home hero only, because
+// the phone rules in cg-extra.css test `:has(.cg-hero-proof)` (74px rings) and
+// `.lead:has(.cg-l-short)` (no lead on phones). They hold no text.
+// The inline player column renders only when a non-parent story exists; its JS (story-player.ts)
+// runs from 1024px only, so phones never request its images. The rail needs 2+ stories.
+// UX pass 2026-11-04:
+// - A1: the H1 string "Kicker: Hook" (or "Question? Hook") renders as a small kicker line plus the
+//   highlighted hook, both inside the one <h1>; with a kicker, no eyebrow or pill repeats it.
+// - A7: without a player, the right column (lg only) is a white card: "Bu rehberde" (the page's
+//   H2s, `toc`) or "Kısaca" (the first 3 `facts`); with neither, the text column runs alone.
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import SampleBadge from '@/components/ui/SampleBadge.astro';
+import StoryRail from './StoryRail.astro';
+import LineArt from './LineArt.astro';
+import { splitEmphasis } from '@/lib/emphasis';
+import { lineArtKind } from './line-art';
+import type { LineId } from '@/data/nav';
+import type { IconName } from '@/data/icons';
+import { localHref, localTargets } from '@/data/nav';
+import { homeCounters, samplePhoto } from '@/data/proof';
+import { showSamples } from '@/lib/gates';
+import { isProd, need } from '@/lib/placeholder';
+import { heroCards, type GapRef } from './defaults';
+import { figureText } from './proof-format';
+import { crop, type StoryRef } from './stories';
+
+export interface TrustItem {
+  icon: IconName;
+  /** Icon class, default `text-teal-700` (the star uses `star`). */
+  iconClass?: string;
+  text: string;
+  /** A missing value shown before `text` as a chip on preview; the item is omitted in production. */
+  gap?: GapRef;
+}
+
+interface Props {
+  variant?: 'home' | 'inner' | 'contact';
+  /** Home category line (`.cg-eyebrow.cg-hero-eyebrow`). */
+  eyebrow?: string;
+  /** Inner kicker pill, e.g. "Üniversite · Lisans". */
+  pill?: string;
+  /** H1 text, wrapped in `.hl`. A default slot replaces it (for markup inside the highlight). */
+  h1: string;
+  lead: string;
+  /** Home only: the sentence shown from 640px (`hidden sm:inline`) before the lead. */
+  leadLead?: string;
+  /** Defaults to the mock "İlk görüşme ücretsiz, ofiste ya da online." */
+  micro?: string;
+  /** Defaults: home = Google gap, inner = none (ICEF is in the top bar). */
+  trust?: TrustItem[];
+  railTitle?: string;
+  stories?: StoryRef[];
+  cta?: { label: string; href?: string };
+  /** Desktop inline player; default true when a non-parent story exists. */
+  player?: boolean;
+  /** Depth-2 headings of the page body, for the "Bu rehberde" card (no player only). */
+  toc?: { id: string; text: string }[];
+  /** Page line: inner heroes show that line's own art (LineArt) instead of the phone player. */
+  line?: LineId;
+  /** ISO alpha-2 code and Turkish name of the page's country, for the line art. */
+  flag?: string;
+  countryName?: string;
+  /** Home (2026-11-05, user: shorter hero): hide the "İlk görüşme ücretsiz" line and the rail's sample note. */
+  showMicro?: boolean;
+  railNote?: boolean;
+  /** Hand-drawn emphasis on the H1 hook (2026-11-05): phrase to mark (default: last two words) and type. */
+  emphasis?: { phrase?: string; type?: 'underline' | 'box' };
+  /** Page facts, for the "Kısaca" card when there is neither a player nor a toc. */
+  facts?: { value: string; label: string; gap?: string }[];
+}
+
+const {
+  variant = 'inner',
+  eyebrow,
+  pill,
+  h1,
+  lead,
+  leadLead,
+  micro,
+  railTitle = 'Bizimle gidenlerin hikâyeleri',
+  stories = [],
+  cta,
+  player,
+  toc = [],
+  facts = [],
+  line,
+  flag,
+  countryName,
+  emphasis,
+  showMicro = true,
+  railNote = true,
+} = Astro.props;
+const isHome = variant === 'home';
+
+// ICEF is not repeated under the hero (user 2026-11-05): the top bar on every page already says it.
+const defaultTrust: TrustItem[] = isHome
+  ? [{ icon: 'star', iconClass: 'star', text: 'Google’da', gap: { key: 'site.googleRating', label: 'Google puanı' } }]
+  : [];
+// Items with a gap: chip on preview, dropped (and reported through need()) in production (U1).
+const trust = (Astro.props.trust ?? defaultTrust).filter((t) => {
+  if (!t.gap) return true;
+  need(null, t.gap.key);
+  return !isProd;
+});
+
+const leadHref = cta?.href ?? localHref('lead');
+const leadAnchor = localTargets.lead.anchor;
+const showRail = stories.length >= 2;
+// Route hero art (2026-11-05): inner pages of a line with art show it instead of the player.
+const art = variant === 'inner' ? lineArtKind(line, stories) : null;
+// Inner heroes (user 2026-11-05, first on the university line, then every line): no default
+// "İlk görüşme ücretsiz" sentence under the CTA, so the stories sit closer to it. A page's own micro
+// line stays. Phones keep the WhatsApp link, their hero has no WhatsApp button.
+const quietMicro = variant === 'inner' && !micro;
+const showPlayer = art === null && (player ?? true) && stories.some((s) => !s.parent);
+
+// A1: split "Kicker: hook" / "Question? hook" (no new frontmatter field). The full text stays in the h1.
+const split = h1 ? h1.match(/^(.{8,60}?[:?])\s+(.+)$/s) : null;
+const kicker = split ? split[1].replace(/:$/, '') : null;
+const hook = split ? split[2].charAt(0).toLocaleUpperCase('tr') + split[2].slice(1) : h1;
+
+// A7: right-column card when there is no player.
+const TOC_MAX = 6;
+const tocRows = toc.slice(0, TOC_MAX);
+const tocMore = toc.length - tocRows.length;
+const factRows = facts.filter((f) => !f.gap && f.value.trim() !== '').slice(0, 3);
+// A page may bring its own right column (slot "side", e.g. the tools hub's mini NC converter).
+const sideSlot = Astro.slots.has('side');
+const side = showPlayer || art || sideSlot ? null : tocRows.length > 0 ? 'toc' : factRows.length > 0 ? 'facts' : null;
+const hasSide = showPlayer || art !== null || side !== null || sideSlot;
+const anySample = stories.some((s) => s.isSample);
+
+// Phone photo cards: invented sample people, preview only (D5).
+const cards = isHome && showSamples()
+  ? await Promise.all(heroCards.map(async (c) => ({ ...c, src: await crop(samplePhoto(c.photo), 240, 300, c.position) })))
+  : [];
+const hasH1Slot = Astro.slots.has('default');
+const em = splitEmphasis(hook, emphasis?.phrase);
+---
+<section class:list={['soft-panel', art && `hero-art hero-${art}`]} aria-labelledby="hero-title" data-cg="ripple rough">
+  <div class:list={['mx-auto grid max-w-[1200px] items-center gap-10 px-4 pb-7 pt-3 sm:px-6 md:px-8 md:pb-12 md:pt-9 lg:py-12 xl:gap-20', hasSide ? (art === 'map' ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,460px)]' : sideSlot ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)]' : 'lg:grid-cols-[minmax(0,1fr)_340px]') : 'lg:grid-cols-1']}>
+    <div class:list={['flex min-w-0 flex-col', !hasSide && 'max-w-[46rem]']}>
+      {eyebrow && !kicker && <p class="cg-eyebrow cg-hero-eyebrow">{eyebrow}</p>}
+      {pill && !eyebrow && !kicker && <p class="pill mb-4">{pill}</p>}
+      <h1 id="hero-title" class="h1">{kicker && <span class="h1-kw">{kicker}<span class="sr-only">{kicker.endsWith('?') ? ' ' : ': '}</span></span>}<span class="hl">{hasH1Slot ? <slot /> : <>{em.before}<span class="rough-em" data-rough={emphasis?.type ?? 'underline'}>{em.em}</span>{em.after}</>}</span></h1>
+      {isHome && <div class="cg-hero-proof" hidden aria-hidden="true"></div>}
+      {art && line && <div class="la-phone lg:hidden"><LineArt line={line} stories={stories} flag={flag} country={countryName} /></div>}
+      {cards.length > 0 && (
+        <div class="cg-hv" role="group" aria-label="Öğrenci kanıtı (örnek)">
+          <ul class="cg-hv-row" tabindex="0" aria-label="Örnek öğrenci sonuçları, yana kaydır">
+            {cards.map((c, i) => (
+              <li class="cg-hv-card"><img src={c.src} alt="" width="240" height="300" loading={i < 3 ? undefined : 'lazy'} decoding="async" /><span class="cg-hv-cap"><b>{c.name}</b><span>{c.place}<Icon name="badge-check" class="cg-hv-ok" /></span></span></li>
+            ))}
+          </ul>
+          <p class="cg-hv-line"><b>{figureText(homeCounters.students)}</b> öğrenci<span class="cg-hv-dot" aria-hidden="true">·</span><Icon name="star" class="star" /><b>{figureText(homeCounters.googleRating)}</b><SampleBadge /></p>
+        </div>
+      )}
+      {isHome ? (
+        <p class="lead mt-4 md:mt-6"><span class="cg-l-long">{leadLead && <span class="hidden sm:inline">{leadLead}</span>}{lead}</span><span class="cg-l-short" hidden></span></p>
+      ) : (
+        <p class="lead mt-4 md:mt-6">{lead}</p>
+      )}
+      <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center md:mt-8">
+        <a class="btn btn-primary btn-lg" id="hero-cta" href={leadHref} data-local-anchor={cta?.href ? undefined : leadAnchor}>{cta?.label ?? 'Ücretsiz danışmanlık al'}</a>
+        <button type="button" class="btn btn-soft btn-lg hidden sm:inline-flex" data-wa><Icon name="message-circle" class="text-teal-700" />WhatsApp’tan yaz</button>
+      </div>
+      {!showMicro ? null : quietMicro ? (
+        <p class="micro mt-3 sm:hidden"><button type="button" class="link" data-wa>WhatsApp’tan yaz</button></p>
+      ) : isHome && !micro ? (
+        <p class="micro mt-3">İlk görüşme ücretsiz<span class="cg-m-x">, ofiste ya da online.</span><span class="cg-m-sep" aria-hidden="true"> · </span> <button type="button" class="link sm:hidden" data-wa>WhatsApp’tan yaz</button></p>
+      ) : (
+        <p class="micro mt-3">{micro ?? 'İlk görüşme ücretsiz, ofiste ya da online.'} <button type="button" class="link sm:hidden" data-wa>WhatsApp’tan yaz</button></p>
+      )}
+      {trust.length > 0 && (
+        <ul class="trust mt-4" aria-label="Güven bilgileri">
+          {trust.map((t) => (
+            <li {...(t.gap ? { 'data-gap-host': '' } : {})}><Icon name={t.icon} class={t.iconClass ?? 'text-teal-700'} /><span>{t.gap && <><Ph key={t.gap.key} label={t.gap.label} /> </>}{t.text}</span></li>
+          ))}
+        </ul>
+      )}
+      {showRail && (
+        <StoryRail
+          title={railTitle}
+          stories={stories}
+          addHref={localHref('lead')}
+          addAnchor={isHome ? '#soru' : leadAnchor}
+          note={railNote}
+        />
+      )}
+    </div>
+    {art && line && (
+      <div class="la-desk hidden lg:block lg:self-start"><LineArt line={line} stories={stories} flag={flag} country={countryName} /></div>
+    )}
+    {showPlayer && (
+      <div class="hidden lg:block">
+        <div id="hero-player" class="player-inline" role="region" aria-label={`Öne çıkan öğrenci hikâyeleri${anySample ? ' (örnek)' : ''}`} data-cg="story-player parallax"></div>
+      </div>
+    )}
+    {side === 'toc' && (
+      <div class="hidden lg:block">
+        <nav class="hero-side" aria-labelledby="hero-side-t">
+          <p class="hero-side-t" id="hero-side-t">Bu rehberde</p>
+          <ol class="hero-side-list">
+            {tocRows.map((t, i) => <li><a href={`#${t.id}`}><span class="step-num" aria-hidden="true">{i + 1}</span><span>{t.text}</span></a></li>)}
+            {tocMore > 0 && <li><a class="hero-side-more" href="#icerik">+{tocMore} başlık daha</a></li>}
+          </ol>
+        </nav>
+      </div>
+    )}
+    {sideSlot && <div class="hero-slot min-w-0"><slot name="side" /></div>}
+    {side === 'facts' && (
+      <div class="hidden lg:block">
+        <div class="hero-side">
+          <p class="hero-side-t">Kısaca</p>
+          <dl class="hero-side-list">
+            {factRows.map((f) => <div class="hero-side-fact"><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+          </dl>
+        </div>
+      </div>
+    )}
+  </div>
+</section>

@@ -1,0 +1,167 @@
+{
+  "topic": "greenwich-universitesi",
+  "title": "Greenwich Üniversitesi: 2027-28 ücretleri, İngilizce şartı, Türkiye başvuru şartları ve sıralama",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-ug-cs",
+      "label": "Lisans, Computer Science BSc Hons, uluslararası öğrenci yıllık ücreti (tam zamanlı)",
+      "value": "18.525 sterlin",
+      "amount": 18525,
+      "unit": "GBP/year",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "Computer Science, BSc Hons | ID P12069 | Home F/T £10,050 | Intl F/T £18,525",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ug-law",
+      "label": "Lisans, Law LLB Hons, uluslararası öğrenci yıllık ücreti (tam zamanlı)",
+      "value": "18.525 sterlin",
+      "amount": 18525,
+      "unit": "GBP/year",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "Law, LLB Hons | ID P04122 | Home F/T £10,050 | Intl F/T £18,525",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ug-mech",
+      "label": "Lisans, Mechanical Engineering BEng Hons, uluslararası öğrenci yıllık ücreti (tam zamanlı)",
+      "value": "18.525 sterlin",
+      "amount": 18525,
+      "unit": "GBP/year",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "Mechanical Engineering, BEng Hons | ID P03406 | Home F/T £10,050 | Intl F/T £18,525",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ug-arch",
+      "label": "Lisans, Architecture BA Hons, uluslararası öğrenci yıllık ücreti (tam zamanlı)",
+      "value": "18.525 sterlin",
+      "amount": 18525,
+      "unit": "GBP/year",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "Architecture, BA Hons | ID P01101 | Home F/T £10,050 | Intl F/T £18,525",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ug-business",
+      "label": "Lisans, Business Management (Finance) BA Hons, uluslararası öğrenci yıllık ücreti (tam zamanlı)",
+      "value": "18.525 sterlin",
+      "amount": 18525,
+      "unit": "GBP/year",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "Business Management (Finance), BA Hons | ID P14440 | Home F/T £10,050 | Intl F/T £18,525",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-pg-cs",
+      "label": "Yüksek lisans, Computer Science MSc, uluslararası öğrenci ücreti (tam zamanlı)",
+      "value": "19.450 sterlin",
+      "amount": 19450,
+      "unit": "GBP/year",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "Computer Science, MSc | ID P12494 | Home F/T £11,200 | Intl F/T £19,450",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-pg-mba",
+      "label": "MBA Global, uluslararası öğrenci ücreti (tam zamanlı)",
+      "value": "21.350 sterlin",
+      "amount": 21350,
+      "unit": "GBP",
+      "validFrom": "2027-28 akademik yılı (üniversitenin 2027-28 ücret tablosu)",
+      "sourceName": "University of Greenwich, Course tuition fees 2027-28",
+      "sourceUrl": "https://www.gre.ac.uk/finance/fees",
+      "quote": "MBA Global | ID P14345 | Home F/T £17,100 | Intl F/T £21,350",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-ug",
+      "label": "IELTS şartı, BA, BSc ve BEng programları",
+      "value": "IELTS 6,0 genel, her bölümde en az 5,5",
+      "sourceName": "University of Greenwich, English Language Requirements",
+      "sourceUrl": "https://www.gre.ac.uk/international/help-and-support/courses",
+      "quote": "BA, BSc and BEng Degrees IELTS 6.0 overall with minimum 5.5 in each skill",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-llb",
+      "label": "IELTS şartı, LLB (hukuk) programları",
+      "value": "IELTS 6,5 genel, her bölümde en az 5,5",
+      "sourceName": "University of Greenwich, English Language Requirements",
+      "sourceUrl": "https://www.gre.ac.uk/international/help-and-support/courses",
+      "quote": "LLB programmes IELTS 6.5 overall with minimum 5.5 in each skill",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-pg",
+      "label": "IELTS şartı, MA, MSc ve MBA programları",
+      "value": "IELTS 6,5 genel, her bölümde en az 5,5",
+      "sourceName": "University of Greenwich, English Language Requirements",
+      "sourceUrl": "https://www.gre.ac.uk/international/help-and-support/courses",
+      "quote": "MA, MSc + MBA Degrees IELTS 6.5 overall with minimum 5.5 in each skill",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-ug-entry",
+      "label": "Türkiye’den lisans başvurusu için üniversitenin yazdığı akademik şart",
+      "value": "Devlet Lise Diploması, en az yüzde 70",
+      "amount": 70,
+      "sourceName": "University of Greenwich, Turkey (international students)",
+      "sourceUrl": "https://www.gre.ac.uk/international/countries/turkey",
+      "quote": "Devlet Lise Diplomasi with a minimum grade of 70%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-pg-entry",
+      "label": "Türkiye’den master başvurusu için üniversitenin yazdığı akademik şart",
+      "value": "Lisans diploması, İngiltere 2:2 için 2,5 ve 2:1 için 3,0 not",
+      "sourceName": "University of Greenwich, Turkey (international students)",
+      "sourceUrl": "https://www.gre.ac.uk/international/countries/turkey",
+      "quote": "Lisans Diplomasi with Grade 2.5 for UK 2:2 and 3.0 for UK 2:1",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-share",
+      "label": "Uluslararası öğrencilerin öğrenci nüfusundaki payı",
+      "value": "uluslararası öğrenciler öğrenci nüfusunun yaklaşık yüzde 30’u",
+      "amount": 30,
+      "sourceName": "University of Greenwich, Turkey (international students)",
+      "sourceUrl": "https://www.gre.ac.uk/international/countries/turkey",
+      "quote": "where international students make up around 30% of our student population",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "scholarship-max",
+      "label": "Uygun öğrencilerin başvurabildiği burs ya da indirimin üst sınırı (öğrenim ücretine katkı)",
+      "value": "5.000 sterline kadar",
+      "amount": 5000,
+      "unit": "GBP",
+      "sourceName": "University of Greenwich, Turkey (international students)",
+      "sourceUrl": "https://www.gre.ac.uk/international/countries/turkey",
+      "quote": "you can apply for a scholarship or bursary, contributing up to £5000 towards your tuition",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "601-650. grup",
+      "sourceName": "Times Higher Education, University of Greenwich",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-greenwich",
+      "quote": "601–650 th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

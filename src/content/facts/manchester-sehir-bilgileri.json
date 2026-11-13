@@ -1,0 +1,86 @@
+{
+  "topic": "manchester-sehir-bilgileri",
+  "title": "Manchester şehir bilgileri: nüfus, yaş ortalaması, otobüs ücreti ve tren süreleri",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2021",
+      "label": "Manchester şehri nüfusu (2021 sayımı)",
+      "value": "yaklaşık 551.900 kişi",
+      "amount": 551900,
+      "unit": "persons",
+      "validFrom": "21 Mart 2021 sayım günü",
+      "sourceName": "ONS, How life has changed in Manchester: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000003/",
+      "quote": "Between the last two censuses (held in 2011 and 2021), the population of Manchester increased by 9.7%, from just over 503,100 in 2011 to around 551,900 in 2021.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "growth-2011-2021",
+      "label": "Manchester nüfus artışı, 2011-2021",
+      "value": "yüzde 9,7",
+      "amount": 9.7,
+      "unit": "percent",
+      "validFrom": "2011 ile 2021 sayımları arası",
+      "sourceName": "ONS, How life has changed in Manchester: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000003/",
+      "quote": "Between the last two censuses (held in 2011 and 2021), the population of Manchester increased by 9.7%, from just over 503,100 in 2011 to around 551,900 in 2021.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "median-age-2021",
+      "label": "Manchester’da medyan yaş (2021 sayımı)",
+      "value": "31 yaş",
+      "amount": 31,
+      "unit": "years",
+      "validFrom": "21 Mart 2021 sayım günü",
+      "sourceName": "ONS, How life has changed in Manchester: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000003/",
+      "quote": "Between the last two censuses, the average (median) age of Manchester increased by two years, from 29 to 31 years of age.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "greater-manchester-claim",
+      "label": "Greater Manchester nüfusu (GMCA’nın kendi ifadesi)",
+      "value": "3 milyondan fazla kişi",
+      "amount": 3,
+      "unit": "million persons",
+      "sourceName": "Greater Manchester Combined Authority, Who We Are",
+      "sourceUrl": "https://www.greatermanchester-ca.gov.uk/who-we-are/",
+      "quote": "Home to more than 3 million people and with an economy bigger than that of Wales or Northern Ireland.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bee-bus-single",
+      "label": "Bee Network otobüs, yetişkin tek bilet (hopper)",
+      "value": "£2",
+      "amount": 2,
+      "unit": "GBP/ride",
+      "sourceName": "TfGM, Bus tickets",
+      "sourceUrl": "https://tfgm.com/tickets-and-passes/bus-tickets",
+      "quote": "The Bee Bus single ‘hopper’ ticket costs £2 for adults and £1 for children.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "airport-train",
+      "label": "Manchester Havalimanı’ndan Piccadilly istasyonuna tren süresi",
+      "value": "yaklaşık 20 dakika",
+      "amount": 20,
+      "unit": "minutes",
+      "sourceName": "Manchester Airport, Trains to Manchester Airport Train Station",
+      "sourceUrl": "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/",
+      "quote": "Trains from Manchester Airport to Manchester Piccadilly station in the city centre take around 20 minutes.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "london-train",
+      "label": "Londra Euston ile Manchester Piccadilly arası tren süresi (Avanti sayfası)",
+      "value": "yaklaşık 2 saat 45 dakika",
+      "unit": "duration",
+      "sourceName": "Avanti West Coast, Trains from London Euston to Manchester Piccadilly",
+      "sourceUrl": "https://www.avantiwestcoast.co.uk/travel-information/train-times/london-euston/manchester-piccadilly",
+      "quote": "Journey from the bustling capital to the vibrant city of Manchester in approximately 2 hours 45 minutes.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

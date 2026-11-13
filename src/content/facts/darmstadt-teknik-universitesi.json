@@ -1,0 +1,117 @@
+{
+  "topic": "darmstadt-teknik-universitesi",
+  "title": "Darmstadt Teknik Üniversitesi (TU Darmstadt): dönem katkı payı, başvuru, dil şartı ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "semester-fee-ws2627",
+      "label": "Dönem katkı payı, 2026/27 kış dönemi (zamanında ödeme; yeni kayıtta son ödeme tarihi kabul yazısında)",
+      "value": "402,68 euro",
+      "amount": 402.68,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi; tutar her dönem yeniden belirleniyor",
+      "sourceName": "TU Darmstadt, Semester Fee and Re-Registration",
+      "sourceUrl": "https://www.tu-darmstadt.de/studieren/studieren_von_a_bis_z/artikel_details_de_en_286144.en.jsp",
+      "quote": "Receipt of Payment 06.07.2026 – 15.09.2026 402,68 € 352,68 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students",
+      "label": "Öğrenci sayısı, 2025/26 kış dönemi",
+      "value": "24.437 öğrenci",
+      "amount": 24437,
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "TU Darmstadt, Welcome (Facts and Figures)",
+      "sourceUrl": "https://www.tu-darmstadt.de/universitaet/index.en.jsp",
+      "quote": "24.437 students (of which are 33% women and 28% foreign students)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "foreign-share",
+      "label": "Yabancı öğrencilerin payı, 2025/26 kış dönemi",
+      "value": "%28",
+      "amount": 28,
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "TU Darmstadt, Welcome (Facts and Figures)",
+      "sourceUrl": "https://www.tu-darmstadt.de/universitaet/index.en.jsp",
+      "quote": "24.437 students (of which are 33% women and 28% foreign students)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "programmes",
+      "label": "Program sayısı, 2025/26 kış dönemi",
+      "value": "114 program",
+      "amount": 114,
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "TU Darmstadt, Welcome (Facts and Figures)",
+      "sourceUrl": "https://www.tu-darmstadt.de/universitaet/index.en.jsp",
+      "quote": "Academic Affairs (status: winter semester 2025/26 or graduation in 2025) 114 degree programmes",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sk-window-winter",
+      "label": "Studienkolleg Darmstadt (T ve G kursu) çevrimiçi başvuru aralığı, kış dönemi",
+      "value": "15 Mart - 15 Nisan",
+      "sourceName": "TU Darmstadt, Application deadlines for the Studienkolleg",
+      "sourceUrl": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbungsfristen/studienkolleg/index.en.jsp",
+      "quote": "Winter semester 15.03. – 15.04. Summer semester 15.09. – 15.10.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sk-window-summer",
+      "label": "Studienkolleg Darmstadt (T ve G kursu) çevrimiçi başvuru aralığı, yaz dönemi",
+      "value": "15 Eylül - 15 Ekim",
+      "sourceName": "TU Darmstadt, Application deadlines for the Studienkolleg",
+      "sourceUrl": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbungsfristen/studienkolleg/index.en.jsp",
+      "quote": "Winter semester 15.03. – 15.04. Summer semester 15.09. – 15.10.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ielts",
+      "label": "İngilizce master programları için IELTS şartı (Mechanics, Mathematics ve Particle Accelerator Science hariç)",
+      "value": "IELTS 7,0",
+      "sourceName": "TU Darmstadt, Application for international students (dil şartları)",
+      "sourceUrl": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/internationale_studierende/index.en.jsp",
+      "quote": "IELTS 7,0 PTE Academic 76",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-toefl",
+      "label": "İngilizce master programları için TOEFL iBT şartı (Mechanics, Mathematics ve Particle Accelerator Science hariç)",
+      "value": "TOEFL iBT 95",
+      "sourceName": "TU Darmstadt, Application for international students (dil şartları)",
+      "sourceUrl": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/internationale_studierende/index.en.jsp",
+      "quote": "TOEFL iBT (includes Special Home Edition) 95",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "284. sırada (paylaşılan sıra)",
+      "amount": 284,
+      "sourceName": "Times Higher Education, Technical University of Darmstadt profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/technical-university-darmstadt",
+      "quote": "=284th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-computer-science-2026",
+      "label": "THE konu sıralaması 2026, bilgisayar bilimleri",
+      "value": "75. sırada",
+      "amount": 75,
+      "sourceName": "Times Higher Education, Technical University of Darmstadt profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/technical-university-darmstadt",
+      "quote": "Computer Science 2026 75th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-engineering-2026",
+      "label": "THE konu sıralaması 2026, mühendislik",
+      "value": "126-150 aralığında",
+      "sourceName": "Times Higher Education, Technical University of Darmstadt profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/technical-university-darmstadt",
+      "quote": "Engineering 2026 126-150th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

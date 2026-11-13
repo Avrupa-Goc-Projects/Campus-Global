@@ -1,0 +1,10 @@
+{
+  "q": "Yatılı lise mi aile yanı konaklama mı daha uygun?",
+  "a": "Bu karar öğrencinin yaşı, bağımsız yaşama alışkanlığı, okulun refah sistemi ve ailenin iletişim beklentisine göre verilir. Yatılı okul daha yapılandırılmış bir kampüs hayatı sunarken, aile yanı konaklama yerel kültüre daha hızlı uyum sağlayabilir.",
+  "scope": [
+    "/lise/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

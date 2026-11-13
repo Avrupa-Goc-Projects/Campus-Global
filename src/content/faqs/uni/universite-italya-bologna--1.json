@@ -1,0 +1,10 @@
+{
+  "q": "Bologna üniversitesi hangi şehirde?",
+  "a": "Bologna Üniversitesi, adını aldığı Bologna şehrinde ve Emilia-Romagna bölgesinde. Bazı programlar Forlì gibi bölgedeki diğer yerleşkelerde yürütülüyor. Programının hangi yerleşkede olduğunu program sayfasından kontrol et.",
+  "scope": [
+    "/universite/italya/bologna/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

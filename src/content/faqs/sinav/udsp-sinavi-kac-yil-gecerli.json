@@ -1,0 +1,10 @@
+{
+  "q": "UDSP sınavı kaç yıl geçerli?",
+  "a": "İki yıl. MEB’in kılavuzuna göre puan, sınavın yapıldığı tarihten başlayarak iki yıl geçerli.",
+  "scope": [
+    "/sinavlar/udsp/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

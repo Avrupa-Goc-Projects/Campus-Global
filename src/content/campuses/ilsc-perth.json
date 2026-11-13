@@ -1,0 +1,23 @@
+{
+  "id": "ilsc-perth",
+  "school": "ilsc",
+  "country": "avustralya",
+  "city": "perth",
+  "cityName": "Perth",
+  "address": "150 St Georges Terrace, Perth, Western Australia 6000, Avustralya",
+  "pricesUrl": "https://www.ilsc.com/language-schools/price-list/perth",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "AUD",
+  "notes": [
+    "Fiyatlar kişi başı, haftalık ve Avustralya doları (AUD) cinsindendir; bir ders 50 dakikadır.",
+    "Okul 2027 ücretlerini 1 Ocak - 31 Aralık 2027 arasında alınan yetişkin program kayıtlarına, kurs başlangıç tarihinden bağımsız olarak uyguluyor; 2026 ücretlerini 2026’da alınan kayıtlara uyguluyor. Okul 2026 listesini aynı sayfada ayrı sekmede yayımlıyor. Bu sayfada 2027 listesi gösteriliyor.",
+    "Materyal ücreti zorunludur: 1-4 hafta için 60 AUD, 5 hafta ve üzeri için haftada 15 AUD (en fazla 450 AUD). Süreye göre değiştiği için hesaplayıcının toplamına dahil değildir.",
+    "Kayıt ücreti 250 AUD, tek seferliktir ve iade edilmez; hesaplayıcının toplamına eklenir.",
+    "Konaklama tutarı 18 yaş ve üstü için yarım pansiyon aile yanı haftalık fiyatıdır. Konaklama istersen okul ayrıca 370 AUD konaklama yönetim ücreti alır; havalimanı transferi tek yön 200 AUD’dir. Bu tutarlar toplamda yoktur.",
+    "Okulun Perth fiyat sayfasında öğrenci yurdu bölümü yok; okul Perth sayfasında bağımsız yaşam için ekonomik paylaşımlı konaklama seçeneklerine yönlendirebildiğini yazıyor. Bu seçenekler tabloya alınmadı.",
+    "Okulun Perth sayfasında 2027 Part-Time Morning bloğunun sonunda “1 - 12 Weeks” satırı (410 AUD) bir kez daha yinelenmiş; ilk satırla aynı tutar olduğu için tabloya bir kez girildi.",
+    "Özel ders, genç öğrenci ücretleri ve ek hizmet ücretleri bu tabloya alınmadı."
+  ],
+  "validityNote": "31 Aralık 2026’ya kadar yapılan kayıtlarda, kurs hangi tarihte başlarsa başlasın okulun 2026 fiyatları uygulanıyor. Bu tablodaki 2027 fiyatları 1 Ocak - 31 Aralık 2027 arasında alınan yetişkin program kayıtları için geçerli."
+}

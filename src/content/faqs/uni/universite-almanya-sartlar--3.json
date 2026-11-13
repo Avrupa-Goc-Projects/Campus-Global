@@ -1,0 +1,10 @@
+{
+  "q": "Dil sınavını geçemezsem kayıt ne olur?",
+  "a": "Dil şartını derslere başlamadan karşılayamazsan geçici kabul düşer ve kesin kayıt yapılamaz. Kaç kez deneyebileceğin sınava göre değişir: TestDaF, sınav yönetmeliğine göre istediğin kadar tekrarlanabilir; DSH için tekrar kuralını sınavı yapan üniversitenin sayfasından kontrol et. Bazı üniversiteler dil belgesi olmayan adayı baştan kabul etmez.",
+  "scope": [
+    "/universite/almanya/sartlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

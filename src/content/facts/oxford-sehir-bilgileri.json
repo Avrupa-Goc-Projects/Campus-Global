@@ -1,0 +1,43 @@
+{
+  "topic": "oxford-sehir-bilgileri",
+  "title": "Oxford şehir bilgileri: Oxford Üniversitesi öğrenci sayıları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "university-undergraduates",
+      "label": "Oxford Üniversitesi lisans öğrencisi sayısı",
+      "value": "12.460 öğrenci",
+      "amount": 12460,
+      "unit": "students",
+      "validFrom": "üniversitenin facts and figures sayfası, kontrol günü (sayfa yıl belirtmiyor)",
+      "sourceName": "University of Oxford, Facts and figures",
+      "sourceUrl": "https://www.ox.ac.uk/about/the-university/facts-and-figures",
+      "quote": "There are more than 26,000 students at Oxford, including 12,460 undergraduates and 13,755 postgraduates.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "university-postgraduates",
+      "label": "Oxford Üniversitesi lisansüstü öğrenci sayısı",
+      "value": "13.755 öğrenci",
+      "amount": 13755,
+      "unit": "students",
+      "validFrom": "üniversitenin facts and figures sayfası, kontrol günü (sayfa yıl belirtmiyor)",
+      "sourceName": "University of Oxford, Facts and figures",
+      "sourceUrl": "https://www.ox.ac.uk/about/the-university/facts-and-figures",
+      "quote": "There are more than 26,000 students at Oxford, including 12,460 undergraduates and 13,755 postgraduates.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "university-international-share",
+      "label": "Uluslararası öğrencilerin toplam öğrenci içindeki payı",
+      "value": "toplam öğrencinin yüzde 43’ü",
+      "amount": 43,
+      "unit": "percent",
+      "validFrom": "üniversitenin facts and figures sayfası, kontrol günü",
+      "sourceName": "University of Oxford, Facts and figures",
+      "sourceUrl": "https://www.ox.ac.uk/about/the-university/facts-and-figures",
+      "quote": "International students make up 43% of our total student body - around 12,565 students.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

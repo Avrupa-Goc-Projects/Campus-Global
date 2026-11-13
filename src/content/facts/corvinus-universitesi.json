@@ -1,0 +1,216 @@
+{
+  "topic": "corvinus-universitesi",
+  "title": "Corvinus Üniversitesi (Budapeşte): öğrenim ücreti, başvuru, İngilizce şartı ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-ba-applied-economics",
+      "label": "AEA dışı lisans öğrenim ücreti, Applied Economics (Business and Management, International Business vb. aynı kademede), yıllık",
+      "value": "7.000 euro",
+      "amount": 7000,
+      "unit": "EUR/year",
+      "validFrom": "sayfanın güncel tablosu; ücret öğrenim süresince sabit",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Applied Economics 1 980 000 Ft 7 000 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ba-communication",
+      "label": "AEA dışı lisans öğrenim ücreti, Communication and Media Science (International Relations, PPE aynı kademede), yıllık",
+      "value": "6.600 euro",
+      "amount": 6600,
+      "unit": "EUR/year",
+      "validFrom": "sayfanın güncel tablosu; ücret öğrenim süresince sabit",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Communication and Media Science 1 700 000 Ft 6 600 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ma-finance-cems",
+      "label": "AEA dışı master öğrenim ücreti, Finance (CEMS), yıllık",
+      "value": "8.000 euro",
+      "amount": 8000,
+      "unit": "EUR/year",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Finance (CEMS) 1 980 000 Ft 8 000 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ma-ai-business",
+      "label": "AEA dışı master öğrenim ücreti, Artificial Intelligence in Business, yıllık",
+      "value": "12.000 euro",
+      "amount": 12000,
+      "unit": "EUR/year",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Artificial Intelligence in Business 2 700 000 Ft 12 000 €",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-preparatory",
+      "label": "Hazırlık programı (AEA dışı), yıllık; bahar başlangıçlı tek dönemlik programda daha düşük",
+      "value": "6.000 euro (bahar başlangıçlı tek dönemlik programda 4.000 euro)",
+      "unit": "EUR/year",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Preparatory programme 6000 € (4000 € for the single-semester programme starting in the Spring)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (öz kaynaklı uluslararası adaylar, iade edilmez)",
+      "value": "100 euro başvuru ücreti",
+      "amount": 100,
+      "sourceName": "Corvinus University of Budapest, Application Information",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "quote": "Application fee of 100 Euros must be paid in order start the official application process.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "registration-fee-2027",
+      "label": "2027 kabul döneminde ödenen öğrenim ücretinin iade edilmeyen kayıt ücreti kısmı",
+      "value": "500 euro",
+      "amount": 500,
+      "validFrom": "2027 kabul dönemi",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Please note that for the 2027 admission cycle, €500 of the tuition fee is a non-refundable registration fee",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-visa-bearing",
+      "label": "Vize gerektiren uyruklar için nihai başvuru son tarihi",
+      "value": "24 Mayıs 2027",
+      "validFrom": "Eylül 2027 girişi için",
+      "validUntil": "2027-05-24",
+      "sourceName": "Corvinus University of Budapest, Application Information",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "quote": "Visa-bearing nationals final deadline: 24 May 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "early-bird-2027",
+      "label": "Öz kaynaklı adaylar, Eylül 2027 girişi: erken başvuru (early bird) son tarihi",
+      "value": "20 Ocak 2027",
+      "validFrom": "Eylül 2027 girişi",
+      "validUntil": "2027-01-20",
+      "sourceName": "Corvinus University of Budapest, Application Information",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "quote": "Early bird applications: 20 January 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "early-bird-exam-2027",
+      "label": "Erken başvuruda yazılı sınavı tamamlamak ya da sınav muafiyeti belgesi vermek için son tarih",
+      "value": "24 Ocak 2027",
+      "validFrom": "Eylül 2027 girişi",
+      "validUntil": "2027-01-24",
+      "sourceName": "Corvinus University of Budapest, Application Information",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "quote": "24 January 2027 Last early bird chance to complete written exams or provide exam exemption evidence",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ielts",
+      "label": "İngilizce yeterlik (lisans, en az B2): IELTS",
+      "value": "IELTS en az 6,0",
+      "sourceName": "Corvinus University of Budapest, Admissions Requirements",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+      "quote": "IELTS language certificate, minimum score: 6.0",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-toefl",
+      "label": "İngilizce yeterlik (lisans, en az B2): TOEFL iBT",
+      "value": "TOEFL iBT en az 72",
+      "sourceName": "Corvinus University of Budapest, Admissions Requirements",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+      "quote": "TOEFL iBT language certificate, minimum score: 72",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "math-exam",
+      "label": "Corvinus çevrimiçi matematik giriş sınavı biçimi",
+      "value": "26 soru, 60 dakika",
+      "sourceName": "Corvinus University of Budapest, Admissions Requirements",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+      "quote": "The mathematics test consists of 26 questions and is 60 minutes long.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "living-costs",
+      "label": "Budapeşte'de aylık toplam yaşam gideri (Corvinus'un tahmini)",
+      "value": "yaklaşık 500-1.100 euro",
+      "unit": "EUR/month",
+      "validFrom": "üniversitenin tahmini",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "The total monthly cost of living is around €500-1100.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-cost",
+      "label": "Üniversite yurdunda aylık ücret (Corvinus'un tahmini)",
+      "value": "100-200 euro",
+      "unit": "EUR/month",
+      "validFrom": "üniversitenin tahmini",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "The monthly cost of a university dormitory place is €100-200 per month.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-fee-new-students",
+      "label": "Yeni kabul alan öz kaynaklı öğrenciler için yurt ücreti, dönemlik (Corvinus'un yurt sayfası; dönem başında peşin)",
+      "value": "dönemlik yaklaşık 750-1.250 euro",
+      "unit": "EUR/semester",
+      "sourceName": "Corvinus University of Budapest, Accommodation",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/accommodation/?lang=en",
+      "quote": "Dormitory fee range: approximately EUR 750–1250 per semester",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "rent-cost",
+      "label": "Özel daire kirası, aylık (Corvinus'un tahmini)",
+      "value": "250-750 euro",
+      "unit": "EUR/month",
+      "validFrom": "üniversitenin tahmini",
+      "sourceName": "Corvinus University of Budapest, Fees and Costs",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en",
+      "quote": "Renting a flat costs €250-750 per month.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sh-discount",
+      "label": "Stipendium Hungaricum'a başvurup burs alamayan ancak sınavları geçen ve öz kaynakla devam eden adaylar için indirim",
+      "value": "ilk yıl öğrenim ücretinde %20 indirim",
+      "validFrom": "Corvinus'un başvuru sayfasına göre",
+      "sourceName": "Corvinus University of Budapest, Application Information (Stipendium Hungaricum adayları)",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+      "quote": "You will be eligible for a 20% discount on your first year’s tuition fee",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "1001-1200 aralığında",
+      "sourceName": "Times Higher Education, Corvinus University of Budapest profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/corvinus-university-budapest",
+      "quote": "World University Rankings 2027 1001-1200th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "arwu-2026",
+      "label": "ShanghaiRanking konu sıralaması 2026 (Corvinus'un duyurusu), ekonomi ve siyaset bilimi",
+      "value": "her iki alanda dünyada 201-300 aralığında",
+      "validFrom": "Eylül 2026 baskısı",
+      "sourceName": "Corvinus University of Budapest, Corvinus climbs 200 places in one of the world's leading university rankings",
+      "sourceUrl": "https://www.uni-corvinus.hu/post/hir/corvinus-climbs-200-places-in-one-of-the-worlds-leading-university-rankings/?lang=en",
+      "quote": "placing among the world’s top 201–300 institutions in both Economics and Political Sciences",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+---
+// C19 mobile sticky action bar (mock C, index.html "mbar"): Ara | WhatsApp | Ücretsiz danışmanlık.
+// Shown below 1024 px by CSS only (never baked per viewport). sticky.ts hides it near forms.
+import Icon from '@/components/ui/Icon.astro';
+import { site } from '@/data/site';
+import { localHref, localTargets } from '@/data/nav';
+---
+<nav class="mbar" id="mbar" aria-label="Hızlı iletişim" data-cg="sticky">
+  <a class="mbar-item" href={`tel:${site.phone.tel}`}><Icon name="phone" />Ara</a>
+  <button type="button" class="mbar-item" data-wa><Icon name="message-circle" />WhatsApp</button>
+  <a class="mbar-cta" href={localHref('lead')} data-local-anchor={localTargets.lead.anchor}>Ücretsiz danışmanlık</a>
+</nav>

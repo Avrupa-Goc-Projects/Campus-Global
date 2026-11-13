@@ -1,0 +1,39 @@
+---
+// Bottom-left social proof notification (user 2026-11-05, in place of the "Son sonuçlar" strip):
+// every so often a small card says who went where and when ("Ece K. · TU München kabulü, 2 gün
+// önce"). The items are invented samples today (src/data/proof.ts), so withoutSamples() leaves
+// nothing in production and the toast never ships until real, consented results exist (D5).
+// Kept small (user: take less room, no visible "örnek" badge; the root still carries data-sample).
+// The card links to the free consultation form: someone like you did it, you can start too.
+// Behaviour: src/scripts/social-proof.ts (timing, close for the visit, reduced motion).
+import Icon from '@/components/ui/Icon.astro';
+import { samplePhoto, type TickerItem } from '@/data/proof';
+import { withoutSamples } from '@/lib/gates';
+import { crop } from './stories';
+
+interface Props {
+  items: TickerItem[];
+}
+
+const items = withoutSamples(Astro.props.items);
+const rows = await Promise.all(items.map(async (it) => ({
+  name: it.name.replace(/\s*\(veli\)$/, ''),
+  text: it.text,
+  ago: it.ago ?? '',
+  flag: it.flag,
+  sample: it.isSample,
+  photo: await crop(samplePhoto(it.photo), 96, 96),
+})));
+---
+{rows.length > 0 && (
+  <div class="sp-toast" data-cg="social-proof" data-items={JSON.stringify(rows)} data-sample={rows[0].sample ? '' : undefined} role="status" aria-live="polite" hidden>
+    <a class="sp-link" href="#ucretsiz-danismanlik">
+      <span class="sp-av"><img class="sp-photo" src={rows[0].photo} alt="" width="36" height="36" decoding="async" data-sp-photo /><img class="sp-flag" src={`/flags/${rows[0].flag}.svg`} alt="" width="14" height="14" data-sp-flag /></span>
+      <span class="sp-body">
+        <span class="sp-t"><b data-sp-name>{rows[0].name}</b> <span data-sp-text>{rows[0].text}</span></span>
+        <span class="sp-m"><span data-sp-ago>{rows[0].ago}</span> · <span class="sp-go">Sen de başla</span></span>
+      </span>
+    </a>
+    <button type="button" class="sp-x" aria-label="Bildirimleri kapat" data-sp-close><Icon name="x" /></button>
+  </div>
+)}

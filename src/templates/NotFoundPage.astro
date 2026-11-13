@@ -1,0 +1,93 @@
+---
+// 404 template (plan 9.1, mock C22 shell with new copy: TODO(client) copy approval). The mock's
+// two sections: a soft-panel hero (pill, H1, lead, buttons, decorative chat at lg) and a grid of
+// `.topic` cards. The preview-only mock wording ("önizlemede yok") is replaced by a real 404:
+// links to the line hubs, the phone and the WhatsApp sheet. noindex, no rail, no viewer.
+// Hub links resolve like chrome links: a planned hub keeps its path on preview and is left out
+// in production until its page is built.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { line, resolveLink, type LineId } from '@/data/nav';
+import { site } from '@/data/site';
+import { waLink } from '@/data/whatsapp';
+import { applyPageGates } from '@/lib/gates';
+import { resolveSeo } from '@/lib/seo';
+import { href } from '@/lib/urls';
+
+await applyPageGates();
+const seo = resolveSeo({
+  data: {
+    path: '/404/',
+    title: 'Sayfa bulunamadı | Campus Global',
+    description:
+      'Aradığın sayfayı bulamadık. Ana sayfaya dönebilir, program sayfalarına geçebilir ya da bizi arayıp WhatsApp’tan yazabilirsin.',
+    noindex: true,
+  },
+}, { canonical: false });
+
+// The 8 program cards in the mock 404 order, each with the hub plus one popular detail page (mock
+// C22 rhythm: two links per card). A detail page that is not built is left out (strict resolve).
+const LINES: Array<{ id: LineId; detail: { label: string; path: string } }> = [
+  { id: 'dil', detail: { label: 'Malta', path: '/dil-okullari/malta/' } },
+  { id: 'uni', detail: { label: 'Almanya', path: '/universite/almanya/' } },
+  { id: 'yl', detail: { label: 'Amerika', path: '/yuksek-lisans/amerika/' } },
+  { id: 'lise', detail: { label: 'Amerika', path: '/lise/amerika/' } },
+  { id: 'yaz', detail: { label: 'İngiltere', path: '/yaz-okulu/ingiltere/' } },
+  { id: 'sertifika', detail: { label: 'Kanada', path: '/sertifika/kanada/' } },
+  { id: 'ws', detail: { label: 'Malta', path: '/work-and-study/malta/' } },
+  { id: 'wt', detail: { label: 'Şartlar', path: '/work-and-travel/sartlar/' } },
+];
+const groups = [
+  ...LINES.map(({ id, detail }) => {
+    const l = line(id);
+    const hub = resolveLink(l.hubPath);
+    const more = hub ? resolveLink(detail.path, true) : null;
+    return {
+      title: l.title,
+      links: [
+        ...(hub ? [{ label: 'Genel bakış', href: hub }] : []),
+        ...(more ? [{ label: detail.label, href: more }] : []),
+      ],
+    };
+  }),
+  {
+    title: 'İletişim',
+    links: [
+      { label: 'Ofisler ve iletişim', href: resolveLink('/iletisim/') },
+      { label: 'Ücretsiz danışmanlık', href: resolveLink('/ucretsiz-danismanlik/') },
+      { label: 'Nasıl çalışıyoruz', href: resolveLink('/nasil-calisiyoruz/') },
+      { label: 'Hakkımızda', href: resolveLink('/hakkimizda/') },
+    ].filter((l): l is { label: string; href: string } => l.href !== null),
+  },
+].filter((g) => g.links.length > 0);
+---
+<BaseLayout seo={seo} chrome={{ viewer: false }}>
+  <section class="soft-panel" aria-labelledby="nf-title" data-cg="reveal ripple">
+    <div class="mx-auto grid max-w-[1200px] items-center gap-8 px-5 py-12 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.8fr)]">
+      <div>
+        <p class="pill mb-4">404 · Sayfa bulunamadı</p>
+        <h1 id="nf-title" class="h1"><span class="hl">Bu sayfa kâğıtlar arasında kaybolmuş.</span></h1>
+        <p class="lead mt-5">Adres değişmiş ya da sayfa kaldırılmış olabilir. Aşağıdaki program sayfalarından devam edebilir, bizi arayabilir ya da WhatsApp’tan yazabilirsin.</p>
+        <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <a class="btn btn-primary btn-lg" href={href('/')}>Ana sayfaya dön</a>
+          <a class="btn btn-soft btn-lg" href={`tel:${site.phone.tel}`}><Icon name="phone" class="text-teal-700" />Ara: {site.phone.display}</a>
+          <a class="btn btn-soft btn-lg" href={waLink('genel')} data-wa><Icon name="message-circle" class="text-teal-700" />WhatsApp’tan yaz</a>
+        </div>
+      </div>
+      {/* 2026-11-05: hand-drawn doodle instead of the decorative chat (Open Doodles, CC0). */}
+      <figure class="illu-bg nf-illu"><img src="/illu/basvuru-teal.svg" alt="" width="440" height="330" decoding="async" /></figure>
+    </div>
+  </section>
+  {groups.length > 0 && (
+    <section class="section" aria-labelledby="nf-list">
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="sec-head"><h2 id="nf-list" class="h2">Program sayfalarımız</h2><p class="lead mt-3">Aradığın konu büyük ihtimalle bunlardan birinde.</p></div>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {groups.map((g) => (
+            <div class="topic"><h3 class="h3">{g.title}</h3><ul class="mt-2 grid gap-1.5">{g.links.map((l) => <li><a class="link" href={l.href}>{l.label}</a></li>)}</ul></div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+</BaseLayout>

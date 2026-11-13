@@ -1,0 +1,10 @@
+{
+  "q": "DSU bursu otomatik çıkar mı?",
+  "a": "Hayır. Bazı durumlarda ayrı başvuru, bazı kurumlarda ise bölgesel sistem üzerinden değerlendirme gerekir. Son karar ilgili bölge, üniversite ve DSU ofisinin kurallarına bağlıdır.",
+  "scope": [
+    "/universite/italya/dsu-bursu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

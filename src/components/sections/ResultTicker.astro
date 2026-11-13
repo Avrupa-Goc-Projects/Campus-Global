@@ -1,0 +1,43 @@
+---
+// C10 result ticker, home only (mock index.html lines 654-664). Every current item is an invented
+// sample (src/data/proof.ts), so withoutSamples() leaves nothing in production and the section is
+// absent at launch (D5). Ticker clones are added by ticker.ts with aria-hidden, so the HTML holds
+// each result once. The long/short text pair (.cg-res-t / .cg-res-s) is kept as in the mock: the
+// block is sample-only and never ships (D7 note in the WP-06 hand-off).
+import Icon from '@/components/ui/Icon.astro';
+import Flag from '@/components/ui/Flag.astro';
+import SampleBadge from '@/components/ui/SampleBadge.astro';
+import { isFlagCode } from '@/components/ui/flag-codes';
+import { samplePhoto, type TickerItem } from '@/data/proof';
+import { withoutSamples } from '@/lib/gates';
+import { crop } from './stories';
+
+interface Props {
+  items: TickerItem[];
+}
+
+const items = withoutSamples(Astro.props.items);
+const anySample = items.some((i) => i.isSample);
+const rows = await Promise.all(
+  items.map(async (it) => ({ ...it, photoSrc: await crop(samplePhoto(it.photo), 72, 72) })),
+);
+// "Ayşe H. (veli)" keeps the parent marker on desktop only, as in the mock short text.
+const shortName = (name: string) => name.replace(/\s*\(veli\)$/, '');
+---
+{rows.length > 0 && (
+  <section class="cg-ticker" id="sonuclar" aria-label={`Son sonuçlar${anySample ? ' (örnek)' : ''}`} data-cg="ticker">
+    <div class="cg-ticker-bar mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="cg-ticker-label">
+        <span class="cg-live" aria-hidden="true"></span><b>Son sonuçlar</b>{anySample && <SampleBadge />}
+        <button type="button" class="cg-pause" data-cg-pause aria-pressed="false" aria-label="Akışı durdur"><Icon name="pause" class="cg-i-pause" /><Icon name="play" class="cg-i-play" /></button>
+      </div>
+      <div class="cg-marquee" data-cg-marquee>
+        <ul class="cg-track" aria-label={anySample ? 'Örnek kabul, kayıt ve vize sonuçları' : 'Kabul, kayıt ve vize sonuçları'}>
+          {rows.map((r) => (
+            <li class="cg-res"><span class:list={['cg-av', `cg-av-${r.colorIndex}`]} aria-hidden="true">{r.initials}</span><img class="cg-av-ph" src={r.photoSrc} alt="" width="36" height="36" loading="lazy" decoding="async" />{isFlagCode(r.flag) && <Flag code={r.flag} variant="chip" />}<span class="cg-res-t"><b>{r.name}</b> · {r.text}</span><span class="cg-res-s"><b>{shortName(r.name)}</b> · {r.shortText}</span><Icon name="badge-check" class="cg-res-ok" /></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+)}

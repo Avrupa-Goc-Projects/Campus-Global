@@ -1,0 +1,45 @@
+{
+  "key": "us_wt2",
+  "sub": "Amerika, Work & Travel",
+  "place": "Amerika",
+  "flag": "us",
+  "railLabel": "Amerika",
+  "railSub": "Work & Travel",
+  "homeOrder": null,
+  "formProgram": "wt",
+  "formCountry": "Amerika",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-us1.jpg",
+      "alt": "Örnek görsel: Havalimanında uçuş tablosuna bakan sırt çantalı bir genç",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-us2.jpg",
+      "alt": "Örnek görsel: Arkada New York silüeti, iskelede duran gençler",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: sponsor, iş ve vize adımları]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-us3.jpg",
+      "alt": "Örnek görsel: New York’ta Empire State binasına bakıp kollarını açan iki genç kadın",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "thumb": "../../assets/samples/sample-us3.jpg",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

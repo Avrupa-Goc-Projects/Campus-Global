@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışında okuyanlar denklikte dil belgesi vermek zorunda mı?",
+  "a": "Programın dili ÖSYM’nin sınav yaptığı bir dilse (örneğin İngilizce) evet, YÖK denklik başvurusunda YDS ya da eşdeğeri bir sınavdan asgari 60 puan istiyor. Kurum öğrenime başladığın yıl en az üç sıralamada ilk dört yüzlük dilimdeyse ya da programın dili ana dilinle aynıysa bu belge istenmiyor. Ayrıntı YÖK ve yönetmelik metninde.",
+  "scope": [
+    "/sinavlar/yabanci-dil-sinavlari/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

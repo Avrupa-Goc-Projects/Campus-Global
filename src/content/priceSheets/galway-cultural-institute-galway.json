@@ -1,0 +1,35 @@
+{
+  "campus": "galway-cultural-institute-galway",
+  "validFrom": "2026-11-01",
+  "validUntil": "2027-10-31",
+  "source": "Galway Cultural Institute, English Language Programmes Price List 2027 (PDF sayfa 2: General English; sayfa 5: Accommodation; sayfa 6: Additional Charges)",
+  "extraFees": [{ "name": "Kayıt ücreti (enrolment fee)", "amount": 70 }],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, hafta içi yarım pansiyon, hafta sonu tam pansiyon", "perWeek": 360 },
+    { "type": "Okul rezidansı, tek kişilik oda, mutfaklı (self-catering)", "perWeek": 330 },
+    { "type": "Okul rezidansı, çift kişilik oda, mutfaklı (self-catering)", "perWeek": 270 }
+  ],
+  "courses": [
+    {
+      "course": "General English 20, G20 (haftada 20 ders, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 290 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 270 }
+      ]
+    },
+    {
+      "course": "General English 26, G26 (haftada 26 ders, sabah ve öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 360 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 345 }
+      ]
+    },
+    {
+      "course": "General English 20 PM, G20PM (haftada 20 ders, öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 220 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 200 }
+      ]
+    }
+  ]
+}

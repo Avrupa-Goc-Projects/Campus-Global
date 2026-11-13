@@ -1,0 +1,10 @@
+{
+  "q": "Budapeşte’deki üniversitelerin hepsi aynı başvuru sistemini mi kullanıyor?",
+  "a": "Hayır. Macaristan’da her üniversitenin kendi başvuru portalı var; ELTE apply.elte.hu, Budapest Metropolitan apply.metropolitan.hu kullanıyor. Başvuru tarihi ve ücretler de okula göre farklı.",
+  "scope": [
+    "/universite/macaristan/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

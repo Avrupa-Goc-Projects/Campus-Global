@@ -1,0 +1,10 @@
+{
+  "q": "Üniversite ön kaydımı onaylamazsa ne olur?",
+  "a": "Onaylanmış bir başvuru olmadan konsolosluk vizeyi işleme almaz. Şartlı onay varsa eksik şartı (örneğin diplomanı ya da dil belgeni) tamamlaman gerekir. Onay almayan başvuru için başka program ya da başka üniversite seçeneklerine bakılır.",
+  "scope": [
+    "/universite/italya/universitaly-on-kayit/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

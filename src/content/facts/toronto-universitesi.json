@@ -1,0 +1,180 @@
+{
+  "topic": "toronto-universitesi",
+  "title": "Toronto Üniversitesi: öğrenci sayıları, 2027 girişi tarihleri, İngilizce puanları ve ücret aralığı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "students-total",
+      "label": "Toplam öğrenci sayısı (üç kampüs, lisans ve lisansüstü)",
+      "value": "103.140 öğrenci",
+      "amount": 103140,
+      "validFrom": "Fall 2025-26 kaydı (Quick facts 'Student enrolment' tablosu)",
+      "sourceName": "University of Toronto, Quick facts",
+      "sourceUrl": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "quote": "Total 69,921 17,361 15,858 75,243 27,897 103,140",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-international",
+      "label": "Uluslararası öğrenci sayısı",
+      "value": "27.897 uluslararası öğrenci",
+      "amount": 27897,
+      "validFrom": "Fall 2025-26 kaydı (Quick facts 'Student enrolment' tablosu)",
+      "sourceName": "University of Toronto, Quick facts",
+      "sourceUrl": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "quote": "Total 69,921 17,361 15,858 75,243 27,897 103,140",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-turkiye",
+      "label": "Türkiye’den öğrenci sayısı (uluslararası öğrenci ülke tablosu)",
+      "value": "389 öğrenci",
+      "amount": 389,
+      "validFrom": "Quick facts ülke tablosu; Fall 2025-26 kaydının altında, tablonun kendisi yıl yazmıyor",
+      "sourceName": "University of Toronto, Quick facts",
+      "sourceUrl": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "quote": "Iran 488 Saudi Arabia 469 Türkiye 389",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-countries",
+      "label": "Uluslararası öğrencilerin geldiği ülke ve bölge sayısı",
+      "value": "176 ülke ve bölge",
+      "amount": 176,
+      "sourceName": "University of Toronto, Quick facts",
+      "sourceUrl": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "quote": "U of T has international students from 176 countries and territories",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "programs-undergraduate",
+      "label": "Lisans program sayısı",
+      "value": "700’den fazla lisans programı",
+      "amount": 700,
+      "validFrom": "Fall 2025 itibarıyla",
+      "sourceName": "University of Toronto, Quick facts",
+      "sourceUrl": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "quote": "the University of Toronto offers over 700 undergraduate programs",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-intl-first-entry-2025-26",
+      "label": "Uluslararası lisans öğrencisi öğrenim ücreti aralığı (first-entry programlar), uyarı: sayfa para birimini yazmıyor",
+      "value": "yaklaşık 48.090 ile 70.060 dolar",
+      "validFrom": "2025-26 akademik yılı; zorunlu 'incidental' ücretler dahil değil",
+      "sourceName": "University of Toronto, Quick facts",
+      "sourceUrl": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "quote": "Tuition cost for international undergraduate students in first-entry programs for 2025-26 ranges from approximately $48,090 to $70,060* depending on the program.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "apply-deadline-2027",
+      "label": "Çoğu program için son başvuru günü (Arts & Science St. George, Engineering, Mississauga, Scarborough)",
+      "value": "15 Ocak",
+      "validFrom": "Sayfadaki '2027 admissions' başlığı altında (2027 girişi); sayfa yıl yazmıyor",
+      "sourceName": "University of Toronto Future Students, Dates & deadlines",
+      "sourceUrl": "https://future.utoronto.ca/deadlines",
+      "quote": "Arts & Science, U of T St. George (including International Foundation Program) November 7 January 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "early-date-2027",
+      "label": "Önerilen erken başvuru tarihi (çoğu program)",
+      "value": "7 Kasım",
+      "validFrom": "Sayfadaki '2027 admissions' başlığı altında (2027 girişi); sayfa yıl yazmıyor",
+      "sourceName": "University of Toronto Future Students, Dates & deadlines",
+      "sourceUrl": "https://future.utoronto.ca/deadlines",
+      "quote": "Arts & Science, U of T St. George (including International Foundation Program) November 7 January 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "docs-deadline-arts-science",
+      "label": "Arts & Science (St. George) belge teslim son günü",
+      "value": "1 Şubat",
+      "validFrom": "Sayfadaki '2027 admissions' başlığı altında (2027 girişi)",
+      "sourceName": "University of Toronto Future Students, Dates & deadlines",
+      "sourceUrl": "https://future.utoronto.ca/deadlines",
+      "quote": "Arts & Science, U of T St. George - All other program areas February 1",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "docs-deadline-engineering",
+      "label": "Applied Science & Engineering belge teslim son günü",
+      "value": "15 Ocak",
+      "validFrom": "Sayfadaki '2027 admissions' başlığı altında (2027 girişi)",
+      "sourceName": "University of Toronto Future Students, Dates & deadlines",
+      "sourceUrl": "https://future.utoronto.ca/deadlines",
+      "quote": "Applied Science & Engineering January 15 Architecture, Landscape, and Design February 1",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts",
+      "label": "IELTS Academic asgari şartı",
+      "value": "genel 6,5, hiçbir bölümde 6,0 altı olmamalı",
+      "validFrom": "U of T İngilizce şartları sayfası",
+      "sourceName": "University of Toronto Future Students, English language requirements",
+      "sourceUrl": "https://future.utoronto.ca/english-language-requirements",
+      "quote": "The minimum requirement is an overall band of 6.5, with no band below 6.0.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl",
+      "label": "TOEFL iBT asgari şartı (21 Ocak 2026 ve sonrası; öncesinde 89)",
+      "value": "genel 4,5; yazma 4,5; konuşma 4,0",
+      "validFrom": "21 Ocak 2026 ve sonrasında girilen testler",
+      "sourceName": "University of Toronto Future Students, English language requirements",
+      "sourceUrl": "https://future.utoronto.ca/english-language-requirements",
+      "quote": "The minimum requirement is an overall score of 4.5 with 4.5 in Writing and 4.0 in Speaking.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-before-2026",
+      "label": "TOEFL iBT asgari şartı, 21 Ocak 2026 öncesi girilen sınav",
+      "value": "toplam 89; konuşma ve yazmada 22",
+      "validFrom": "21 Ocak 2026 öncesinde girilen testler",
+      "sourceName": "University of Toronto Future Students, English language requirements",
+      "sourceUrl": "https://future.utoronto.ca/english-language-requirements",
+      "quote": "For applicants who completed the test before January 21, 2026, the minimum requirement is a total score of 89 with 22 in each of Speaking and Writing.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pte",
+      "label": "PTE Academic asgari şartı",
+      "value": "genel 65, hiçbir bölümde 60 altı olmamalı",
+      "validFrom": "U of T İngilizce şartları sayfası",
+      "sourceName": "University of Toronto Future Students, English language requirements",
+      "sourceUrl": "https://future.utoronto.ca/english-language-requirements",
+      "quote": "The minimum requirement is an overall score of 65 with no part below 60.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "duolingo",
+      "label": "Duolingo English Test asgari şartı",
+      "value": "genel 120; Production 120",
+      "validFrom": "1 Temmuz 2024 ve sonrasında girilen testler",
+      "sourceName": "University of Toronto Future Students, English language requirements",
+      "sourceUrl": "https://future.utoronto.ca/english-language-requirements",
+      "quote": "The minimum requirement for tests completed on or after July 1st, 2024 is an overall score of 120 with a score of 120 in Production.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkiye-diploma",
+      "label": "Türkiye için lise şartı (ülke listesi)",
+      "value": "Lise Bitirme Diploması",
+      "sourceName": "University of Toronto Future Students, High school requirements by country",
+      "sourceUrl": "https://future.utoronto.ca/international-high-school-requirements-country?page=7",
+      "quote": "Türkiye Minimum Admission Requirements: Lise Bitirme Diplomasi. For admission requirements to the Faculty of Applied Science and Engineering, refer to Engineering.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "22. sıra",
+      "amount": 22,
+      "sourceName": "Times Higher Education, University of Toronto",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-toronto",
+      "quote": "22nd in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

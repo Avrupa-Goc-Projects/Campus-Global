@@ -1,0 +1,10 @@
+{
+  "q": "Studienkolleg giriş sınavı için hangi Almanca seviyesi gerekir?",
+  "a": "Seviye Studienkolleg’e göre değişir. DAAD B1-B2 aralığından söz ediyor; Hannover ikinci aşama için B1 seviyesini gösteren adayları çağırıyor, TUM başvuru için en az B2 belgesi istiyor, Heidelberg B2 ve üzerini kabul ediyor. Hedef kurumun sayfasındaki seviye esastır.",
+  "scope": [
+    "/universite/almanya/studienkolleg-giris-sinavi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

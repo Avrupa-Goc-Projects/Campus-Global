@@ -1,0 +1,10 @@
+{
+  "q": "Polonya tıp fakültesi ücretleri ne kadar?",
+  "a": "Ulusal sabit bir ücret yoktur; her üniversite kendi ücretini ilan eder. 2026/27 için Varşova’da tıp yılda 18.800 EUR, Lodz’da ilk yıl 15.100 EUR ve sonraki yıllarda yılda 14.900 EUR, Wroclaw’da yılda 67.900 PLN olarak duyurulmuştur. Başvurudan önce güncel rakamı üniversiteden teyit et.",
+  "scope": [
+    "/universite/polonya/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

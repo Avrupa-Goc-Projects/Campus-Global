@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da okumak için YKS puanı kaç olmalı?",
+  "a": "Büyükelçilik bilgi notu bir puan eşiğinden söz eder, ancak eşiği 2018 sınavı üzerinden verir. Bu rakamın bugün de geçerli olduğunu doğrulayamadığımız için sabit bir puan yazmıyoruz. Güncel eşiği hedef üniversiteden ya da DAAD’ın kabul koşulları veritabanından öğrenmelisin.",
+  "scope": [
+    "/universite/almanya/yks-sarti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

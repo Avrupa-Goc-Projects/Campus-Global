@@ -1,0 +1,13 @@
+{
+  "id": "did-deutsch-institut",
+  "name": "DID Deutsch-Institut",
+  "site": "https://www.did.de/",
+  "accreditations": [
+    "Resmî TestDaF sınav merkezi",
+    "Lisanslı telc sınav merkezi",
+    "FDSV kalite mührü (DIN EN 14804)",
+    "FaDaF üyeliği"
+  ],
+  "partner": false,
+  "summary": "DID Deutsch-Institut, Berlin, Frankfurt, Hamburg ve Münih’te yetişkinlere yıl boyu Almanca kursu, sınav hazırlığı ve konaklama sunan bir Alman dil okuludur; Berlin’deki okul Mitte semtinde bulunuyor."
+}

@@ -1,0 +1,8 @@
+---
+// Home route "/" (WP-07). Content: src/content/pages/core/home.md; layout: HomePage.astro.
+import HomePage from '@/templates/HomePage.astro';
+import { corePage } from '@/templates/core-data';
+
+const entry = await corePage('/');
+---
+<HomePage entry={entry} />

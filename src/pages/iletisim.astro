@@ -1,0 +1,8 @@
+---
+// Contact route "/iletisim/" (WP-07). Content: src/content/pages/core/iletisim.md.
+import ContactPage from '@/templates/ContactPage.astro';
+import { corePage } from '@/templates/core-data';
+
+const entry = await corePage('/iletisim/');
+---
+<ContactPage entry={entry} />

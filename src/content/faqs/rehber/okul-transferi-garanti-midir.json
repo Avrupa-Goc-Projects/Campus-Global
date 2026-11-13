@@ -1,0 +1,10 @@
+{
+  "q": "Okul transferi garanti midir?",
+  "a": "Hayır. Transfer imkânı okul grubuna, kontenjana, kayıt koşullarına, vize durumuna ve konaklama uygunluğuna bağlıdır. Böyle bir ihtimal düşünülüyorsa kayıt öncesinde yazılı teyit istenmelidir.",
+  "scope": [
+    "/rehber/dil-okulu-secimi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

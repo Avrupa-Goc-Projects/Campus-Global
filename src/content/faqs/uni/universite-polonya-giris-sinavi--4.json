@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da giriş sınavı ücreti ne kadar?",
+  "a": "Varşova Tıp Üniversitesi test için 24 EUR başvuru ücreti alır; UCAT, BMAT gibi bir test sonucu ya da lisans notu sunanlar için ücret 20 EUR’dur. Lodz Tıp Üniversitesi de sınavdan önce 24 EUR başvuru ücreti ister. Ücretler iade edilmez ve her yıl değişebilir.",
+  "scope": [
+    "/universite/polonya/giris-sinavi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "SAT mı ACT mı seçilmeli?",
+  "a": "İki sınav da ABD lisans başvurularında kullanılabilir. Öğrencinin matematik, okuma temposu, süre yönetimi ve hedef okul listesi birlikte değerlendirilerek seçim yapılmalıdır.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

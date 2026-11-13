@@ -1,0 +1,160 @@
+{
+  "campus": "oxford-international-melbourne",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Oxford International English Schools, Global Adult English Gross Price List 2027, Melbourne sayfası (sayfa 22): English Language Courses, Accommodation, Ancillary Fees",
+  "extraFees": [
+    {
+      "name": "ELICOS kayıt ücreti (rezervasyon başına)",
+      "amount": 250
+    }
+  ],
+  "notIncluded": [
+    "ELICOS ders materyali ücreti (iade edilmez): haftada 10 AUD (kurs başına en az 70, en fazla 300 AUD)",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 400 AUD"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı (18+), tek kişilik oda, ortak olanaklar, yarım pansiyon (okula toplu taşımayla 60 dk, en az 4 hafta)",
+      "perWeek": 450,
+      "weeksMin": 4
+    },
+    {
+      "type": "Aile yanı (18+), tek kişilik oda, ortak olanaklar, tam pansiyon (okula toplu taşımayla 60 dk, en az 4 hafta)",
+      "perWeek": 480,
+      "weeksMin": 4
+    }
+  ],
+  "courses": [
+    {
+      "course": "General English (CRICOS 099477M; haftada 20 saat, sabah ya da akşam)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 3,
+          "pricePerWeek": 380
+        },
+        {
+          "weeksMin": 4,
+          "weeksMax": 7,
+          "pricePerWeek": 360
+        },
+        {
+          "weeksMin": 8,
+          "weeksMax": 11,
+          "pricePerWeek": 340
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 320
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 300
+        }
+      ]
+    },
+    {
+      "course": "Active Conversation in English (CRICOS 099478K; haftada 20 saat, en fazla 12 hafta)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 3,
+          "pricePerWeek": 380
+        },
+        {
+          "weeksMin": 4,
+          "weeksMax": 7,
+          "pricePerWeek": 360
+        },
+        {
+          "weeksMin": 8,
+          "weeksMax": 11,
+          "pricePerWeek": 340
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 12,
+          "pricePerWeek": 320
+        }
+      ]
+    },
+    {
+      "course": "EAP/IELTS Preparation (CRICOS 099479J; haftada 20 saat, en fazla 12 hafta)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 3,
+          "pricePerWeek": 380
+        },
+        {
+          "weeksMin": 4,
+          "weeksMax": 7,
+          "pricePerWeek": 360
+        },
+        {
+          "weeksMin": 8,
+          "weeksMax": 11,
+          "pricePerWeek": 340
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 12,
+          "pricePerWeek": 320
+        }
+      ]
+    },
+    {
+      "course": "Cambridge FCE-B2 First (CRICOS 0100813; haftada 20 saat, en fazla 12 hafta)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 3,
+          "pricePerWeek": 380
+        },
+        {
+          "weeksMin": 4,
+          "weeksMax": 7,
+          "pricePerWeek": 360
+        },
+        {
+          "weeksMin": 8,
+          "weeksMax": 11,
+          "pricePerWeek": 340
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 12,
+          "pricePerWeek": 320
+        }
+      ]
+    },
+    {
+      "course": "Cambridge CAE-C1 Advanced (CRICOS 0100814; haftada 20 saat, en fazla 12 hafta)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 3,
+          "pricePerWeek": 380
+        },
+        {
+          "weeksMin": 4,
+          "weeksMax": 7,
+          "pricePerWeek": 360
+        },
+        {
+          "weeksMin": 8,
+          "weeksMax": 11,
+          "pricePerWeek": 340
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 12,
+          "pricePerWeek": 320
+        }
+      ]
+    }
+  ]
+}

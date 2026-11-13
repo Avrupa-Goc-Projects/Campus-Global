@@ -1,0 +1,73 @@
+{
+  "campus": "delfin-english-school-dublin",
+  "validFrom": "2026-10-01",
+  "validUntil": "2026-11-30",
+  "source": "Delfin English School, fiyat sayfası 2026-27 (yüzde 20 indirim uygulanmış liste) ve Price-List-New.pdf (sayfa 1: Weekly tuition, Supplementary fee; sayfa 4: Accommodation)",
+  "extraFees": [
+    { "name": "Kayıt ücreti (AB dışı öğrenciler)", "amount": 70 },
+    { "name": "Standart kurs kitabı", "amount": 50 }
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, kahvaltı ve akşam yemeği", "perWeek": 260 },
+    { "type": "Aile yanı, çift kişilik oda, kahvaltı ve akşam yemeği", "perWeek": 250 },
+    { "type": "City Host, tek kişilik oda, mutfaklı (self-catering)", "perWeek": 260 },
+    { "type": "City Host, çift kişilik oda, mutfaklı (self-catering)", "perWeek": 250 },
+    { "type": "Premium Residence, özel banyolu tek kişilik oda (yaz dışı)", "perWeek": 340, "weeksMin": 2 }
+  ],
+  "courses": [
+    {
+      "course": "General English / Exam Prep (haftada 15 saat, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 155 },
+        { "weeksMin": 6, "weeksMax": 10, "pricePerWeek": 150 },
+        { "weeksMin": 11, "weeksMax": 15, "pricePerWeek": 145 },
+        { "weeksMin": 16, "weeksMax": 24, "pricePerWeek": 140 },
+        { "weeksMin": 25, "weeksMax": 52, "pricePerWeek": 135 }
+      ]
+    },
+    {
+      "course": "General English / Exam Prep (haftada 15 saat, öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 130 },
+        { "weeksMin": 6, "weeksMax": 10, "pricePerWeek": 125 },
+        { "weeksMin": 11, "weeksMax": 15, "pricePerWeek": 120 },
+        { "weeksMin": 16, "weeksMax": 24, "pricePerWeek": 115 },
+        { "weeksMin": 25, "weeksMax": 52, "pricePerWeek": 110 }
+      ]
+    },
+    {
+      "course": "General English Plus (haftada 20 saat, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 180 },
+        { "weeksMin": 6, "weeksMax": 10, "pricePerWeek": 175 },
+        { "weeksMin": 11, "weeksMax": 15, "pricePerWeek": 170 },
+        { "weeksMin": 16, "weeksMax": 24, "pricePerWeek": 165 },
+        { "weeksMin": 25, "weeksMax": 52, "pricePerWeek": 160 }
+      ]
+    },
+    {
+      "course": "General English Plus (haftada 20 saat, öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 160 },
+        { "weeksMin": 6, "weeksMax": 10, "pricePerWeek": 155 },
+        { "weeksMin": 11, "weeksMax": 15, "pricePerWeek": 150 },
+        { "weeksMin": 16, "weeksMax": 24, "pricePerWeek": 145 },
+        { "weeksMin": 25, "weeksMax": 52, "pricePerWeek": 140 }
+      ]
+    },
+    {
+      "course": "General English Intensive (haftada 30 saat, sabah ve öğleden sonra)",
+      "extraFees": [
+        { "name": "Kayıt ücreti (AB dışı öğrenciler)", "amount": 70 },
+        { "name": "Intensive kurs kitabı", "amount": 75 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 270 },
+        { "weeksMin": 6, "weeksMax": 10, "pricePerWeek": 260 },
+        { "weeksMin": 11, "weeksMax": 15, "pricePerWeek": 250 },
+        { "weeksMin": 16, "weeksMax": 24, "pricePerWeek": 240 },
+        { "weeksMin": 25, "weeksMax": 52, "pricePerWeek": 230 }
+      ]
+    }
+  ]
+}

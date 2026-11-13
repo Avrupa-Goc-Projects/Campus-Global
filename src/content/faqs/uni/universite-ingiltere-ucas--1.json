@@ -1,0 +1,10 @@
+{
+  "q": "UCAS’ta kaç tercih yapılır?",
+  "a": "UCAS’a göre lisans için aynı anda en fazla beş kurs seçebilirsin. Tıp, diş hekimliği, veterinerlik tıbbı ve veterinerlik bilimi alanlarında bu dört alanın her birinde en fazla dört kurs seçilebilir; genellikle Oxford ya da Cambridge’den yalnızca birine başvurulur.",
+  "scope": [
+    "/universite/ingiltere/ucas/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

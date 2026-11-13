@@ -1,0 +1,20 @@
+{
+  "id": "english-path-berlin",
+  "school": "english-path",
+  "country": "almanya",
+  "city": "berlin",
+  "cityName": "Berlin",
+  "address": "Focus Teleport, Alt-Moabit 96C, 10559 Berlin, Almanya",
+  "pricesUrl": "https://www.englishpath.com/media/vryonry5/ep_price_list_2026-v9i.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı, haftalık ve avro (EUR) cinsindendir. Okul bir dersin 45 dakika sürdüğünü yazıyor (20 ders 15 saat, 25 ders 20 saat eder). Sütunlar 1-11, 12-23 ve 24 hafta ve üzeri içindir. Berlin listesinde Almanca kursları sabah, İngilizce kursları öğleden sonra yer alıyor; her iki dilde Classic (20 ders) ve Semi-intensive (25 ders, Skill dersi dahil) seçeneği var ve fiyatlar iki dilde aynı.",
+    "Okulun listesi “Valid from 01 Jan to 31 Dec 2026” yazıyor. Okulun fiyat listesi sayfasında 11 Kasım 2026’da yalnızca bu 2026 listesi duruyor; 2027’de başlayacak kurslar için güncel fiyatı okuldan teyit et. Listede 2027’de yapılan konaklama rezervasyonlarına yüzde 10 ek ücret uygulanacağı yazıyor.",
+    "Kayıt ücreti 70 EUR’dur ve hesaplayıcının toplamına eklenir. Materyal ücreti kalış süresine göre bir toplam tutar olduğu için toplamda yok: 4 haftaya kadar 50 EUR, 5-11 hafta 100 EUR, 12-23 hafta 150 EUR, 24 hafta ve üzeri 200 EUR. Konaklama alırsan 45 EUR yerleştirme ücreti, banka havalesiyle ödemede Türkiye’den yapılan ödemeler için 50 EUR havale ücreti (diğer tüm ülkelerden 30 EUR) ayrıca isteniyor; okul TransferMate ile ödemeyi öneriyor. İsteğe bağlı sigorta haftada 10 EUR.",
+    "Konaklama fiyatları haftalıktır. Okul listede Berlin şehir vergisinin (city tax) fiyatlara dahil olmadığını, tüm konaklamalara yüzde 7,5 ek olarak yansıtıldığını yazıyor; bu tutar tabloda yok. Aile yanı yalnızca tek kişilik oda ve yarım pansiyon (kahvaltı ve akşam yemeği, çarşaf ve çamaşır dahil) olarak fiyatlanmış; diyet isteği için haftada 40 EUR, 21 Aralık - 4 Ocak arası Noel ek ücreti için haftada 65 EUR, 22:00-06:00 arası geç giriş için 45 EUR isteniyor.",
+    "Hostel yalnızca oda fiyatıdır (yemek yok; kahvaltı haftada 105 EUR eklenebiliyor), giriş ve çıkış cumartesi ya da pazardır ve 1 Kasım - 30 Nisan ile 1 Mayıs - 31 Ekim için ayrı fiyat vardır. Premium otelde fiyat 1 Kasım - 28 Mart ile 29 Mart - 31 Ekim arasında değişiyor ve kahvaltıyı içeriyor. Aparthotel’de okul 1-3 hafta ile 4 hafta ve üzeri için ayrı haftalık fiyat yazıyor. İki kişilik oda ve stüdyo fiyatları kişi başıdır ve yalnızca birlikte seyahat eden iki öğrenci için geçerlidir. Hostel, otel ve aparthotel 18 yaş ve üzeri içindir. Okul Berlin şehir sayfasında tüm konaklama seçeneklerinin müsaitliğe bağlı olduğunu yazıyor.",
+    "Birebir dersler (1 ders 90 EUR) ve iş deneyimi programı (600 EUR yerleştirme ücreti) bu tabloya alınmadı."
+  ]
+}

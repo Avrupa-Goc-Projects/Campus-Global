@@ -1,0 +1,84 @@
+---
+// Campus page price table (T14): weekly tuition per course and week band, in the school's currency, with
+// the school's own price list as a visible source link, the day it was checked and the validity window.
+// Courses that share the same week bands share one table (src/lib/schools/model.ts courseGroups). A step column
+// (a school that prices "first N weeks, then each additional week") shows "+ price" per additional week and a line
+// under the table says how the total is formed, so no cell reads as what a stay costs per week.
+// Wide tables scroll inside their own box with the course column pinned, so the page never widens.
+import { formatIso, formatMoney, type Currency } from '@/components/tools/price-math';
+import type { CourseGroup } from '@/lib/schools/model';
+
+interface Props {
+  title: string;
+  lead?: string;
+  groups: CourseGroup[];
+  currency: Currency;
+  sourceUrl: string;
+  /** ISO date the figures were read from `sourceUrl`. */
+  checked: string;
+  /** ISO dates of the price list's validity, when known. */
+  validFrom?: string;
+  validUntil?: string;
+  /** A plain notice shown above the table (the list is past its end date); see expiredNotice(). */
+  notice?: string;
+  /** Replaces the default validity sentence (a list valid for bookings, or two statements of the school that disagree). */
+  validityNote?: string;
+  /** Section id and heading id prefix. */
+  id?: string;
+}
+
+const { title, lead, groups, currency, sourceUrl, checked, validFrom, validUntil, notice, validityNote, id = 'fiyatlar' } = Astro.props;
+const money = (n: number) => formatMoney(n, currency);
+const stepped = groups.some((g) => g.bands.some((b) => b.step));
+---
+{groups.length > 0 && (
+  <section id={id} class="section" aria-labelledby={`${id}-title`} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={`${id}-title`} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      {notice && <p class="note-card mt-6 text-[0.98rem] text-ink-800" role="note" data-price-expired>{notice}</p>}
+      {groups.map((group, i) => (
+        <div class="sp-wrap mt-8" role="region" aria-label={`Fiyat tablosu ${i + 1}`} tabindex="0">
+          <table class="sp-table">
+            <thead>
+              <tr>
+                <th scope="col">Kurs</th>
+                {group.bands.map((band) => <th scope="col">{band.label}</th>)}
+              </tr>
+            </thead>
+            <tbody>
+              {group.courses.map((line) => (
+                <tr>
+                  <th scope="row">{line.course}</th>
+                  {line.prices.map((price, j) => <td>{group.bands[j].step ? `+ ${money(price)}` : money(price)}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+      <p class="micro mt-4" data-sources>
+        Haftalık ders ücreti, kişi başı ({currency}).
+        {stepped && <>{' '}“Her ek hafta” sütunu okulun kademeli fiyatıdır: o tutar, önceki sütundaki haftaların ücretine yalnızca sonraki her hafta için eklenir; kalış uzadıkça haftalık ortalama düşer.{' '}</>}
+        Kaynak: <a class="link" href={sourceUrl} rel="noopener">okulun kendi fiyat listesi</a>.
+        Son kontrol: <time datetime={checked}>{formatIso(checked)}</time>.
+        {validityNote
+          ? <>{' '}{validityNote}</>
+          : validFrom && validUntil && <>{' '}Liste {formatIso(validFrom)} ile {formatIso(validUntil)} arasındaki kurslar için geçerli.</>}
+      </p>
+    </div>
+  </section>
+)}
+
+<style>
+  .sp-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px var(--color-teal-100); }
+  .sp-table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: 0.9375rem; }
+  .sp-table th, .sp-table td { padding: 0.8rem 1rem; text-align: right; white-space: nowrap; border-top: 1px solid var(--color-ink-100); }
+  .sp-table thead th { border-top: 0; background: var(--color-teal-50); color: var(--color-teal-900); font-weight: 720; }
+  .sp-table th[scope='row'] { position: sticky; left: 0; z-index: 1; min-width: 13rem; max-width: 16rem; white-space: normal; text-align: left; background: #FFFFFF; font-weight: 650; }
+  .sp-table thead th:first-child { position: sticky; left: 0; z-index: 1; text-align: left; background: var(--color-teal-50); }
+  .sp-table td { font-weight: 720; font-variant-numeric: tabular-nums; }
+  .sp-table tbody tr:nth-child(even) th[scope='row'], .sp-table tbody tr:nth-child(even) td { background: var(--color-ink-50); }
+</style>

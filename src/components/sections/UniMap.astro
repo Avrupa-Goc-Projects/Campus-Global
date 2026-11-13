@@ -1,0 +1,94 @@
+---
+// University hero map (user decision 2026-11-05, Avrupa Göç "Hangi ülkede okumak istiyorsun?"
+// pattern). Countries with a built /universite/<country>/ page are links; hovering or focusing one
+// shows a small label (flag, name, real guide count) at its pin.
+// 2026-11-05 simplification (user: "too big, takes space, make it realistic"): one click goes
+// straight to the country page. The floating card, the 16 chips and the auto tour were removed:
+// they competed with the H1 and the CTA for attention and turned one choice into three steps.
+// Countries off the map (Amerika, Kanada, ...) are one quiet text line under it.
+// No invented figures: everything shown comes from the pages collection. Flags: public/flags (flag-icons
+// 7.6.0 1x1, MIT; lv and lt added 2026-11-05).
+// Map: src/data/europeMap.json (Natural Earth, public domain). Behaviour: line-art.ts ("map").
+import europe from '@/data/europeMap.json';
+import { resolveLink } from '@/data/nav';
+import { getBuiltPages } from '@/lib/gates';
+
+interface Props {
+  /** ISO code of the page's country, preselected on country pages. */
+  flag?: string;
+}
+
+const COUNTRIES = [
+  { id: 'almanya', flag: 'de', name: 'Almanya' },
+  { id: 'italya', flag: 'it', name: 'İtalya' },
+  { id: 'polonya', flag: 'pl', name: 'Polonya' },
+  { id: 'macaristan', flag: 'hu', name: 'Macaristan' },
+  { id: 'cekya', flag: 'cz', name: 'Çekya' },
+  { id: 'ingiltere', flag: 'gb', name: 'İngiltere' },
+  { id: 'hollanda', flag: 'nl', name: 'Hollanda' },
+  { id: 'fransa', flag: 'fr', name: 'Fransa' },
+  { id: 'ispanya', flag: 'es', name: 'İspanya' },
+  { id: 'irlanda', flag: 'ie', name: 'İrlanda' },
+  { id: 'letonya', flag: 'lv', name: 'Letonya' },
+  { id: 'litvanya', flag: 'lt', name: 'Litvanya' },
+  { id: 'amerika', flag: 'us', name: 'Amerika' },
+  { id: 'kanada', flag: 'ca', name: 'Kanada' },
+  { id: 'avustralya', flag: 'au', name: 'Avustralya' },
+  { id: 'guney-kore', flag: 'kr', name: 'Güney Kore' },
+];
+
+const { flag } = Astro.props;
+const pages = await getBuiltPages();
+const shapes = europe.countries as Record<string, { d: string; c: number[] }>;
+
+const list = COUNTRIES.map((c) => {
+  const hub = `/universite/${c.id}/`;
+  const href = resolveLink(hub, true);
+  if (href === null) return null;
+  const guides = pages
+    .filter((p) => p.data.path.startsWith(hub) && p.data.path !== hub)
+    .map((p) => ({ title: p.data.cardTitle ?? p.data.h1, href: resolveLink(p.data.path, true) }))
+    .filter((g): g is { title: string; href: string } => g.href !== null);
+  return { ...c, href, guides, shape: shapes[c.flag] ?? null };
+}).filter((c): c is NonNullable<typeof c> => c !== null);
+
+const initial = list.find((c) => c.flag === flag)?.id ?? list[0]?.id;
+// Crop to the clickable countries (Ireland to Lithuania, Ireland to Sicily, measured with getBBox
+// 2026-11-05) so the map is not mostly grey Scandinavia and our countries read larger.
+const VB = [18, 138, 450, 418];
+const VIEW = VB.join(' ');
+const onMap = list.filter((c) => c.shape);
+const offMap = list.filter((c) => !c.shape);
+const pos = (c: { shape: { c: number[] } | null }) =>
+  `left:${(((c.shape!.c[0] - VB[0]) / VB[2]) * 100).toFixed(2)}%;top:${(((c.shape!.c[1] - VB[1]) / VB[3]) * 100).toFixed(2)}%`;
+const count = (c: (typeof list)[number]) => (c.guides.length > 0 ? `${c.guides.length + 1} rehber` : 'Rehber');
+---
+{list.length > 0 && (
+  <div class="la la-map" data-cg="line-art" data-art="map" data-initial={initial}>
+    <div class="um-stage">
+      <svg class="um-svg" viewBox={VIEW} role="group" aria-label="Avrupa haritası: ülke rehberleri">
+        <path class="um-base" d={europe.base} aria-hidden="true" />
+        {onMap.map((c) => (
+          <a href={c.href} class="um-a" data-c={c.id} aria-label={`${c.name}: üniversite rehberi`} data-astro-prefetch>
+            <path class:list={['um-c', c.id === initial && 'is-on']} d={c.shape!.d} />
+          </a>
+        ))}
+        {onMap.map((c) => (
+          <g class:list={['um-pin', c.id === initial && 'is-on']} data-pin={c.id} transform={`translate(${c.shape!.c[0]} ${c.shape!.c[1]})`} aria-hidden="true">
+            <circle class="um-pin-dot" r="5" />
+          </g>
+        ))}
+      </svg>
+      {onMap.map((c) => (
+        <span class="um-tag" data-tag={c.id} style={pos(c)} hidden={c.id !== initial} aria-hidden="true">
+          <img src={`/flags/${c.flag}.svg`} alt="" width="18" height="18" decoding="async" /><b>{c.name}</b><small>{count(c)}</small>
+        </span>
+      ))}
+    </div>
+    <p class="um-hint">
+      Rehberi açmak için ülkeye tıkla.{offMap.length > 0 && (
+        <> Avrupa dışı: {offMap.map((c, i) => <>{i > 0 && ', '}<a href={c.href} data-astro-prefetch>{c.name}</a></>)}</>
+      )}
+    </p>
+  </div>
+)}

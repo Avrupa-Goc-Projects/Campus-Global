@@ -1,0 +1,20 @@
+{
+  "id": "delfin-english-school-dublin",
+  "school": "delfin-english-school",
+  "country": "irlanda",
+  "city": "dublin",
+  "cityName": "Dublin",
+  "address": "2 Parnell Square East, Dublin D01 H3F2, İrlanda",
+  "pricesUrl": "https://delfinschool.com/price-list/",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "EUR",
+  "validityNote": "Bu tablo okulun yüzde 20 indirimli promosyon listesi. Okul iki farklı geçerlilik yazıyor: fiyat sayfası listeyi 30 Kasım 2026’ya kadar geçerli gösteriyor, PDF dipnotu ise bu fiyatları 1-31 Ekim 2026 arasında alınan rezervasyonlara bağlıyor. Tabloyu yalnızca referans olarak kullan ve kayıt öncesinde güncel tutarı okuldan yazılı iste.",
+  "notes": [
+    "Tutarlar okulun 2026-27 fiyat listesindendir ve kişi başı, haftalıktır. Okul, listedeki fiyatlara yüzde 20 indirimin zaten uygulandığını yazıyor; listede indirimsiz fiyat yer almıyor.",
+    "Kayıt ücreti AB dışından gelen öğrenciler için €70, AB’den gelenler için €30 olarak yazılı; toplamlara €70 dahildir. Kurs kitabı €50, Intensive kursta €75 olarak yazılı ve toplamlara dahildir.",
+    "Havalimanı transferi €100 ve konaklama rezervasyon ücreti €60 ayrıca eklenir.",
+    "Konaklama tutarları haftalıktır. Premium Residence için yaz fiyatı €390 olarak yazılı (2026 için 2 Haziran - 18 Ağustos). Okul, 18 yaş altı öğrencilerin aile yanında kalması gerektiğini yazıyor.",
+    "Business English, 25 haftalık Study & Work ve yenileme programları bu tabloya alınmadı."
+  ]
+}

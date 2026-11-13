@@ -1,0 +1,10 @@
+{
+  "q": "Parcoursup tüm uluslararası öğrenciler için zorunlu mu?",
+  "a": "Statü, bölüm ve kuruma göre değişir. Bazı başvurular Parcoursup, bazıları Campus France veya kurum portalı üzerinden yürüyebilir.",
+  "scope": [
+    "/universite/fransa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

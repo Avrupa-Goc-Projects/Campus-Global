@@ -1,0 +1,59 @@
+{
+  "campus": "dorset-college-dublin-dublin",
+  "validFrom": "2026-10-01",
+  "validUntil": "2026-12-31",
+  "source": "Dorset College Dublin, English Language Courses - Price List (October 2026): standart ders ücretleri, Additional Fees ve Accommodation Options tabloları",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 65 },
+    { "name": "Ders kitabı ve materyal", "amount": 65 },
+    { "name": "Öğrenci koruma ücreti (P.E.L., Kasım 2026’dan itibaren)", "amount": 150 },
+    { "name": "Tıbbi sigorta", "amount": 150 }
+  ],
+  "notIncluded": ["Sınav ücreti (okul zorunlu ücretler arasında sayıyor, seçtiğin sınava göre): IELTS 260 EUR, Trinity 200 EUR"],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, yarım pansiyon (düşük sezon)", "perWeek": 295, "weeksMin": 4 },
+    { "type": "Aile yanı, çift kişilik oda, yarım pansiyon (düşük sezon)", "perWeek": 250, "weeksMin": 4 },
+    { "type": "Rezidans, tek kişilik oda, banyolu (düşük sezon)", "perWeek": 275, "weeksMin": 4 },
+    { "type": "Rezidans, tek kişilik oda, ortak banyo (düşük sezon)", "perWeek": 265, "weeksMin": 4 },
+    { "type": "Rezidans, çift kişilik oda, banyolu (düşük sezon)", "perWeek": 215, "weeksMin": 4 },
+    { "type": "Rezidans, çift kişilik oda, ortak banyo (düşük sezon)", "perWeek": 205, "weeksMin": 4 }
+  ],
+  "courses": [
+    {
+      "course": "General English Morning (haftada 15 saat, Pzt-Cum 09:00-12:15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 185 },
+        { "weeksMin": 5, "weeksMax": 13, "pricePerWeek": 167 },
+        { "weeksMin": 14, "weeksMax": 24, "pricePerWeek": 158 },
+        { "weeksMin": 25, "weeksMax": 25, "pricePerWeek": 140 }
+      ]
+    },
+    {
+      "course": "General English Afternoon (haftada 15 saat, yalnızca B1 ve üzeri)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 165 },
+        { "weeksMin": 5, "weeksMax": 13, "pricePerWeek": 149 },
+        { "weeksMin": 14, "weeksMax": 24, "pricePerWeek": 140 },
+        { "weeksMin": 25, "weeksMax": 25, "pricePerWeek": 130 }
+      ]
+    },
+    {
+      "course": "Business English Morning (haftada 15 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 210 },
+        { "weeksMin": 5, "weeksMax": 13, "pricePerWeek": 189 },
+        { "weeksMin": 14, "weeksMax": 24, "pricePerWeek": 179 },
+        { "weeksMin": 25, "weeksMax": 25, "pricePerWeek": 154.2 }
+      ]
+    },
+    {
+      "course": "Business English Afternoon (haftada 15 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 200 },
+        { "weeksMin": 5, "weeksMax": 13, "pricePerWeek": 180 },
+        { "weeksMin": 14, "weeksMax": 24, "pricePerWeek": 170 },
+        { "weeksMin": 25, "weeksMax": 25, "pricePerWeek": 149 }
+      ]
+    }
+  ]
+}

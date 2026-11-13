@@ -1,0 +1,10 @@
+{
+  "q": "Türkiye’deyken codice fiscale alabilir miyim?",
+  "a": "Evet, yalnızca çevrimiçi işlem için ya da İtalya’da başvuracak bir temsilci bulamıyorsan yetkili konsolosluktan talep edebilirsin. Konsolosluk formu, kimlik belgesi kopyasını ve gerekçeyi ister, talebi İtalya’daki Agenzia delle Entrate’ye iletir.",
+  "scope": [
+    "/ulkeler/italya/codice-fiscale/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

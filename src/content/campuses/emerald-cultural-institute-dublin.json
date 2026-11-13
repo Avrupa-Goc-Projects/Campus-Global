@@ -1,0 +1,21 @@
+{
+  "id": "emerald-cultural-institute-dublin",
+  "school": "emerald-cultural-institute",
+  "country": "irlanda",
+  "city": "dublin",
+  "cityName": "Dublin",
+  "address": "10 Palmerston Park, Rathgar, Dublin 6, İrlanda",
+  "pricesUrl": "https://www.eci.ie/wp-content/uploads/2024/12/2027-Emerald-Price-List-110926.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır; okulda bir ders 60 dakikadır. Okul haftalık ücreti süreye göre üç kademede yazıyor (1-4, 5-11 ve 12-24 hafta) ve 5 hafta ve üzeri kademelerin yanına “from week 1” ekliyor: seçtiğin kademenin haftalık fiyatı kalışın tamamına, ilk haftadan itibaren uygulanıyor.",
+    "Okulun yetişkin listesi “Price List 2027” başlığıyla yayımlanıyor ve ayrı bir geçerlilik tarihi yazmıyor; biz listeyi 2027 takvim yılı için geçerli sayıyoruz. Okul 2026 için farklı fiyatlı ayrı bir liste yayımlamıştı (örneğin Integrated English için haftada 375, 350 ve 325 EUR); 2026’da başlayacak bir kurs için güncel fiyatı okuldan teyit et.",
+    "Kayıt ücreti 100 EUR’dur ve hesaplayıcının toplamına eklenir. Okul ders kitabını (55 EUR), AB dışındaki banka hesaplarından yapılan ödemelerde 35 EUR banka ücretini ve konaklama alırsan kişi başı 100 EUR yerleştirme ücretini fiyata dahil saymıyor; bunlar toplamda yok. Okul ayrıca AB dışından gelen uzun dönemli öğrenciler için yılda 170 EUR tıbbi sigorta ve TrustEd kurallarına göre uygulanan öğrenci koruma sigortası yazıyor (bu sigortanın tutarı listede yok).",
+    "Aile yanı konaklaması yarım pansiyondur (kahvaltı ve akşam yemeği dahil). Okul fiyatı kalış süresine göre değiştirmiyor. Özel diyet için haftada 45 EUR, okulda hafta içi sıcak öğle yemeği kuponu için haftada 65 EUR, özel banyolu aile için haftada 80 EUR ek ücret var; Noel döneminde (2 hafta) haftada 75 EUR eklenir. Yaz ek ücreti listede haziran-eylül arasındaki 1-11 haftalık rezervasyonlar için haftada 40 EUR, okulun şartlar bölümünde ise temmuz-ağustos aylarındaki 2-11 haftalık konaklamalar için yazıyor; hangisinin geçerli olduğunu okula sor.",
+    "Öğrenci yurdu için okul yalnızca başlangıç fiyatı yazıyor: tek kişilik self-catering oda ocak-haziran başı ve eylül-aralık arasında haftada 395 EUR’dan, haziran-ağustos arasındaki yaz yurdunda haftada 415 EUR’dan başlıyor. Kesin fiyat olmadığı için hesaplayıcıya girilmedi. Yurtta 150 EUR iade edilebilir depozito alınıyor. Otel ve pansiyon fiyatları için okul iletişime geçmeni istiyor.",
+    "Tabloda 1-24 haftalık Integrated English ve Integrated English Plus kursları var. Okul 25 hafta ve üzeri kalışları “Academic Year” programları olarak toplam fiyatla veriyor; bunlar, bireysel dersler (saat başına 95 EUR), Personal Intensive, Intensive Combined, öğretmen kursları ve staj programları ile 18 yaş altı programları bu tabloya alınmadı."
+  ],
+  "validityNote": "Okul listeyi “Price List 2027” başlığıyla yayımlıyor ve ayrı bir geçerlilik tarihi yazmıyor; biz listeyi 2027 takvim yılı için geçerli sayıyoruz. Okulun 2026 listesindeki fiyatlar farklı."
+}

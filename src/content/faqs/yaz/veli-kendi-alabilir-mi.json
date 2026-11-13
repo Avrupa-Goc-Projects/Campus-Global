@@ -1,0 +1,10 @@
+{
+  "q": "Veli kendi alabilir mi?",
+  "a": "Evet, bazı programlarda veli veya yetkili kişi öğrenciyi teslim alabilir. Ancak okulun teslim saatleri, kimlik kontrolü ve yazılı izin prosedürü uygulanmalıdır.",
+  "scope": [
+    "/yaz-okulu/veli-rehberi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

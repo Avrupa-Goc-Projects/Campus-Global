@@ -1,0 +1,225 @@
+{
+  "topic": "seul-ulusal-universitesi",
+  "title": "Seul Ulusal Üniversitesi (SNU): yabancı lisans başvurusu, dil şartı, tuition tablosu ve GKS bursu",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "app-fee",
+      "label": "Lisans başvuru ücreti",
+      "value": "70.000 Kore wonu",
+      "amount": 70000,
+      "unit": "KRW",
+      "validFrom": "2027 bahar dönemi girişi kılavuzu",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Upon payment of the application fee (KRW 70,000)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-spring-2027",
+      "label": "Online başvuru dönemi, 2027 bahar girişi (Kore saati)",
+      "value": "6 Temmuz 2026 10:00 - 9 Temmuz 2026 17:00",
+      "validFrom": "2027 bahar dönemi girişi; bu pencere kapandı",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Monday, July 6, 2026, 10:00 - Thursday, July 9, 2026, 17:00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "interview-ii",
+      "label": "Online mülakat günü (yalnızca Uluslararası Kabul II), 2027 bahar girişi",
+      "value": "18 Eylül 2026",
+      "validFrom": "2027 bahar dönemi girişi",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Online interview Friday, September 18, 2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "prelim-decision",
+      "label": "Ön kabul duyurusu, 2027 bahar girişi",
+      "value": "16 Ekim 2026 (17:00’den sonra)",
+      "validFrom": "2027 bahar dönemi girişi",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Friday, October 16, 2026, After 17:00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "final-decision",
+      "label": "Kesin kabul duyurusu, 2027 bahar girişi",
+      "value": "20 Kasım 2026 (17:00’den sonra)",
+      "validFrom": "2027 bahar dönemi girişi",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Friday, November 20, 2026, After 17:00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "language-korean",
+      "label": "Kore dili yeterlik kanıtı (alternatiflerden biri)",
+      "value": "TOPIK 3. seviye ya da bir Kore üniversitesinin dil merkezinde 4. seviyeyi bitirmek",
+      "validFrom": "2027 bahar dönemi girişi",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "TOPIK (or TOPIK IBT) level 3 OR completion of a level 4 at language centers in Korean universities",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "language-english",
+      "label": "İngilizce yeterlik kanıtı (alternatiflerden biri)",
+      "value": "TOEFL iBT 80 (21 Ocak 2026 sonrası testlerde 4,0), IELTS Academic 6,0 ya da TEPS 269",
+      "validFrom": "2027 bahar dönemi girişi",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "TOEFL iBT 80 (a score of 4.0 for tests taken on or after January 21, 2026) OR IELTS Academic Band Score 6.0 OR TEPS 269",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-humanities",
+      "label": "Tuition tablosu, İnsan Bilimleri (Humanities) Koleji",
+      "value": "2.442.000 Kore wonu",
+      "amount": 2442000,
+      "unit": "KRW",
+      "validFrom": "2026 akademik yılı tablosu (kılavuz tabloda dönem ya da yıl belirtmiyor)",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "College of Humanities 2,442,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-business",
+      "label": "Tuition tablosu, İşletme (Business Administration) Koleji",
+      "value": "2.442.000 Kore wonu",
+      "amount": 2442000,
+      "unit": "KRW",
+      "validFrom": "2026 akademik yılı tablosu (kılavuz tabloda dönem ya da yıl belirtmiyor)",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "College of Business Administration 2,442,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-nursing",
+      "label": "Tuition tablosu, Hemşirelik (Nursing) Koleji",
+      "value": "2.975.000 Kore wonu",
+      "amount": 2975000,
+      "unit": "KRW",
+      "validFrom": "2026 akademik yılı tablosu (kılavuz tabloda dönem ya da yıl belirtmiyor)",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "College of Nursing 2,975,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-engineering",
+      "label": "Tuition tablosu, Mühendislik (Engineering) Koleji",
+      "value": "2.998.000 Kore wonu",
+      "amount": 2998000,
+      "unit": "KRW",
+      "validFrom": "2026 akademik yılı tablosu (kılavuz tabloda dönem ya da yıl belirtmiyor)",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "College of Engineering 2,998,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-medicine",
+      "label": "Tuition tablosu, Tıp, son 4 yıllık kısım (2026 sistemi; 2027 girişinden itibaren 6 yıllık entegre programa geçiliyor)",
+      "value": "5.038.000 Kore wonu",
+      "amount": 5038000,
+      "unit": "KRW",
+      "validFrom": "2026 akademik yılı tablosu (kılavuz tabloda dönem ya da yıl belirtmiyor)",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Medicine (4 years) 5,038,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-premedicine",
+      "label": "Tuition tablosu, Tıp, ilk 2 yıl (Pre-Medicine, 2026 sistemi)",
+      "value": "3.072.000 Kore wonu",
+      "amount": 3072000,
+      "unit": "KRW",
+      "validFrom": "2026 akademik yılı tablosu (kılavuz tabloda dönem ya da yıl belirtmiyor)",
+      "sourceName": "Seoul National University, 2027 Spring Undergraduate Admissions Guide for International Students (PDF)",
+      "sourceUrl": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/Admissions_for_Undergraduate_Spring_2027.pdf",
+      "quote": "Pre-Medicine (2 years) 3,072,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gks-monthly",
+      "label": "GKS lisans bursu, SNU sayfasında yazan aylık ödenek",
+      "value": "ayda 1.200.000 Kore wonu",
+      "amount": 1200000,
+      "unit": "KRW/month",
+      "validFrom": "SNU burs sayfası 'Last updated in 2018' notlu; güncel tutarı NIIED (Study in Korea) kılavuzundan teyit et",
+      "sourceName": "Seoul National University, Undergraduate scholarships (before admission)",
+      "sourceUrl": "https://en.snu.ac.kr/admission/undergraduate/scholarships/before_admission",
+      "quote": "Monthly Allowance: 1,200,000 KRW per month",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gks-tuition",
+      "label": "GKS lisans bursu, SNU sayfasında yazan öğrenim ücreti desteği",
+      "value": "8 dönem tam öğrenim ücreti muafiyeti",
+      "validFrom": "SNU burs sayfası 'Last updated in 2018' notlu; güncel tutarı NIIED (Study in Korea) kılavuzundan teyit et",
+      "sourceName": "Seoul National University, Undergraduate scholarships (before admission)",
+      "sourceUrl": "https://en.snu.ac.kr/admission/undergraduate/scholarships/before_admission",
+      "quote": "Full tuition fee: tuition exemption for 8 semesters",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gks-topik-rule",
+      "label": "GKS’de Korece hazırlık yılı ve TOPIK şartı",
+      "value": "zorunlu 1 yıllık Korece eğitimi; bir yıl içinde TOPIK 3 alınmazsa lisans programına geçilemiyor",
+      "validFrom": "SNU burs sayfası 'Last updated in 2018' notlu; güncel tutarı NIIED (Study in Korea) kılavuzundan teyit et",
+      "sourceName": "Seoul National University, Undergraduate scholarships (before admission)",
+      "sourceUrl": "https://en.snu.ac.kr/admission/undergraduate/scholarships/before_admission",
+      "quote": "Korean language training is mandatory and if the student does not achieve TOPIK grade 3 within a year, he is not eligible to enter the degree program.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-undergraduate",
+      "label": "Lisans öğrenci sayısı (SNU Facts sayfası, tarih belirtilmemiş)",
+      "value": "17.439 öğrenci",
+      "amount": 17439,
+      "validFrom": "Sayfa referans tarihini yazmıyor",
+      "sourceName": "Seoul National University, Facts",
+      "sourceUrl": "https://en.snu.ac.kr/about/overview/fact",
+      "quote": "17,439 6,845 6,354 Total: 30,638",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-total",
+      "label": "Toplam kayıtlı öğrenci (lisans, master ve doktora, SNU Facts sayfası)",
+      "value": "30.638 öğrenci",
+      "amount": 30638,
+      "validFrom": "Sayfa referans tarihini yazmıyor",
+      "sourceName": "Seoul National University, Facts",
+      "sourceUrl": "https://en.snu.ac.kr/about/overview/fact",
+      "quote": "17,439 6,845 6,354 Total: 30,638",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "qs-2027",
+      "label": "QS Dünya Üniversiteleri Sıralaması 2027, SNU’nun kendi sayfasındaki ifade",
+      "value": "38. sıra",
+      "amount": 38,
+      "sourceName": "Seoul National University, Facts",
+      "sourceUrl": "https://en.snu.ac.kr/about/overview/fact",
+      "quote": "World 38 th QS World University Rankings 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "56. sıra",
+      "amount": 56,
+      "sourceName": "Times Higher Education, Seoul National University",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/seoul-national-university",
+      "quote": "56 th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

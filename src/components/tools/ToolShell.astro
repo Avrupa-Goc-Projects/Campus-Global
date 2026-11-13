@@ -1,0 +1,63 @@
+---
+// Frame of a tool island (plan 8 / 9.1, T10): `section.section` with an H2 + lead, then two columns:
+// the tool itself (default slot, a `.poll` or `.lead-card` sticker) and the aside (named slot) that
+// holds the result and the tool's own LeadForm. `cg` is the data-cg anchor of the tool script.
+// The `.tool-*` classes below are the only tool-specific CSS; they use mock C tokens only.
+import ToolSteps from './ToolSteps.astro';
+
+interface Props {
+  /** Section id and prefix of the heading id (`<id>-title`). */
+  id?: string;
+  title: string;
+  lead?: string;
+  /** data-cg anchor(s): `eligibility` or `price-calc`. */
+  cg: string;
+  /** Tool page path: shows the three-step strip from src/data/tools.ts (2026-11-05). */
+  tool?: string;
+}
+
+const { id = 'arac', title, lead, cg, tool } = Astro.props;
+---
+<section id={id} class="section" aria-labelledby={`${id}-title`} data-cg={cg}>
+  <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+    <div class="sec-head">
+      <h2 id={`${id}-title`} class="h2">{title}</h2>
+      {lead && <p class="lead mt-3">{lead}</p>}
+    </div>
+    {tool && <ToolSteps path={tool} />}
+    <div class="mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-10">
+      <div class="min-w-0"><slot /></div>
+      <div class="min-w-0"><slot name="aside" /></div>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+  .tool-done { min-height: 56px; margin-bottom: 0.6rem; background: var(--color-teal-50); }
+  .tool-edit { margin-left: auto; flex: none; font-size: 0.8125rem; font-weight: 700; color: var(--color-teal-700); }
+  .tool-countries { display: grid; gap: 1rem; }
+  .tool-country-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+  .tool-country-head .h3 { display: flex; align-items: center; gap: 0.6rem; }
+  .tool-level { display: grid; gap: 0.5rem; margin-top: 0.75rem; font-size: 0.98rem; color: var(--color-ink-700); }
+  .tool-level-name { font-size: 0.75rem; font-weight: 750; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-teal-700); }
+  .tool-note { display: flex; align-items: flex-start; gap: 0.5rem; margin-top: 0.6rem; padding: 0.65rem 0.85rem; border-radius: 14px; background: var(--color-teal-50); color: var(--color-teal-800); font-size: 0.9375rem; font-weight: 620; }
+  .tool-note .lucide { flex: none; margin-top: 0.2em; }
+  .tool-note[data-tone="warning"] { background: var(--color-red-50); color: var(--color-red-700); }
+  .tool-aside > * + * { margin-top: 1rem; }
+  .tool-group + .tool-group { margin-top: 1.4rem; }
+  .tool-label { display: block; margin-bottom: 0.5rem; font-size: 0.9375rem; font-weight: 700; }
+  .tool-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  /* Long labels (a course name with its timetable, an accommodation type) wrap inside the chip instead of pushing the page wider than a phone. */
+  .tool-chips .fchip { min-height: 44px; max-width: 100%; white-space: normal; text-align: left; border-radius: 22px; }
+  .tool-range { width: 100%; min-height: 44px; accent-color: var(--color-teal-700); }
+  .tool-weeks { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .tool-weeks output { font-size: 1.125rem; font-weight: 800; white-space: nowrap; }
+  .tool-total { display: grid; gap: 0.2rem; }
+  .tool-total-num { font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem); line-height: 1.1; font-weight: 800; letter-spacing: -0.015em; }
+  .tool-lines { margin-top: 0.9rem; display: grid; }
+  .tool-lines > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-top: 1px dashed var(--color-teal-200); font-size: 0.9375rem; }
+  .tool-lines > div:first-child { border-top: 0; }
+  .tool-lines dt { color: var(--color-ink-700); }
+  .tool-lines dd { font-weight: 720; text-align: right; }
+  .tool-meta { display: grid; gap: 0.3rem; margin-top: 0.9rem; font-size: 0.875rem; color: var(--color-ink-700); }
+</style>

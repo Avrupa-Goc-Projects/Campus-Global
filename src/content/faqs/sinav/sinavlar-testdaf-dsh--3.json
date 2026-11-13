@@ -1,0 +1,10 @@
+{
+  "q": "TestDaF ne kadar geçerli?",
+  "a": "TestDaF sitesi belgenin süresiz geçerli olduğunu yazıyor. Yine de bazı üniversiteler başvuruda belge tarihi için kendi sınırını koyabilir. Hedef kurumun sayfasından teyit et.",
+  "scope": [
+    "/sinavlar/testdaf-dsh/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

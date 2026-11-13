@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da İngilizce lisans eğitimi veren üniversiteler hangileri?",
+  "a": "DAAD’ın uluslararası program veritabanında derece türü olarak Bachelor, dil olarak yalnızca İngilizce seçerek programları listeleyebilirsin. Örneğin Ingolstadt Teknik Uygulamalı Bilimler Üniversitesi’nde İngilizce bir mühendislik ve yönetim lisansı bulunuyor. Liste her dönem değişir.",
+  "scope": [
+    "/universite/almanya/ingilizce-programlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,19 @@
+{
+  "topic": "baden-wuerttemberg-harc",
+  "title": "Baden-Württemberg: AB dışı öğrenciler için öğrenim harcı",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "tuition-non-eu",
+      "label": "AB ve AEA dışından gelen öğrenciler için öğrenim harcı, dönem başına",
+      "value": "1.500 euro",
+      "amount": 1500,
+      "unit": "EUR/semester",
+      "validFrom": "2017/18 kış döneminden itibaren",
+      "sourceName": "Baden-Württemberg Bilim, Araştırma ve Sanat Bakanlığı (MWK), uluslararası öğrenciler için öğrenim harcı",
+      "sourceUrl": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
+      "quote": "These fees amount to 1,500 euros per semester.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Essay kaç kelime olmalı?",
+  "a": "Tek bir sınır yok, programın kuralı geçerli. Kaliforniya Üniversitesi her kişisel içgörü cevabı için bir kelime sınırı koyuyor, UCAS personal statement için toplam karakter sınırı var, TUM ise uzunluğu programın kendi sayfasında belirtiyor. Kendi programının sorusundaki sınırı kontrol listesi gibi kullan.",
+  "scope": [
+    "/rehber/essay-nedir/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

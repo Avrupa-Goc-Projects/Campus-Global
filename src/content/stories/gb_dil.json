@@ -1,0 +1,44 @@
+{
+  "key": "gb_dil",
+  "sub": "İngiltere, dil okulu",
+  "place": "İngiltere",
+  "flag": "gb",
+  "railLabel": "İngiltere",
+  "railSub": "Dil okulu",
+  "homeOrder": null,
+  "formProgram": "dil",
+  "formCountry": "İngiltere",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-gb1.jpg",
+      "alt": "Örnek görsel: Londra’da Millennium Köprüsü’nde sırt çantalı bir öğrenci",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb3.jpg",
+      "alt": "Örnek görsel: Londra’da kırmızı çift katlı otobüs ve Big Ben",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: okul, şehir ve konaklama seçimi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb2.jpg",
+      "alt": "Örnek görsel: Kalabalık bir kütüphane okuma salonunda çalışan öğrenciler",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

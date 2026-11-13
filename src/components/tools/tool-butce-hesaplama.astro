@@ -1,0 +1,72 @@
+---
+// Budget calculator island (X3, /araclar/butce-hesaplama/, R067): pick one of the seven priority
+// countries, read the labelled official reference figures (each with its source and a fill button), type
+// the cost lines you know, and see the total. Left: country chips, the reference panel and the fields
+// (everything the visitor does not type stays empty; the tool never fills a price silently). Right: the
+// result (shown before any personal data is asked) and, under it, the tool's own LeadForm (variant `calc`)
+// that carries the inputs and the result as `calc`. Without JS the fields are inert and the form still
+// reaches CG. The page is gated (dataGaps: line-confirmation, cost-data) until an advisor reviews the
+// presets (BUDGET_REVIEWED in src/data/budgetPresets.ts).
+// Contract (conventions section 12): default export, props { entry, template }.
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { BUDGET_PRESETS } from '@/data/budgetPresets';
+import ToolShell from './ToolShell.astro';
+import { calculate } from './budget-math';
+import { EMPTY_FIELDS, countryChipsHtml, fieldsHtml, referenceHtml, resultHtml } from './budget-view';
+import type { PageEntry } from '@/templates/page-data';
+
+interface Props {
+  entry?: PageEntry;
+  template?: string;
+}
+
+const { template = 'T10' } = Astro.props;
+
+const first = BUDGET_PRESETS[0];
+const state = EMPTY_FIELDS(first.id);
+const initialResult = resultHtml(calculate(state), state, false);
+---
+<ToolShell tool="/araclar/butce-hesaplama/" id="hesaplama" cg="budget-calc" title="Ülkeni seç, bütçeni kalem kalem gör" lead="Yedi öncelikli ülkeden birini seç, resmî sayfalardan aldığımız rakamları oku ve bildiğin kalemleri yaz. Yazmadığın kalem hesaba girmez.">
+  <div class="lead-card" data-bg-root>
+    <div class="tool-group">
+      <p class="tool-label" id="bg-l-country">Ülke</p>
+      <div class="tool-chips" role="group" aria-labelledby="bg-l-country" data-bg-countries set:html={countryChipsHtml(first.id)} />
+    </div>
+    <div class="mt-6" data-bg-reference data-cg="mfold" data-mfold-h="300" data-mfold-label="Resmî rakamların tamamını gör" set:html={referenceHtml(first)} />
+    <div class="mt-6" data-bg-fields set:html={fieldsHtml(first, state)} />
+    <div class="mt-5 flex flex-wrap gap-3">
+      <button type="button" class="btn btn-soft btn-sm" data-bg-clear>Bu ülkenin alanlarını temizle</button>
+    </div>
+    <p class="micro mt-4">Resmî rakamlar örnektir; hiçbiri Campus Global fiyatı değildir ve kabul, burs ya da vize anlamına gelmez. Siz yazmadıkça ya da bir “yaz” düğmesine basmadıkça hiçbir alan dolmaz.</p>
+    <noscript><p class="micro mt-4">Hesaplama için tarayıcında JavaScript açık olmalı. İstersen yan taraftaki formu doldur, bütçeyi danışmanımız senin yerine çıkarsın.</p></noscript>
+  </div>
+  <div slot="aside">
+    <LeadForm variant="calc" program="uni" template={template}>
+      <div slot="calc" class="tool-aside mb-6">
+        <div data-bg-result aria-live="polite" set:html={initialResult} />
+      </div>
+    </LeadForm>
+  </div>
+</ToolShell>
+
+<style is:global>
+  [data-cg="budget-calc"] .bg-grid { display: grid; gap: 1rem; }
+  @media (min-width: 640px) { [data-cg="budget-calc"] .bg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  [data-cg="budget-calc"] .bg-group { margin: 1.5rem 0 0; padding: 0; border: 0; min-width: 0; }
+  [data-cg="budget-calc"] .bg-group > .tool-label { padding: 0; margin-bottom: 0.75rem; }
+  [data-cg="budget-calc"] .bg-grid + .bg-group { margin-top: 1.5rem; }
+  [data-cg="budget-calc"] .bg-input { position: relative; }
+  [data-cg="budget-calc"] .bg-input .input { padding-right: 5.25rem; }
+  [data-cg="budget-calc"] .bg-suffix { position: absolute; right: 0.95rem; top: 50%; transform: translateY(-50%); font-size: 0.8125rem; font-weight: 650; color: var(--color-ink-700); pointer-events: none; }
+  [data-cg="budget-calc"] .bg-hint { margin-top: 0.3rem; font-size: 0.8125rem; }
+  [data-cg="budget-calc"] .bg-ref { padding: 1.1rem 1.15rem; border-radius: 22px; background: var(--color-teal-50); }
+  [data-cg="budget-calc"] .bg-figs { display: grid; gap: 0.5rem; }
+  [data-cg="budget-calc"] .bg-fig { border-radius: 14px; background: #FFFFFF; box-shadow: inset 0 0 0 1px var(--color-teal-200); }
+  [data-cg="budget-calc"] .bg-fig > summary { display: grid; gap: 0.15rem; padding: 0.7rem 0.95rem; cursor: pointer; min-height: 44px; }
+  [data-cg="budget-calc"] .bg-fig-title { font-size: 0.9375rem; font-weight: 700; }
+  [data-cg="budget-calc"] .bg-fig-value { font-size: 0.9375rem; color: var(--color-teal-800); font-weight: 650; }
+  [data-cg="budget-calc"] .bg-fig-body { display: grid; gap: 0.5rem; padding: 0 0.95rem 0.9rem; font-size: 0.9375rem; color: var(--color-ink-700); }
+  [data-cg="budget-calc"] .bg-fills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  [data-cg="budget-calc"] .bg-gaps { margin: 0.4rem 0 0; padding-left: 1.1rem; list-style: disc; font-size: 0.9375rem; color: var(--color-ink-700); }
+  [data-cg="budget-calc"] .link { text-decoration: underline; text-underline-offset: 2px; }
+</style>

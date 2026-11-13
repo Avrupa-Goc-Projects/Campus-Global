@@ -1,0 +1,10 @@
+{
+  "q": "Danışmanlık zorunlu mu?",
+  "a": "Hayır. Öğrenci süreci kendi başına da yürütebilir. Danışmanlık; ülke seçimi, okul listesi, takvim, evrak ve teklif karşılaştırması gibi alanlarda hata riskini azaltmak için tercih edilir.",
+  "scope": [
+    "/rehber/yurtdisi-universite-basvurusu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

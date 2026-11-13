@@ -1,0 +1,10 @@
+{
+  "q": "AP sınavı Türkiye’de yapılıyor mu?",
+  "a": "Evet, iki yolla. AP sınavı yapan bir okulda (kendi okulun ya da seni dışarıdan kabul eden bir okul) ya da College Board’un İstanbul’daki yetkili test merkezinde (Prometric). Test merkezine kayıt ve ödeme doğrudan Prometric üzerinden yapılıyor ve her AP sınavı orada sunulmuyor.",
+  "scope": [
+    "/sinavlar/ap/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

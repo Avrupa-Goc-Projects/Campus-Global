@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da üniversite okumak için YKS gerekli mi?",
+  "a": "İtalyan üniversitesi YKS puanını şart koşmayabilir, ama vize için gerekiyor: İstanbul Başkonsolosluğu’nun lisans vizesi listesi, YKS’ye (TYT ve AYT) başvuru yılında girdiğini gösteren, karekodlu ÖSYM belgesini istiyor. Listede asgari puan yok; bölümün kendi şartı ayrıca olabilir.",
+  "scope": [
+    "/universite/italya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Yatılı lise her öğrenci için uygun mu?",
+  "a": "Hayır. Yatılı lise; bağımsızlık, düzenli yaşam, sosyal uyum ve duygusal olgunluk gerektirir. Akademik olarak güçlü olmak tek başına yeterli değildir; öğrencinin aileden ayrı yaşama hazır olup olmadığı da değerlendirilmelidir.",
+  "scope": [
+    "/lise/yatili-okullar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

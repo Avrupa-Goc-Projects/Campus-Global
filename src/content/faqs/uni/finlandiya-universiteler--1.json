@@ -1,0 +1,10 @@
+{
+  "q": "Finlandiya’da kaç üniversite var?",
+  "a": "Study in Finland’e göre 13 üniversite ve 22 uygulamalı bilimler üniversitesi (UAS) var. İki tür farklı eğitim modeli sunuyor, bu yüzden aynı programı iki türde de aramak mantıklı.",
+  "scope": [
+    "/universite/finlandiya/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

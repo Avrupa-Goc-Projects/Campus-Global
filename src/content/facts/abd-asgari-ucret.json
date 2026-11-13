@@ -1,0 +1,137 @@
+{
+  "topic": "abd-asgari-ucret",
+  "title": "ABD asgari ücret: federal oran ve seçili eyaletler (U.S. Department of Labor)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "federal-hourly",
+      "label": "Federal asgari ücret (saatlik)",
+      "value": "7,25 dolar",
+      "amount": 7.25,
+      "unit": "USD/hour",
+      "validFrom": "24 Temmuz 2009 tarihinden itibaren",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, Questions and Answers About the Minimum Wage",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/faq",
+      "quote": "Under the Fair Labor Standards Act (FLSA), the federal minimum wage for covered nonexempt employees is $7.25 per hour effective July 24, 2009.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "federal-effective-date",
+      "label": "Federal asgari ücretin yürürlük tarihi",
+      "value": "24 Temmuz 2009",
+      "amount": 2009,
+      "unit": "date",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, Questions and Answers About the Minimum Wage",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/faq",
+      "quote": "Under the Fair Labor Standards Act (FLSA), the federal minimum wage for covered nonexempt employees is $7.25 per hour effective July 24, 2009.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "federal-tipped-direct",
+      "label": "Bahşiş alan çalışan: işverenin ödeyebileceği asgari doğrudan ücret (saatlik)",
+      "value": "2,13 dolar",
+      "amount": 2.13,
+      "unit": "USD/hour",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, Questions and Answers About the Minimum Wage",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/faq",
+      "quote": "An employer may pay a tipped employee not less than $2.13 an hour in direct wages if that amount plus the tips received equal at least the federal minimum wage, the employee retains all tips and the employee customarily and regularly receives more than $30 a month in tips.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "california",
+      "label": "California: eyalet asgari ücreti (saatlik)",
+      "value": "16,90 dolar",
+      "amount": 16.9,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "California Basic Minimum Rate (per hour): $16.90",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "new-york-city-area",
+      "label": "New York: New York City, Nassau, Suffolk ve Westchester (saatlik)",
+      "value": "17,00 dolar",
+      "amount": 17,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "New York Basic Minimum Rate (per hour): $17.00 (New York City, Nassau County, Suffolk County, & Westchester County); $16.00 (remainder of the state)",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "new-york-rest",
+      "label": "New York: eyaletin geri kalanı (saatlik)",
+      "value": "16,00 dolar",
+      "amount": 16,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "New York Basic Minimum Rate (per hour): $17.00 (New York City, Nassau County, Suffolk County, & Westchester County); $16.00 (remainder of the state)",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "washington",
+      "label": "Washington: eyalet asgari ücreti (saatlik)",
+      "value": "17,13 dolar",
+      "amount": 17.13,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "Washington Basic Minimum Rate (per hour): $17.13",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "massachusetts",
+      "label": "Massachusetts: eyalet asgari ücreti (saatlik)",
+      "value": "15,00 dolar",
+      "amount": 15,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "Massachusetts Basic Minimum Rate (per hour): $15.00",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "florida",
+      "label": "Florida: eyalet asgari ücreti (saatlik)",
+      "value": "15,00 dolar",
+      "amount": 15,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "Florida Basic Minimum Rate (per hour): $15.00",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "texas",
+      "label": "Texas: eyalet asgari ücreti (saatlik, federal oranı esas alır)",
+      "value": "7,25 dolar",
+      "amount": 7.25,
+      "unit": "USD/hour",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "Texas Basic Minimum Rate (per hour): $7.25",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "florida-formula-start",
+      "label": "Florida: formüle dayalı yıllık güncellemenin başlangıcı",
+      "value": "1 Ocak 2028 tarihinden itibaren",
+      "amount": 2028,
+      "unit": "date",
+      "validFrom": "DOL tablosu 5 Kasım 2026 tarihli (oranın yürürlük tarihi belirtilmemiş)",
+      "sourceName": "U.S. Department of Labor, Wage and Hour Division, State Minimum Wage Laws (sayfa 5 Kasım 2026 tarihli)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "quote": "The Florida minimum wage is scheduled to be updated annually based on a set formula beginning January 1, 2028.",
+      "checked": "2026-11-10"
+    }
+  ]
+}

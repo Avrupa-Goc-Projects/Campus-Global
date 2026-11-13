@@ -1,0 +1,10 @@
+{
+  "q": "Sağlık raporu?",
+  "a": "Bazı ülkelerde sağlık muayenesi, TB testi, sigorta veya aşı belgeleri istenebilir. Bu gereklilikler ülke, süre ve başvuru türüne göre değiştiği için erken kontrol edilmelidir.",
+  "scope": [
+    "/work-and-study/sartlar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

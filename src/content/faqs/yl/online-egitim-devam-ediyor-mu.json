@@ -1,0 +1,10 @@
+{
+  "q": "Online eğitim devam ediyor mu?",
+  "a": "Kuruma göre değişir. Kayıttan önce üniversitenin öğrenci işlerinden eğitim modelini ve sınav takvimini yazılı olarak teyit et.",
+  "scope": [
+    "/yuksek-lisans/rusya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

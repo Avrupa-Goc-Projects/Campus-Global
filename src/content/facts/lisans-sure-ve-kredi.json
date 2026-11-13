@@ -1,0 +1,89 @@
+{
+  "topic": "lisans-sure-ve-kredi",
+  "title": "Lisans (birinci kademe) süre ve kredi aralıkları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "bologna-first-cycle",
+      "label": "Bologna (EHEA) birinci kademe, bachelor: tipik kredi aralığı",
+      "value": "180 ile 240 AKTS",
+      "unit": "ECTS credits",
+      "sourceName": "EHEA, Qualification Frameworks (QF-EHEA)",
+      "sourceUrl": "https://ehea.info/page-qualification-frameworks",
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tr-bachelor",
+      "label": "Türkiye (TYYÇ): lisans süresi ve kredisi",
+      "value": "4 yıl ve 240 AKTS",
+      "unit": "years, ECTS credits",
+      "sourceName": "YÖK Uluslararası İlişkiler Daire Başkanlığı, NQF-HETR (Türkiye Yükseköğretim Yeterlilikler Çerçevesi)",
+      "sourceUrl": "https://uluslararasi.yok.gov.tr/en/page/517",
+      "quote": "6.LEVEL (BACHELOR'S) 4 240",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "de-bachelor-semesters",
+      "label": "Almanya (KMK model yönetmeliği): bachelor için tam zamanlı standart süre",
+      "value": "altı, yedi ya da sekiz yarıyıl",
+      "unit": "semesters",
+      "validFrom": "KMK’nin 21.11.2024 tarihli kararından itibaren",
+      "sourceName": "KMK, Musterrechtsverordnung gemäß Artikel 4 Absätze 1 – 4 Studienakkreditierungsstaatsvertrag (Beschluss vom 21.11.2024), § 3 Absatz 2",
+      "sourceUrl": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2024/2024_11_21-Musterrechtsverordnung.pdf",
+      "quote": "Die Regelstudienzeiten für ein Vollzeitstudium betragen sechs, sieben oder acht Semester bei den Bachelorstudiengängen und vier, drei oder zwei Semester bei den Masterstudiengängen.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tum-bsc-informatics",
+      "label": "TU Münih, Informatics B.Sc.: standart süre ve kredi",
+      "value": "6 yarıyıl ve 180 AKTS",
+      "unit": "semesters, ECTS credits",
+      "sourceName": "TUM, Informatics - Bachelor of Science (B.Sc.)",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
+      "quote": "Standard Duration of Studies 6 semesters (fulltime) Credits 180 ECTS",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "it-laurea",
+      "label": "İtalya, Laurea (birinci kademe): süre ve kredi",
+      "value": "3 yıl ve 180 AKTS",
+      "unit": "years, ECTS credits",
+      "sourceName": "CIMEA, Qualifications of the university system",
+      "sourceUrl": "https://www.cimea.it/EN/pagina-qualifiche-del-sistema-universitario",
+      "quote": "Laurea Classification : Bologna process first cycle qualification/EQF level 6 Access : by the upper secondary school leaving qualification, or a comparable foreign one Workload : 180 ECTS Duration : 3 years",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uk-honours",
+      "label": "Birleşik Krallık: honours lisansı için beklenen çalışma süresi",
+      "value": "üç ya da dört tam zamanlı akademik yıl",
+      "unit": "years",
+      "sourceName": "QAA, The Frameworks for Higher Education Qualifications of UK Degree-Awarding Bodies (2nd edition, February 2024), bölüm 4",
+      "sourceUrl": "https://www.qaa.ac.uk/docs/qaa/quality-code/the-frameworks-for-higher-education-qualifications-of-uk-degree-awarding-bodies-2024.pdf",
+      "quote": "Typically, learning outcomes for these courses would be expected to be achieved on the basis of study equivalent to three or four full-time academic years and lead to qualifications with titles such as Bachelor of Arts, BA (Hons) or Bachelor of Science, BSc (Hons).",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "edinburgh-ma-hons-economics",
+      "label": "Edinburgh Üniversitesi, Economics MA (Hons) (lisans programı): süre",
+      "value": "4 yıl, tam zamanlı",
+      "unit": "years",
+      "validFrom": "2027 girişi için",
+      "sourceName": "University of Edinburgh, Economics MA (Hons) (Undergraduate programmes)",
+      "sourceUrl": "https://www.ed.ac.uk/studying/undergraduate/degrees/index.php?action=programme&code=L100",
+      "quote": "Award MA (Hons) Duration of study 4 years",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "us-bachelor",
+      "label": "ABD (NCES): bachelor için tam zamanlı çalışma süresi",
+      "value": "en az 4 yıl",
+      "unit": "years",
+      "sourceName": "NCES, Condition of Education Glossary (Bachelor’s degree)",
+      "sourceUrl": "https://nces.ed.gov/programs/coe/glossary/",
+      "quote": "A degree granted for the successful completion of a baccalaureate program of studies, usually requiring at least 4 years (or equivalent) of full-time college-level study.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

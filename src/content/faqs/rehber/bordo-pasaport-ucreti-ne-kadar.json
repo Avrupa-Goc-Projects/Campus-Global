@@ -1,0 +1,10 @@
+{
+  "q": "Bordo pasaport ücreti ne kadar?",
+  "a": "Bordo, resmî adıyla umuma mahsus pasaport. Ücreti süreye göre NVİ tablosundaki satırdan çıkıyor; hususi (yeşil) ve hizmet (gri) pasaportlar harçtan muaf. Öğrenci harç muafiyeti ve çıkış harcı için sayfadaki ilgili bölümlere bak.",
+  "scope": [
+    "/rehber/pasaport-ucretleri/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

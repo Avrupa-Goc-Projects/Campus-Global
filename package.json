@@ -1,0 +1,51 @@
+{
+  "name": "campusglobal",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/run-if-exists.mjs scripts/build-redirects.mjs",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:scripts": "node --test \"scripts/**/*.test.mjs\"",
+    "check:seo": "node scripts/run-if-exists.mjs scripts/check-seo.mjs dist && node scripts/run-if-exists.mjs scripts/check-jsonld.mjs dist && node scripts/run-if-exists.mjs scripts/check-links.mjs dist && node scripts/run-if-exists.mjs scripts/check-placeholders.mjs dist && node scripts/run-if-exists.mjs scripts/check-keywords.mjs dist && node scripts/run-if-exists.mjs scripts/check-facts.mjs",
+    "check:facts": "node scripts/check-facts.mjs",
+    "facts:due": "node scripts/facts-due.mjs",
+    "facts:page": "node scripts/facts-page.mjs",
+    "engine": "node scripts/engine/cli.mjs",
+    "engine:smoke": "node scripts/engine/smoke.mjs",
+    "check:links": "node scripts/run-if-exists.mjs scripts/check-links.mjs dist",
+    "verify": "npm run check && npm run test && npm run test:scripts && npm run build && npm run check:seo",
+    "deploy:preview": "zsh preview/deploy.sh",
+    "deploy:prod": "DEPLOY_ENV=production RUN_STRICT=1 npm run verify && wrangler deploy -c wrangler.jsonc",
+    "watch": "node scripts/watch.mjs",
+    "insights": "node scripts/panel/insights.mjs --repo . --dist dist"
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.6",
+    "@astrojs/sitemap": "^3.7.4",
+    "@lucide/astro": "^1.67.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "astro": "^7.4.4",
+    "nodemailer": "10.2.1",
+    "rough-notation": "^0.5.1",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@cloudflare/workers-types": "^5.20261103.1",
+    "esbuild": "0.28.2",
+    "lighthouse": "^13.6.0",
+    "linkedom": "^0.18.15",
+    "lucide-static": "^1.67.0",
+    "satteri": "0.10.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.0",
+    "wrangler": "4.151.1"
+  }
+}

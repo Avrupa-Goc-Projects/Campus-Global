@@ -1,0 +1,10 @@
+{
+  "q": "Çekya üniversitelerine başvuru için ortak bir sistem var mı?",
+  "a": "Study in Czechia’nın anlattığı süreçte başvuru üniversiteye ve programa göre ayrı yapılır ve tarihler kuruma göre değişir. Bu yüzden kısa listendeki her üniversitenin takvimini ayrı ayrı kontrol etmek gerekir.",
+  "scope": [
+    "/universite/cekya/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

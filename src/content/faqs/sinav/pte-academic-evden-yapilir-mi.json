@@ -1,0 +1,10 @@
+{
+  "q": "PTE Academic evden yapılır mı?",
+  "a": "Hayır. Pearson’a göre PTE Academic yalnızca yetkili bir PTE test merkezinde, bilgisayarda yapılıyor; Türkiye’de Pearson’ın listesinde birden fazla şehirde merkez var.",
+  "scope": [
+    "/sinavlar/pte-academic/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

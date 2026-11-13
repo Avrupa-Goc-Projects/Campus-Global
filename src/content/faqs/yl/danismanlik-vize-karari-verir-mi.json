@@ -1,0 +1,10 @@
+{
+  "q": "Danışmanlık vize kararı verir mi?",
+  "a": "Hayır. Vize kararı yetkili makamların değerlendirmesine bağlıdır. Danışmanlık, evrak düzeni ve zaman planı konusunda destek verebilir; hukuki temsil iddiası taşımaz.",
+  "scope": [
+    "/yuksek-lisans/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

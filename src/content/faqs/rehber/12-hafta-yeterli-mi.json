@@ -1,0 +1,10 @@
+{
+  "q": "Dil okulunda 12 hafta yeterli mi?",
+  "a": "Başladığın seviyeye ve hedefine bağlı. Okulların seviye tespit sınavı başlangıç noktanı gösterir; hedefin bir sınav puanıysa ya da bir sonraki seviyeye geçmekse, aradaki farkı haftalık hedeflere bölerek 12 haftanın yetip yetmeyeceğini hesaplayabilirsin. Kısa bir tazeleme için yeterli olabilir, sıfırdan akıcılık için çoğu zaman daha uzun bir süre gerekir.",
+  "scope": [
+    "/rehber/dil-okulu-suresi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

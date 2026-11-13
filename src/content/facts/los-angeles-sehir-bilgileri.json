@@ -1,0 +1,112 @@
+{
+  "topic": "los-angeles-sehir-bilgileri",
+  "title": "Los Angeles şehir bilgileri: nüfus, alan, kira ve toplu taşıma tarifesi",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Los Angeles şehri nüfusu (tahmin)",
+      "value": "3.869.089 kişi",
+      "amount": 3869089,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Los Angeles city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/losangelescitycalifornia/PST045224",
+      "quote": "Population estimates, July 1, 2025, (V2025) 3,869,089",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "county-population-2025",
+      "label": "Los Angeles County nüfusu (tahmin)",
+      "value": "9.694.934 kişi",
+      "amount": 9694934,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Los Angeles County, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/losangelescountycalifornia/PST045224",
+      "quote": "Population estimates, July 1, 2025, (V2025) 9,694,934",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "land-area",
+      "label": "Los Angeles şehri kara alanı",
+      "value": "469,49 mil kare",
+      "amount": 469.49,
+      "unit": "square miles",
+      "validFrom": "2020 sayımı",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Los Angeles city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/losangelescitycalifornia/PST045224",
+      "quote": "Land area in square miles, 2020 469.49",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foreign-born",
+      "label": "Yurt dışında doğanların oranı",
+      "value": "yüzde 35,7",
+      "amount": 35.7,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Los Angeles city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/losangelescitycalifornia/PST045224",
+      "quote": "Foreign-born persons, percent, 2020-2024 35.7%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "non-english-home",
+      "label": "Evde İngilizce dışında bir dil konuşanların oranı (5 yaş ve üstü)",
+      "value": "yüzde 56,4",
+      "amount": 56.4,
+      "unit": "percent",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Los Angeles city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/losangelescitycalifornia/PST045224",
+      "quote": "Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 56.4%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "median-rent",
+      "label": "Şehir genelinde medyan aylık brüt kira (tüm kiracılar, öğrenci konaklaması değil)",
+      "value": "1.933 dolar",
+      "amount": 1933,
+      "unit": "USD/month",
+      "validFrom": "2020-2024 dönemi (American Community Survey)",
+      "sourceName": "U.S. Census Bureau, QuickFacts: Los Angeles city, California",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/losangelescitycalifornia/PST045224",
+      "quote": "Median gross rent, 2020-2024 $1,933",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "metro-fare",
+      "label": "LA Metro tek biniş ücreti",
+      "value": "1,75 dolar",
+      "amount": 1.75,
+      "unit": "USD/ride",
+      "sourceName": "LA Metro, Fares",
+      "sourceUrl": "https://www.metro.net/riding/fares/",
+      "quote": "$1.75 Regular Fare One-Way Ride",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "metro-daily-cap",
+      "label": "LA Metro günlük ücret tavanı",
+      "value": "5 dolar",
+      "amount": 5,
+      "unit": "USD/day",
+      "sourceName": "LA Metro, Fares",
+      "sourceUrl": "https://www.metro.net/riding/fares/",
+      "quote": "Pay for 3 rides in one day. Ride free after that. Never pay more than $5.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "metro-weekly-cap",
+      "label": "LA Metro 7 günlük ücret tavanı",
+      "value": "18 dolar",
+      "amount": 18,
+      "unit": "USD/7 days",
+      "sourceName": "LA Metro, Fares",
+      "sourceUrl": "https://www.metro.net/riding/fares/",
+      "quote": "Ride all week. Never pay more than $18.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

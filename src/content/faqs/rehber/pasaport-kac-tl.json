@@ -1,0 +1,10 @@
+{
+  "q": "Pasaport kaç TL?",
+  "a": "Süreye göre değişiyor. NVİ’nin 2026 tablosunda beş satır var (6 ay, 1 yıl, 2 yıl, 3 yıl ve 3 yıldan uzun) ve toplam, harç ile defter bedelinin toplamı. Güncel tutarlar bu sayfadaki tabloda; ödemeden önce NVİ’nin başvuru ücretleri sayfasından teyit et.",
+  "scope": [
+    "/rehber/pasaport-ucretleri/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

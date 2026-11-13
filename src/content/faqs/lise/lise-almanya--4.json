@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da lise sonrası Studienkolleg gerekir mi?",
+  "a": "Bu durum diploma türü, ders içerikleri, hedef üniversite ve öğrencinin önceki eğitim sistemine göre değişir. Lise seçimi yapılırken üniversite geçiş koşulları baştan kontrol edilmelidir.",
+  "scope": [
+    "/lise/almanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

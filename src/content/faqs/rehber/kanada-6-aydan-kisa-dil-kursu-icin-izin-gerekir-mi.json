@@ -1,0 +1,10 @@
+{
+  "q": "Kanada’da 6 aydan kısa dil kursu için öğrenim izni gerekir mi?",
+  "a": "Hayır, IRCC 6 ay ya da daha kısa süren bir programda öğrenim izni gerekmediğini yazıyor. Türkiye vize gerektiren ülkeler listesinde olduğu için kısa kursa giden bir Türk vatandaşının ziyaretçi vizesi alması gerekeceğini düşünüyoruz; bu bizim çıkarımımız, kurs süresi sınırdaysa IRCC’den ve okuldan yazılı teyit al.",
+  "scope": [
+    "/ulkeler/kanada/vize/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

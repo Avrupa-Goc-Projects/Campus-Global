@@ -1,0 +1,118 @@
+{
+  "topic": "finlandiya-universiteler",
+  "title": "Finlandiya üniversiteleri: sayılar, harçlar ve 2027 başvuru dönemi",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "universities-count",
+      "label": "Üniversite sayısı",
+      "value": "13 üniversite",
+      "amount": 13,
+      "validFrom": "Study in Finland sayfası, 04.06.2026 güncellemesi",
+      "sourceName": "Study in Finland (Opetushallitus / Finnish National Agency for Education), Universities",
+      "sourceUrl": "https://www.studyinfinland.fi/universities",
+      "quote": "Finland has 13 universities and 22 universities of applied sciences (UAS), with over 30,000 international students.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "uas-count",
+      "label": "Uygulamalı bilimler üniversitesi (UAS) sayısı",
+      "value": "22 uygulamalı bilimler üniversitesi",
+      "amount": 22,
+      "validFrom": "Study in Finland sayfası, 04.06.2026 güncellemesi",
+      "sourceName": "Study in Finland (Opetushallitus / Finnish National Agency for Education), Universities",
+      "sourceUrl": "https://www.studyinfinland.fi/universities",
+      "quote": "Finland has 13 universities and 22 universities of applied sciences (UAS), with over 30,000 international students.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "international-students",
+      "label": "Uluslararası öğrenci sayısı",
+      "value": "30.000’den fazla",
+      "amount": 30000,
+      "validFrom": "Study in Finland sayfası, 04.06.2026 güncellemesi",
+      "sourceName": "Study in Finland (Opetushallitus / Finnish National Agency for Education), Universities",
+      "sourceUrl": "https://www.studyinfinland.fi/universities",
+      "quote": "Finland has 13 universities and 22 universities of applied sciences (UAS), with over 30,000 international students.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-programmes",
+      "label": "İngilizce yürütülen lisans ve yüksek lisans programı sayısı",
+      "value": "600’den fazla",
+      "amount": 600,
+      "validFrom": "Study in Finland sayfası, 04.06.2026 güncellemesi",
+      "sourceName": "Study in Finland (Opetushallitus / Finnish National Agency for Education), Universities",
+      "sourceUrl": "https://www.studyinfinland.fi/universities",
+      "quote": "Together the Finnish higher education institutions offer more than 600 English-taught bachelor’s and master’s degree programmes",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-range",
+      "label": "İngilizce lisans ve yüksek lisans için AB/AEA ve İsviçre dışı öğrencilerin yıllık öğrenim ücreti aralığı",
+      "value": "yılda 9.000 ile 20.000 euro",
+      "unit": "EUR/year",
+      "validFrom": "Study in Finland sayfası, 18.09.2026 güncellemesi",
+      "sourceName": "Study in Finland, Fees and Cost of Living",
+      "sourceUrl": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+      "quote": "Tuition fees typically range from €9,000 to €20,000 per year, depending on the university and programme.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "AB/AEA dışı adaylar için başvuru ücreti",
+      "value": "100 euro",
+      "amount": 100,
+      "unit": "EUR",
+      "validFrom": "Study in Finland sayfası, 18.09.2026 güncellemesi",
+      "sourceName": "Study in Finland, Fees and Cost of Living",
+      "sourceUrl": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+      "quote": "Applicants from outside the EU/EEA or Switzerland also need to pay the €100 application fee.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "migri-minimum",
+      "label": "Öğrenci oturum izni için Migri’nin asgari geçim şartı",
+      "value": "ayda 800 euro (yılda 9.600 euro)",
+      "amount": 800,
+      "unit": "EUR/month",
+      "validFrom": "Study in Finland sayfası, 18.09.2026 güncellemesi; güncel tutarı Migri’den teyit et",
+      "sourceName": "Study in Finland, Fees and Cost of Living",
+      "sourceUrl": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+      "quote": "the official minimum requirement set by Finnish Immigration Service Migri is €800 per month (€9,600 per year)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "living-estimate",
+      "label": "Study in Finland’in önerdiği aylık yaşam gideri",
+      "value": "ayda yaklaşık 900-1.200 euro",
+      "unit": "EUR/month",
+      "validFrom": "Study in Finland sayfası, 18.09.2026 güncellemesi",
+      "sourceName": "Study in Finland, Fees and Cost of Living",
+      "sourceUrl": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+      "quote": "we recommend you reserve a bit more money for your living expenses, approximately €900–€1,200 per month, depending on the location",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "joint-application-window-autumn-2027",
+      "label": "İngilizce programlar için ilk ortak başvuru dönemi (2027 güzü girişi)",
+      "value": "7 Ocak 2027 saat 08:00 - 21 Ocak 2027 saat 15:00 (UTC+2)",
+      "validFrom": "Eylül 2027 girişi",
+      "validUntil": "2027-01-21",
+      "sourceName": "Studyinfo (Opintopolku), Application periods",
+      "sourceUrl": "https://opintopolku.fi/konfo/en/sivu/application-periods",
+      "quote": "The application period starts on the 7th of January 2027 at 8 am UTC+2 and ends on the 21nd of January 2027 at 3 pm UTC+2.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "joint-application-results-2027",
+      "label": "İlk ortak başvuru sonuçlarının açıklanma tarihi",
+      "value": "en geç 6 Temmuz 2027",
+      "validFrom": "Eylül 2027 girişi",
+      "sourceName": "Studyinfo (Opintopolku), Application periods",
+      "sourceUrl": "https://opintopolku.fi/konfo/en/sivu/application-periods",
+      "quote": "You will receive the admission results on the 6th of July 2027 at the latest.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

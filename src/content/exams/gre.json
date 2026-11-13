@@ -1,0 +1,10 @@
+{
+  "slug": "gre",
+  "name": "GRE General Test",
+  "officialUrl": "https://www.ets.org/gre.html",
+  "cgOffersCourse": null,
+  "cgOffersMock": null,
+  "relatedLines": [
+    "yl"
+  ]
+}

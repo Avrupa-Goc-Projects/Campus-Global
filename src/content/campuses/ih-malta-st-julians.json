@@ -1,0 +1,21 @@
+{
+  "id": "ih-malta-st-julians",
+  "school": "ih-malta",
+  "country": "malta",
+  "city": "st-julians",
+  "cityName": "St Julian’s",
+  "address": "Triq id-Dragunara, St Julian’s STJ 3141, Malta",
+  "pricesUrl": "https://www.ihmalta.com/en/price-list",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Okul 2027 listesini düşük ve yüksek sezon olarak yayımlıyor. Yüksek sezon 1 Haziran - 31 Ağustos arasıdır; bu aralıkta başlayan kayıt yüksek sezon fiyatından, diğer başlangıçlar düşük sezon fiyatından ücretlendirilir. Tabloda her kurs iki satırda (düşük ve yüksek sezon) verildi. Okul konaklama için ayrı bir sezon tarihi yazmıyor; kursun sezonunu konaklama sütunuyla eşleştirmemiz bizim kabulümüzdür.",
+    "Okul haftalık fiyatı ilk 12 hafta için yazıyor; 13. haftadan itibaren her ek hafta “ek hafta” fiyatından hesaplanır (GE10 110 EUR, GE20 160 EUR, IE30 200 EUR, CI30 500 EUR). Tablonun “13. haftadan itibaren her ek hafta” sütunu bu tutardır ve yalnızca 12. haftadan sonraki her hafta için eklenir; hesaplayıcı bu kuralla hesaplar (örnek: GE20 düşük sezon, 16 hafta = 12 x 200 + 4 x 160 = 3.040 EUR, artı 75 EUR kayıt ücreti). Okul ek haftalar için üst sınır yazmıyor; hesaplayıcı 52 haftaya kadar hesaplar.",
+    "Kayıt (administration) ücreti 75 EUR’dur, geri dönen öğrenciler için ücretsizdir ve toplama eklenir. Konaklama seçersen havalimanı karşılama transferi zorunludur (30 EUR); gidiş transferi okulun listesinde 25 EUR. Belview rezidansında ilk gün alınan, iade edilen 50 EUR hasar depozitosu vardır. Okul rezidans ve aile yanı konaklamasında 2026 sonuna kadar olan geceler için gecelik 1,50 EUR (kişi başı en fazla 22,50 EUR) çevre vergisi aldığını, 1 Ocak 2027’den itibaren almadığını yazıyor.",
+    "Aile yanı yarım pansiyondur (kahvaltı ve akşam yemeği). Diyet ek ücreti (vejetaryen, vegan, glütensiz, helal vb.) haftada 105 EUR, tam pansiyon ek ücreti haftada 70 EUR’dur; toplamda yok. Rezidans ve aile yanı için ekstra gece fiyatları okulun listesinde ayrıca yazıyor.",
+    "Kurs kitabı isteğe bağlıdır (seviye başına 60 EUR; sınıfta kullanılan kopya ücretsiz). Vize belgelerinin incelenmesi 40 EUR, yeniden rezervasyon 50 EUR. Sigorta isteğe bağlıdır: 1-4 hafta için Multirisk ve iptal haftada 21,70 EUR; 5 hafta ve üzeri için Multirisk haftada 20,30 EUR ve iptal sigortası rezervasyon başına 50 EUR. Bunlar toplamda yok. Vize öğrencileri için vize randevu ücreti 150 EUR (tek seferlik).",
+    "Okul 8-52 hafta için ayrıca indirimli “Long-Term Offer” yayımlıyor (kayıt ücreti dahil, yüksek sezon farkı yok): GE20 8 hafta 1.400, 12 hafta 2.100, 16 hafta 2.680, 24 hafta 3.840 EUR; IE30 8 hafta 1.960, 12 hafta 2.940, 16 hafta 3.640, 24 hafta 5.040 EUR. 8 hafta ve üzeri kalışta bu teklifi okuldan iste.",
+    "Tabloya yalnızca grup genel İngilizce kursları alındı. Sınav hazırlık kursları, özel dersler, öğretmen eğitimi, aile ve genç programları, 50+ programları ve okulun sabit fiyatlı uzun kalış paketleri (okul bunları indirimli fiyatla gösteriyor) tabloda yok. GE10 “Lite” kursu haftada 10 ders içerdiği için yarı zamanlı olarak işaretlendi."
+  ]
+}

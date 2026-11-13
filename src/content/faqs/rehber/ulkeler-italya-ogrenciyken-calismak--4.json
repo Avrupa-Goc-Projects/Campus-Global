@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da yüksek lisans yaparken çalışmak oturum izni yenilemesini etkiler mi?",
+  "a": "Dolaylı olarak evet. Yenileme için sınavların geçildiğini gösteren belge istenir: Sapienza ilk yenilemede en az bir, sonrasında en az iki sınav yazıyor; Polimi sınavların her yıl geçilmesini istiyor. Çalışma dersleri aksatırsa yenileme zorlaşır.",
+  "scope": [
+    "/ulkeler/italya/ogrenciyken-calismak/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

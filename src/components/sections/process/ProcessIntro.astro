@@ -1,0 +1,20 @@
+---
+// Process intro: H2, lead and the student/parent tabs (roving tabindex, process.ts).
+interface Props {
+  title: string;
+  lead: string;
+  highlight: boolean;
+  tabs: boolean;
+}
+const { title, lead, highlight, tabs } = Astro.props;
+---
+<div class="how-intro">
+  <h2 id="how-title" class="h2">{highlight ? <span class="hl">{title}</span> : title}</h2>
+  <p class="lead mt-3">{lead}</p>
+  {tabs && (
+    <div class="tabs mt-6" role="tablist" aria-label="Kimin gözünden">
+      <button type="button" class="tab" role="tab" id="tab-student" data-tab="student" aria-selected="true" aria-controls="panel-student">Öğrenciysen</button>
+      <button type="button" class="tab" role="tab" id="tab-parent" data-tab="parent" aria-selected="false" aria-controls="panel-parent" tabindex="-1">Veliysen</button>
+    </div>
+  )}
+</div>

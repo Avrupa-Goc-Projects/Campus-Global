@@ -1,0 +1,10 @@
+{
+  "q": "Newcastle ile Türkiye arasında saat farkı kaç saat?",
+  "a": "Kış saatinde (GMT) Türkiye Newcastle’dan 3 saat ileride, İngiltere yaz saatindeyken (BST) 2 saat. 2027’de saatler 28 Mart’ta ileri, 31 Ekim’de geri alınacak; Türkiye yıl boyu UTC+3’te kalıyor.",
+  "scope": [
+    "/rehber/sehirler/newcastle/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

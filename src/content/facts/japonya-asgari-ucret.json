@@ -1,0 +1,187 @@
+{
+  "topic": "japonya-asgari-ucret",
+  "title": "Japonya: bölgesel saatlik asgari ücretler (2026 mali yılı) ve öğrencinin haftalık çalışma sınırı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "avg-2026",
+      "label": "Japonya: bölgesel asgari ücretlerin ulusal ağırlıklı ortalaması (2026 mali yılı cevabı)",
+      "value": "1.177 yen/saat",
+      "amount": 1177,
+      "unit": "JPY/hour",
+      "validFrom": "2026 mali yılı (令和8年度) cevabı; bölgelere göre 1 Ekim - 2 Aralık 2026 arasında yürürlüğe giriyor",
+      "sourceName": "Japonya Sağlık, Çalışma ve Refah Bakanlığı (MHLW), 令和８年度最低賃金額答申 basın açıklaması (3 Eylül 2026)",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_75950.html",
+      "quote": "改定額の全国加重平均額は1,177円（昨年度1,121円）",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "avg-2025",
+      "label": "Japonya: bir önceki yılın ulusal ağırlıklı ortalaması",
+      "value": "1.121 yen/saat",
+      "amount": 1121,
+      "unit": "JPY/hour",
+      "validFrom": "2025 mali yılı (令和7年度)",
+      "sourceName": "Japonya Sağlık, Çalışma ve Refah Bakanlığı (MHLW), 令和８年度最低賃金額答申 basın açıklaması (3 Eylül 2026)",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_75950.html",
+      "quote": "改定額の全国加重平均額は1,177円（昨年度1,121円）",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "effective-window",
+      "label": "Japonya: 2026 cevabındaki tutarların yürürlüğe giriş aralığı",
+      "value": "1 Ekim - 2 Aralık 2026",
+      "validFrom": "2026 mali yılı",
+      "sourceName": "Japonya Sağlık, Çalışma ve Refah Bakanlığı (MHLW), 令和８年度最低賃金額答申 basın açıklaması (3 Eylül 2026)",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_75950.html",
+      "quote": "令和８年10月１日から令和８年12月２日までの間に順次発効される予定です。",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "range-2026",
+      "label": "Japonya: en düşük bölgesel tutarın en yüksek tutara oranı",
+      "value": "yüzde 84,8",
+      "amount": 84.8,
+      "validFrom": "2026 mali yılı",
+      "sourceName": "Japonya Sağlık, Çalışma ve Refah Bakanlığı (MHLW), 令和８年度最低賃金額答申 basın açıklaması (3 Eylül 2026)",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_75950.html",
+      "quote": "最高額（1,280円）に対する最低額（1,085円）の比率は84.8％",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tokyo",
+      "label": "Japonya, Tokyo: bölgesel asgari ücret, saatlik (MHLW tablosunda kurulun önerdiği tutar, 答申)",
+      "value": "1.280 yen/saat",
+      "amount": 1280,
+      "unit": "JPY/hour",
+      "validFrom": "1 Ekim 2026’dan itibaren",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "東 京 1,280 （ 1,226 ) 54 4.4% 令和8年10月1日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "osaka",
+      "label": "Japonya, Osaka: bölgesel asgari ücret, saatlik (MHLW tablosunda kurulun önerdiği tutar, 答申)",
+      "value": "1.231 yen/saat",
+      "amount": 1231,
+      "unit": "JPY/hour",
+      "validFrom": "1 Ekim 2026’dan itibaren",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "大 阪 1,231 （ 1,177 ) 54 4.6% 令和8年10月1日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "aichi",
+      "label": "Japonya, Aichi (Nagoya): bölgesel asgari ücret, saatlik (MHLW tablosunda kurulun önerdiği tutar, 答申)",
+      "value": "1.195 yen/saat",
+      "amount": 1195,
+      "unit": "JPY/hour",
+      "validFrom": "1 Ekim 2026’dan itibaren",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "愛 知 1,195 （ 1,140 ) 55 4.8% 令和8年10月1日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fukuoka",
+      "label": "Japonya, Fukuoka: bölgesel asgari ücret, saatlik (MHLW tablosunda kurulun önerdiği tutar, 答申)",
+      "value": "1.114 yen/saat",
+      "amount": 1114,
+      "unit": "JPY/hour",
+      "validFrom": "4 Ekim 2026’dan itibaren",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "福 岡 1,114 （ 1,057 ) 57 5.4% 令和8年10月4日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "kyoto",
+      "label": "Japonya, Kyoto: bölgesel asgari ücret, saatlik (MHLW tablosunda kurulun önerdiği tutar, 答申) (yeni tutar)",
+      "value": "1.180 yen/saat",
+      "amount": 1180,
+      "unit": "JPY/hour",
+      "validFrom": "16 Kasım 2026’dan itibaren",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "京 都 1,180 （ 1,122 ) 58 5.2% 令和8年11月16日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "kyoto-before",
+      "label": "Japonya, Kyoto: 16 Kasım 2026’a kadar geçerli (eski) tutar, saatlik",
+      "value": "1.122 yen/saat",
+      "amount": 1122,
+      "unit": "JPY/hour",
+      "validFrom": "16 Kasım 2026’a kadar",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "京 都 1,180 （ 1,122 ) 58 5.2% 令和8年11月16日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "miyazaki",
+      "label": "Japonya, Miyazaki: bölgesel asgari ücret, saatlik (MHLW tablosunda kurulun önerdiği tutar, 答申) (listedeki en düşük tutar)",
+      "value": "1.085 yen/saat",
+      "amount": 1085,
+      "unit": "JPY/hour",
+      "validFrom": "24 Ekim 2026’dan itibaren",
+      "sourceName": "MHLW, 令和8年度 地域別最低賃金 全国一覧 (PDF; bakanlığın bölgesel asgari ücret sayfasından)",
+      "sourceUrl": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+      "quote": "宮 崎 1,085 （ 1,023 ) 62 6.1% 令和8年10月24日",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "permission-needed",
+      "label": "Japonya: gelir getiren iş için “資格外活動許可” (statü dışı faaliyet izni) şartı",
+      "value": "statü dışı faaliyet izni gerekli",
+      "validFrom": "ISA sayfası",
+      "sourceName": "Japonya Adalet Bakanlığı Göçmenlik Hizmetleri Ajansı (ISA), 資格外活動許可について",
+      "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html",
+      "quote": "資格外活動許可とは、現に有している在留資格に属さない収入を伴う事業を運営する活動又は報酬を受ける活動を行おうとする場合に必要な許可です。",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-28-hours",
+      "label": "Japonya: 包括許可 (genel izin) kapsamında haftalık çalışma sınırı",
+      "value": "haftada 28 saat",
+      "unit": "hours/week",
+      "validFrom": "ISA sayfası",
+      "sourceName": "Japonya Adalet Bakanlığı Göçmenlik Hizmetleri Ajansı (ISA), 資格外活動許可について",
+      "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html",
+      "quote": "１週について２８時間以内の収入を伴う事業を運営する活動又は報酬を受ける活動について申請があった場合、上記１の（３）を除くいずれの要件にも適合すると認められるときは、包括的に資格外活動が許可されます。",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-status",
+      "label": "Japonya: genel iznin örnek hak sahipleri",
+      "value": "「留学」 (öğrenci)",
+      "validFrom": "ISA sayfası",
+      "sourceName": "Japonya Adalet Bakanlığı Göçmenlik Hizmetleri Ajansı (ISA), 資格外活動許可について",
+      "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html",
+      "quote": "許可の対象となる方の例： 「留学」の在留資格の方",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "apply-where",
+      "label": "Japonya: iznin başvuru yeri",
+      "value": "ikametgâh bölgesindeki göçmenlik bürosu",
+      "validFrom": "ISA sayfası",
+      "sourceName": "Japonya Adalet Bakanlığı Göçmenlik Hizmetleri Ajansı (ISA), 資格外活動許可について",
+      "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html",
+      "quote": "申請書と必要書類をそろえて、住居地を管轄する地方出入国在留管理官署に申請してください。",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "over-28-internship",
+      "label": "Japonya: 28 saati aşan staj için bireysel izin",
+      "value": "28 saati aşan staj için ayrı (bireysel) izin",
+      "validFrom": "ISA sayfası",
+      "sourceName": "Japonya Adalet Bakanlığı Göçmenlik Hizmetleri Ajansı (ISA), 資格外活動許可について",
+      "sourceUrl": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html",
+      "quote": "留学生が就業体験を目的とするインターンシップに従事するとして週２８時間を超える資格外活動に従事する場合",
+      "checked": "2026-11-12"
+    }
+  ]
+}

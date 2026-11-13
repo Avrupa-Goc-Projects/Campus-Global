@@ -1,0 +1,254 @@
+{
+  "topic": "vu-amsterdam",
+  "title": "Vrije Universiteit Amsterdam: öğrenim harcı, başvuru tarihleri, Türk diploması şartı ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "international-students",
+      "label": "Uluslararası öğrenci sayısı (VU'nun eğitim sayfası; tarih belirtilmemiş)",
+      "value": "6.333 uluslararası öğrenci",
+      "amount": 6333,
+      "validFrom": "sayfa dönemi belirtmiyor",
+      "sourceName": "Vrije Universiteit Amsterdam, Education",
+      "sourceUrl": "https://vu.nl/en/education",
+      "quote": "International students 6.333",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bachelor-programmes",
+      "label": "Lisans programı sayısı (VU'nun eğitim sayfası)",
+      "value": "46 lisans programı",
+      "amount": 46,
+      "sourceName": "Vrije Universiteit Amsterdam, Education",
+      "sourceUrl": "https://vu.nl/en/education",
+      "quote": "Bachelor programmes 46",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "master-programmes",
+      "label": "Master programı sayısı (VU'nun eğitim sayfası)",
+      "value": "100 master programı",
+      "amount": 100,
+      "sourceName": "Vrije Universiteit Amsterdam, Education",
+      "sourceUrl": "https://vu.nl/en/education",
+      "quote": "Masters programmes 100",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "statutory-fee-2027",
+      "label": "Yasal öğrenim harcı (AB/AEA ve koşulları sağlayanlar), tam zamanlı lisans, 2027-2028",
+      "value": "2.771 euro",
+      "amount": 2771,
+      "unit": "EUR/year",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, Tuition fee rates Bachelor's programmes",
+      "sourceUrl": "https://vu.nl/en/education/more-about/tuition-fee-rates-bachelor-s-programmes",
+      "quote": "Full-time, part-time or work-study degree €2.771",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ba-business-2027",
+      "label": "AEA dışı kurumsal öğrenim harcı, International Business Administration lisansı, 2027-2028 (yıllık)",
+      "value": "14.800 euro",
+      "amount": 14800,
+      "unit": "EUR/year",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, Institutional tuition fees Bachelor programmes 2027-2028 (PDF)",
+      "sourceUrl": "https://assets-eu-01.kc-usercontent.com/ff31ad68-341e-015e-fb52-24df7a00ecea/65a2a571-e01b-4394-b07f-b5fb1b710bf0/2027_Instellingscollegegelden_Bachelor_EN.pdf",
+      "quote": "B International Business Administration € 13.730 € 14.800",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ba-computer-science-2027",
+      "label": "AEA dışı kurumsal öğrenim harcı, Computer Science lisansı, 2027-2028 (yıllık)",
+      "value": "20.330 euro",
+      "amount": 20330,
+      "unit": "EUR/year",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, Institutional tuition fees Bachelor programmes 2027-2028 (PDF)",
+      "sourceUrl": "https://assets-eu-01.kc-usercontent.com/ff31ad68-341e-015e-fb52-24df7a00ecea/65a2a571-e01b-4394-b07f-b5fb1b710bf0/2027_Instellingscollegegelden_Bachelor_EN.pdf",
+      "quote": "B Computer Science € 19.270 € 20.330",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ma-finance-2027",
+      "label": "AEA dışı kurumsal öğrenim harcı, Finance master, 2027-2028 (yıllık)",
+      "value": "25.370 euro",
+      "amount": 25370,
+      "unit": "EUR/year",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, Institutional tuition fees Master programmes 2027-2028 (PDF)",
+      "sourceUrl": "https://assets-eu-01.kc-usercontent.com/ff31ad68-341e-015e-fb52-24df7a00ecea/202e5844-17c3-4e46-80a2-b3371ee5bc04/2027_Instellingscollegegelden_Master_EN.pdf",
+      "quote": "M Finance € 22.600 € 25.370",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-ma-computer-science-2027",
+      "label": "AEA dışı kurumsal öğrenim harcı, Computer Science master (ortak derece), 2027-2028 (yıllık)",
+      "value": "24.970 euro",
+      "amount": 24970,
+      "unit": "EUR/year",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, Institutional tuition fees Master programmes 2027-2028 (PDF)",
+      "sourceUrl": "https://assets-eu-01.kc-usercontent.com/ff31ad68-341e-015e-fb52-24df7a00ecea/202e5844-17c3-4e46-80a2-b3371ee5bc04/2027_Instellingscollegegelden_Master_EN.pdf",
+      "quote": "M Computer Science (joint degree) € 23.430 € 24.970",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-open",
+      "label": "Lisans başvurularının açılış tarihi, 2027-2028 akademik yılı",
+      "value": "1 Ekim 2026",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, How do I apply for a Bachelor's programme?",
+      "sourceUrl": "https://vu.nl/en/education/more-about/apply-bachelors-programme",
+      "quote": "Applications for academic year 2027-2028 are possible from 1 October 2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-ba-non-eu",
+      "label": "Lisans başvuru son tarihi, AB/AEA dışı öğrenciler, 2027-2028",
+      "value": "1 Nisan 2027",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, How do I apply for a Bachelor's programme?",
+      "sourceUrl": "https://vu.nl/en/education/more-about/apply-bachelors-programme",
+      "quote": "Non-EU/EEA students: 1 April",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-ba-numerus-fixus",
+      "label": "Lisans başvuru son tarihi, kontenjanlı (numerus fixus) programlar, 2027-2028",
+      "value": "15 Ocak 2027",
+      "validFrom": "2027-2028 akademik yılı",
+      "sourceName": "Vrije Universiteit Amsterdam, How do I apply for a Bachelor's programme?",
+      "sourceUrl": "https://vu.nl/en/education/more-about/apply-bachelors-programme",
+      "quote": "Numerus fixus (limited spots): 15 January",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "enrol-payment-deadline",
+      "label": "Kabulden sonra kaydı harç ödeyerek tamamlama son tarihi (kontenjanlı programlarda daha erken)",
+      "value": "31 Ağustos 2027",
+      "validFrom": "2027 Eylül başlangıcı için",
+      "sourceName": "Vrije Universiteit Amsterdam, How do I apply for a Bachelor's programme?",
+      "sourceUrl": "https://vu.nl/en/education/more-about/apply-bachelors-programme",
+      "quote": "Once you have been admitted to a study programme, you have until 31 August to complete your enrolment by paying the tuition fees.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (Hollanda Krallığı dışında alınmış diploma ile, iade edilmez)",
+      "value": "100 euro",
+      "amount": 100,
+      "sourceName": "Vrije Universiteit Amsterdam, How do I apply for a Bachelor's programme?",
+      "sourceUrl": "https://vu.nl/en/education/more-about/apply-bachelors-programme",
+      "quote": "If you obtained your diploma outside of the Kingdom of the Netherlands we ask you to pay a non-refundable €100 application fee.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ielts",
+      "label": "İngilizce yeterlik: IELTS Academic (Law in Society ve PPE hariç lisans programları)",
+      "value": "IELTS Academic genel 6,5",
+      "sourceName": "Vrije Universiteit Amsterdam, Language proficiency requirements",
+      "sourceUrl": "https://vu.nl/en/education/more-about/meeting-language-proficiency-requirements",
+      "quote": "IELTS (academic): 6.5 overall",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-regular-lise",
+      "label": "Türkiye lise diploması (normal Lise Diplomasi) için VU'nun şartı",
+      "value": "normal Lise Diplomasi ile en az 1 yıllık üniversite kredisi gerekiyor",
+      "sourceName": "Vrije Universiteit Amsterdam, List of diplomas per country",
+      "sourceUrl": "https://vu.nl/en/education/more-about/list-of-diplomas-per-country",
+      "quote": "If you have obtained a regular Lise Diplomasi, you must have obtained at least 1 year of credits in academic education at an internationally recognised university.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-lise-ap",
+      "label": "Türkiye lise diploması + AP sınavları için VU'nun şartı",
+      "value": "son iki yılda %80 genel not ortalaması ve en az 4 AP sınavında 3, 4 ya da 5",
+      "sourceName": "Vrije Universiteit Amsterdam, List of diplomas per country",
+      "sourceUrl": "https://vu.nl/en/education/more-about/list-of-diplomas-per-country",
+      "quote": "Lise Diplomasi with a cumulative GPA of 80% in the final two years + at least 4 College Board AP Exam Scores* of 3, 4 or 5.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "housing-vu-range",
+      "label": "VU'nun kendi konaklama seçeneklerinde aylık kira aralığı ve ortalaması",
+      "value": "560-1.300 euro, ortalama 750 euro",
+      "unit": "EUR/month",
+      "sourceName": "Vrije Universiteit Amsterdam, Student housing in Amsterdam",
+      "sourceUrl": "https://vu.nl/en/education/more-about/looking-for-accommodation-in-amsterdam",
+      "quote": "Housing prices via VU Amsterdam vary from €560 to €1,300 per month, but the average rent for VU housing is €750 per month.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "housing-private-from",
+      "label": "Özel piyasada aylık kira (VU'nun tahmini, başlangıç)",
+      "value": "yaklaşık 900 euro'dan başlıyor",
+      "amount": 900,
+      "unit": "EUR/month",
+      "sourceName": "Vrije Universiteit Amsterdam, Student housing in Amsterdam",
+      "sourceUrl": "https://vu.nl/en/education/more-about/looking-for-accommodation-in-amsterdam",
+      "quote": "rental prices on the private market are high, often starting at around €900 per month",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-monthly-means",
+      "label": "Oturum izni için aylık asgari geçim kanıtı (IND, VU'nun vize sayfasında)",
+      "value": "aylık 1.200 euro",
+      "amount": 1200,
+      "unit": "EUR/month",
+      "validFrom": "1.1.2026 itibarıyla",
+      "sourceName": "Vrije Universiteit Amsterdam, Visa and residence permit",
+      "sourceUrl": "https://vu.nl/en/education/more-about/visa-and-residence-permit",
+      "quote": "the current monthly minimum for living expenses is €1200 (as of 1/1/26, subject to change)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-documents-deadline",
+      "label": "Eylül başlangıcı için oturum izni belgelerinin yüklenme son tarihi",
+      "value": "1 Haziran 2027",
+      "validFrom": "Eylül başlangıcı için",
+      "sourceName": "Vrije Universiteit Amsterdam, Visa and residence permit",
+      "sourceUrl": "https://vu.nl/en/education/more-about/visa-and-residence-permit",
+      "quote": "The required documents must be uploaded before 1 June when starting in September",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "176. sırada (eşit sıra)",
+      "sourceName": "Times Higher Education, Vrije Universiteit Amsterdam profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/vrije-universiteit-amsterdam",
+      "quote": "World University Rankings 2027 =176th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-psychology-2026",
+      "label": "THE konu sıralaması 2026, psikoloji",
+      "value": "31. sırada",
+      "sourceName": "Times Higher Education, Vrije Universiteit Amsterdam profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/vrije-universiteit-amsterdam",
+      "quote": "Psychology 2026 31st",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-medical-2026",
+      "label": "THE konu sıralaması 2026, tıp ve sağlık",
+      "value": "101-125 aralığında",
+      "sourceName": "Times Higher Education, Vrije Universiteit Amsterdam profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/vrije-universiteit-amsterdam",
+      "quote": "Medical and Health 2026 101-125th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-business-2026",
+      "label": "THE konu sıralaması 2026, işletme ve iktisat",
+      "value": "126-150 aralığında",
+      "sourceName": "Times Higher Education, Vrije Universiteit Amsterdam profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/vrije-universiteit-amsterdam",
+      "quote": "Business and Economics 2026 126-150th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "ÇAP yapanlara iki diploma verilir mi?",
+  "a": "Evet, iki programı da bitirirsen. Yönetmeliğe göre ikinci anadal diploması ancak öğrenci birinci anadalından mezun olursa veriliyor; yandal ise diploma değil, yalnızca başarı belgesi.",
+  "scope": [
+    "/rehber/cap-nedir/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

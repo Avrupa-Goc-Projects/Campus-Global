@@ -1,0 +1,10 @@
+{
+  "q": "İş değişikliği yapılabilir mi?",
+  "a": "Sponsor onayı olmadan iş değişikliği yapmak risklidir. İşveren, adres ve görev değişikliği sponsor süreciyle yönetilmelidir.",
+  "scope": [
+    "/work-and-travel/is-alanlari/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

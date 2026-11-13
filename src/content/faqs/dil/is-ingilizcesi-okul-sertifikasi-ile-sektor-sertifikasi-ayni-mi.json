@@ -1,0 +1,10 @@
+{
+  "q": "İş İngilizcesi okul sertifikası ile sektör sertifikasyonu aynı mı?",
+  "a": "Hayır. Okul sertifikası kursu tamamladığını gösteren okul belgesidir; sektör sertifikasyonu ise ayrı bir değerlendirmeye dayanır. Kursa başlamadan önce sonunda hangi belgeyi alacağını okuldan yazılı netleştir.",
+  "scope": [
+    "/dil-okullari/kurslar/is-ingilizcesi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

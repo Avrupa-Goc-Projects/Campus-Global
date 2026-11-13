@@ -1,0 +1,10 @@
+{
+  "q": "Çekya’da üniversite gerçekten ücretsiz mi?",
+  "a": "Devlet üniversitelerinde Çekçe yürütülen programlarda öğrenim ücreti alınmaz ve bu uyruğa bağlı değildir. Başvuru ücreti ve standart süreyi aşma gibi ek kalemler olabilir. İngilizce programlar ise genellikle ücretlidir.",
+  "scope": [
+    "/universite/cekya/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

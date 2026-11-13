@@ -1,0 +1,10 @@
+{
+  "q": "Kanada dil okulu bütçesine hangi resmî ücretler eklenir?",
+  "a": "Türkiye vatandaşları Kanada’ya giriş için ziyaretçi vizesine (temporary resident visa) ihtiyaç duyar. IRCC’nin ücret listesine göre ziyaretçi vizesi kişi başı 100 Kanada doları, biyometri kişi başı 85 Kanada doları. Programın 6 aydan uzun sürüyorsa öğrenim izni (study permit) gerekir ve ücret listesinde bunun için 150 Kanada doları yazıyor.",
+  "scope": [
+    "/dil-okullari/kanada/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

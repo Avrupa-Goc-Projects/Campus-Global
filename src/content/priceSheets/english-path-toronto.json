@@ -1,0 +1,179 @@
+{
+  "campus": "english-path-toronto",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP Toronto sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti",
+      "amount": 175
+    }
+  ],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 85 CAD, 5-11 hafta 170 CAD, 12-24 hafta 250 CAD; Super-intensive için 4 haftaya kadar 170 CAD, 5-11 hafta 240 CAD; yarı zamanlı kurslar için 70 CAD",
+    "Konaklama yerleştirme ücreti (konaklama alırsan, iade edilmez): aile yanı 250 CAD, yalnızca Dream House 200 CAD, yalnızca Casa 280 CAD",
+    "Sigorta (zorunlu; EP’den almak isteğe bağlı): 16-64 yaş haftada 21 CAD, 65 yaş ve üzeri haftada 46 CAD",
+    "Banka havalesi ücreti: Türkiye’den ödemede 80 CAD, diğer tüm ülkelerden 35 CAD (TransferMate ile ödemede alınmıyor)",
+    "18 yaş altı için vasilik mektubu (zorunlu): 125 CAD"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı, tek kişilik oda, yemeksiz (self-catering), düşük sezon (Eylül - 25 Nisan)",
+      "perWeek": 340
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, kahvaltı dahil (bed & breakfast), düşük sezon (Eylül - 25 Nisan)",
+      "perWeek": 350
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, yarım pansiyon, düşük sezon (Eylül - 25 Nisan)",
+      "perWeek": 360
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, tam pansiyon, düşük sezon (Eylül - 25 Nisan)",
+      "perWeek": 390
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, yarım pansiyon (iki öğrenci birlikte), düşük sezon (Eylül - 25 Nisan)",
+      "perWeek": 312
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, tam pansiyon (iki öğrenci birlikte), düşük sezon (Eylül - 25 Nisan)",
+      "perWeek": 336
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, yemeksiz (self-catering), yüksek sezon (26 Nisan - 5 Eylül)",
+      "perWeek": 370
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, kahvaltı dahil (bed & breakfast), yüksek sezon (26 Nisan - 5 Eylül)",
+      "perWeek": 380
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, yarım pansiyon, yüksek sezon (26 Nisan - 5 Eylül)",
+      "perWeek": 390
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, tam pansiyon, yüksek sezon (26 Nisan - 5 Eylül)",
+      "perWeek": 420
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, yarım pansiyon (iki öğrenci birlikte), yüksek sezon (26 Nisan - 5 Eylül)",
+      "perWeek": 336
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, tam pansiyon (iki öğrenci birlikte), yüksek sezon (26 Nisan - 5 Eylül)",
+      "perWeek": 360
+    },
+    {
+      "type": "Dream House Village, tek kişilik oda, ortak banyo",
+      "perWeek": 465,
+      "weeksMin": 4,
+      "weeksMax": 4
+    },
+    {
+      "type": "Dream House Village, tek kişilik oda, ortak banyo",
+      "perWeek": 440,
+      "weeksMin": 5
+    },
+    {
+      "type": "Dream House Village, tek kişilik oda, yarı özel banyo (en fazla iki kişi paylaşır)",
+      "perWeek": 515,
+      "weeksMin": 4,
+      "weeksMax": 4
+    },
+    {
+      "type": "Dream House Village, tek kişilik oda, yarı özel banyo (en fazla iki kişi paylaşır)",
+      "perWeek": 490,
+      "weeksMin": 5
+    },
+    {
+      "type": "Dream House Yorkville, tek kişilik oda, özel banyo",
+      "perWeek": 615,
+      "weeksMin": 4,
+      "weeksMax": 4
+    },
+    {
+      "type": "Dream House Yorkville, tek kişilik oda, özel banyo",
+      "perWeek": 590,
+      "weeksMin": 5
+    }
+  ],
+  "courses": [
+    {
+      "course": "Classic Morning (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 6,
+          "pricePerWeek": 430
+        },
+        {
+          "weeksMin": 7,
+          "weeksMax": 12,
+          "pricePerWeek": 420
+        },
+        {
+          "weeksMin": 13,
+          "weeksMax": 24,
+          "pricePerWeek": 410
+        }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning (haftada 25 ders, Skill dersi dahil, 09:00-13:45)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 6,
+          "pricePerWeek": 480
+        },
+        {
+          "weeksMin": 7,
+          "weeksMax": 12,
+          "pricePerWeek": 470
+        },
+        {
+          "weeksMin": 13,
+          "weeksMax": 24,
+          "pricePerWeek": 460
+        }
+      ]
+    },
+    {
+      "course": "Classic Afternoon (haftada 20 ders, 14:00-17:15)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 6,
+          "pricePerWeek": 410
+        },
+        {
+          "weeksMin": 7,
+          "weeksMax": 12,
+          "pricePerWeek": 400
+        },
+        {
+          "weeksMin": 13,
+          "weeksMax": 24,
+          "pricePerWeek": 390
+        }
+      ]
+    },
+    {
+      "course": "Super-intensive (haftada 40 ders, 09:00-17:15; yalnızca 1-12 hafta)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 6,
+          "pricePerWeek": 840
+        },
+        {
+          "weeksMin": 7,
+          "weeksMax": 12,
+          "pricePerWeek": 820
+        }
+      ]
+    }
+  ]
+}

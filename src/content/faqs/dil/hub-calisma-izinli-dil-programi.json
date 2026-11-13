@@ -1,0 +1,10 @@
+{
+  "q": "Çalışma izinli dil programları var mı?",
+  "a": "Bazı ülkelerde çalışma izinli programlar bulunur. Hakkın pasaporta, kurs süresine ve güncel düzenlemelere göre değişir; ülke bazında bilgilendiririz, garanti vermeyiz.",
+  "scope": [
+    "/dil-okullari/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

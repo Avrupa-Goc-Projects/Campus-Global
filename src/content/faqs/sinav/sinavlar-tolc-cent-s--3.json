@@ -1,0 +1,10 @@
+{
+  "q": "TOLC sınavı ne zaman yapılıyor, nasıl başvurulur?",
+  "a": "Tarihler tür, üniversite ve dönem bazında CISIA portalında ilan edilir. Başvuru için CISIA öğrenci alanında hesap açıp sınav türünü, formatı, yeri ve tarihi seçersin, sonra ücreti ödersin. CEnT-S yıl içindeki makro dönemlerde yapılır ve her dönemde bir kez girilebilir.",
+  "scope": [
+    "/sinavlar/tolc-cent-s/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

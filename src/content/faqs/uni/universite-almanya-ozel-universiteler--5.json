@@ -1,0 +1,10 @@
+{
+  "q": "Özel üniversite öğrenci vizesinde fark yaratır mı?",
+  "a": "Vize kararını konsolosluk verir; üniversitenin özel ya da devlet olmasının sonucu nasıl etkileyeceği konusunda garanti veremeyiz. Her iki durumda da kabul belgesi ve mali kanıt istenir; güncel belge listesini başvuracağın temsilcilikten kontrol et.",
+  "scope": [
+    "/universite/almanya/ozel-universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

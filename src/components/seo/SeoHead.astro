@@ -1,0 +1,42 @@
+---
+// The AG head set (plan 6.3, R 02 section 1.1). No hreflang (single language).
+// Preview builds force noindex; the canonical still points at the production host.
+import JsonLd from './JsonLd.astro';
+import { site } from '@/data/site';
+import { isProd } from '@/lib/placeholder';
+import { assertSeo, canonical, ogImageUrl, prodRobots, robotsContent, type PageSeo } from '@/lib/seo';
+import { buildGraph } from '@/lib/jsonld';
+
+interface Props {
+  seo: PageSeo;
+  /** Verified office slugs for Organization.department (home page only). */
+  departments?: string[];
+  /** Gap keys recorded while rendering this page (preview only, read by check-placeholders.mjs). */
+  gaps?: string[];
+}
+
+const { seo, departments = [], gaps = [] } = Astro.props;
+assertSeo(seo);
+
+const selfCanonical = seo.canonical !== false;
+const url = selfCanonical ? canonical(seo.path) : null;
+const ogUrl = url ?? canonical('/');
+const graph = buildGraph(seo, { departments, extra: seo.jsonld });
+const gapList = [...new Set([...(seo.dataGaps ?? []), ...gaps])].sort();
+---
+
+<title>{seo.title}</title>
+<meta name="description" content={seo.description} />
+{url && <link rel="canonical" href={url} />}
+<meta name="robots" content={robotsContent(seo, isProd)} />
+<meta property="og:type" content={seo.type ?? 'website'} />
+<meta property="og:locale" content={site.locale} />
+<meta property="og:site_name" content={site.name} />
+<meta property="og:title" content={seo.title} />
+<meta property="og:description" content={seo.description} />
+<meta property="og:url" content={ogUrl} />
+<meta property="og:image" content={ogImageUrl(seo)} />
+<meta name="twitter:card" content="summary_large_image" />
+{!isProd && <meta name="cg-prod-robots" content={prodRobots(seo)} />}
+{!isProd && gapList.length > 0 && <meta name="cg-gaps" content={gapList.join(',')} />}
+<JsonLd graph={graph} />

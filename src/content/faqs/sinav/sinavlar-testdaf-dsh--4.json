@@ -1,0 +1,10 @@
+{
+  "q": "TestDaF sınav ücreti ne kadar?",
+  "a": "RO-DT’ye göre TestDaF ücretlidir ve tutarı sınavı yürüten g.a.s.t. belirler. Güncel ücret kayıt sırasında resmî kayıt sayfasında görünür; kayıttan önce oradan kontrol et. DSH ücretini ise sınavı yapan üniversite ya da Studienkolleg belirler.",
+  "scope": [
+    "/sinavlar/testdaf-dsh/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

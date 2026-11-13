@@ -1,0 +1,165 @@
+{
+  "topic": "ylsy-1416-burslari",
+  "title": "YLSY (1416 Bursları): son çağrılar, koşullar ve ödemeler",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "call-2025-dates",
+      "label": "2025 çağrısı: başvuru tarihleri",
+      "value": "19 Aralık 2025 - 9 Ocak 2026",
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı; kılavuz bitişi 30 Aralık 2025 olarak yazıyordu, YYEGM 30.12.2025 tarihli duyuruyla başvuru süresini 9 Ocak 2026 saat 17.00’ye uzattı",
+      "sourceName": "MEB YYEGM, 2025 Yılı 1416 Bursları Başvuru İşlemleri Süre Uzatımı (duyuru, 30.12.2025); açılış tarihi için 2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/www/2025-yili-1416-burslari-basvuru-islemleri-sure-uzatimi/icerik/1109/tr",
+      "quote": "Adaylardan alınan talepler doğrultusunda ödeme ve başvuru işlemlerine ilişkin sürenin 9 Ocak 2026 tarihine kadar uzatılması uygun görülmüştür. Adaylar ödeme işlemlerini 9 Ocak 2026 saat 16.00, başvuru işlemlerini ise 9 Ocak 2026 saat 17.00'ye kadar yapabilirler.",
+      "checked": "2026-11-10",
+      "stale": ["19-30 Aralık 2025"]
+    },
+    {
+      "key": "call-2025-fee",
+      "label": "2025 çağrısı: başvuru/seçme ücreti",
+      "value": "580 TL",
+      "amount": 580,
+      "unit": "TRY",
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB YYEGM, 2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2025_12/18135846_1416burslaribasvuruvetercihkilavuzu.pdf",
+      "quote": "Başvuru/Seçme Ücreti: 580 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-quota",
+      "label": "2025 çağrısı: toplam kontenjan",
+      "value": "811 kontenjan",
+      "amount": 811,
+      "unit": "quota",
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB, “2025 Yılı 1416 Bursları” kapsamında 811 öğrenci yurt dışına gönderilecek (haber, 18 Aralık 2025)",
+      "sourceUrl": "https://www.meb.gov.tr/2025-yili-1416-burslari-kapsaminda-811-ogrenci-lisansustu-ogrenim-icin-yurt-disina-gonderilecek/haber/39325/tr",
+      "quote": "Burs için 21 farklı kamu kurumu adına 125; Millî Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi ve Polis Akademisi dâhil 72 yükseköğretim kurumu adına 673 ve Millî Eğitim Bakanlığı adına 13 kontenjan olmak üzere toplam 811 kontenjan ayrıldı.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-countries",
+      "label": "2025 çağrısı: öğrenim görülebilecek ülke sayısı",
+      "value": "45 farklı ülke",
+      "amount": 45,
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB, “2025 Yılı 1416 Bursları” kapsamında 811 öğrenci yurt dışına gönderilecek (haber, 18 Aralık 2025)",
+      "sourceUrl": "https://www.meb.gov.tr/2025-yili-1416-burslari-kapsaminda-811-ogrenci-lisansustu-ogrenim-icin-yurt-disina-gonderilecek/haber/39325/tr",
+      "quote": "Bursiyer olmaya hak kazanacak adaylar 45 farklı ülkede öğrenim görebilecek.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-ales-min",
+      "label": "2025 çağrısı: en düşük ALES puanı",
+      "value": "en az 75 puan",
+      "amount": 75,
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB, “2025 Yılı 1416 Bursları” kapsamında 811 öğrenci yurt dışına gönderilecek (haber, 18 Aralık 2025)",
+      "sourceUrl": "https://www.meb.gov.tr/2025-yili-1416-burslari-kapsaminda-811-ogrenci-lisansustu-ogrenim-icin-yurt-disina-gonderilecek/haber/39325/tr",
+      "quote": "son 5 yıl içinde ALES'ten en az 75 puan alan",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-ales-years",
+      "label": "2025 çağrısı: geçerli ALES sınav yılları",
+      "value": "2021, 2022, 2023, 2024 ve 2025 yıllarındaki ALES sonuçları",
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB YYEGM, 2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2025_12/18135846_1416burslaribasvuruvetercihkilavuzu.pdf",
+      "quote": "Başvurularda 2021, 2022, 2023, 2024 ve 2025 yıllarında yapılan Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı (ALES) sonuçları geçerlidir.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-gpa-min",
+      "label": "2025 çağrısı: en düşük lisans not ortalaması",
+      "value": "4 üzerinden 2,50 (100 üzerinden 65)",
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB, “2025 Yılı 1416 Bursları” kapsamında 811 öğrenci yurt dışına gönderilecek (haber, 18 Aralık 2025)",
+      "sourceUrl": "https://www.meb.gov.tr/2025-yili-1416-burslari-kapsaminda-811-ogrenci-lisansustu-ogrenim-icin-yurt-disina-gonderilecek/haber/39325/tr",
+      "quote": "lisans öğrenimi ile ilgili genel akademik not ortalaması 4 üzerinden 2.50, 100 üzerinden 65 veya daha yukarı olan",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-birth-year-master",
+      "label": "2025 çağrısı: doğum yılı şartı, yüksek lisans (ve yüksek lisans + doktora) alanları",
+      "value": "1995 ve sonrası",
+      "amount": 1995,
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB YYEGM, 2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2025_12/18135846_1416burslaribasvuruvetercihkilavuzu.pdf",
+      "quote": "Tablo 1 ve 2’de “Tamamlanacak Öğrenim Seviyesi” sütununda “Yüksek Lisans” ile “Yüksek Lisans ve Doktora” yazılı alanlar için 1995 ve daha sonraki yıllarda, “Sadece Doktora” yazılı alanlar için 1992 ve daha sonraki yıllarda doğmuş olmak",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2025-birth-year-phd",
+      "label": "2025 çağrısı: doğum yılı şartı, yalnızca doktora alanları",
+      "value": "1992 ve sonrası",
+      "amount": 1992,
+      "validFrom": "2025 Yılı 1416 Bursları çağrısı",
+      "sourceName": "MEB YYEGM, 2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2025_12/18135846_1416burslaribasvuruvetercihkilavuzu.pdf",
+      "quote": "Tablo 1 ve 2’de “Tamamlanacak Öğrenim Seviyesi” sütununda “Yüksek Lisans” ile “Yüksek Lisans ve Doktora” yazılı alanlar için 1995 ve daha sonraki yıllarda, “Sadece Doktora” yazılı alanlar için 1992 ve daha sonraki yıllarda doğmuş olmak",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "service-multiplier",
+      "label": "Yurt dışı öğrenimde mecburi hizmet süresi",
+      "value": "öğrenim süresinin iki katı",
+      "validFrom": "2025 kılavuzunun 1.8 maddesi",
+      "sourceName": "MEB YYEGM, 2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2025_12/18135846_1416burslaribasvuruvetercihkilavuzu.pdf",
+      "quote": "Yurt dışında öğrenim gören öğrenciler okul ödemeleri ve/veya aylık burs ödemelerinin yapıldığı öğrenim sürelerinin iki katı kadar, mecburi hizmetle yükümlüdür.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "domestic-stipend-graduate",
+      "label": "Yurt içi dil öğrenimi sırasında aylık burs, lisansüstü",
+      "value": "8.000 TL",
+      "amount": 8000,
+      "unit": "TRY/month",
+      "validFrom": "yayımını izleyen aybaşından itibaren (Tebliğ madde 21; Resmî Gazete 30 Eylül 2026)",
+      "sourceName": "Resmî Gazete, 30 Eylül 2026, Sayı 33386: 1416 Sayılı Kanun ve Buna Bağlı Yönetmelik Uyarınca Yurt Dışında Lisans ve Lisansüstü Öğrenim Gören Öğrencilere Yapılacak Ödemeler Hakkında Tebliğ, madde 6",
+      "sourceUrl": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260930-3.htm",
+      "quote": "Resmî burslu öğrencilere ödenecek yurt içi aylık burs miktarı; lisans öğrencileri için 4.000 TL, lisansüstü öğrencileri için 8.000 TL’dir.",
+      "checked": "2026-11-10",
+      "stale": [
+        "4.650 TL"
+      ]
+    },
+    {
+      "key": "call-2024-dates",
+      "label": "2024 çağrısı: başvuru tarihleri",
+      "value": "23-31 Aralık 2024",
+      "validFrom": "2024 YLSY çağrısı",
+      "sourceName": "MEB YYEGM, 2024 YLSY Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2024_12/20105818_ek12024ylsybasvuruvetercihkilavuzu.pdf",
+      "quote": "Başvuru Tarihleri: 23 – 31 Aralık 2024 (Başvurular 31 Aralık 2024 tarihinde saat 17.00’de sona erecektir.)",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2024-fee",
+      "label": "2024 çağrısı: başvuru/seçme ücreti",
+      "value": "390 TL",
+      "amount": 390,
+      "unit": "TRY",
+      "validFrom": "2024 YLSY çağrısı",
+      "sourceName": "MEB YYEGM, 2024 YLSY Başvuru ve Tercih Kılavuzu",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2024_12/20105818_ek12024ylsybasvuruvetercihkilavuzu.pdf",
+      "quote": "Başvuru/Seçme Ücreti: 390 TL (Ücret ödeme işlemleri 31 Aralık 2024 tarihinde saat 16.00’da sona erecektir.)",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "call-2024-quota",
+      "label": "2024 çağrısı: toplam kontenjan",
+      "value": "668 kontenjan",
+      "amount": 668,
+      "unit": "quota",
+      "validFrom": "2024 YLSY çağrısı",
+      "sourceName": "MEB YYEGM, 2024 YLSY Başvuru ve Tercih Kılavuzu (kurum kontenjanları tablosu)",
+      "sourceUrl": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2024_12/20105818_ek12024ylsybasvuruvetercihkilavuzu.pdf",
+      "quote": "Genel Toplam 668",
+      "checked": "2026-11-10"
+    }
+  ]
+}

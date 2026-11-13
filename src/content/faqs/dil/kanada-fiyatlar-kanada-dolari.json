@@ -1,0 +1,10 @@
+{
+  "q": "Kanada dil okulu fiyatlarını TL bütçesine nasıl çevirmeliyim?",
+  "a": "Kanada’daki okullar fiyatlarını Kanada doları ile verir ve vize ücretleri de Kanada doları cinsindendir. Bütçeyi kurarken teklifteki fiyatın geçerlilik tarihine ve ödemenin hangi para biriminde alınacağına bak. Ödeme tarihleri ile kur arasındaki farka pay bırakmak, özellikle uzun kurslarda sürpriz yaşamamanı sağlar.",
+  "scope": [
+    "/dil-okullari/kanada/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

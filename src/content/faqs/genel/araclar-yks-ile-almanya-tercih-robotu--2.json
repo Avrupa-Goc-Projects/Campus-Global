@@ -1,0 +1,10 @@
+{
+  "q": "Robotun gösterdiği NC karşılığı resmî notum mu?",
+  "a": "Hayır. Robottaki NC karşılığı, YKS puanını Alman not ölçeğine kabaca yerleştiren bir ön tahmindir. Resmî dönüşüm lise diploma notundan, KMK kararındaki modifiye Bayern formülüyle yapılır; bunu uni-assist ya da üniversite belirler. Diploma notunun karşılığını Almanya NC hesaplama aracında görebilirsin.",
+  "scope": [
+    "/araclar/yks-ile-almanya-tercih-robotu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

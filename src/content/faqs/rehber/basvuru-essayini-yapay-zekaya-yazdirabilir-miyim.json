@@ -1,0 +1,10 @@
+{
+  "q": "Başvuru essay’ini yapay zekâya yazdırabilir miyim?",
+  "a": "Yazdırma; kuralı üniversite koyuyor ve bazıları açıkça yasaklıyor. TUM, ChatGPT gibi araçlarla başvuru belgesi hazırlamanın kabul edilmediğini, belgeleri bunun için denetlediğini ve tespit halinde başvurunun reddedileceğini yazıyor; UC de cevapların tek başına senin tarafından yazılmasını istiyor. Hedef okulun kuralını oku, emin değilsen kendi cümlelerinle yaz.",
+  "scope": [
+    "/rehber/essay-nedir/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

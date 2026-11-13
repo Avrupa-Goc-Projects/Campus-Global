@@ -1,0 +1,62 @@
+{
+  "campus": "english-path-londra",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP London sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 50 }],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 45 GBP, 5-11 hafta 85 GBP, 12-23 hafta 130 GBP, 24 hafta ve üzeri 175 GBP; Super-intensive için 4 haftaya kadar 85 GBP, 5-11 hafta 175 GBP",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 45 GBP",
+    "Banka havalesi ücreti: Türkiye’den ödemede 45 GBP, diğer tüm ülkelerden 25 GBP (TransferMate ile ödemede alınmıyor)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (Standard), tek kişilik oda, kahvaltı dahil", "perWeek": 270 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, yarım pansiyon", "perWeek": 305 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, kahvaltı dahil (iki öğrenci birlikte)", "perWeek": 260 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, yarım pansiyon (iki öğrenci birlikte)", "perWeek": 290 },
+    { "type": "Öğrenci yurdu Studio 1, tek kişilik stüdyo (okula yaklaşık 45 dk)", "perWeek": 540, "weeksMin": 2, "weeksMax": 4 },
+    { "type": "Öğrenci yurdu Studio 1, tek kişilik stüdyo (okula yaklaşık 45 dk)", "perWeek": 500, "weeksMin": 5 },
+    { "type": "Öğrenci yurdu Studio 2, tek kişilik stüdyo (okula yaklaşık 20 dk)", "perWeek": 760, "weeksMin": 2, "weeksMax": 4 },
+    { "type": "Öğrenci yurdu Studio 2, tek kişilik stüdyo (okula yaklaşık 20 dk)", "perWeek": 625, "weeksMin": 5 },
+    { "type": "Öğrenci yurdu Ensuite 1, tek kişilik en suite oda (okula yaklaşık 45 dk)", "perWeek": 525, "weeksMin": 2, "weeksMax": 4 },
+    { "type": "Öğrenci yurdu Ensuite 1, tek kişilik en suite oda (okula yaklaşık 45 dk)", "perWeek": 480, "weeksMin": 5 }
+  ],
+  "courses": [
+    {
+      "course": "Classic Morning (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 405 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 365 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 325 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning (haftada 27 ders, Skill dersi dahil, 09:00-13:30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 450 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 410 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 380 }
+      ]
+    },
+    {
+      "course": "Classic Afternoon (haftada 20 ders, 13:45-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 300 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 280 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 255 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Afternoon (haftada 25 ders, Skill dersi dahil, 12:30-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 350 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 300 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 275 }
+      ]
+    },
+    {
+      "course": "Super-intensive (haftada 40 ders, 09:00-17:00; yalnızca 1-11 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 510 }]
+    }
+  ]
+}

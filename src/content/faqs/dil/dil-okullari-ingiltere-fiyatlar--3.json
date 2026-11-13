@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da dil okulunun ulaşım maliyeti ne kadar olur?",
+  "a": "Transport for London, pay as you go kullanım için günlük ve haftalık tavan uyguluyor. Kasım 2026’da yetişkin tarifesiyle 1-2. bölge haftalık tavanı £44,70 olarak yazılıyor. Gerçek tutar yaşadığın ve okula gittiğin bölgelere bağlı.",
+  "scope": [
+    "/dil-okullari/ingiltere/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

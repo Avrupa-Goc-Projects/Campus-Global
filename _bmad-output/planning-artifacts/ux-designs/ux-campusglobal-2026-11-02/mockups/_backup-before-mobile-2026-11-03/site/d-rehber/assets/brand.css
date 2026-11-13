@@ -1,0 +1,122 @@
+/*
+  D · Rehber, brand layer (2026-11-02). Loaded after site.css; nothing in site.css is edited.
+  This is direction B · Küp's logo-as-system, copied and adapted (geometry measured from the logo cube):
+  hexagon half-width = 0.923 x half-height, so every diagonal uses rise/run 0.5418 (about 28.5 degrees);
+  containers miss their upper-right corner like the logo does and the charcoal dot (#434041) marks it.
+  Colors are D's own tokens (same palette as B). Motion respects prefers-reduced-motion: static fallback.
+*/
+:root { --hex: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+
+/* ---------- Hexagon badges where D shows numbers, hexagon bullet on eyebrows ---------- */
+.eyebrow::before { width: 13px; height: 14px; border-radius: 0; background: var(--teal-400); clip-path: var(--hex); }
+.stage-btn .n { width: 36px; height: 39px; border-radius: 0; clip-path: var(--hex); }
+.dd-stages .num { width: 28px; height: 30px; border-radius: 0; clip-path: var(--hex); }
+.step .n { width: 44px; height: 48px; justify-self: center; border-radius: 0; clip-path: var(--hex); }
+.card .num { display: grid; place-items: center; width: 38px; height: 41px; justify-self: start; border-radius: 0; clip-path: var(--hex); background: var(--teal-100); color: var(--ink-950); font-size: 0.8125rem; transition: background .2s; }
+.card:hover .num { background: var(--teal-400); }
+
+/* ---------- Hero: the photo is seen through the logo's open corner (B's hero-mark geometry) ---------- */
+.hero-media { aspect-ratio: 554 / 525; width: 100%; }
+.hero-mark { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; display: block; }
+.hero .hero-photo { position: absolute; left: 50%; top: 28.571%; width: 41.65%; height: 47.62%; aspect-ratio: auto; border-radius: 0; overflow: visible; box-shadow: none; background: none; z-index: 1; }
+.hero .hero-photo img { clip-path: polygon(0 50%, 100% 0, 100% 100%); }
+.hero .hero-photo .photo-tag { top: auto; bottom: -6px; right: 4px; font-size: 0.6875rem; padding: 2px 9px; z-index: 2; }
+.hm-piece, .hm-dot { transform-box: fill-box; transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: no-preference) {
+  .hm-piece { animation: hm-in .95s cubic-bezier(.16, .84, .24, 1) both; animation-delay: var(--d, 0s); }
+  .hm-dot { animation: hm-dot .8s cubic-bezier(.34, 1.56, .64, 1) .95s both; }
+  .hero .hero-photo { --dx: 40px; --dy: 0px; --sc: 1.05; animation: hm-in .95s cubic-bezier(.16, .84, .24, 1) .18s both; }
+}
+@keyframes hm-in { from { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)) scale(var(--sc, 1)); } to { opacity: 1; transform: none; } }
+@keyframes hm-dot { from { opacity: 0; transform: translateY(-90px); } 55% { opacity: 1; } to { opacity: 1; transform: none; } }
+.hero .float-card { z-index: 4; }
+.hero .facet.f2 { right: auto; left: 22%; bottom: -8px; }
+@media (max-width: 559px) { .hero .float-card { left: 0; bottom: 14px; max-width: 168px; padding: 10px 12px; gap: 10px; } .hero .float-card .ico { width: 36px; height: 36px; border-radius: 12px; } }
+
+/* ---------- Logo assembly: one piece per stage / step, the dot lands last (once) ---------- */
+.stage-mark { flex: none; width: 40px; height: auto; margin-left: auto; overflow: visible; }
+.stage-mark .slots * { fill: none; stroke: var(--ink-300); stroke-width: 4.5; stroke-dasharray: 11 9; }
+.stage-mark .p1 { fill: var(--teal-400); }
+.stage-mark .p2 { fill: var(--teal-500); }
+.stage-mark .p3 { fill: #F61E00; }
+.stage-mark .p4 { fill: #FF4A33; }
+.stage-mark .p5 { fill: var(--teal-200); }
+.stage-mark .pd { fill: var(--charcoal); }
+.stage-mark .pc { transform-box: fill-box; transform-origin: 50% 50%; }
+.stage-mark.stage-done { filter: drop-shadow(0 0 8px rgb(3 214 186 / 40%)); }
+.stage-mark .is-new { transition: opacity .55s ease, transform .75s cubic-bezier(.16, .84, .24, 1); transition-delay: calc(var(--i, 0) * 200ms + 120ms); }
+.js .stage-list:not(.is-in) .is-new, .js .steps:not(.is-in) .is-new { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)); }
+.stage-btn { position: relative; }
+.stage-btn > span:nth-child(2) { min-width: 0; }
+.step .stage-mark { position: absolute; right: 0; top: 0; width: 44px; margin: 0; }
+.step > div { padding-right: 56px; }
+@media (prefers-reduced-motion: reduce) {
+  .js .stage-list:not(.is-in) .is-new, .js .steps:not(.is-in) .is-new { opacity: 1; transform: none; }
+  .stage-mark .is-new { transition: none; }
+}
+
+/* ---------- Zigzag edge: the dark lead band meets the page in logo-slope teeth (B's .edge-top, as a mask) ---------- */
+.lead {
+  --edge-w: 48px; --edge-h: 13px; margin-top: calc(var(--edge-h) * -1);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 13' preserveAspectRatio='none'%3E%3Cpath d='M0 0L24 13L48 0V13H0Z'/%3E%3C/svg%3E") 50% 0 / var(--edge-w) var(--edge-h) repeat-x, linear-gradient(#000 0 0) 0 var(--edge-h) / 100% calc(100% - var(--edge-h)) no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 13' preserveAspectRatio='none'%3E%3Cpath d='M0 0L24 13L48 0V13H0Z'/%3E%3C/svg%3E") 50% 0 / var(--edge-w) var(--edge-h) repeat-x, linear-gradient(#000 0 0) 0 var(--edge-h) / 100% calc(100% - var(--edge-h)) no-repeat;
+}
+.lead > .wrap { padding-top: var(--edge-h); }
+@media (min-width: 1024px) { .lead { --edge-w: 96px; --edge-h: 26px; } }
+
+/* ---------- Destination tiles and country links: flag on the top face of a logo-proportioned cube ---------- */
+.flagcube { --s: 28px; position: relative; display: block; width: calc(var(--s) * 1.846); height: calc(var(--s) * 2); transition: transform .3s cubic-bezier(.16, .84, .24, 1), filter .3s ease; }
+.flagcube > span { position: absolute; display: block; width: var(--s); height: var(--s); }
+.flagcube__left { left: 0; top: calc(var(--s) * .5); background: var(--teal-500); transform-origin: 0 0; transform: matrix(.923, .5, 0, 1, 0, 0); }
+.flagcube__right { left: calc(var(--s) * .923); top: var(--s); background: var(--teal-700); transform-origin: 0 0; transform: matrix(.923, -.5, 0, 1, 0, 0); }
+.flagcube__top { left: calc(var(--s) * .423); top: 0; overflow: hidden; transform-origin: 50% 50%; transform: scale(1.3054, .7071) rotate(-45deg); }
+.flagcube .fi { position: absolute; inset: 0; width: 100%; height: 100%; line-height: 1; border-radius: 0; background-size: cover; outline: 1px solid rgb(255 255 255 / 35%); outline-offset: -1px; }
+.flagcube.fi { background: none; border: 0; border-radius: 0; box-shadow: none; flex: none; }
+.flagcube.fi::before { content: none; }
+.tile .tile-flag.flagcube { --s: 30px; left: 16px; bottom: -26px; width: calc(var(--s) * 1.846); height: calc(var(--s) * 2); filter: drop-shadow(0 6px 8px rgb(4 26 36 / 22%)); }
+.tile:hover .tile-flag.flagcube { transform: translateY(-5px); filter: drop-shadow(0 10px 12px rgb(3 214 186 / 30%)); }
+.countries .flagcube.fi { --s: 15px; width: calc(var(--s) * 1.846); height: calc(var(--s) * 2); margin-right: 2px; }
+.countries a:hover .flagcube.fi { transform: translateY(-3px); }
+.phero-flag.flagcube { --s: 34px; position: absolute; left: 20px; bottom: -26px; z-index: 3; filter: drop-shadow(0 8px 10px rgb(3 214 186 / 28%)); }
+@media (prefers-reduced-motion: no-preference) { .phero-flag.flagcube { animation: hm-in .95s cubic-bezier(.16, .84, .24, 1) .7s both; --dx: -30px; --dy: -26px; } }
+
+/* ---------- Facet-shaped image masks (clip-path works everywhere) ---------- */
+.tile-img { clip-path: polygon(0 0, calc(100% - 56px) 0, 100% 30px, 100% 100%, 0 100%); }
+.tile-top::after { content: ""; position: absolute; top: 5px; right: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--charcoal); pointer-events: none; z-index: 3; }
+.phero-frame { position: relative; min-width: 0; }
+.phero-frame::before { content: ""; position: absolute; z-index: 2; left: -14px; top: 14%; width: 23px; height: 25px; background: var(--teal-400); clip-path: polygon(100% 0, 0 50%, 100% 100%); pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) { .phero-frame::before { animation: float 7s ease-in-out infinite; } }
+.phero-photo { overflow: hidden; }
+
+/* ---------- Bevel corners and the dot in the open corner (Chrome 139+ corner-shape; plain D corners elsewhere) ---------- */
+@supports (corner-shape: bevel) {
+  .card, .fact, .tool, .more-card, .guide, .svc-card, .story, .ocard, .form-card, .cb, .res {
+    --bx: 44px; --by: 24px; --rr: var(--r-lg); position: relative;
+    border-radius: var(--rr) var(--bx) var(--rr) var(--rr) / var(--rr) var(--by) var(--rr) var(--rr); corner-shape: round bevel round round;
+  }
+  .fact, .svc-card { --rr: var(--r-md); }
+  .form-card { --rr: var(--r-xl); --bx: 56px; --by: 30px; }
+  .res { --rr: 14px; --bx: 30px; --by: 16px; }
+  .card::before, .fact::before, .tool::before, .more-card::before, .guide::before, .svc-card::before, .story::before, .ocard::before, .form-card::before, .cb::before, .res::before, .finder-wrap::after, .stage-wrap::after, .phero-frame::after {
+    content: ""; position: absolute; top: 3px; right: 3px; width: 10px; height: 10px; border-radius: 50%; background: var(--charcoal); pointer-events: none; z-index: 2;
+  }
+  .form-card::before { top: 5px; right: 5px; width: 12px; height: 12px; }
+  .lead .form-card::before, .cb::before { background: #fff; }
+  .res::before { top: 2px; right: 2px; width: 7px; height: 7px; }
+  /* Quiet cards show the dot when the card is hovered or focused (always on touch) */
+  .card::before, .fact::before, .guide::before, .svc-card::before, .ocard::before, .res::before { opacity: 0; transform: translate(8px, -10px) scale(.3); transition: transform .38s cubic-bezier(.34, 1.56, .64, 1), opacity .2s ease; }
+  .card:hover::before, .fact:hover::before, .guide:hover::before, .svc-card:hover::before, .ocard:hover::before, .res:hover::before,
+  .card:focus-within::before, .guide:focus-visible::before { opacity: 1; transform: none; }
+  @media (hover: none) { .card::before, .fact::before, .guide::before, .svc-card::before, .ocard::before, .res::before { opacity: 1; transform: none; } }
+
+  .finder { border-radius: var(--r-xl) 56px var(--r-xl) var(--r-xl) / var(--r-xl) 30px var(--r-xl) var(--r-xl); corner-shape: round bevel round round; }
+  .finder-wrap::after { top: 5px; right: 5px; width: 12px; height: 12px; }
+  @media (min-width: 720px) { .finder-wrap::after { right: 5px; } }
+  .stage-panel { border-radius: 32px 64px 32px 32px / 32px 34px 32px 32px; corner-shape: round bevel round round; }
+  .stage-wrap { position: relative; min-width: 0; }
+  .stage-wrap::after { top: 6px; right: 6px; width: 13px; height: 13px; }
+  .phero-photo { border-radius: 32px 64px 32px 32px / 32px 34px 32px 32px; corner-shape: round bevel round round; }
+  @media (min-width: 960px) { .phero-photo { border-radius: 32px 64px 32px 90px / 32px 34px 32px 90px; corner-shape: round bevel round round; } }
+  .phero-frame::after { top: 6px; right: 6px; width: 13px; height: 13px; }
+}
+.stage-wrap { min-width: 0; }

@@ -1,0 +1,184 @@
+# Campus Global on a self-managed server. Run from this folder (deploy/), with deploy/.env filled in:
+#   docker compose --profile full up -d          Caddy + app + builder; Caddy owns 80/443 and serves the static release
+#   docker compose --profile app-only up -d      app + builder, app on 127.0.0.1:${APP_PORT}; your nginx/Apache serves
+#                                                the static files (config/nginx-site.conf or apache-site.conf)
+#   docker compose --profile tools run --rm build-once   builds a release into ${CG_HOME}/web/releases by hand
+#                                                (first install, release.sh); afterwards the builder service does it
+#                                                for every panel edit
+# The app never writes the repo or web/: it reads both (read-only mounts) and queues jobs in the SQLite database;
+# the builder service (server/builder.mjs) runs them one at a time, commits, builds with every check and releases.
+# Host folders (mounted at the SAME paths inside the containers, so paths in logs and in the generated
+# configs are identical inside and outside Docker; this file's parent folder `..` is ${CG_HOME}/repo):
+#   ${CG_HOME}/repo     this repository (unzipped release package)
+#   ${CG_HOME}/web      releases/<ts>/ and the `current` symlink (the whole folder is mounted, so a switched
+#                       symlink is seen at once; Caddy needs only a reload, the app a restart)
+#   ${CG_HOME}/data     SQLite database, encrypted backups, e-mail dry-run files
+#   ${CG_HOME}/keys     backup-public.pem (the owner's PUBLIC key only)
+name: campusglobal
+
+x-git-safe: &git-safe
+  # git refuses a repository owned by another user id; the repo is chowned to 1000 (README), this is the fallback.
+  GIT_CONFIG_COUNT: "1"
+  GIT_CONFIG_KEY_0: safe.directory
+  GIT_CONFIG_VALUE_0: ${CG_HOME}/repo
+
+x-app: &app
+  # node:24.17.0-bookworm-slim plus poppler-utils (pdftotext for the figure watcher) and git (panel history, builder
+  # commits), built from app.Dockerfile.
+  image: campusglobal-app:24.17.0-poppler-git
+  build:
+    context: .
+    dockerfile: app.Dockerfile
+  init: true
+  restart: unless-stopped
+  user: "1000:1000"
+  working_dir: ${CG_HOME}
+  command: ["node", "${CG_HOME}/web/current/app/app.mjs"]
+  env_file: .env
+  environment:
+    APP_HOST: 0.0.0.0
+    APP_PORT: "8787"
+    DATA_DIR: ${CG_HOME}/data
+    # Requests reach the app through Caddy (full) or through Docker's port proxy from the host web
+    # server (app-only); both arrive from the Docker bridge network.
+    TRUSTED_PROXIES: 127.0.0.1,::1,172.16.0.0/12,192.168.0.0/16,10.0.0.0/8
+    CLIENT_IP_HEADER: x-forwarded-for
+    # Panel content editor: reads the repo and the releases; edits go to the builder as jobs.
+    REPO_DIR: ${CG_HOME}/repo
+    WEB_HOME: ${CG_HOME}/web
+    # Content engine ("Yapay zekâ ile yazı"): the ledger lives in data/ (the app changes its operational settings);
+    # the Gemini key is deliberately empty here. Only the builder gets it (from .env), never the app.
+    ENGINE_DB: ${CG_HOME}/data/engine.db
+    GEMINI_API_KEY: ""
+    <<: *git-safe
+  volumes:
+    - ..:${CG_HOME}/repo:ro
+    - ${CG_HOME}/web:${CG_HOME}/web:ro
+    - ${CG_HOME}/data:${CG_HOME}/data
+    - ${CG_HOME}/keys:${CG_HOME}/keys:ro
+  mem_limit: 256m
+  healthcheck:
+    test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+    interval: 30s
+    timeout: 5s
+    retries: 3
+    start_period: 10s
+
+services:
+  app:
+    <<: *app
+    profiles: [full]
+
+  app-local:
+    <<: *app
+    profiles: [app-only]
+    ports:
+      - "127.0.0.1:${APP_PORT:-8787}:8787"
+
+  caddy:
+    image: caddy:2.11.1-alpine
+    profiles: [full]
+    restart: unless-stopped
+    depends_on: [app]
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    environment:
+      CG_HOME: ${CG_HOME}
+      SITE_ADDRESS: ${SITE_ADDRESS}
+      WWW_ADDRESS: ${WWW_ADDRESS}
+      CANONICAL_ORIGIN: ${CANONICAL_ORIGIN}
+      ACME_EMAIL: ${ACME_EMAIL}
+      PANEL_BASIC_USER: ${PANEL_BASIC_USER}
+      PANEL_BASIC_HASH: ${PANEL_BASIC_HASH}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ${CG_HOME}/web:${CG_HOME}/web:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    mem_limit: 256m
+
+  # The builder service (panel v2): owns every write to the repo and to web/. Runs the panel's jobs one at a time:
+  # commit (author = panel user), production build with every check (server/ops/build-site.mjs), release; a red
+  # build is reverted and the old release stays live. Same image as the app (git included).
+  builder:
+    image: campusglobal-app:24.17.0-poppler-git
+    build:
+      context: .
+      dockerfile: app.Dockerfile
+    profiles: [full, app-only]
+    init: true
+    restart: unless-stopped
+    user: "1000:1000"
+    working_dir: ${CG_HOME}/repo
+    command: ["node", "server/builder.mjs"]
+    env_file: .env
+    environment: &build-env
+      CG_HOME: ${CG_HOME}
+      DATA_DIR: ${CG_HOME}/data
+      REPO_DIR: ${CG_HOME}/repo
+      WEB_HOME: ${CG_HOME}/web
+      HOME: /tmp
+      npm_config_cache: ${CG_HOME}/repo/.npm-cache
+      ASTRO_TELEMETRY_DISABLED: "1"
+      # JavaScript heap of every build step. Measured 2026-11-13 in Docker with a 2-CPU limit:
+      # the Astro build uses about 0.4 GB of heap at the peak, the checks less; 768 MB leaves room for more pages.
+      # A larger heap does not make the build faster, it only lets garbage pile up before it is collected. The whole
+      # build (Astro + every check + release) peaks at 0.8-0.95 GB of process memory, `npm ci` (only when
+      # package-lock.json changed) at about 0.9 GB; so both containers get 1.2 GB, file cache included. A build
+      # step killed for memory (SIGKILL) fails like a red check: the live release stays; raise the limit.
+      NODE_OPTIONS: --max-old-space-size=768
+      # Content engine ledger, shared with the app. GEMINI_API_KEY comes from .env (env_file) into the builder only;
+      # the builder hands it to the engine steps that call Gemini and strips it from every other child process.
+      ENGINE_DB: ${CG_HOME}/data/engine.db
+      # Build-time values that end up in the public pages (never secrets).
+      PUBLIC_TURNSTILE_SITE_KEY: ${PUBLIC_TURNSTILE_SITE_KEY:-}
+      PUBLIC_GA_ID: ${PUBLIC_GA_ID:-}
+      <<: *git-safe
+    volumes:
+      - ..:${CG_HOME}/repo
+      - ${CG_HOME}/web:${CG_HOME}/web
+      - ${CG_HOME}/data:${CG_HOME}/data
+    mem_limit: ${BUILDER_MEM_LIMIT:-1200m}
+
+  # One-off build by hand (first install, release.sh). Do not run it while a panel job is building.
+  build-once:
+    image: campusglobal-app:24.17.0-poppler-git
+    build:
+      context: .
+      dockerfile: app.Dockerfile
+    profiles: [tools]
+    init: true
+    user: "1000:1000"
+    working_dir: ${CG_HOME}/repo
+    environment: *build-env
+    command: ["node", "server/ops/build-site.mjs", "--home", "${CG_HOME}/web"]
+    volumes:
+      - ..:${CG_HOME}/repo
+      - ${CG_HOME}/web:${CG_HOME}/web
+    mem_limit: ${BUILD_MEM_LIMIT:-1200m}
+
+  # One-off maintenance commands with the app's settings (backup, restore, rollback, install check):
+  #   docker compose --profile tools run --rm ops node server/ops/backup.mjs now
+  ops:
+    image: node:24.17.0-bookworm-slim
+    profiles: [tools]
+    init: true
+    user: "1000:1000"
+    working_dir: /repo
+    env_file: .env
+    environment:
+      CG_HOME: ${CG_HOME}
+      DATA_DIR: ${CG_HOME}/data
+      HOME: /tmp
+      GEMINI_API_KEY: ""
+    volumes:
+      - ..:/repo:ro
+      - ${CG_HOME}/web:${CG_HOME}/web
+      - ${CG_HOME}/data:${CG_HOME}/data
+      - ${CG_HOME}/keys:${CG_HOME}/keys:ro
+
+volumes:
+  caddy_data:
+  caddy_config:

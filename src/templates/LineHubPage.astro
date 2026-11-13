@@ -1,0 +1,112 @@
+---
+// Content-clusters plan 6.2: an optional Markdown body renders after TopicCards via <ProseBody>
+// (sourced long-form copy, "Son güncelleme" and Kaynaklar); pages without a body are unchanged.
+// Line hub template (T02, T03H, T10H, T11H), plan 9.1 / R 01 section 3.2. Fixed section order:
+// Breadcrumbs > Hero(inner, rings) > Facts > SubChooser + QuestionForm >
+// DestinationGrid > Process(basic) > CostTable > Faq > RelatedCards > LeadForm.
+// Mock variant (work-travel/overview): a hub without destinations shows its spec TopicCards in the
+// destinations slot; a hub with both (yaz-okulu, sertifika, work-and-study) shows the topics after the
+// tiles, since they carry the mergedFrom anchors. Every block is optional and renders only with data. JSON-LD (CollectionPage,
+// ItemList of the visible tiles, Service, FAQPage) comes from buildPageModel().
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import VideoWall from '@/components/sections/VideoWall.astro';
+import { videoGapsFor, videosFor } from '@/data/videoStories';
+import SubChooser from '@/components/sections/SubChooser.astro';
+import DestinationGrid from '@/components/sections/DestinationGrid.astro';
+import Process from '@/components/sections/Process.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import TopicCards from '@/components/blocks/TopicCards.astro';
+import ProseBody from '@/components/blocks/ProseBody.astro';
+import { isProd } from '@/lib/placeholder';
+import PageMap, { type PageMapItem } from '@/components/blocks/PageMap.astro';
+import CostTable from '@/components/blocks/CostTable.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { buildPageModel, chooserOptions, gapPrefix, type PageEntry, type RelatedInput } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+const m = await buildPageModel(Astro.props.entry);
+const { data, sections: s, heads } = m;
+// Student videos right under the hero (2026-11-05): explicit list, else the line's own on its hub
+// and on pages about the videos' country.
+const videos = videosFor({ ids: s.videos, line: data.line, country: data.country, isHub: data.template === 'T02', path: data.path });
+const where = `page ${data.path}`;
+const gk = gapPrefix(data.path);
+// Facts may link to a section of this page (uni hub, 2026-11-05: the summary doubles as a page map);
+// a link whose section does not render here (tiles or every cost row gated) is dropped.
+const rendered = new Set([
+  ...(s.chooser ? ['#yolunu-sec'] : []),
+  ...(m.tiles.length > 0 ? ['#ulkeler'] : []),
+  ...(s.process ? ['#nasil-calisiyoruz'] : []),
+  ...(s.costs && (!isProd || s.costs.rows.some((r) => !r.gap)) ? ['#cost-title'] : []),
+  ...(s.topics && heads.topics ? ['#spec-title'] : []),
+]);
+// A fact with value "{tiles}" is the number of country tiles this build renders (counts are computed
+// at build time); with no tile it becomes a gap (chip on preview, dropped in production).
+const facts = s.facts?.map((f) =>
+  f.value !== '{tiles}' ? f : m.tiles.length > 0 ? { label: f.label, value: String(m.tiles.length), href: f.href, title: f.title } : { ...f, value: '', gap: f.gap ?? 'ülke sayısı' },
+).map((f) => (f.href && !rendered.has(f.href) ? { ...f, href: undefined } : f));
+const linkedFacts = s.facts ?? [];
+// When every fact links to a section, the row becomes the page map (PageMap, user 2026-11-05): each
+// card previews its section with that section's own data, in the facts' (page) order. A fact's
+// `title` is the card title in the line's own words; cards whose section does not render here are
+// left out, and with fewer than two cards left the plain facts row stays.
+const options = chooserOptions(s, where);
+const mapCard = (f: { href?: string; title?: string }): PageMapItem | null => {
+  const href = f.href;
+  if (!href || !rendered.has(href)) return null;
+  if (href === '#yolunu-sec' && options.length) return { href, title: f.title ?? 'Seçenekler', count: options.length, kind: 'list', values: options.map((o) => o.name) };
+  if (href === '#ulkeler' && m.tiles.length) return { href, title: f.title ?? 'Ülkeler', count: m.tiles.length, kind: 'flags', values: m.tiles.map((t) => ({ flag: t.flag, name: t.name })) };
+  if (href === '#nasil-calisiyoruz' && s.process) return { href, title: f.title ?? 'Adımlar', count: s.process.steps.length, kind: 'steps', values: s.process.steps.map((st) => st.label) };
+  if (href === '#cost-title' && s.costs) return { href, title: f.title ?? 'Bütçe kalemleri', count: s.costs.rows.length, kind: 'list', values: s.costs.rows.map((r) => r.label) };
+  if (href === '#spec-title' && s.topics) return { href, title: f.title ?? 'Rehberler', count: s.topics.items.length, kind: 'list', values: s.topics.items.map((t) => t.title) };
+  return null;
+};
+const mapCards = linkedFacts.length > 0 && linkedFacts.every((f) => f.href)
+  ? linkedFacts.map(mapCard).filter((c): c is PageMapItem => c !== null)
+  : [];
+const mapItems = mapCards.length >= 2 ? mapCards : [];
+// The chooser's "more" line may point at the tile grid (#ulkeler). Production hides tiles until the
+// client confirms the lines (Q5), so drop a line whose in-page target does not render.
+const chooserMore = s.chooser?.more && (m.tiles.length > 0 || !s.chooser.more.includes('href="#ulkeler"')) ? s.chooser.more : undefined;
+---
+<BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" line={data.line} flag={m.flag} countryName={m.country} pill={data.pill} h1={data.h1} lead={data.lead} trust={m.trust} railTitle={s.hero?.railTitle} micro={s.hero?.micro} stories={m.stories} facts={facts} />
+  <VideoWall videos={videos} gaps={videoGapsFor(data.path)} />
+  {facts && heads.facts && (mapItems.length > 0
+    ? <PageMap items={mapItems} title={heads.facts.title} lead={heads.facts.lead} />
+    : <Facts items={facts} title={heads.facts.title} lead={heads.facts.lead} gapKey={`facts.${gk}`} />)}
+  {s.chooser && heads.chooser && (
+    <SubChooser
+      qid={s.chooser.qid}
+      title={heads.chooser.title}
+      lead={heads.chooser.lead}
+      question={s.chooser.question}
+      more={chooserMore}
+      options={options}
+      program={data.line}
+      country={m.country}
+      template={data.template}
+      storiesButton={m.stories.length > 0}
+    />
+  )}
+  {m.tileInput.length > 0 && <DestinationGrid tiles={m.tileInput} title={heads.destinations?.title} lead={heads.destinations?.lead} />}
+  {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
+  <ProseBody entry={m.entry} />
+  {s.process && <Process variant={s.process.variant} steps={s.process.steps} title={heads.process?.title} lead={heads.process?.lead} />}
+  {s.costs && heads.costs && (
+    <CostTable title={heads.costs.title} lead={heads.costs.lead} cardTitle={s.costs.title} rows={s.costs.rows} footnote={s.costs.footnote} icon={s.costs.icon} updated={data.updatedDate} gapKey={`cost.${gk}`} />
+  )}
+  <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} art={!(s.chooser && heads.chooser)} />
+  <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
+  <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />
+</BaseLayout>

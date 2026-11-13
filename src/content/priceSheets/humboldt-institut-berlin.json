@@ -1,0 +1,45 @@
+{
+  "campus": "humboldt-institut-berlin",
+  "validFrom": "2027-01-03",
+  "validUntil": "2028-03-20",
+  "source": "Humboldt-Institut, German Courses for Adults 2027 (Dates and fees, 09/2026), Berlin-Mitte: PDF sayfa 2 (Intensive, birebir ve yarı zamanlı kurslar)",
+  "extraFees": [],
+  "accommodation": [],
+  "courses": [
+    {
+      "course": "Intensive 30, konaklamasız (haftada 30 ders, 2 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 9, "pricePerWeek": 395 },
+        { "weeksMin": 10, "weeksMax": 52, "pricePerWeek": 360 }
+      ]
+    },
+    {
+      "course": "Intensive 30, öğrenci yurdu ve tam pansiyon paketi (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 9, "pricePerWeek": 1235 },
+        { "weeksMin": 10, "weeksMax": 52, "pricePerWeek": 995 }
+      ]
+    },
+    {
+      "course": "Intensive 30, aile yanı ve yarım pansiyon paketi (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 9, "pricePerWeek": 960 },
+        { "weeksMin": 10, "weeksMax": 52, "pricePerWeek": 890 }
+      ]
+    },
+    {
+      "course": "Akşam kursu Evening 6 (haftada 6 ders, konaklamasız, 6 hafta ve üzeri)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 6, "weeksMax": 52, "pricePerWeek": 84 }
+      ]
+    },
+    {
+      "course": "Cumartesi kursu Saturday 5 (haftada 5 ders, konaklamasız, 6 hafta ve üzeri)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 6, "weeksMax": 52, "pricePerWeek": 70 }
+      ]
+    }
+  ]
+}

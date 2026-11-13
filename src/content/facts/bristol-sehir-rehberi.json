@@ -1,0 +1,182 @@
+{
+  "topic": "bristol-sehir-rehberi",
+  "title": "Bristol: nüfus, üniversite, harç ve yurt rakamları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "census-population-2021",
+      "label": "Bristol nüfusu, 2021 nüfus sayımı",
+      "value": "yaklaşık 472.500 kişi",
+      "amount": 472500,
+      "unit": "persons",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "ONS, How life has changed in Bristol: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E06000023",
+      "quote": "the population of Bristol increased by 10.3%, from just over 428,200 in 2011 to around 472,500 in 2021",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foreign-born-share",
+      "label": "Yurtdışı doğumlu nüfus oranı, 2021 nüfus sayımı",
+      "value": "yüzde 18,8",
+      "amount": 18.8,
+      "unit": "percent",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Bristol City Council, Bristol Census 2021 Dashboard",
+      "sourceUrl": "https://www.bristol.gov.uk/files/documents/6297-bristol-census-dashboard/file",
+      "quote": "18.8% born outside of UK (16.8% E&W)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "countries-of-birth",
+      "label": "Bristol’da doğum ülkesi sayısı, 2021 nüfus sayımı",
+      "value": "185’ten fazla ülke",
+      "amount": 185,
+      "unit": "countries",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Bristol City Council, Bristol Census 2021 Dashboard",
+      "sourceUrl": "https://www.bristol.gov.uk/files/documents/6297-bristol-census-dashboard/file",
+      "quote": "More than 185 countries of birth",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-students",
+      "label": "Bristol Üniversitesi toplam öğrenci sayısı",
+      "value": "31.132 öğrenci",
+      "amount": 31132,
+      "unit": "students",
+      "validFrom": "2024/25 öğretim yılı",
+      "sourceName": "University of Bristol, Facts and figures",
+      "sourceUrl": "https://www.bristol.ac.uk/university/facts/",
+      "quote": "Number of students 31,132 Number of staff 9,055 Number of international students 10,903",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-international",
+      "label": "Bristol Üniversitesi uluslararası öğrenci sayısı",
+      "value": "10.903 uluslararası öğrenci",
+      "amount": 10903,
+      "unit": "students",
+      "validFrom": "2024/25 öğretim yılı",
+      "sourceName": "University of Bristol, Facts and figures",
+      "sourceUrl": "https://www.bristol.ac.uk/university/facts/",
+      "quote": "Number of students 31,132 Number of staff 9,055 Number of international students 10,903",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uwe-students",
+      "label": "UWE Bristol toplam öğrenci sayısı",
+      "value": "37.000’den fazla öğrenci",
+      "amount": 37000,
+      "unit": "students",
+      "validFrom": "2024/25 akademik yılı",
+      "sourceName": "UWE Bristol, Student and staff numbers",
+      "sourceUrl": "https://www.uwe.ac.uk/about/demographic-data/student-and-staff-numbers",
+      "quote": "With over 37,000 students and 4,200 staff, UWE Bristol is one of the largest providers of higher education in the South West.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uwe-international",
+      "label": "UWE Bristol uluslararası öğrenci sayısı (AB ve AB dışı)",
+      "value": "9.474 uluslararası öğrenci",
+      "amount": 9474,
+      "unit": "students",
+      "validFrom": "2024/25 akademik yılı",
+      "sourceName": "UWE Bristol, Student and staff numbers",
+      "sourceUrl": "https://www.uwe.ac.uk/about/demographic-data/student-and-staff-numbers",
+      "quote": "International students Origin Number EU 442 Overseas 9,032 Total 9,474",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-ug-fee-arts-2026",
+      "label": "Bristol Üniversitesi lisans, uluslararası öğrenci yıllık harcı, sanat ağırlıklı bölümler (2026/27)",
+      "value": "£25.500 ile £31.300",
+      "unit": "GBP/year",
+      "validFrom": "2026/27 öğretim yılı",
+      "sourceName": "University of Bristol, International Guide 2026-27 (PDF), Fees and costs",
+      "sourceUrl": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+      "quote": "Arts-based subjects £25,500 – £31,300",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-ug-fee-science-2026",
+      "label": "Bristol Üniversitesi lisans, uluslararası öğrenci yıllık harcı, fen ağırlıklı bölümler (2026/27)",
+      "value": "£31.300 ile £33.400",
+      "unit": "GBP/year",
+      "validFrom": "2026/27 öğretim yılı",
+      "sourceName": "University of Bristol, International Guide 2026-27 (PDF), Fees and costs",
+      "sourceUrl": "https://www.bristol.ac.uk/international/media/International-Guide-accessible-2026.pdf",
+      "quote": "Science-based subjects £31,300 – £33,400",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-ba-history-2026",
+      "label": "BA History, uluslararası öğrenci harcı, 2026/27 başlayanlar",
+      "value": "£28.200",
+      "amount": 28200,
+      "unit": "GBP/year",
+      "validFrom": "2026/27 öğretim yılı",
+      "sourceName": "University of Bristol, Overseas undergraduate tuition fees for students starting in 2026/27",
+      "sourceUrl": "https://www.bristol.ac.uk/students/support/finances/tuition-fees/ug/overseas/26-27/2026-starters/",
+      "quote": "History (BA) Full-time £28,200",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-ba-history-2027",
+      "label": "BA History, uluslararası öğrenci harcı, ilk yıl, 2027/28",
+      "value": "£29.300",
+      "amount": 29300,
+      "unit": "GBP/year",
+      "validFrom": "2027/28 öğretim yılı",
+      "sourceName": "University of Bristol, BA History course page (2027 entry)",
+      "sourceUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/",
+      "quote": "International students Year Year 1 fee 2027/28 £29,300",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-fee-rise-cap",
+      "label": "Bristol Üniversitesi uluslararası harçlarında yıllık artış üst sınırı (klinik bölümler hariç)",
+      "value": "yüzde 8",
+      "amount": 8,
+      "unit": "percent",
+      "sourceName": "University of Bristol, Undergraduate fees and funding",
+      "sourceUrl": "https://www.bristol.ac.uk/study/undergraduate/fees-funding/",
+      "quote": "International fees are reviewed annually and will generally increase by inflation each year of study, capped at a maximum of 8%. This increase does not apply to clinical courses.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-halls-selfcatered",
+      "label": "Bristol Üniversitesi lisans yurdu, yemeksiz (self-catered), sözleşme dönemi toplamı",
+      "value": "£5.187 ile £13.083 (38 ile 42 hafta)",
+      "unit": "GBP/contract",
+      "validFrom": "2026/27 öğretim yılı",
+      "sourceName": "University of Bristol, Accommodation costs by residence 2026/27",
+      "sourceUrl": "https://www.bristol.ac.uk/accommodation/about/costs/cost-by-residence/",
+      "quote": "Manor Hall Twin room with a sink Standard Self-catered 22 Undergraduate 38 £136.50 £5,187.00 / Marlborough House Serviced en suite Premium Self-catered 103 Undergraduate/ Postgraduate UG: 42 PG: 51 £311.50 UG: £13,083.00 PG: £15,886.50",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-halls-catered",
+      "label": "Bristol Üniversitesi lisans yurdu, yemekli (catered), sözleşme dönemi toplamı (yemek ücreti hariç)",
+      "value": "£5.187 ile £11.951 (38 hafta)",
+      "unit": "GBP/contract",
+      "validFrom": "2026/27 öğretim yılı",
+      "sourceName": "University of Bristol, Accommodation costs by residence 2026/27",
+      "sourceUrl": "https://www.bristol.ac.uk/accommodation/about/costs/cost-by-residence/",
+      "quote": "Clifton Hill House Twin room Standard Catered 6 Undergraduate 38 £136.50 £5,187.00 / Hiatt Baker Studio Standard Catered 6 Undergraduate 38 £314.51 £11,951.38",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uob-catering-extra",
+      "label": "Bristol Üniversitesi yemekli odalarda yıllık ek yemek ücreti",
+      "value": "£2.731,06 (yıllık)",
+      "amount": 2731.06,
+      "unit": "GBP/year",
+      "validFrom": "2026/27 öğretim yılı",
+      "sourceName": "University of Bristol, Accommodation costs by residence 2026/27",
+      "sourceUrl": "https://www.bristol.ac.uk/accommodation/about/costs/cost-by-residence/",
+      "quote": "If you're offered a catered room, you will need to pay an extra £2,731.06 per year for catering (around £72 per week).",
+      "checked": "2026-11-11"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+---
+// "/cerez-politikasi/" (WP-07). Cookie policy, adapted 2026-11-11; its table lists what the code stores.
+// The button reopens the consent banner (consent.ts listens for [data-consent-open]).
+// Content: src/content/pages/core/cerez-politikasi.md.
+import UtilityPage from '@/templates/UtilityPage.astro';
+import Button from '@/components/ui/Button.astro';
+import { corePage } from '@/templates/core-data';
+
+const entry = await corePage('/cerez-politikasi/');
+---
+<UtilityPage entry={entry} leadForm={false}>
+  <p slot="prose-end"><Button variant="soft" data-consent-open>Çerez tercihini değiştir</Button></p>
+</UtilityPage>

@@ -1,0 +1,63 @@
+{
+  "campus": "international-house-london-londra",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "International House London, Price List: Learn English 2027, Other fees 2027 ve Accommodation 2027 sayfaları",
+  "extraFees": [{ "name": "Kurs kayıt ücreti (grup kursları)", "amount": 100 }],
+  "notIncluded": [
+    "Konaklama rezervasyon ücreti (konaklama alırsan, iade edilmez): 59 GBP",
+    "Yaz ek ücreti (14 Haziran - 27 Ağustos 2027 arasında okunan her hafta, grup kursları): haftada 15 GBP"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (Standard), tek kişilik oda, yemek yok (kendi yemeğini yaparsın)", "perWeek": 273 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, kahvaltı dahil", "perWeek": 263 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, kahvaltı ve haftada 4 akşam yemeği", "perWeek": 313 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, kahvaltı ve haftada 7 akşam yemeği", "perWeek": 343 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, kahvaltı dahil (kişi başı)", "perWeek": 224 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, kahvaltı ve haftada 4 akşam yemeği (kişi başı)", "perWeek": 264 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, kahvaltı ve haftada 7 akşam yemeği (kişi başı)", "perWeek": 293 },
+    { "type": "Chapter Kings Cross, Silver stüdyo oda (orta ve üst kat)", "perWeek": 722, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Chapter Kings Cross, Silver stüdyo oda (orta ve üst kat)", "perWeek": 647, "weeksMin": 2 },
+    { "type": "Tufnell Park yurdu, en suite oda, ortak mutfak", "perWeek": 448 },
+    { "type": "Chapter Islington, Bronze en suite oda (üst kat)", "perWeek": 507, "weeksMin": 2 },
+    { "type": "Chapter Highbury II, Silver stüdyo oda", "perWeek": 639, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Chapter Highbury II, Silver stüdyo oda", "perWeek": 564, "weeksMin": 2 }
+  ],
+  "courses": [
+    {
+      "course": "Learn English 24 (haftada 24 ders, haftada iki öğleden sonra ek ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 555 },
+        { "weeksMin": 6, "weeksMax": 11, "pricePerWeek": 532 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 458 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 430 }
+      ]
+    },
+    {
+      "course": "Learn English 20 (haftada 20 ders, 09.00-12.00 ve 12.15-13.10)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 463 },
+        { "weeksMin": 6, "weeksMax": 11, "pricePerWeek": 444 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 382 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 359 }
+      ]
+    },
+    {
+      "course": "Learn English 15 (haftada 15 ders, 09.00-12.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 5, "pricePerWeek": 396 },
+        { "weeksMin": 6, "weeksMax": 11, "pricePerWeek": 376 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 348 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 330 }
+      ]
+    },
+    {
+      "course": "40+ English Experience (09.00-12.00, yalnızca belirli başlangıç tarihleri)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 2, "pricePerWeek": 499 },
+        { "weeksMin": 3, "weeksMax": 5, "pricePerWeek": 473 },
+        { "weeksMin": 6, "weeksMax": 52, "pricePerWeek": 446 }
+      ]
+    }
+  ]
+}

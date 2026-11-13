@@ -1,0 +1,115 @@
+---
+// Video wall (Avrupa Göç pattern, user decision 2026-11-05): phone-frame cards with the
+// poster and, below it on the plain surface, the title (2026-11-12: the reels carry burned-in
+// captions, so our text never sits on the video); a tap plays the video with sound inline. The first card previews muted while
+// it is on screen. Behaviour: src/scripts/video-wall.ts. Data: src/data/videoStories.ts.
+// Perf pass 2026-11-13: the poster is a lazy <img> under the video (a video `poster` is always fetched at
+// load, even far below the fold), and no video preloads: the preview starts once the wall is in view and
+// the page is idle.
+// Under the full wall: "Hangisi sana benziyor?" (VideoMatch.astro).
+// Under each poster (2026-11-12, round 2: "it does not read"): one quiet line says where and what
+// (flag, country, level or programme, see whoOf) and the length, then the title. The play button is centred on a lightly dimmed poster. `gaps` are planned
+// videos (shoot list): a marked slot on preview, nothing in production (the gap key is recorded).
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { isProd, need } from '@/lib/placeholder';
+import type { VideoGap, VideoStory } from '@/data/videoStories';
+import VideoMatch from './VideoMatch.astro';
+
+interface Props {
+  videos: VideoStory[];
+  gaps?: VideoGap[];
+  title?: string;
+  lead?: string;
+  /** Only the card row (no section, heading or lead), compact 3:4 cards: the home proof panel. */
+  bare?: boolean;
+}
+
+const { videos, bare = false } = Astro.props;
+const gaps = isProd ? ((Astro.props.gaps ?? []).forEach((g) => need(null, `video.${g.id}`)), []) : (Astro.props.gaps ?? []);
+const kindOf = (v: VideoStory) => v.kind ?? 'student';
+// Heading and lead say who speaks: "our students" only when every video is one of ours.
+const speakers = [
+  videos.some((v) => kindOf(v) === 'student') && 'öğrencilerimiz',
+  videos.some((v) => kindOf(v) === 'info') && 'yurtdışında okuyanlar',
+  videos.some((v) => kindOf(v) === 'team') && 'ekibimiz',
+].filter((w): w is string => !!w);
+const allStudents = speakers.length <= 1 && (speakers[0] ?? 'öğrencilerimiz') === 'öğrencilerimiz';
+const who = speakers.length > 1 ? `${speakers.slice(0, -1).join(', ')} ve ${speakers[speakers.length - 1]}` : (speakers[0] ?? '');
+// Card line: country (flag + name), then the level or programme ("Tıp"). When every video is one of
+// our students the heading already says so; in a mixed wall the line says who speaks instead
+// ("Öğrencimiz", "Ekibimiz"; others get their level), so a borrowed video is never passed off as ours.
+const countries = new Map((await getCollection('countries')).map((c) => [c.data.id, c.data]));
+const LEVEL: Partial<Record<VideoStory['line'], string>> = { uni: 'Lisans', yl: 'Yüksek lisans', dil: 'Dil okulu', lise: 'Lise', yaz: 'Yaz okulu', wt: 'Work and Travel', ws: 'Work and Study' };
+const whoOf = (v: VideoStory): string | undefined => {
+  const level = v.program ?? LEVEL[v.line];
+  if (allStudents) return level;
+  if (kindOf(v) === 'team') return 'Ekibimiz';
+  if (kindOf(v) === 'student') return 'Öğrencimiz';
+  return level;
+};
+const cardOf = (v: VideoStory) => {
+  const c = countries.get(v.country);
+  const parts = [c?.nameTr, whoOf(v)].filter((p): p is string => !!p);
+  const len = v.seconds ? `${Math.floor(v.seconds / 60)}:${String(v.seconds % 60).padStart(2, '0')}` : null;
+  return { flag: c?.flag, parts, len, iso: v.seconds ? `PT${v.seconds}S` : undefined };
+};
+const rows = videos.map((v) => ({ v, m: cardOf(v) }));
+// Poster files (scripts/poster-variants.mjs): <id>-m.webp is 360 px wide, the original 540 px. A wall tile is
+// 200 CSS px on phones and about 214 px in the five-column desktop row. A compact card is a square, so it
+// takes <id>-sq.webp, the 540 px square cut where the card's object-position shows it.
+const posterSet = (id: string) => `/videos/stories/${id}-m.webp 360w, /videos/stories/${id}.webp 540w`;
+const SIZES_WALL = '(min-width: 1024px) 214px, 200px';
+const title = Astro.props.title ?? (allStudents ? 'Gidenleri kendi ağzından dinle' : 'Kısa videolarla dinle');
+const lead = Astro.props.lead ?? (allStudents
+  ? 'Öğrencilerimizin kendi anlattıkları. Bir videoya dokun, sesli izle.'
+  : `${who.charAt(0).toLocaleUpperCase('tr')}${who.slice(1)} anlatıyor. Bir videoya dokun, sesli izle.`);
+---
+{videos.length > 0 && bare && (
+  <ul class="vw-row vw-row-compact" data-cg="video-wall">
+    {rows.map(({ v, m }, i) => (
+      <li class="vw-card">
+        <div class="vw-phone">
+          <img class="vw-poster" src={`/videos/stories/${v.id}-sq.webp`} alt="" width="540" height="540" loading="lazy" decoding="async" />
+          <video class="vw-video" src={`/videos/stories/${v.id}.mp4`} preload="none" playsinline muted loop data-autoplay={i === 0 ? '' : undefined}></video>
+          <button type="button" class="vw-play" aria-label={`${v.title}: videoyu sesli izle`}><span class="vw-play-btn"><Icon name="play" /></span></button>
+        </div>
+        <p class="vw-meta"><span class="vw-line"><span class="vw-place">{m.parts.map((p, k) => <>{k > 0 && ' '}<span class="vw-seg">{k === 0 && m.flag && <img class="vw-flag" src={`/flags/${m.flag}.svg`} alt="" width="16" height="16" loading="lazy" decoding="async" />}{k < m.parts.length - 1 ? `${p} ·` : p}</span></>)}</span>{m.len && <time class="vw-len" datetime={m.iso}>{m.len}</time>}</span><b>{v.title}</b></p>
+      </li>
+    ))}
+  </ul>
+)}
+{(videos.length > 0 || gaps.length > 0) && !bare && (
+  <section class="vw" aria-labelledby="vw-title">
+    <div class="mx-auto max-w-[1200px] px-4 sm:px-6 md:px-8">
+      <div class="vw-head">
+        <h2 class="h2" id="vw-title">{title}</h2>
+        <p class="vw-lead">{lead}</p>
+      </div>
+      <div data-cg="video-wall">
+      <ul class="vw-row">
+        {rows.map(({ v, m }, i) => (
+          <li class="vw-card" data-vid={v.id}>
+            <div class="vw-phone">
+              <img class="vw-poster" src={`/videos/stories/${v.id}.webp`} srcset={posterSet(v.id)} sizes={SIZES_WALL} alt="" width="540" height="960" loading="lazy" decoding="async" />
+              <video class="vw-video" src={`/videos/stories/${v.id}.mp4`} preload="none" playsinline muted loop data-autoplay={i === 0 ? '' : undefined}></video>
+              <button type="button" class="vw-play" aria-label={`${v.title}: videoyu sesli izle`}><span class="vw-play-btn"><Icon name="play" /></span></button>
+            </div>
+            <p class="vw-meta"><span class="vw-line"><span class="vw-place">{m.parts.map((p, k) => <>{k > 0 && ' '}<span class="vw-seg">{k === 0 && m.flag && <img class="vw-flag" src={`/flags/${m.flag}.svg`} alt="" width="16" height="16" loading="lazy" decoding="async" />}{k < m.parts.length - 1 ? `${p} ·` : p}</span></>)}</span>{m.len && <time class="vw-len" datetime={m.iso}>{m.len}</time>}</span><b>{v.title}</b></p>
+          </li>
+        ))}
+        {gaps.map((g) => (
+          <li class="vw-slot" data-sample>
+            <div class="vw-phone vw-phone-slot">
+              <Icon name="video" class="vw-slot-ico" />
+              <p class="vw-cap"><span class="vw-badge vw-badge-slot">Çekilecek video</span><b>{g.title}</b><Ph key={`video.${g.id}`} label={`video: ${g.title}`} /></p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      {videos.length > 0 && <VideoMatch videos={videos} />}
+      </div>
+    </div>
+  </section>
+)}

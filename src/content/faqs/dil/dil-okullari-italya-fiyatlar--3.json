@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da dil okulunda erken ödeme indirimi var mı?",
+  "a": "Okula göre değişir. Perugia’da özel bir anlaşmadan yararlanmayan ve kurs başlamadan önceki ayın 10’una kadar ödeme yapan öğrenciye 50 euro indirim uygulanıyor; ödeme kursun ikinci gününden sonraya kalırsa 50 euro gecikme ücreti var. Siena’da ardışık dördüncü aydan itibaren aylık ücrette yüzde 10 indirim yayımlanmış. Kendi okulunun koşulunu yazılı sor.",
+  "scope": [
+    "/dil-okullari/italya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

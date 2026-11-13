@@ -1,0 +1,99 @@
+/* Mega menu (user decision 2026-11-05): live-site tab structure per line, soft C styling.
+   Desktop panel opens on hover / keyboard focus under the sticky header; phones get grouped
+   <details> rows in the mobile menu. Behaviour: src/scripts/mega.ts. */
+
+.mega-chev { width: 0.95em; height: 0.95em; margin-left: 0.15rem; opacity: 0.65; transition: transform 0.2s; }
+.mega-li:hover .mega-chev, .mega-li:focus-within .mega-chev { transform: rotate(180deg); }
+
+.mega-panel {
+  position: absolute; left: 0; right: 0; top: 100%; z-index: 60;
+  padding: 0.5rem 1.25rem 1.25rem;
+  visibility: hidden; opacity: 0; transform: translateY(-6px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+  pointer-events: none;
+}
+/* Small hover delay so moving across the nav does not flash panels. */
+.mega-li:hover .mega-panel, .mega-li:focus-within .mega-panel {
+  visibility: visible; opacity: 1; transform: none; pointer-events: auto;
+  transition: opacity 0.2s ease 0.08s, transform 0.2s ease 0.08s, visibility 0s;
+}
+.mega-li.is-closed .mega-panel { visibility: hidden; opacity: 0; pointer-events: none; }
+
+.mega-in {
+  max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 1.5rem;
+  padding: 1.25rem; border-radius: 24px; background: #fff;
+  box-shadow: 0 24px 48px -28px rgb(4 26 36 / 0.45), 0 0 0 1px var(--color-ink-100);
+}
+.mega-side { display: flex; flex-direction: column; gap: 0.75rem; }
+.mega-tabs { display: grid; gap: 0.4rem; }
+.mega-tab {
+  all: unset; box-sizing: border-box; cursor: pointer; display: block; padding: 0.7rem 0.9rem; border-radius: 14px;
+  font-weight: 700; font-size: 0.875rem; color: var(--color-ink-900); background: var(--color-ink-50, #F4F7F8);
+  transition: background-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+.mega-tab:hover { background: var(--color-teal-50); }
+.mega-tab[aria-selected="true"] { background: var(--color-teal-50); color: var(--color-teal-800); box-shadow: inset 0 0 0 1.5px var(--color-teal-300); }
+.mega-tab:focus-visible { outline: 3px solid var(--color-teal-400); outline-offset: 2px; }
+.mega-hub { margin-top: auto; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0.25rem; font-weight: 750; font-size: 0.875rem; color: var(--color-teal-700); }
+.mega-hub .lucide { width: 1em; height: 1em; transition: transform 0.2s; }
+.mega-hub:hover .lucide { transform: translateX(3px); }
+
+/* No JS: every pane is listed; with JS (.is-tabbed) only the selected one. */
+.mega-pane { min-width: 0; grid-column: 2; }
+.mega-pane + .mega-pane { margin-top: 1rem; }
+.is-tabbed .mega-pane + .mega-pane { margin-top: 0; }
+.is-tabbed .mega-pane { grid-column: 2; grid-row: 1; }
+.mega-pane[hidden] { display: none; }
+.mega-pane-t { margin: 0 0 0.6rem; font-size: 0.75rem; font-weight: 800; color: var(--color-teal-700); }
+.is-tabbed .mega-pane-t { display: none; }
+.mega-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.15rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+.mega-links a {
+  display: block; padding: 0.6rem 0.7rem; border-radius: 12px; font-weight: 620; font-size: 0.9375rem; color: var(--color-ink-900);
+  transition: background-color 0.15s, color 0.15s, transform 0.15s;
+}
+.mega-links a:hover { background: var(--color-teal-50); color: var(--color-teal-800); transform: translateX(2px); }
+.mega-links a:focus-visible { outline: 3px solid var(--color-teal-400); outline-offset: 1px; }
+@media (prefers-reduced-motion: reduce) { .mega-panel, .mega-links a, .mega-chev { transition: none; } }
+
+/* ---- phone / tablet menu ---- */
+.mnav-mega details > summary {
+  display: flex; align-items: center; gap: 0.85rem; padding: 0.95rem 0.25rem; border-bottom: 1px solid var(--color-ink-100);
+  font-size: 1.125rem; font-weight: 650; cursor: pointer; list-style: none;
+}
+.mnav-mega details > summary::-webkit-details-marker { display: none; }
+.mnav-mega summary > span { flex: 1; }
+.mnav-chev { transition: transform 0.2s; color: var(--color-ink-500, #6b8490) !important; }
+.mnav-mega details[open] .mnav-chev { transform: rotate(180deg); }
+.mnav-mega-in { padding: 0.5rem 0 0.75rem 2.1rem; }
+.mnav-list .mnav-mega-in a { border-bottom: 0; padding: 0.55rem 0.25rem; font-size: 1rem; font-weight: 600; }
+.mnav-list .mnav-mega-in a.mnav-hub { color: var(--color-teal-700); font-weight: 750; }
+.mnav-group-t { margin: 0.75rem 0 0.15rem; font-size: 0.75rem; font-weight: 800; color: var(--color-teal-700); }
+.mnav-group ul { margin: 0; padding: 0; list-style: none; }
+
+/* Keep every top label on one line with the chevrons (xl header is tight). */
+.site-header .nav-link, .site-header .header-cta { white-space: nowrap; }
+.mega-li > .nav-link { padding-inline: 0.5rem 0.4rem; gap: 0.1rem; }
+/* 2026-11-05: chevrons squeezed the header CTA (its label overflowed); the panel opens on hover anyway. */
+.mega-chev { display: none; }
+.site-header .header-cta { flex: none; }
+
+/* Easier selection (user 2026-11-05): an invisible bridge from the label down to the panel, a
+   slower close, bigger link targets. */
+.mega-li > .nav-link { position: relative; }
+.mega-li > .nav-link::after { content: ""; position: absolute; left: -10px; right: -10px; top: 100%; height: 30px; }
+.mega-panel { transition: opacity 0.18s ease 0.25s, transform 0.18s ease 0.25s, visibility 0s linear 0.43s; }
+.mega-links a { padding: 0.75rem 0.8rem; }
+.mega-tab { padding: 0.8rem 0.95rem; }
+
+/* Avrupa Göç style rows (user 2026-11-05): icon or flag, bold title, one-line description. */
+.mega-links { gap: 0.25rem 1rem; max-height: min(62vh, 520px); overflow-y: auto; padding-right: 4px; }
+.mega-links a.mega-item { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.7rem 0.75rem; border-radius: 14px; }
+.mega-ic { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--color-teal-50); color: var(--color-teal-700); }
+.mega-ic .lucide { width: 18px; height: 18px; }
+.mega-ic img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--color-ink-100); }
+.mega-tx { min-width: 0; display: grid; gap: 2px; }
+.mega-tx b { font-size: 0.9375rem; font-weight: 700; color: var(--color-ink-950, #041A24); line-height: 1.25; }
+.mega-tx small { font-size: 0.8125rem; font-weight: 500; color: #5f7782; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mega-links a.mega-item:hover { transform: none; background: var(--color-teal-50); }
+.mega-links a.mega-item:hover .mega-ic { background: #fff; }
+.mega-links a.mega-item:hover b { color: var(--color-teal-800); }

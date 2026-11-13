@@ -1,0 +1,10 @@
+{
+  "q": "Çekya’da devlet üniversitesi harcı var mı?",
+  "a": "Çekçe yürütülen programlarda devlet üniversitelerinde öğrenim ücreti alınmaz. Başvuru ücreti ve standart süreyi aşma durumunda ek ücret olabilir. İngilizce programlar ise genellikle ücretlidir ve ücreti üniversite belirler.",
+  "scope": [
+    "/universite/cekya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

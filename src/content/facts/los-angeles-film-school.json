@@ -1,0 +1,338 @@
+{
+  "topic": "los-angeles-film-school",
+  "title": "Los Angeles Film School: federal veri, akreditasyon, uluslararası öğrenci ücretleri ve İngilizce şartı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "type",
+      "label": "Kurum türü (NCES sınıflaması)",
+      "value": "dört yıllık, özel ve kâr amaçlı (private for-profit)",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "4-year, Private for-profit",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "enrollment",
+      "label": "Toplam lisans düzeyi öğrenci sayısı (ön lisans dahil)",
+      "value": "lisans düzeyinde (ön lisans dahil) 5.472 öğrenci",
+      "amount": 5472,
+      "validFrom": "2024 güz",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "Total enrollment (all undergraduate) 5,472",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "distance-only",
+      "label": "Yalnızca uzaktan eğitim dersi alan lisans düzeyi öğrencilerin (ön lisans dahil) payı",
+      "value": "yüzde 78",
+      "amount": 78,
+      "validFrom": "2024 güz",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "Enrolled exclusively in distance education courses: 78%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "nonresident",
+      "label": "ABD’de ikamet etmeyen (U.S. Nonresident) lisans öğrencilerinin payı",
+      "value": "yüzde 2",
+      "amount": 2,
+      "validFrom": "2024 güz",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "U.S. Nonresident: 2%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "retention",
+      "label": "Birinci yıldan ikinciye devam oranı (tam zamanlı öğrenciler)",
+      "value": "yüzde 51",
+      "amount": 51,
+      "validFrom": "2023 güzünde başlayıp 2024 güzünde dönen tam zamanlı öğrenciler",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "Student retention: Full-time students: 51%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "graduation",
+      "label": "Genel mezuniyet oranı (tam zamanlı, ilk kez kayıt olan öğrenciler, normal sürenin yüzde 150’si içinde)",
+      "value": "yüzde 41",
+      "amount": 41,
+      "validFrom": "2018-19’da başlayan grup",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "Overall graduation rate: 41%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bachelor-4yr",
+      "label": "Lisans (bachelor) mezuniyet oranı, 4 yıl",
+      "value": "yüzde 33",
+      "amount": 33,
+      "validFrom": "2018-19’da başlayan grup",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "[Began in 2018-19] 4-year: 33% 6-year: 34%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bachelor-6yr",
+      "label": "Lisans (bachelor) mezuniyet oranı, 6 yıl",
+      "value": "yüzde 34",
+      "amount": 34,
+      "validFrom": "2018-19’da başlayan grup",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "[Began in 2018-19] 4-year: 33% 6-year: 34%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "largest-program",
+      "label": "Okulun en büyük programı (Film/Video and Photographic Arts, Other): kredi ve ortalama tamamlama süresi",
+      "value": "120 kredi saat, ortalama 36 ay",
+      "amount": 120,
+      "unit": "credit hours",
+      "validFrom": "NCES, en büyük program",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "Film/Video and Photographic Arts, Other 120 credit hours 36 months",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "open-admission",
+      "label": "Kabul politikası",
+      "value": "açık kabul (open admission) politikası",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "This institution has an open admission policy.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "accreditor",
+      "label": "Kurumsal akreditör ve başlangıç tarihi",
+      "value": "ACCSC; 28.08.2005’ten beri akredite",
+      "sourceName": "NCES College Navigator, Los Angeles Film School",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=436429",
+      "quote": "Accrediting Commission of Career Schools and Colleges Accredited since (08/28/2005)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "accsc-renewal",
+      "label": "ACCSC akreditasyon yenilemesi",
+      "value": "5 yıllık yenileme, Eylül 2023’ten geçerli",
+      "amount": 5,
+      "unit": "years",
+      "validFrom": "ACCSC duyurusu 11 Eylül 2025",
+      "sourceName": "ACCSC, Public Notice of Commission Actions (11 Eylül 2025)",
+      "sourceUrl": "https://www.accsc.org/wp-content/uploads/2025/09/ACCSC-September-11-2025-Public-Notice.pdf",
+      "quote": "Los Angeles Film School M070668 Hollywood CA 5 Sep 2023",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sevp",
+      "label": "SEVP onayı (F öğrenci sınıfı)",
+      "value": "SEVP listesinde F sütununda “Y”, Hollywood kampüsü",
+      "validFrom": "SEVP listesi, 11 Kasım 2026",
+      "sourceName": "Study in the States (DHS), SEVP Certified Schools list (11 Kasım 2026)",
+      "sourceUrl": "https://studyinthestates.dhs.gov/assets/certified-school-list-11-11-26.pdf",
+      "quote": "Los Angeles Film School Los Angeles Film School Y Y Hollywood CA LOS214F01840000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fees-effective",
+      "label": "Ücret tablosunun geçerlilik tarihi",
+      "value": "1 Eylül 2026’dan geçerli",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Tuition & Fees – Effective September 1, 2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-film-bs",
+      "label": "Film Production, Bachelor of Science: uluslararası öğrenci için toplam program ücreti (120 kredi, ders ücreti 88.000 dolar; ders kitabı, teknoloji ücreti ve TechKit dahil)",
+      "value": "95.275 dolar",
+      "amount": 95275,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Film Production, Bachelor of Science 120.00 $733.33 $88,000.00 $200.00 $1,575.00 $5,500.00 $0.00 $95,275.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-animation-bs",
+      "label": "Animation, Bachelor of Science: uluslararası öğrenci için toplam program ücreti (120 kredi)",
+      "value": "97.350 dolar",
+      "amount": 97350,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Animation, Bachelor of Science 120.00 $733.33 $88,000.00 $200.00 $2,150.00 $7,000.00 $0.00 $97,350.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-audio-bs",
+      "label": "Audio Production, Bachelor of Science: uluslararası öğrenci için toplam program ücreti (120 kredi)",
+      "value": "96.000 dolar",
+      "amount": 96000,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Audio Production, Bachelor of Science 120.00 $733.33 $88,000.00 $200.00 $1,500.00 $6,300.00 $0.00 $96,000.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-entbiz-bs",
+      "label": "Entertainment Business, Bachelor of Science: uluslararası öğrenci için toplam program ücreti (120 kredi)",
+      "value": "70.300 dolar",
+      "amount": 70300,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Entertainment Business, Bachelor of Science 120.00 $550.00 $66,000.00 $200.00 $1,500.00 $2,600.00 $0.00 $70,300.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-film-as",
+      "label": "Film, Associate of Science: uluslararası öğrenci için toplam program ücreti (60 kredi)",
+      "value": "50.650 dolar",
+      "amount": 50650,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Film, Associate of Science 60.00 $733.33 $44,000.00 $200.00 $1,050.00 $5,400.00 $0.00 $50,650.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-music-as",
+      "label": "Music Production, Associate of Science: uluslararası öğrenci için toplam program ücreti (60 kredi)",
+      "value": "50.760 dolar",
+      "amount": 50760,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Music Production, Associate of Science 60.00 $733.33 $44,000.00 $200.00 $660.00 $5,900.00 $0.00 $50,760.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-audio-as",
+      "label": "Audio Production, Associate of Science: uluslararası öğrenci için toplam program ücreti (60 kredi)",
+      "value": "50.260 dolar",
+      "amount": 50260,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Audio Production, Associate of Science 60.00 $733.33 $44,000.00 $200.00 $660.00 $5,400.00 $0.00 $50,260.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "domestic-film-bs",
+      "label": "Film Production, Bachelor of Science: ABD’li (domestic) öğrenci için toplam program ücreti, karşılaştırma için",
+      "value": "87.275 dolar",
+      "amount": 87275,
+      "unit": "USD",
+      "validFrom": "1 Eylül 2026’dan geçerli tablo",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Fees & Tuition (Effective September 1, 2026)",
+      "sourceUrl": "https://catalog.lafilm.edu/017-fees-tuition/",
+      "quote": "Film Production, Bachelor of Science 120.00 $666.67 $80,000.00 $200.00 $1,575.00 $5,500.00 $0.00 $87,275.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-bachelor",
+      "label": "İngilizce şartı, associate ve bachelor programları: IELTS asgari puanı",
+      "value": "IELTS 6,0",
+      "amount": 6.0,
+      "sourceName": "The Los Angeles Film School, International Students",
+      "sourceUrl": "https://www.lafilm.edu/admissions/international-students/",
+      "quote": "6.0 on the International English Language Testing System (IELTS)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-bachelor",
+      "label": "İngilizce şartı, associate ve bachelor programları: TOEFL iBT asgari puanı (okulun sayfasında yazan, 0-120 ölçeğindeki değer)",
+      "value": "TOEFL iBT 61",
+      "amount": 61,
+      "sourceName": "The Los Angeles Film School, International Students",
+      "sourceUrl": "https://www.lafilm.edu/admissions/international-students/",
+      "quote": "61 on the Test of English as a Foreign Language (TOEFL) internet-based (iBT)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-completion",
+      "label": "İngilizce şartı, bachelor tamamlama (degree completion) programları: IELTS asgari puanı",
+      "value": "IELTS 6,5",
+      "amount": 6.5,
+      "sourceName": "The Los Angeles Film School, International Students",
+      "sourceUrl": "https://www.lafilm.edu/admissions/international-students/",
+      "quote": "6.5 on the International English Language Testing System (IELTS)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-completion",
+      "label": "İngilizce şartı, bachelor tamamlama (degree completion) programları: TOEFL iBT asgari puanı",
+      "value": "TOEFL iBT 79",
+      "amount": 79,
+      "sourceName": "The Los Angeles Film School, International Students",
+      "sourceUrl": "https://www.lafilm.edu/admissions/international-students/",
+      "quote": "79 on the Test of English as a Foreign Language (TOEFL) internet-based (iBT)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "full-course",
+      "label": "F-1 öğrencisi için tam zamanlı ders yükü kuralı",
+      "value": "dönemde en az 12 kredi; en fazla 1 online ders ya da 3 online kredi sayılır",
+      "amount": 12,
+      "unit": "credits",
+      "validFrom": "Katalog (güncel web sürümü)",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Admissions Policies & Procedures",
+      "sourceUrl": "https://catalog.lafilm.edu/010-admissions-policies-procedures/",
+      "quote": "This is defined as a minimum of 12 credits per 16-week semester. No more than 1 online course or 3 online credits per semester may be counted toward meeting the “full course of study” requirement.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "no-housing",
+      "label": "Okulun konaklama sunup sunmadığı",
+      "value": "okul kampüs içi ya da dışı konaklama sağlamıyor",
+      "sourceName": "The Los Angeles Film School, International Students",
+      "sourceUrl": "https://www.lafilm.edu/admissions/international-students/",
+      "quote": "The Los Angeles Film School does not provide either on or off campus accommodation.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "no-federal-aid",
+      "label": "Federal mali yardım (FAFSA) uygunluğu",
+      "value": "yalnızca ABD vatandaşı ya da uygun vatandaş olmayan (eligible non-citizen) öğrenciler",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Financial Services",
+      "sourceUrl": "https://catalog.lafilm.edu/013-financial-services/",
+      "quote": "Eligibility for Federal Financial Aid Programs requires that a student be a U.S. citizen or eligible non-citizen",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "no-transfer-agreements",
+      "label": "Başka okullara kredi aktarımı anlaşması",
+      "value": "okulun başka okullarla “transfer-out” anlaşması yok",
+      "sourceName": "The Los Angeles Film School, Academic Catalog: Admissions Policies & Procedures",
+      "sourceUrl": "https://catalog.lafilm.edu/010-admissions-policies-procedures/",
+      "quote": "The Los Angeles Film School does not maintain transfer-out agreements with other colleges.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bppe",
+      "label": "Kaliforniya devlet onayı",
+      "value": "Kaliforniya BPPE’den “çalışma onayı” (approval to operate)",
+      "sourceName": "The Los Angeles Film School, Accreditation / Approvals",
+      "sourceUrl": "https://www.lafilm.edu/accreditation/",
+      "quote": "This institution is a private institution approved to operate by the California Bureau for Private Postsecondary Education.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

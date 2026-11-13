@@ -1,0 +1,134 @@
+{
+  "topic": "ielts-ucret-turkiye",
+  "title": "IELTS sınav ücretleri (Türkiye, IDP ve British Council)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "idp-academic",
+      "label": "IDP: IELTS Academic",
+      "value": "12.210 TL",
+      "amount": 12210,
+      "unit": "TRY",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "IELTS Academic TL 12,210",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-general-training",
+      "label": "IDP: IELTS General Training",
+      "value": "12.210 TL",
+      "amount": 12210,
+      "unit": "TRY",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "IELTS General Training TL 12,210",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-academic-ukvi",
+      "label": "IDP: IELTS Academic UKVI",
+      "value": "13.500 TL",
+      "amount": 13500,
+      "unit": "TRY",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "IELTS Academic UKVI TL 13,500",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-general-training-ukvi",
+      "label": "IDP: IELTS General Training UKVI",
+      "value": "13.500 TL",
+      "amount": 13500,
+      "unit": "TRY",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "IELTS General Training UKVI TL 13,500",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-life-skills",
+      "label": "IDP: IELTS Life Skills",
+      "value": "10.710 TL",
+      "amount": 10710,
+      "unit": "TRY",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "IELTS Life Skills TL 10,710",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-writing-on-paper",
+      "label": "IDP: bilgisayarlı IELTS, Writing kâğıt üzerinde (İstanbul, 13 Kasım 2026 oturumları)",
+      "value": "13.430 TL",
+      "amount": 13430,
+      "unit": "TRY",
+      "validFrom": "10 Kasım 2026’da İstanbul listesinde görünen 13 Kasım 2026 oturumlarının ücreti; ücretin geçerlilik tarihi belirtilmemiş, başka tarih ya da şehir için geçerli olduğu söylenemez",
+      "sourceName": "IDP IELTS Türkiye, İstanbul sınav tarihleri ve oturum listesi",
+      "sourceUrl": "https://ielts.idp.com/turkey/test-dates/istanbul",
+      "quote": "Bilgisayarlı IELTS Writing on paper TRY 13430",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "bc-academic",
+      "label": "British Council: IELTS Academic (bilgisayarlı), 12 Kasım 2026 oturumu",
+      "value": "12.000 TL",
+      "amount": 12000,
+      "unit": "TRY",
+      "validFrom": "10 Kasım 2026’da sayfada listelenen 12 Kasım 2026 oturumunun ücreti; ücretin geçerlilik tarihi belirtilmemiş, başka tarih ya da merkez için geçerli olduğu söylenemez",
+      "sourceName": "British Council Türkiye, IELTS test tarihleri, ücretleri ve yerleri",
+      "sourceUrl": "https://www.britishcouncil.org.tr/exam/ielts/dates-fees-locations",
+      "quote": "12 November 2026 IELTS Academic on computer 12000 TRY Istanbul - Europe",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "bc-general-training",
+      "label": "British Council: IELTS General Training (bilgisayarlı), 12 Kasım 2026 oturumu",
+      "value": "12.000 TL",
+      "amount": 12000,
+      "unit": "TRY",
+      "validFrom": "10 Kasım 2026’da sayfada listelenen 12 Kasım 2026 oturumunun ücreti; ücretin geçerlilik tarihi belirtilmemiş, başka tarih ya da merkez için geçerli olduğu söylenemez",
+      "sourceName": "British Council Türkiye, IELTS test tarihleri, ücretleri ve yerleri",
+      "sourceUrl": "https://www.britishcouncil.org.tr/exam/ielts/dates-fees-locations",
+      "quote": "12 November 2026 IELTS General Training on computer 12000 TRY",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "bc-academic-ukvi",
+      "label": "British Council: IELTS for UKVI Academic (bilgisayarlı), 12 Kasım 2026 oturumu",
+      "value": "13.220 TL",
+      "amount": 13220,
+      "unit": "TRY",
+      "validFrom": "10 Kasım 2026’da sayfada listelenen 12 Kasım 2026 oturumunun ücreti; ücretin geçerlilik tarihi belirtilmemiş, başka tarih ya da merkez için geçerli olduğu söylenemez",
+      "sourceName": "British Council Türkiye, IELTS test tarihleri, ücretleri ve yerleri",
+      "sourceUrl": "https://www.britishcouncil.org.tr/exam/ielts/dates-fees-locations",
+      "quote": "12 November 2026 IELTS for UKVI Academic on computer 13220 TRY Istanbul - Asia",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "bc-general-training-ukvi",
+      "label": "British Council: IELTS for UKVI General Training (bilgisayarlı), 12 Kasım 2026 oturumu",
+      "value": "13.220 TL",
+      "amount": 13220,
+      "unit": "TRY",
+      "validFrom": "10 Kasım 2026’da sayfada listelenen 12 Kasım 2026 oturumunun ücreti; ücretin geçerlilik tarihi belirtilmemiş, başka tarih ya da merkez için geçerli olduğu söylenemez",
+      "sourceName": "British Council Türkiye, IELTS test tarihleri, ücretleri ve yerleri",
+      "sourceUrl": "https://www.britishcouncil.org.tr/exam/ielts/dates-fees-locations",
+      "quote": "12 November 2026 IELTS for UKVI General Training on computer 13220 TRY Istanbul - Asia",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "bc-life-skills-a1",
+      "label": "British Council: IELTS for UKVI Life Skills A1, 19 Kasım 2026 oturumu",
+      "value": "10.000 TL",
+      "amount": 10000,
+      "unit": "TRY",
+      "validFrom": "10 Kasım 2026’da sayfada listelenen 19 Kasım 2026 oturumunun ücreti; ücretin geçerlilik tarihi belirtilmemiş, başka tarih ya da merkez için geçerli olduğu söylenemez",
+      "sourceName": "British Council Türkiye, IELTS test tarihleri, ücretleri ve yerleri",
+      "sourceUrl": "https://www.britishcouncil.org.tr/exam/ielts/dates-fees-locations",
+      "quote": "19 November 2026 IELTS for UKVI Life Skills A1 10000 TRY Izmir",
+      "checked": "2026-11-10"
+    }
+  ]
+}

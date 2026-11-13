@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da diş hekimliği için giriş sınavı var mı?",
+  "a": "Evet, Varşova ve Lodz tıp üniversitelerinde bir giriş adımı vardır. Varşova çevrimiçi yeterlilik testi (biyoloji, kimya, karar verme) uygular. Lodz önce fen dersi notlarına bakar, sonra 30 dakikalık çevrimiçi sözlü sınav yapar. Kuralları her yıl yeniden kontrol et.",
+  "scope": [
+    "/universite/polonya/dis-hekimligi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

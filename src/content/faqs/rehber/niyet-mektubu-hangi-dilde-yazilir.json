@@ -1,0 +1,10 @@
+{
+  "q": "Niyet mektubu hangi dilde yazılır?",
+  "a": "Programın istediği dilde. Dili programın sayfası ya da yönetmeliği belirtir; belirtmiyorsa programın eğitim dilinde yazmak en güvenli yol (bu bizim önerimiz, programa sorarak teyit et).",
+  "scope": [
+    "/rehber/niyet-mektubu-nedir/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

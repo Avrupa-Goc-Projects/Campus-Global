@@ -1,0 +1,10 @@
+{
+  "q": "AGH’nin yurdu var mı?",
+  "a": "Evet, AGH Öğrenci Kampüsü’nde 20 yurt var ve uluslararası ofisin sayfasına göre binlerce öğrenci orada kalıyor (güncel sayı rehberdeki tabloda). Yer sayısı sınırlı; yurt için Central Dormitory Allocation System’e kayıt olman gerekiyor.",
+  "scope": [
+    "/rehber/sehirler/krakow/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

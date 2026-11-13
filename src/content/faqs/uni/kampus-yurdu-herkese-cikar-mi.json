@@ -1,0 +1,10 @@
+{
+  "q": "Kampüs yurdu herkese çıkar mı?",
+  "a": "Hayır. Yurt kontenjanı sınırlı olabilir ve kabul sonrası hızlı başvuru gerekebilir. Alternatif olarak özel yurt veya paylaşımlı daire seçenekleri de araştırılmalıdır.",
+  "scope": [
+    "/universite/polonya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

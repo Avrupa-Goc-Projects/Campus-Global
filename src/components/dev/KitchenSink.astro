@@ -1,0 +1,104 @@
+---
+// Preview-only kitchen sink (plan WP-06): every mock C section with seed data, served by WP-02's
+// gated src/pages/dev/[page].astro (absent from production builds).
+// - variant "home" (/dev/kitchen/): the home set in HomePage order (Hero home with 8 rings and the
+//   inline player, ticker, lane chooser + short form, proof panel, full process, story cards,
+//   destinations with filter, mini proof bar).
+// - variant "inner": the line hub set (Hero inner, proof strip, sub-chooser + short form,
+//   destinations without filter, basic process), copy from the mock universite/hub page.
+// One variant per page because the mock ids (#hero-title, #soru, #nasil-calisiyoruz, ...) must
+// stay unique: each page has exactly one H1. The dev page is a standalone document without
+// BaseLayout, so this component emits its own #cg-page JSON, the story viewer and the boot script.
+import Hero from '@/components/sections/Hero.astro';
+import ResultTicker from '@/components/sections/ResultTicker.astro';
+import LaneChooser from '@/components/sections/LaneChooser.astro';
+import SubChooser from '@/components/sections/SubChooser.astro';
+import ProofPanel from '@/components/sections/ProofPanel.astro';
+import ProofStrip from '@/components/sections/ProofStrip.astro';
+import MiniProofBar from '@/components/sections/MiniProofBar.astro';
+import Process from '@/components/sections/Process.astro';
+import StoryCards from '@/components/sections/StoryCards.astro';
+import DestinationGrid from '@/components/sections/DestinationGrid.astro';
+import StoryViewer from '@/components/story/StoryViewer.astro';
+import { loadStories } from '@/components/sections/stories';
+import { homeDestinations, homeFilters, homeHeroCopy, homeProcessSteps } from '@/components/sections/defaults';
+import { ticker } from '@/data/proof';
+import type { TileInput } from '@/components/sections/destinations';
+
+interface Props {
+  variant?: 'home' | 'inner';
+}
+
+const { variant = 'home' } = Astro.props;
+const home = variant === 'home';
+const stories = await loadStories(home ? undefined : ['de_lisans', 'nl_lisans', 'gb_lisans', 'veli']);
+const page = home ? { stories } : { program: 'uni', stories };
+const pageJson = JSON.stringify(page).replace(/</g, '\\u003c');
+
+// Inner fixture: mock universite/hub (gen-c/pg_uni.py page_uni_hub).
+const uniTiles: TileInput[] = ['almanya', 'ingiltere', 'italya', 'polonya', 'hollanda', 'macaristan', 'amerika', 'avustralya', 'kanada', 'cekya', 'fransa', 'guney-kore'].map((country) => ({ country, line: 'uni' as const }));
+const uniOptions = [
+  {
+    icon: 'graduation-cap', name: 'Doğrudan lisans', hint: 'Liseden birinci sınıfa başvurmak istiyorum',
+    detail: 'Başvuru portalı (İngiltere’de UCAS gibi), ek sorular ve motivasyon metniyle ilerler. Dil yeterliliği ve belgeler ülkeye göre değişir.',
+    places: 'Almanya, İngiltere, Hollanda, İtalya, Polonya, Macaristan', link: { label: 'Almanya rehberine bak', path: '/universite/almanya/' },
+  },
+  {
+    icon: 'route', name: 'Foundation ya da pathway', hint: 'Doğrudan girişe bir hazırlık adımıyla köprü kurmak istiyorum',
+    detail: 'Foundation, pathway ya da Almanya’daki Studienkolleg gibi hazırlık hatları, bazı profiller için gündeme gelir. Kimin için gerektiği diploman, dersin ve hedef bölümüne göre değişir.',
+  },
+  {
+    icon: 'school', name: 'Community college', hint: 'ABD’de farklı bir giriş modeli arıyorum',
+    detail: 'ABD’de community college ya da doğrudan lisans gibi giriş modelleri var. Seçim bölümüne, bütçene ve takvimine göre yapılır.',
+    link: { label: 'ABD sayfasına bak', path: '/yuksek-lisans/amerika/' },
+  },
+];
+const uniSteps = [
+  { label: 'Profil', studentQ: 'Notlarım ortalama, şansım var mı?', studentA: 'Transkriptine, dil seviyene ve hedef bölümüne bakıp hangi ülke ve bölümün gerçekçi olduğunu konuşuruz. Belgelerini ön kontrolden geçiririz; kabul sözü vermeyiz.', parentQ: 'Hangi ülke ve bölüm gerçekçi, nasıl anlayacağız?', parentA: 'Eğitim geçmişini, sınavları, dil yeterliliğini ve kariyer hedefini birlikte yazarız. Gerçekçi seçenekleri gerekçeleriyle gösteririz.' },
+  { label: 'Kısa liste', studentQ: 'Doğrudan lisans mı foundation mı?', studentA: 'Giriş şartlarını, burs fırsatlarını, maliyeti ve süreyi yan yana koyarız. Foundation ya da doğrudan lisans karşılaştırması bu adımda yapılır.', parentQ: 'Toplam maliyeti nasıl öğreneceğiz?', parentA: 'Harç, konaklama ve şehre göre yaşam gideri önce şeffaf bir tabloda olur. Ücret ve depozito okul bazında değiştiği için yazılı özet veririz.' },
+  { label: 'Başvuru', studentQ: 'Motivasyon mektubu ve ek sorular gözümü korkutuyor.', studentA: 'Taslak ve revizyon turlarıyla yanındayız. Portal yüklemeleri, referanslar ve son tarihler tek takvimde durur.', parentQ: 'Belge ve tarihleri kim takip edecek?', parentA: 'Belge ve referans düzenini biz kurarız, kritik tarihlerde hatırlatma gider. Sizden gereken belgeleri baştan söyleriz.' },
+  { label: 'Vize', studentQ: 'Kabul gelince ne yapacağım?', studentA: 'Kabulden sonra konsolosluk evrakları ve finans kanıtı hazırlanır. CAS ya da I-20 gibi ülkeye özel belgeler, randevu ve mülakat hazırlığı bu adımda.', parentQ: 'Mali belge ne zaman gerekiyor?', parentA: 'Finans kanıtı için gereken belgeleri kabulden önce söyleriz. Tutar ve biçim ülkeye göre değişir, resmi kaynaktan teyit ederiz.' },
+  { label: 'Yerleşim', studentQ: 'Gidince yalnız kalır mıyım?', studentA: 'Konaklama, banka ve oryantasyon için kontrol listeleri veririz; ilk dönemin pratik adımlarını birlikte çıkarırız.', parentQ: 'Güvenle yerleştiğinden nasıl emin olacağız?', parentA: 'Yerleşim kontrol listesini ve ilk dönem adımlarını sizinle de paylaşırız.' },
+];
+---
+{home ? (
+  <>
+    <Hero variant="home" eyebrow={homeHeroCopy.eyebrow} h1={homeHeroCopy.h1} leadLead={homeHeroCopy.leadLead} lead={homeHeroCopy.lead} railTitle={homeHeroCopy.railTitle} stories={stories} />
+    <ResultTicker items={ticker} />
+    <LaneChooser />
+    <ProofPanel />
+    <Process variant="full" steps={homeProcessSteps} />
+    <StoryCards stories={stories} />
+    <DestinationGrid tiles={homeDestinations} filters={homeFilters} lead="Ülkeye dokun; okulları, bütçe kalemlerini ve başvuru takvimini o ülkenin sayfasında anlatıyoruz." />
+    <MiniProofBar />
+  </>
+) : (
+  <>
+    <Hero
+      variant="inner"
+      pill="Üniversite · Lisans"
+      h1="Lisansı dünyanın başka bir yerinde yaz."
+      lead="Her ülkenin başvuru yolu, dil şartı ve bütçesi farklı. Önce gidenlerin hikâyelerine bak; sonra bölümünü, ülkeni ve takvimini birlikte netleştirelim."
+      trust={[{ icon: 'graduation-cap', text: 'Tıptan tasarıma geniş bölüm yelpazesi' }, { icon: 'badge-check', text: 'ICEF akrediteli acente, IAS #7081' }]}
+      railTitle="Üniversiteye gidenlerin hikâyeleri"
+      stories={stories}
+    />
+    <ProofStrip line="uni" />
+    <SubChooser
+      qid="unich"
+      title="Hangi yoldan gireceksin?"
+      lead="Birini seç; ne demek olduğunu kısaca anlatalım. Hangisinin sana uyduğuna transkriptine bakarak birlikte karar veririz."
+      question="Lisansa nasıl başlamayı düşünüyorsun?"
+      options={uniOptions}
+      program="uni"
+      template="T02"
+    />
+    <DestinationGrid tiles={uniTiles} lead="Ülkeye dokun; başvuru takvimini, dil şartını ve bütçe kalemlerini o ülkenin sayfasında anlatıyoruz." />
+    <Process variant="basic" steps={uniSteps} title="Üniversite başvurusu nasıl ilerliyor?" />
+  </>
+)}
+<StoryViewer />
+<script type="application/json" id="cg-page" set:html={pageJson} />
+<script>
+  import '@/scripts/boot.ts';
+</script>

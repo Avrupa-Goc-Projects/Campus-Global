@@ -1,0 +1,59 @@
+{
+  "campus": "elc-schools-brighton",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ELC Schools, Course Dates and Prices 2027 (ELC Brighton bölümü: General English, Study Year Programme, Accommodation fees ve Other fees; PDF sayfa 3-7)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 100 }],
+  "accommodation": [
+    { "type": "Aile yanı, yarım pansiyon (kahvaltı ve akşam yemeği), tek kişilik oda, ortak banyo", "perWeek": 215 },
+    { "type": "Aile yanı, yarım pansiyon, tek kişilik oda, özel banyo", "perWeek": 295 },
+    { "type": "Aile yanı, yarım pansiyon, çift kişilik oda, ortak banyo", "perWeek": 190 },
+    { "type": "Aile yanı, yarım pansiyon, çift kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 215 },
+    { "type": "Aile yanı, yalnızca kahvaltı, tek kişilik oda, ortak banyo", "perWeek": 170 },
+    { "type": "Aile yanı, yalnızca kahvaltı, tek kişilik oda, özel banyo", "perWeek": 235 },
+    { "type": "Aile yanı, yalnızca kahvaltı, çift kişilik oda, ortak banyo", "perWeek": 150 },
+    { "type": "Aile yanı, yalnızca kahvaltı, çift kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 180 },
+    { "type": "Aile yanı, mutfak kullanımlı (self-catering), tek kişilik oda, ortak banyo (kontenjan sınırlı)", "perWeek": 165 },
+    { "type": "Aile yanı, mutfak kullanımlı (self-catering), tek kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 225 },
+    { "type": "Aile yanı, mutfak kullanımlı (self-catering), çift kişilik oda, ortak banyo (kontenjan sınırlı)", "perWeek": 145 },
+    { "type": "Aile yanı, mutfak kullanımlı (self-catering), çift kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 170 },
+    { "type": "Promenade Student Living rezidansı, 18 yaş ve üzeri, tek kişilik banyolu oda (çift kişilik yatak)", "perWeek": 300 },
+    { "type": "Promenade Student Living rezidansı, 18 yaş ve üzeri, banyolu stüdyo, özel mutfak", "perWeek": 340 }
+  ],
+  "courses": [
+    {
+      "course": "General English GE25 (haftada 25 ders, 18,75 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 400 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 390 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 375 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 365 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 330 }
+      ]
+    },
+    {
+      "course": "General English GE30 (haftada 30 ders, 22,5 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 485 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 475 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 450 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 440 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 395 }
+      ]
+    },
+    {
+      "course": "Study Year Programme SYP25 (haftada 25 ders, en az 24 hafta)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 33, "pricePerWeek": 290 },
+        { "weeksMin": 34, "weeksMax": 52, "pricePerWeek": 275 }
+      ]
+    },
+    {
+      "course": "Study Year Programme SYP30 (haftada 30 ders, en az 24 hafta)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 33, "pricePerWeek": 335 },
+        { "weeksMin": 34, "weeksMax": 52, "pricePerWeek": 315 }
+      ]
+    }
+  ]
+}

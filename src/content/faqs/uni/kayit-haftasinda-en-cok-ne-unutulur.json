@@ -1,0 +1,10 @@
+{
+  "q": "Kayıt haftasında en çok ne unutulur?",
+  "a": "İkamet bildirimi, sigorta, banka hesabı, ders kaydı ve öğrenci kartı işlemleri üst üste gelebilir. İlk hafta için yazılı kontrol listesi gerekir.",
+  "scope": [
+    "/universite/cekya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

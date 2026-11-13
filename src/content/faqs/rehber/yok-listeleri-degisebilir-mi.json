@@ -1,0 +1,10 @@
+{
+  "q": "YÖK listeleri değişebilir mi?",
+  "a": "Evet. Tanınırlık ve denklikle ilgili duyurular zaman içinde güncellenebilir. Karar vermeden önce resmî YÖK kaynakları kontrol edilmelidir.",
+  "scope": [
+    "/rehber/yok-denkligi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

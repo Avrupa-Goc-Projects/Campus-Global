@@ -1,0 +1,10 @@
+{
+  "q": "Her üniversiteye ayrı niyet mektubu yazılır mı?",
+  "a": "Evet. TUM gibi üniversiteler genel bir mektubun yeterli olmadığını, başvurduğun programı ve üniversiteyi açıkça anmanı ve bu programı neden seçtiğini göstermeni istiyor.",
+  "scope": [
+    "/rehber/niyet-mektubu-nedir/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

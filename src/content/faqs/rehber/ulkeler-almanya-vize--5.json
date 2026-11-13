@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da yüksek lisans için ayrı bir öğrenci vizesi var mı?",
+  "a": "Hayır, lisans ve yüksek lisans aynı ulusal öğrenci vizesi türüne (§ 16b) dayanır. Değişen, kabul belgesinin programdan gelmesi ve dil kanıtının programın eğitim diline göre seçilmesidir.",
+  "scope": [
+    "/ulkeler/almanya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

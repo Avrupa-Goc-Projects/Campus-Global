@@ -1,0 +1,163 @@
+{
+  "topic": "londra-havalimanlari",
+  "title": "Londra havalimanları: yolcu sayıları ve şehre ulaşım süreleri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "pax-heathrow-2025",
+      "label": "Heathrow yolcu sayısı, 2025",
+      "value": "84.462.273 yolcu",
+      "amount": 84462273,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01; 25 Şubat 2026 tarihli çıktı)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,HEATHROW,84462273",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-gatwick-2025",
+      "label": "Gatwick yolcu sayısı, 2025",
+      "value": "42.769.164 yolcu",
+      "amount": 42769164,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01; 25 Şubat 2026 tarihli çıktı)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,GATWICK,42769164",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-stansted-2025",
+      "label": "Stansted yolcu sayısı, 2025",
+      "value": "29.758.490 yolcu",
+      "amount": 29758490,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01; 25 Şubat 2026 tarihli çıktı)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,STANSTED,29758490",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-luton-2025",
+      "label": "Luton yolcu sayısı, 2025",
+      "value": "17.768.944 yolcu",
+      "amount": 17768944,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01; 25 Şubat 2026 tarihli çıktı)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,LUTON,17768944",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-london-city-2025",
+      "label": "London City yolcu sayısı, 2025",
+      "value": "3.737.888 yolcu",
+      "amount": 3737888,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01; 25 Şubat 2026 tarihli çıktı)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,LONDON CITY,3737888",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-southend-2025",
+      "label": "Southend yolcu sayısı, 2025",
+      "value": "719.513 yolcu",
+      "amount": 719513,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01; 25 Şubat 2026 tarihli çıktı)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,SOUTHEND,719513",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "heathrow-express-paddington",
+      "label": "Heathrow Express: Heathrow Terminal 2 ve 3 ile Paddington arası süre",
+      "value": "15 dakika",
+      "amount": 15,
+      "unit": "minutes",
+      "validFrom": "havalimanının kendi sayfasındaki süre; tarife değişebilir",
+      "sourceName": "Heathrow Airport, By rail or train",
+      "sourceUrl": "https://www.heathrow.com/transport-and-directions/by-rail-or-train",
+      "quote": "Journeys between London Paddington and Heathrow Terminals 2 & 3 take 15-minutes.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "heathrow-elizabeth-paddington",
+      "label": "Elizabeth line: Heathrow ile Paddington arası süre (yürüme ve aktarma hariç)",
+      "value": "28 dakika",
+      "amount": 28,
+      "unit": "minutes",
+      "validFrom": "TfL sayfasındaki süre (yürüme ve aktarma süreleri hariç)",
+      "sourceName": "Transport for London, London airports and rail connections",
+      "sourceUrl": "https://tfl.gov.uk/travel-information/visiting-london/getting-to-london/london-airports",
+      "quote": "Paddington - 28 minutes",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "heathrow-piccadilly-central",
+      "label": "Piccadilly line: Heathrow ile Londra merkezi arası yaklaşık süre",
+      "value": "yaklaşık 50 dakika",
+      "amount": 50,
+      "unit": "minutes",
+      "validFrom": "TfL sayfasındaki yaklaşık süre",
+      "sourceName": "Transport for London, London airports and rail connections",
+      "sourceUrl": "https://tfl.gov.uk/travel-information/visiting-london/getting-to-london/london-airports",
+      "quote": "The journey to central London is approximately 50 minutes.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gatwick-express-victoria",
+      "label": "Gatwick Express: Gatwick ile Londra Victoria arası süre",
+      "value": "30 dakika",
+      "amount": 30,
+      "unit": "minutes",
+      "validFrom": "havalimanının kendi sayfasındaki süre",
+      "sourceName": "London Gatwick, By train",
+      "sourceUrl": "https://www.gatwickairport.com/transport-options/train.html",
+      "quote": "Gatwick Express provides a non-stop service direct to London Victoria. Departing twice an hour, it takes just 30 minutes.",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "stansted-express-liverpool-street",
+      "label": "Stansted Express: Liverpool Street ile Stansted arası süre",
+      "value": "48 dakika",
+      "amount": 48,
+      "unit": "minutes",
+      "validFrom": "havalimanının kendi sayfasındaki süre; aynı sayfanın istasyon kartında 50 dakika yazıyor",
+      "sourceName": "London Stansted Airport, Stansted Express",
+      "sourceUrl": "https://www.stanstedairport.com/getting-to-and-from/by-stansted-express/",
+      "quote": "Liverpool Street to Stansted Airport: Just 48 minutes, making it the quickest route from central London to the airport.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "luton-express-st-pancras",
+      "label": "Luton Airport Express ve DART: St Pancras ile Luton terminali arası en kısa süre",
+      "value": "en az 32 dakika",
+      "amount": 32,
+      "unit": "minutes",
+      "validFrom": "havalimanının kendi sayfasındaki en kısa süre",
+      "sourceName": "London Luton Airport, Luton Airport Express",
+      "sourceUrl": "https://www.london-luton.co.uk/to-and-from-lla/trains/luton-airport-express",
+      "quote": "Travel by train from London St Pancras International to London Luton Airport in as little as 32 minutes",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "lcy-dlr-bank",
+      "label": "DLR: London City Airport ile Bank arası süre",
+      "value": "22 dakika",
+      "amount": 22,
+      "unit": "minutes",
+      "validFrom": "TfL sayfasındaki süre",
+      "sourceName": "Transport for London, London airports and rail connections",
+      "sourceUrl": "https://tfl.gov.uk/travel-information/visiting-london/getting-to-london/london-airports",
+      "quote": "The Docklands Light Railway (DLR) runs to London City Airport every 10 minutes from Canary Wharf (journey time 18 minutes) and Bank (journey time 22 minutes).",
+      "checked": "2026-11-12"
+    }
+  ]
+}

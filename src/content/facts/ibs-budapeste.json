@@ -1,0 +1,216 @@
+{
+  "topic": "ibs-budapeste",
+  "title": "Budapeşte Uluslararası İşletme Okulu (IBS): ücretler, şartlar, yurt ve akreditasyon",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "tuition-ba",
+      "label": "Lisans (University of Buckingham programları) öğrenim ücreti, dönem başına, Şubat 2027 girişi",
+      "value": "4.000 euro",
+      "amount": 4000,
+      "unit": "EUR/semester",
+      "validFrom": "Şubat 2027 girişi için; ücretli dönem sayısı 6",
+      "sourceName": "IBS International Business School, Fees and deadlines",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "Bachelor's degree programmes - The University of Buckingham 4,000 6",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-ma-budapest",
+      "label": "Budapeşte’deki master programları öğrenim ücreti, dönem başına, Şubat 2027 girişi",
+      "value": "4.300 euro",
+      "amount": 4300,
+      "unit": "EUR/semester",
+      "validFrom": "Şubat 2027 girişi için; ücretli dönem sayısı 3",
+      "sourceName": "IBS International Business School, Fees and deadlines",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "Master's degree programmes in Budapest 4,300 3",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-foundation",
+      "label": "International University Foundation (İngilizce hazırlık) ücreti, dönem başına, Şubat 2027 girişi",
+      "value": "4.000 euro",
+      "amount": 4000,
+      "unit": "EUR/semester",
+      "validFrom": "Şubat 2027 girişi için; ücretli dönem sayısı 2",
+      "sourceName": "IBS International Business School, Fees and deadlines",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "International University Foundation 4,000 2",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "registration-fee",
+      "label": "AB dışı öğrenciler için tek seferlik kayıt ücreti (doktora hariç)",
+      "value": "1.200 euro",
+      "amount": 1200,
+      "unit": "EUR one-off",
+      "sourceName": "IBS International Business School, Fees and deadlines",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "One-time registration fee for non-EU citizens (except PhD students) 1200",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (iade edilmiyor)",
+      "value": "200 euro",
+      "amount": 200,
+      "unit": "EUR one-off",
+      "sourceName": "IBS International Business School, Fees and deadlines",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "Application fee (non-refundable) 200",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-service-fee",
+      "label": "Vize hizmet ücreti (gerekirse uygulanabilecek ek ücret)",
+      "value": "1.000 euro vize hizmet ücreti",
+      "amount": 1000,
+      "unit": "EUR one-off",
+      "sourceName": "IBS International Business School, Fees and deadlines",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "Visa service fee 1000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-refusal-fee",
+      "label": "Vize reddinde iade edilmeyen idari ücret (koşullar sağlanırsa geri kalanı iade ediliyor)",
+      "value": "200 euro",
+      "amount": 200,
+      "validFrom": "1 Şubat 2026’dan itibaren (önceden 400 euro)",
+      "sourceName": "IBS International Business School, Fees and deadlines (Refund policy)",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/fees/",
+      "quote": "minus an administrative fee of EUR 400 (applicable until 31 January 2026; from 1 February 2026: EUR 200)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ba-ielts",
+      "label": "Lisans için İngilizce şartı, IELTS (B2)",
+      "value": "IELTS en az 6,0",
+      "sourceName": "IBS International Business School, Requirements",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/requirements/",
+      "quote": "The International English Language Testing System (IELTS, General) with a minimum overall score of 6.0 points",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ba-toefl",
+      "label": "Lisans için İngilizce şartı, TOEFL iBT (B2; Ocak 2026’dan beri kullanılan 1-6 ölçekte 4,0)",
+      "value": "TOEFL iBT en az 72",
+      "sourceName": "IBS International Business School, Requirements",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/requirements/",
+      "quote": "The Test of English as a Foreign Language (TOEFL) requires a minimum score of 72 on the iBT scale",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ma-ielts",
+      "label": "Master için İngilizce şartı, IELTS (C1)",
+      "value": "IELTS en az 6,5",
+      "sourceName": "IBS International Business School, Requirements",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/requirements/",
+      "quote": "The International English Language Testing System (IELTS, General) with a minimum overall score of 6.5 points",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-ma-toefl",
+      "label": "Master için İngilizce şartı, TOEFL iBT (C1; Ocak 2026’dan beri kullanılan 1-6 ölçekte 5,0)",
+      "value": "TOEFL iBT en az 95",
+      "sourceName": "IBS International Business School, Requirements",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/requirements/",
+      "quote": "The Test of English as a Foreign Language (TOEFL) requires a minimum score of 95 on the iBT scale",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "hs-average",
+      "label": "Lise bitirme belgesi için en düşük genel ortalama (karşılamayanlar da açıklamayla başvurabiliyor)",
+      "value": "%50",
+      "amount": 50,
+      "sourceName": "IBS International Business School, Requirements",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/requirements/",
+      "quote": "A minimum overall average of 50% is required for all High School Leaving Certificates",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "age-limit-ba",
+      "label": "Lisans için yaş ve ara verme sınırı (göç kuralları gerekçesiyle)",
+      "value": "28 yaşından küçük, en fazla 5 yıl ara",
+      "sourceName": "IBS International Business School, Age requirement",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/age-requirement/",
+      "quote": "we can accept students under 28 years of age for the BSc programmes with a study gap of maximum 5 years.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "age-limit-ma",
+      "label": "MSc için yaş ve ara verme sınırı (göç kuralları gerekçesiyle)",
+      "value": "35 yaşından küçük, en fazla 5 yıl ara",
+      "sourceName": "IBS International Business School, Age requirement",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/age-requirement/",
+      "quote": "we can accept students under 35 years of age for the MSc programmes with a study gap of maximum 5 years.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "residence-hall-single",
+      "label": "Kampüs yurdu, tek kişilik oda, 10 aylık sözleşme, kişi başı aylık kira",
+      "value": "640 euro",
+      "amount": 640,
+      "unit": "EUR/month",
+      "validFrom": "Sayfa 9 Temmuz 2026’da güncellenmiş; 500 euro depozito ayrıca",
+      "sourceName": "IBS International Business School, IBS Residence Hall",
+      "sourceUrl": "https://www.ibs-b.hu/en/campuses/budapest-campus-main/accomodation-in-budapest/ibs-residence-hall/",
+      "quote": "10-month contract single occupancy 640 10 x 640 = 6400",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "residence-hall-shared",
+      "label": "Kampüs yurdu, paylaşımlı oda, 10 aylık sözleşme, kişi başı aylık kira",
+      "value": "480 euro",
+      "amount": 480,
+      "unit": "EUR/month",
+      "validFrom": "Sayfa 9 Temmuz 2026’da güncellenmiş; 500 euro depozito ayrıca",
+      "sourceName": "IBS International Business School, IBS Residence Hall",
+      "sourceUrl": "https://www.ibs-b.hu/en/campuses/budapest-campus-main/accomodation-in-budapest/ibs-residence-hall/",
+      "quote": "10-month contract shared occupancy 480 10 x 480 = 4800",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-funds",
+      "label": "Macaristan öğrenci oturum izni için gösterilmesi beklenen bir yıllık mali kaynak (IBS’nin vize sayfası, Kasım 2024 güncellemesi)",
+      "value": "yaklaşık 8.000 euro",
+      "amount": 8000,
+      "validFrom": "IBS’nin vize sayfası 25 Kasım 2024’te güncellenmiş",
+      "sourceName": "IBS International Business School, Visa information",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/visa-information/",
+      "quote": "enough for one year’s stay in Budapest including the return travel costs, around EUR 8,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bac-valid-until",
+      "label": "British Accreditation Council (BAC) kurum akreditasyonunun geçerlilik sonu",
+      "value": "31 Mart 2027",
+      "validUntil": "2027-03-31",
+      "sourceName": "IBS International Business School, Accreditations",
+      "sourceUrl": "https://www.ibs-b.hu/en/about-ibs/accreditations/",
+      "quote": "In 2023, IBS extended its accreditation by BAC for its second 4-year term. The accreditation is valid until 31 March 2027.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fibaa-valid-until",
+      "label": "FIBAA program akreditasyonlarının geçerlilik sonu",
+      "value": "31 Ocak 2027",
+      "validUntil": "2027-01-31",
+      "sourceName": "IBS International Business School, Accreditations",
+      "sourceUrl": "https://www.ibs-b.hu/en/about-ibs/accreditations/",
+      "quote": "The above programmes were accredited for the first time in 2021. The accreditations are valid until 31 January 2027.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "starter-scholarship",
+      "label": "Starter Scholarship (lisans), ilk dönem öğrenim ücretinden indirim",
+      "value": "%25",
+      "amount": 25,
+      "sourceName": "IBS International Business School, Scholarships",
+      "sourceUrl": "https://www.ibs-b.hu/en/how-to-apply/scholarships/",
+      "quote": "The IBS Starter Scholarship covers 25% of the first-semester tuition fee.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

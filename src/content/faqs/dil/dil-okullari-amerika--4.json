@@ -1,0 +1,10 @@
+{
+  "q": "Amerika’da dil okulu ücretine SEVIS ve vize ücreti dahil mi?",
+  "a": "Hayır, bunlar genellikle ayrı ödenir ve teklifte ayrı satır olarak görülmelidir. Kasım 2026 itibarıyla ICE tablosunda F-1 için I-901 SEVIS ücreti 350 dolar, Dışişleri tarifesinde öğrenci vizesi başvuru ücreti 185 dolardır. Vize verilirse ülkeye göre ek bir düzenleme ücreti çıkabilir; başvurudan önce resmî sayfalardan güncel tutarı teyit et.",
+  "scope": [
+    "/dil-okullari/amerika/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

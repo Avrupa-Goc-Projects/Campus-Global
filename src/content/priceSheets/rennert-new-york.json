@@ -1,0 +1,59 @@
+{
+  "campus": "rennert-new-york",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Rennert New York, 2027 Fees and Dates, American English Programs, Fees ve Accommodation bölümleri (PDF sayfa 2-3)",
+  "extraFees": [{ "name": "Kayıt ücreti (iade edilmez)", "amount": 155 }, { "name": "Ders materyali (ilk kitap seti dahil)", "amount": 69 }],
+  "accommodation": [
+    { "type": "Aile yanı (Brooklyn/Queens), tek kişilik oda, 7 gün kahvaltı", "perWeek": 420, "weeksMin": 2 },
+    { "type": "Aile yanı (Brooklyn/Queens), tek kişilik oda, kahvaltı ve haftada 5 akşam yemeği", "perWeek": 515, "weeksMin": 2 },
+    { "type": "Aile yanı (Brooklyn/Queens), tek kişilik oda, 7 gün kahvaltı ve akşam yemeği", "perWeek": 550, "weeksMin": 2 },
+    { "type": "Aile yanı (Manhattan), tek kişilik oda, 7 gün kahvaltı", "perWeek": 595, "weeksMin": 2 },
+    { "type": "Aile yanı (Manhattan), tek kişilik oda, kahvaltı ve haftada 5 akşam yemeği", "perWeek": 755, "weeksMin": 2 },
+    { "type": "Öğrenci rezidansı, tek kişilik oda, ortak banyo", "perWeek": 630 },
+    { "type": "Öğrenci rezidansı (Upper West Side), tek kişilik oda, özel banyo", "perWeek": 750 },
+    { "type": "Öğrenci rezidansı (Midtown), tek kişilik oda, özel banyo", "perWeek": 850 },
+    { "type": "Öğrenci rezidansı, çift kişilik oda, ortak banyo", "perWeek": 550 },
+    { "type": "Öğrenci rezidansı, çift kişilik oda, özel banyo", "perWeek": 625 }
+  ],
+  "courses": [
+    {
+      "course": "Vacation English (haftada 16 ders, turist vizesi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 425 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 400 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 375 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 350 }
+      ]
+    },
+    {
+      "course": "Vacation English (haftada 20 ders, turist vizesi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 475 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 450 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 425 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 400 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 22 ders, F-1 öğrenci vizesi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 500 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 475 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 450 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 425 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 375 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 30 ders, F-1 öğrenci vizesi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 575 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 550 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 525 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 500 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 450 }
+      ]
+    }
+  ]
+}

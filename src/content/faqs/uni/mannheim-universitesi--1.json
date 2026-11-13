@@ -1,0 +1,10 @@
+{
+  "q": "Mannheim Üniversitesi’nde İngilizce lisans programı var mı?",
+  "a": "Hayır. Üniversitenin başvuru sayfasına göre lisans programlarının hiçbiri tamamen İngilizce değil ve hepsi için Almanca C1 seviyesi isteniyor. İngilizce eğitim master düzeyinde: Economics, Business Informatics ve Mannheim Master in Data Science gibi programlar İngilizce veriliyor.",
+  "scope": [
+    "/universite/almanya/mannheim-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

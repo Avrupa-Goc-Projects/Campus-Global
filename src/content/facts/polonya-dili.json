@@ -1,0 +1,55 @@
+{
+  "topic": "polonya-dili",
+  "title": "Polonya ve Lehçe: nüfus, sertifika sınavı ücretleri ve dil kanıtı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "poland-population",
+      "label": "Polonya nüfusu",
+      "value": "36.332.765 kişi",
+      "amount": 36332765,
+      "unit": "persons",
+      "validFrom": "Eurostat 2026 verisi",
+      "sourceName": "Avrupa Birliği, EU countries: Poland",
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/poland_en",
+      "quote": "Population: 36 332 765",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "exam-fee-a1-a2",
+      "label": "Devlet Lehçe sertifika sınavı ücret üst sınırı, yetişkin A1 ve A2",
+      "value": "en fazla 120 euro",
+      "amount": 120,
+      "unit": "EUR",
+      "validFrom": "sınavın yapıldığı ülkenin parasıyla karşılığı; Lehçe Dil Yasası, madde 11g fıkra 5 (2026 birleşik metni)",
+      "sourceName": "Ustawa o języku polskim, tekst jednolity Dz.U. 2026 poz. 81, art. 11g ust. 5",
+      "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2026/81/text.pdf",
+      "quote": "120 euro – w odniesieniu do poziomów A1 i A2 w grupie dostosowanej do potrzeb osób dorosłych;",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "exam-fee-b1-b2",
+      "label": "Devlet Lehçe sertifika sınavı ücret üst sınırı, yetişkin B1 ve B2",
+      "value": "en fazla 150 euro",
+      "amount": 150,
+      "unit": "EUR",
+      "validFrom": "sınavın yapıldığı ülkenin parasıyla karşılığı; Lehçe Dil Yasası, madde 11g fıkra 5 (2026 birleşik metni)",
+      "sourceName": "Ustawa o języku polskim, tekst jednolity Dz.U. 2026 poz. 81, art. 11g ust. 5",
+      "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2026/81/text.pdf",
+      "quote": "150 euro – w odniesieniu do poziomów B1 i B2 w grupie dostosowanej do potrzeb osób dorosłych;",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "exam-fee-c1-c2",
+      "label": "Devlet Lehçe sertifika sınavı ücret üst sınırı, yetişkin C1 ve C2",
+      "value": "en fazla 180 euro",
+      "amount": 180,
+      "unit": "EUR",
+      "validFrom": "sınavın yapıldığı ülkenin parasıyla karşılığı; Lehçe Dil Yasası, madde 11g fıkra 5 (2026 birleşik metni)",
+      "sourceName": "Ustawa o języku polskim, tekst jednolity Dz.U. 2026 poz. 81, art. 11g ust. 5",
+      "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2026/81/text.pdf",
+      "quote": "180 euro – w odniesieniu do poziomów C1 i C2 w grupie dostosowanej do potrzeb osób dorosłych.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

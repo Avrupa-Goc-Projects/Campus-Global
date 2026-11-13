@@ -1,0 +1,137 @@
+---
+// Campus page template (T14, plan 1): one language-school campus, built from the school database
+// (src/content/{schools,campuses,priceSheets}) and the page's own Markdown (unique text and sources).
+// Order: Breadcrumbs > Hero > Facts (city, lowest weekly price, price year) > price table (week bands per
+// course, source link, check date) > fees, accommodation and notes > price calculator pinned to this campus >
+// Markdown body > registration call > other schools of the city and country > closing LeadForm only when
+// there is no calculator (the calculator carries its own LeadForm, ids would clash).
+// A campus without price rows (the page is then noindex, see tests/schools-data.test.ts) shows no price
+// blocks and no calculator. "Partner" wording only when the school record says `partner: true`.
+// JSON-LD: Course with one Offer per week band, next to the usual WebPage and BreadcrumbList.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import ProseBody from '@/components/blocks/ProseBody.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import SchoolFees from '@/components/blocks/SchoolFees.astro';
+import SchoolList from '@/components/blocks/SchoolList.astro';
+import SchoolPriceTable from '@/components/blocks/SchoolPriceTable.astro';
+import Button from '@/components/ui/Button.astro';
+import PriceCalculator from '@/components/tools/PriceCalculator.astro';
+import { formatMoney } from '@/components/tools/price-math';
+import { localHref, localTargets, resolveLink } from '@/data/nav';
+import { course as courseNode } from '@/lib/jsonld';
+import { loadSchoolData, schoolItemsFor } from '@/lib/schools/load';
+import { INDEX_PATH, brandPagePath, campusPath, courseBands, courseGroups, expiredNotice, lowestLabel, lowestWeekly, otherCampuses, uniqueAccommodation, uniqueFees, uniqueNotIncluded, uniqueWeeklyFees } from '@/lib/schools/model';
+import { buildPageModel, countryName, type PageEntry } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+const entry = Astro.props.entry;
+const data = entry.data;
+const where = `page ${data.path}`;
+const { schools, campuses, rows } = await loadSchoolData();
+const campus = campuses.find((c) => c.id === data.campus);
+if (!campus) throw new Error(`${where}: a T14 page needs "campus" naming an existing campus (got "${data.campus ?? ''}")`);
+if (campusPath(campus) !== data.path) throw new Error(`${where}: the path of campus "${campus.id}" must be ${campusPath(campus)}`);
+const school = schools.find((s) => s.id === campus.school);
+if (!school) throw new Error(`${where}: campus "${campus.id}" has no school "${campus.school}"`);
+
+const mine = rows.filter((r) => r.campus === campus.id);
+const low = lowestWeekly(mine);
+const label = data.breadcrumb[data.breadcrumb.length - 1][0];
+const country = countryName(campus.country) ?? campus.country;
+const first = mine[0];
+// A list past its end date stays published, with a plain notice above the table (the calculator says the same).
+const expired = first ? expiredNotice(first.validUntil, new Date().toISOString().slice(0, 10)) : null;
+
+const facts = [
+  { value: campus.cityName, label: `şehir: ${country}` },
+  ...(low ? [{ value: formatMoney(low.amount, low.currency), label: `en düşük haftalık ders ücreti: ${lowestLabel(low)} kalış` }] : []),
+  { value: String(campus.priceYear), label: 'fiyat yılı: okulun kendi listesi' },
+];
+
+// A step band's price is per additional week, not a weekly price of any stay, so it gets no Offer of its own.
+const courseNodes = courseBands(mine).map((c) =>
+  courseNode(data.path, {
+    name: c.course,
+    description: `${label}: ${c.course}, haftalık ders ücreti (${campus.priceYear} fiyat listesi).`,
+    provider: { name: school.name, url: school.site },
+    currency: campus.currency,
+    validFrom: first?.validFrom,
+    validThrough: first?.validUntil,
+    bands: c.bands.filter((b) => !b.after).map((b) => ({ weeksMin: b.weeksMin, weeksMax: b.openEnded ? undefined : b.weeksMax, pricePerWeek: b.pricePerWeek })),
+  }),
+);
+const m = await buildPageModel(entry, courseNodes);
+
+// Other schools: same city first, then the rest of the country.
+const others = otherCampuses(campuses, campus);
+const items = await schoolItemsFor({ country: campus.country });
+const pick = (list: typeof campuses) => items.filter((item) => list.some((c) => c.id === item.id));
+const groups = [
+  { title: `${campus.cityName}: diğer okullar`, items: pick(others.sameCity) },
+  { title: `${country}: diğer şehirlerdeki okullar`, items: pick(others.sameCountry) },
+];
+const toolHref = resolveLink('/araclar/dil-okulu-fiyat-hesaplama/', true);
+const indexHref = resolveLink(INDEX_PATH, true);
+// A brand with two or more campuses has a brand page (T15); each campus page links it.
+const brandPage = brandPagePath(campuses, school.id);
+const brandHref = brandPage ? resolveLink(brandPage, true) : null;
+---
+<BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" line={data.line} flag={m.flag} countryName={m.country} pill={data.pill} h1={data.h1} lead={data.lead} trust={m.trust} stories={m.stories} facts={facts} />
+  <Facts items={facts} title={`${label} kısaca`} gapKey={`facts.${campus.id}`} flag={m.flag ?? undefined} country={m.country ?? undefined} />
+  {mine.length > 0 && (
+    <>
+      <SchoolPriceTable
+        title="Haftalık ders ücretleri"
+        lead={`Okulun ${campus.priceYear} fiyat listesinden: kalış uzadıkça haftalık ücret düşüyor.`}
+        groups={courseGroups(mine)}
+        currency={campus.currency}
+        sourceUrl={first.sourceUrl ?? campus.pricesUrl}
+        checked={first.checked ?? campus.pricesChecked}
+        validFrom={first.validFrom}
+        validUntil={first.validUntil}
+        validityNote={campus.validityNote}
+        notice={expired ?? undefined}
+      />
+      <SchoolFees currency={campus.currency} fees={uniqueFees(mine)} weeklyFees={uniqueWeeklyFees(mine)} notIncluded={uniqueNotIncluded(mine)} accommodation={uniqueAccommodation(mine)} notes={campus.notes} />
+      <PriceCalculator
+        title="Bu okul için süreni seç, tahmini toplamı gör"
+        lead="Aynı fiyat listesiyle hesaplanır: ders ücreti, istersen konaklama, kayıt ücreti ve okulun haftalık zorunlu ücretleri."
+        country={campus.country}
+        campus={campus.id}
+        updated={data.updatedDate}
+        template={data.template}
+      />
+    </>
+  )}
+  <ProseBody entry={m.entry} />
+  <section id="kayit" class="section" aria-labelledby="kayit-title" data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="note-card">
+        <h2 id="kayit-title" class="h3">{school.partner ? `${school.name} ile anlaşmalı çalışıyoruz` : 'Bu okula kayıt için bize yaz'}</h2>
+        <p class="mt-2 max-w-[46rem] text-[0.98rem] text-ink-700">
+          {school.partner
+            ? 'Kayıt, tarih ve kontenjan için danışmanın okulla doğrudan ilgilenir. Planını anlatman yeterli.'
+            : 'Okuldan kontenjan ve güncel teklifi senin için yazılı olarak isteriz. Süreni, seviyeni ve bütçeni yazman yeterli.'}
+        </p>
+        <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Button href={localHref('lead')} data-local-anchor={localTargets.lead.anchor}>Danışmanla konuş</Button>
+          {toolHref && <a class="link" href={toolHref}>Başka okul ve süreleri dil okulu fiyat hesaplama aracında karşılaştır</a>}
+          {brandHref && <a class="link" href={brandHref}>{school.name} şubelerinin tümü</a>}
+          {indexHref && <a class="link" href={indexHref}>Tüm dil okullarının listesi</a>}
+        </div>
+      </div>
+    </div>
+  </section>
+  <SchoolList title="Başka okullara da bak" groups={groups} indexLink />
+  {mine.length === 0 && <LeadForm program={data.line} country={m.country} template={data.template} />}
+</BaseLayout>

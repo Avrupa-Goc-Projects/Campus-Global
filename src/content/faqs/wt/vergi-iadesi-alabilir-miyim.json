@@ -1,0 +1,10 @@
+{
+  "q": "Vergi iadesi alabilir miyim?",
+  "a": "Vergi durumu çalışma süresi, gelir, eyalet ve kişisel dosyaya göre değişir. Sezon sonunda bordro ve vergi belgelerini saklamak gerekir; kesin iade beklentisiyle bütçe kurulmamalıdır.",
+  "scope": [
+    "/work-and-travel/is-alanlari/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

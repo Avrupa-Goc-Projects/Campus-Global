@@ -1,0 +1,10 @@
+{
+  "q": "Part-time iş bütçeye yazılır mı?",
+  "a": "Hayır, ana bütçeyi part-time gelire dayandırma. Ders yükü, vize kuralları, iş bulma süresi ve şehirdeki rekabet değişken olduğu için bu geliri yalnızca tamamlayıcı say.",
+  "scope": [
+    "/yuksek-lisans/maliyetler/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

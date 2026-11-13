@@ -1,0 +1,90 @@
+{
+  "topic": "yurtdisi-universite-fiyatlari",
+  "title": "Yurtdışı üniversite fiyatları: resmî sayfalardan örnek ücretler",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "polimi-first-instalment",
+      "label": "Politecnico di Milano: ilk taksit (all-inclusive contribution), 2026/2027",
+      "value": "880,04 euro",
+      "amount": 880.04,
+      "unit": "EUR",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "Politecnico di Milano, Tuition fees (Academic Year 2026/2027)",
+      "sourceUrl": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+      "quote": "a first instalment of €880.04 (except in cases where reductions are provided for under the 2017 Budget Law, as subsequently amended and supplemented); and a second instalment (ranging from a minimum of €0 to a maximum of €3,003.00)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "polimi-second-max",
+      "label": "Politecnico di Milano: ikinci taksitin üst sınırı, 2026/2027",
+      "value": "3.003 euro",
+      "amount": 3003,
+      "unit": "EUR",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "Politecnico di Milano, Tuition fees (Academic Year 2026/2027)",
+      "sourceUrl": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+      "quote": "a first instalment of €880.04 (except in cases where reductions are provided for under the 2017 Budget Law, as subsequently amended and supplemented); and a second instalment (ranging from a minimum of €0 to a maximum of €3,003.00)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cz-english",
+      "label": "Çekya: İngilizce programlarda tipik yıllık öğrenim ücreti",
+      "value": "yılda 0 ile 6.000 euro arası",
+      "amount": 6000,
+      "unit": "EUR/year",
+      "validFrom": "sayfa tarih belirtmiyor",
+      "sourceName": "Study in Czechia, Scholarships and finances",
+      "sourceUrl": "https://studyin.gov.cz/plan-your-studies/scholarships-and-finances",
+      "quote": "study in English or another foreign language: usually 0–6,000 EUR per year",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cz-medicine",
+      "label": "Çekya: tıp, sanat ve bazı uzmanlık alanlarında tipik yıllık öğrenim ücreti",
+      "value": "yılda 8.000 ile 25.000 euro arası",
+      "unit": "EUR/year",
+      "validFrom": "sayfa tarih belirtmiyor",
+      "sourceName": "Study in Czechia, Scholarships and finances",
+      "sourceUrl": "https://studyin.gov.cz/plan-your-studies/scholarships-and-finances",
+      "quote": "medicine, arts and some specialised fields: usually 8,000–25,000 EUR per year",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cb-public-in",
+      "label": "ABD: devlet 4 yıllık üniversitede eyalet sakini ortalama ilan edilen ücret, 2026-27",
+      "value": "12.290 ABD doları",
+      "amount": 12290,
+      "unit": "USD/year",
+      "validFrom": "2026-27 ortalama ilan edilen (sticker) öğrenim ve zorunlu ücretler",
+      "sourceName": "College Board, Trends in College Pricing 2026: Highlights",
+      "sourceUrl": "https://research.collegeboard.org/trends/college-pricing/highlights",
+      "quote": "Public four-year in-state: $12,290, $350 higher than in 2025-26",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cb-public-out",
+      "label": "ABD: devlet 4 yıllık üniversitede eyalet dışı ortalama ilan edilen ücret, 2026-27",
+      "value": "32.730 ABD doları",
+      "amount": 32730,
+      "unit": "USD/year",
+      "validFrom": "2026-27 ortalama ilan edilen (sticker) öğrenim ve zorunlu ücretler",
+      "sourceName": "College Board, Trends in College Pricing 2026: Highlights",
+      "sourceUrl": "https://research.collegeboard.org/trends/college-pricing/highlights",
+      "quote": "Public four-year out-of-state: $32,730, $1,110 higher than in 2025-26",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cb-private",
+      "label": "ABD: özel kâr amacı gütmeyen 4 yıllık üniversitede ortalama ilan edilen ücret, 2026-27",
+      "value": "46.350 ABD doları",
+      "amount": 46350,
+      "unit": "USD/year",
+      "validFrom": "2026-27 ortalama ilan edilen (sticker) öğrenim ve zorunlu ücretler",
+      "sourceName": "College Board, Trends in College Pricing 2026: Highlights",
+      "sourceUrl": "https://research.collegeboard.org/trends/college-pricing/highlights",
+      "quote": "Private nonprofit four-year: $46,350, $1,640 higher than in 2025-26",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+/* =========================================================================================
+   Phone compaction layer (2026-11-07, user: "mobilde çoğu şey yer kaplamamalı, uzun uzun aşağı
+   kaydırmamalıyım"). Loaded last; everything is inside max-width: 767px, so tablet and desktop
+   are untouched. Folds and the footer accordion are applied by scripts/mfold.ts and
+   scripts/ftacc.ts; the hiding rules below only match the classes those scripts add.
+   ========================================================================================= */
+@media (max-width: 767px) {
+  /* 1. Rhythm: less white between sections */
+  .section { padding-block: 2.25rem; }
+  .section + .section { padding-top: 1rem; }
+  section .cg-py { padding-block: 32px; }
+  .sec-head .lead, .sec-head + .lead { font-size: 0.98rem; }
+
+  /* 2. Folds (mfold.ts) */
+  .mfold-on { position: relative; max-height: var(--mfold-h, 560px); overflow: hidden; }
+  .mfold-on::after { content: ""; position: absolute; inset: auto 0 0 0; height: 120px; pointer-events: none; background: linear-gradient(to bottom, rgb(255 255 255 / 0), var(--mfold-bg, #FFFFFF) 85%); }
+  .soft-panel .mfold-on::after { --mfold-bg: var(--color-teal-50); }
+  .mfold-hide { display: none !important; }
+  .mfold-btn { display: flex; align-items: center; justify-content: center; gap: 0.4rem; width: 100%; min-height: 48px; margin-top: 0.5rem; border-radius: 999px; background: #FFFFFF; box-shadow: inset 0 0 0 1.5px var(--color-teal-200); color: var(--color-teal-800); font-weight: 700; font-size: 0.95rem; }
+  .soft-panel .mfold-btn { background: #FFFFFF; }
+  .mfold-btn:active { transform: scale(0.98); }
+
+  /* 3. Card grids become one swipeable row (topic cards "…bakılacak beş başlık" etc.) */
+  .tri-grid { display: grid; grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 84%; gap: 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -1.25rem; padding: 4px 1.25rem 10px; scroll-padding-inline: 1.25rem; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .tri-grid::-webkit-scrollbar { display: none; }
+  .tri-grid > * { scroll-snap-align: start; grid-column: auto !important; }
+  .tri-grid .topic { height: 100%; }
+
+  /* Hub "…yolu kısaca" page map: same swipe row */
+  .pm-list { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -1.25rem; padding: 4px 1.25rem 10px; scroll-padding-inline: 1.25rem; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .pm-list::-webkit-scrollbar { display: none; }
+  .pm-list > li { scroll-snap-align: start; }
+  .sec-head + .mt-8, .sec-head + nav.mt-8, .sec-head + div.mt-8 { margin-top: 1.25rem; }
+
+  /* Chooser: the inner question repeats the section H2 on most pages; keep it for screen readers */
+  .poll-plain .poll-q { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .poll-plain.mt-8 { margin-top: 1rem; }
+
+  /* Question form: tighter head and fields */
+  .qbox-head { padding: 0.6rem 1rem 0 1.1rem; }
+  .qbox-art { width: 84px; }
+  .qbox-title { padding-bottom: 0.6rem; font-size: 1.0625rem; }
+  .qbox-body { gap: 0.7rem; padding: 0.85rem 1rem 1rem; }
+  .qbox .field-label, .lead-card .field-label { margin-bottom: 0.25rem; font-size: 0.875rem; }
+  .qbox .input, .lead-card .input, .lead-card .select { min-height: 48px; padding-block: 0.6rem; }
+
+  /* 4. Related block: the big doodle card is a desktop luxury */
+  .rel2-art { display: none !important; }
+  .rel2-feat { padding-top: 1rem; }
+
+  /* 5. Lead section: the sticky bar already offers Ara/WhatsApp, so the alt contacts go; the
+        three "what happens next" steps keep their titles only */
+  .alt-contact { display: none; }
+  .next-steps li p + p { display: none; }
+  .next-steps { gap: 0.45rem; }
+  .next-steps + .alt-contact, h3 + .next-steps { margin-top: 0.75rem; }
+
+  /* 6. FAQ: the side "Sorun burada yok mu?" card drops its doodle */
+  .faq-ask-illu { display: none; }
+
+  /* 7. Footer accordion (ftacc.ts) */
+  .ft-acc .cg-footer-grid { gap: 0; padding-block: 2rem 1.25rem; }
+  .ft-acc .cg-footer-grid > div:first-child { padding-bottom: 1rem; }
+  .ft-acc .ft-col { border-top: 1px solid var(--color-teal-100); }
+  .ft-acc .ft-col > h3 { margin: 0; }
+  .ft-acc .ft-col:not(.is-open) > ul { display: none; }
+  .ft-acc .ft-col > ul { margin-top: 0; padding-bottom: 0.9rem; }
+  .ft-toggle { display: flex; width: 100%; min-height: 50px; align-items: center; justify-content: space-between; font: inherit; font-weight: 750; }
+  .ft-toggle svg { transition: transform 0.2s; color: var(--color-teal-700); }
+  .ft-col.is-open .ft-toggle svg { transform: rotate(180deg); }
+  .ft-acc .cg-footer-grid > div:last-child { border-top: 1px solid var(--color-teal-100); padding-top: 1rem; }
+
+  /* 8. Mid-page question form folded to its head + one button (qfold.ts) */
+  .qbox.q-folded .qbox-body { display: none; }
+  .qbox .q-open { width: calc(100% - 2rem); margin: 0.85rem 1rem 1rem; }
+
+  /* 9. Lead form: program and country side by side */
+  .lead-card .grid.gap-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .lead-card .grid.gap-4 > .sm\:col-span-2 { grid-column: 1 / -1; }
+  .lead-card .select { padding-left: 0.75rem; padding-right: 2rem; background-position: right 0.55rem center; font-size: 0.95rem; }
+
+  /* 10. Destinations: two rows that swipe sideways instead of a tall 2-column wall */
+  .dest-grid { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-columns: 46%; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -1.25rem; padding: 3px 1.25rem 8px; scroll-padding-inline: 1.25rem; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .dest-grid::-webkit-scrollbar { display: none; }
+  .dest-grid > li { scroll-snap-align: start; }
+}
+
+@media (max-width: 767px) {
+  /* Home "Gidenler anlatıyor": the city/IAS box repeats the proof panel right above it */
+  #gidenler .stats.cg-stats-pad { display: none; }
+}
+
+@media (max-width: 767px) {
+  /* Wide tables in long-form copy scroll inside their own box instead of widening the page */
+  .prose-cg table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .prose-cg th, .prose-cg td { min-width: 8.5rem; }
+
+  /* Office cards (/iletisim/, /ofisler/): one swipe row */
+  .office-row { grid-auto-flow: column; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -1.25rem; padding: 4px 1.25rem 10px; scroll-padding-inline: 1.25rem; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .office-row::-webkit-scrollbar { display: none; }
+  .office-row > li { scroll-snap-align: start; }
+}
+
+@media (max-width: 767px) {
+  /* Budget calculator: a field's hint shows while that field is being filled */
+  .bg-field:not(:focus-within) .bg-hint { display: none; }
+  .bg-grid { gap: 0.7rem; }
+}

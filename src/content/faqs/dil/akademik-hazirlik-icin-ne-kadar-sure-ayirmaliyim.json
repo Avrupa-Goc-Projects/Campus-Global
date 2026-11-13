@@ -1,0 +1,10 @@
+{
+  "q": "Ne kadar süre ayırmalıyım?",
+  "a": "Hedef kurumun dil şartına ve şu anki seviyene göre değişir. Önce seviye tespiti yaptır, sonra hedeflediğin skoru ve başvuru tarihini esas alarak süreyi geriye doğru planla.",
+  "scope": [
+    "/dil-okullari/akademik-yil/"
+  ],
+  "source": "live",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

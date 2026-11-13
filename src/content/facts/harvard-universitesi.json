@@ -1,0 +1,216 @@
+{
+  "topic": "harvard-universitesi",
+  "title": "Harvard Üniversitesi: ücretler, mali yardım, başvuru ve öğrenci sayıları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "tuition-2026-27",
+      "label": "Harvard College öğrenim ücreti (tuition), 2026-2027",
+      "value": "62.226 ABD doları",
+      "amount": 62226,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "2026-2027 Cost of Attendance Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942 Subtotal - billed costs $91,634",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "fees-2026-27",
+      "label": "Zorunlu ücretler (fees), 2026-2027",
+      "value": "6.216 ABD doları",
+      "amount": 6216,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "2026-2027 Cost of Attendance Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942 Subtotal - billed costs $91,634",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "housing-2026-27",
+      "label": "Kampüste konaklama (housing), 2026-2027",
+      "value": "14.250 ABD doları",
+      "amount": 14250,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "2026-2027 Cost of Attendance Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942 Subtotal - billed costs $91,634",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "food-2026-27",
+      "label": "Yemek (food), 2026-2027",
+      "value": "8.942 ABD doları",
+      "amount": 8942,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "2026-2027 Cost of Attendance Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942 Subtotal - billed costs $91,634",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "billed-2026-27",
+      "label": "Faturalanan kalemlerin toplamı, 2026-2027",
+      "value": "91.634 ABD doları",
+      "amount": 91634,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "2026-2027 Cost of Attendance Tuition $62,226 Fees $6,216 Housing $14,250 Food $8,942 Subtotal - billed costs $91,634",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "total-2026-27",
+      "label": "Faturalanan ve faturalanmayan kalemlerle toplam tahmini maliyet, 2026-2027",
+      "value": "95.134 ile 100.134 ABD doları arası",
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "Estimated personal expenses $2,500 Estimated books $1,000 Estimated transportation costs $0-$5,000 Total billed and unbilled costs $95,134-$100,134",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "health-insurance-2026-27",
+      "label": "Zorunlu sağlık sigortası (aile sigortası kapsamıyorsa), 2026-27",
+      "value": "4.954 ABD doları",
+      "amount": 4954,
+      "unit": "USD/year",
+      "validFrom": "2026-27 akademik yılı",
+      "sourceName": "Harvard College, How Aid Works (Cost of Attendance)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "In addition, health insurance is required at a cost of $4,954 (for 2026-27) unless you are covered under your family’s health plan.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "parent-zero-income",
+      "label": "Ebeveyn katkısının sıfır olduğu yıllık aile geliri sınırı",
+      "value": "100.000 ABD dolarının altı",
+      "amount": 100000,
+      "unit": "USD/year",
+      "sourceName": "Harvard College, How Aid Works (Parent Contribution)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "For families with annual incomes below $100,000, the expected parent contribution is zero.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tuition-covered-income",
+      "label": "Mali yardımın en az öğrenim ücretinin tamamını karşıladığı aile geliri sınırı",
+      "value": "200.000 ABD dolarına kadar",
+      "amount": 200000,
+      "unit": "USD/year",
+      "sourceName": "Harvard College, How Aid Works (Parent Contribution)",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "quote": "For families with incomes up to $200,000, financial aid will cover at least the full cost of tuition.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "applicants-class-2030",
+      "label": "Class of 2030 başvuru sayısı",
+      "value": "55.104 başvuru",
+      "amount": 55104,
+      "unit": "applicants",
+      "sourceName": "Harvard College, Admissions Statistics (Class of 2030)",
+      "sourceUrl": "https://college.harvard.edu/admissions/admissions-statistics",
+      "quote": "Students Applicants 55,104 Admitted 2,037 Enrolling 1,648",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "admitted-class-2030",
+      "label": "Class of 2030 kabul edilen aday sayısı",
+      "value": "2.037 kişi",
+      "amount": 2037,
+      "unit": "persons",
+      "sourceName": "Harvard College, Admissions Statistics (Class of 2030)",
+      "sourceUrl": "https://college.harvard.edu/admissions/admissions-statistics",
+      "quote": "Students Applicants 55,104 Admitted 2,037 Enrolling 1,648",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "international-class-2030",
+      "label": "Class of 2030 içinde başvuru anında ABD dışında yaşayanların payı",
+      "value": "yüzde 15 (başvuruda ABD dışı adres)",
+      "amount": 15,
+      "unit": "percent",
+      "sourceName": "Harvard College, Admissions Statistics (Class of 2030)",
+      "sourceUrl": "https://college.harvard.edu/admissions/admissions-statistics",
+      "quote": "Territories <1% International^ 15% ^Note: The data above is based on permanent address of the student at the time they applied to Harvard. It does not reflect student citizenship.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "students-total",
+      "label": "Harvard Üniversitesi toplam lisans ve lisansüstü öğrenci sayısı",
+      "value": "24.317 öğrenci",
+      "amount": 24317,
+      "unit": "persons",
+      "sourceName": "Harvard University, About",
+      "sourceUrl": "https://www.harvard.edu/about/",
+      "quote": "24,317 undergraduate and graduate students 20,117 faculty and staff",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "international-share",
+      "label": "Harvard öğrencileri içinde uluslararası öğrenci payı",
+      "value": "yüzde 27,2",
+      "amount": 27.2,
+      "unit": "percent",
+      "sourceName": "Harvard University, Federal Lawsuits: International Students and Scholars",
+      "sourceUrl": "https://www.harvard.edu/federal-lawsuits/international-student-visas/",
+      "quote": "147 Countries are home to Harvard’s international students 27.2% Of Harvard’s student body are international students",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "international-countries",
+      "label": "Harvard’ın uluslararası öğrencilerinin geldiği ülke sayısı",
+      "value": "147 ülke",
+      "amount": 147,
+      "unit": "countries",
+      "sourceName": "Harvard University, Federal Lawsuits: International Students and Scholars",
+      "sourceUrl": "https://www.harvard.edu/federal-lawsuits/international-student-visas/",
+      "quote": "147 Countries are home to Harvard’s international students 27.2% Of Harvard’s student body are international students",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "rea-deadline",
+      "label": "Restrictive Early Action son başvuru günü",
+      "value": "1 Kasım (Restrictive Early Action)",
+      "sourceName": "Harvard College, Apply (Admissions Deadlines)",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply",
+      "quote": "Admissions Deadlines November 1 Restrictive Early Action application deadline",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "rd-deadline",
+      "label": "Regular Decision son başvuru günü",
+      "value": "1 Ocak (Regular Decision)",
+      "sourceName": "Harvard College, Apply (Admissions Deadlines)",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply",
+      "quote": "January 1 Regular Decision application deadline",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "transfer-deadline",
+      "label": "Transfer başvurusu son günü",
+      "value": "1 Mart (transfer başvurusu)",
+      "sourceName": "Harvard College, Apply (Admissions Deadlines)",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply",
+      "quote": "January 1 Regular Decision application deadline March 1 Transfer application deadline",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "6. sırada",
+      "amount": 6,
+      "unit": "rank",
+      "sourceName": "Times Higher Education, Harvard University",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/harvard-university",
+      "quote": "Harvard University Ranked Cambridge, United States 6 th in World University Rankings 2027",
+      "checked": "2026-11-11"
+    }
+  ]
+}

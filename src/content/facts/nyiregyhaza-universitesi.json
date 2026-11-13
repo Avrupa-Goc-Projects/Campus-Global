@@ -1,0 +1,144 @@
+{
+  "topic": "nyiregyhaza-universitesi",
+  "title": "Nyíregyháza Üniversitesi: 2027/2028 ücretleri, başvuru takvimi ve öğrenci sayısı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-turkiye-semester-2027-28",
+      "label": "Dönemlik öğrenim ücreti, AB/AEA, Türkiye ve vizesiz ülke uyrukları, çoğu lisans ve yüksek lisans programı (örnek: Computer Science BSc)",
+      "value": "1.800 euro",
+      "amount": 1800,
+      "unit": "EUR/semester",
+      "validFrom": "2027/2028 akademik yılı",
+      "sourceName": "University of Nyíregyháza, Tuition fees of study programmes offered for the academic year 2027/2028",
+      "sourceUrl": "https://english.nye.hu/en/node/319",
+      "quote": "Computer Science BSc 6 2450 EUR *** 1800 EUR ***",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-non-eu-semester-2027-28",
+      "label": "Dönemlik öğrenim ücreti, AB dışı uyruklar, çoğu lisans ve yüksek lisans programı (örnek: Computer Science BSc)",
+      "value": "2.450 euro",
+      "amount": 2450,
+      "unit": "EUR/semester",
+      "validFrom": "2027/2028 akademik yılı",
+      "sourceName": "University of Nyíregyháza, Tuition fees of study programmes offered for the academic year 2027/2028",
+      "sourceUrl": "https://english.nye.hu/en/node/319",
+      "quote": "Computer Science BSc 6 2450 EUR *** 1800 EUR ***",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-pilot-turkiye-semester-2027-28",
+      "label": "Dönemlik öğrenim ücreti, Professional Pilot BSc, Türkiye uyruklu",
+      "value": "12.900 euro",
+      "amount": 12900,
+      "unit": "EUR/semester",
+      "validFrom": "2027/2028 akademik yılı",
+      "sourceName": "University of Nyíregyháza, Tuition fees of study programmes offered for the academic year 2027/2028",
+      "sourceUrl": "https://english.nye.hu/en/node/319",
+      "quote": "Professional Pilot BSc 7 13900 EUR 12900 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "prepay-two-semesters",
+      "label": "Kabul sürecinde peşin ödenen dönem sayısı (pilot programları ve bazı ülke istisnaları hariç)",
+      "value": "ilk iki dönemin ücreti tek taksitle",
+      "validFrom": "2027/2028 akademik yılı",
+      "sourceName": "University of Nyíregyháza, Tuition fees of study programmes offered for the academic year 2027/2028",
+      "sourceUrl": "https://english.nye.hu/en/node/319",
+      "quote": "During the admission procedure, applicants must pay the tuition fees for the first two semesters in advance, in a single installment, by the deadline specified in the Conditional Letter of Acceptance",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "portal-opens-2027",
+      "label": "Başvuru portalının açılışı",
+      "value": "1 Ocak 2027",
+      "validFrom": "Eylül 2027 girişi",
+      "sourceName": "University of Nyíregyháza, Tuition fees of study programmes offered for the academic year 2027/2028",
+      "sourceUrl": "https://english.nye.hu/en/node/319",
+      "quote": "The online application portal opens on 1 January 2027.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "early-bird",
+      "label": "Erken başvuru indirimi, ilk yıl öğrenim ücreti (Professional Pilot BSc için yüzde 10)",
+      "value": "yüzde 20 (Professional Pilot BSc için yüzde 10)",
+      "amount": 20,
+      "validFrom": "2027/2028 akademik yılı",
+      "sourceName": "University of Nyíregyháza, Tuition fee discounts for applicants and students (2027-2028)",
+      "sourceUrl": "https://english.nye.hu/sites/english.nye.hu/files/Tuition%20fee%20discounts%20for%20applicants%20and%20students%20-%20valid%20from%202027-2028.pdf",
+      "quote": "A 20% discount on the first year's tuition fee, except for the Professional Pilot BSc program, where the discount is 10%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "early-bird-condition",
+      "label": "Erken başvuru indirimi şartı",
+      "value": "31 Mart’a kadar başvuru ve ilk yıl ücretinin süresinde ödenmesi",
+      "validFrom": "2027/2028 akademik yılı",
+      "sourceName": "University of Nyíregyháza, Tuition fee discounts for applicants and students (2027-2028)",
+      "sourceUrl": "https://english.nye.hu/sites/english.nye.hu/files/Tuition%20fee%20discounts%20for%20applicants%20and%20students%20-%20valid%20from%202027-2028.pdf",
+      "quote": "If you apply by March 31 of a given year, you will receive a tuition fee discount on the first year’s tuition fee, provided that you pay the first year’s tuition fee by the deadline.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-total",
+      "label": "Kampüsteki öğrenci sayısı",
+      "value": "4.800’den fazla öğrenci",
+      "amount": 4800,
+      "validFrom": "Sayfa yıl yazmıyor",
+      "sourceName": "University of Nyíregyháza, About us",
+      "sourceUrl": "https://english.nye.hu/en/node/20",
+      "quote": "currently home to more than 4,800 students",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "entrance-exam",
+      "label": "Giriş sınavı biçimi ve süresi",
+      "value": "online sözlü sınav, 15-30 dakika",
+      "validFrom": "Sayfa yıl yazmıyor",
+      "sourceName": "University of Nyíregyháza, Admission Requirements",
+      "sourceUrl": "https://english.nye.hu/en/node/73",
+      "quote": "The online oral entrance exam takes 15-30 minutes and consists of two parts",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "foundation-model",
+      "label": "İşletme modeli",
+      "value": "1 Ağustos 2021’den beri Nyíregyháza Üniversitesi Vakfı tarafından işletiliyor",
+      "sourceName": "University of Nyíregyháza, Foundation for The University of Nyíregyháza",
+      "sourceUrl": "https://english.nye.hu/en/node/141",
+      "quote": "As from 1 August 2021, the University of Nyíregyháza has been operated by the Foundation for the University of Nyíregyháza",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "next-intake",
+      "label": "Eylül 2027 girişi için başvuru dönemi hangi ayda açılıyor",
+      "value": "Ocak 2027’de açılacak",
+      "sourceName": "University of Nyíregyháza, Home",
+      "sourceUrl": "https://english.nye.hu/",
+      "quote": "The application period for the September 2027 intake will open in January 2027.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (iade edilmez)",
+      "value": "100 euro",
+      "amount": 100,
+      "unit": "EUR",
+      "validFrom": "Sayfa yıl yazmıyor",
+      "sourceName": "University of Nyíregyháza, Step-by-step application procedure for fee-paying applicants",
+      "sourceUrl": "https://english.nye.hu/en/node/30",
+      "quote": "Proof of application fee payment slip (100 EUR, non-refundable)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "visa-refund",
+      "label": "Vize reddi halinde iade",
+      "value": "vize görüşmesine katılıp tüm belgeleri verdiysen ve ret mektubunun tamamını gönderirsen, talep üzerine öğrenim ve yurt rezervasyon ücreti transfer masrafları düşülerek iade ediliyor (Final Letter tarihinden itibaren bir yıl içinde)",
+      "sourceName": "University of Nyíregyháza, Step-by-step application procedure for fee-paying applicants",
+      "sourceUrl": "https://english.nye.hu/en/node/30",
+      "quote": "The University shall refund the tuition fee and dormitory reservation fee paid by the applicant after deducting the transfer fees if the applicant attends the visa interview and submits all necessary documents and the Authority still rejects his/her visa request. In this case, the applicant is asked to provide the University with a copy of the complete visa refusal letter. The applicant may request a refund of these fees only for reasons mentioned above within one calendar year of the issue date of the Final Letter of Admission.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

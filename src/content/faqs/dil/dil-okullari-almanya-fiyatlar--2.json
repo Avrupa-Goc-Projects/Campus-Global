@@ -1,0 +1,10 @@
+{
+  "q": "Almanya dil kursu fiyatlarına konaklama dahil mi?",
+  "a": "Bu okula ve pakete göre değişir. Teklifte konaklamanın, yemeğin, faturaların ve depozitonun dahil olup olmadığını ayrı ayrı yazılı iste; iptal koşullarını da kayıttan önce oku.",
+  "scope": [
+    "/dil-okullari/almanya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

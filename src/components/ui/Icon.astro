@@ -1,0 +1,40 @@
+---
+// Inline Lucide icon rendered at build time (replaces the mock's runtime lucide.createIcons()).
+// Markup matches what createIcons produced: <svg class="lucide lucide-<name> ...">, so every
+// mock rule keyed on `.lucide` (default 1.15em box, stroke-width 2.1) applies unchanged.
+import type { HTMLAttributes } from 'astro/types';
+import { icons, type IconName } from '@/data/icons';
+
+interface Props extends Omit<HTMLAttributes<'svg'>, 'name'> {
+  name: IconName;
+  /** CSS length. Omit to keep the mock `.lucide` size (1.15em) and any contextual override. */
+  size?: string;
+  class?: string;
+  /** Accessible name. Without it the icon is decorative (aria-hidden). */
+  label?: string;
+}
+
+const { name, size, class: className, label, style, ...rest } = Astro.props;
+const body = icons[name];
+if (body === undefined) throw new Error(`Unknown icon: ${String(name)}`);
+const sizeStyle = size ? `width:${size};height:${size};` : '';
+const styleAttr = [sizeStyle, typeof style === 'string' ? style : ''].join('') || undefined;
+const a11y = label ? { role: 'img' as const, 'aria-label': label } : { 'aria-hidden': 'true' as const };
+---
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class:list={['lucide', `lucide-${name}`, className]}
+  style={styleAttr}
+  focusable="false"
+  {...a11y}
+  {...rest}
+  set:html={body}
+/>

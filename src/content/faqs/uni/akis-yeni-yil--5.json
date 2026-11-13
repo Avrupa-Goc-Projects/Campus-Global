@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global takvim çıkarır mı?",
+  "a": "Evet. Hedef ülke ve okul listesine göre sınav, referans, evrak, portal ve vize adımlarını kapsayan kişisel takvim oluşturulmasına destek olur.",
+  "scope": [
+    "/universite/akis-yeni-yil/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

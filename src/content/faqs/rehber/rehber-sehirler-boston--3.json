@@ -1,0 +1,10 @@
+{
+  "q": "Boston ile Türkiye arasında saat farkı kaç saat?",
+  "a": "Kış saatinde Türkiye Boston’dan 8 saat ileride, ABD yaz saatindeyken 7 saat. Boston ABD’nin doğu saat diliminde (UTC-5, yazın UTC-4), Türkiye ise yıl boyu UTC+3’te.",
+  "scope": [
+    "/rehber/sehirler/boston/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

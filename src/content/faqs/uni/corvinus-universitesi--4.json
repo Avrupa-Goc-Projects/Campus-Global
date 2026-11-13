@@ -1,0 +1,10 @@
+{
+  "q": "Corvinus Üniversitesi’nde öğrenim ücreti öğrenim boyunca değişir mi?",
+  "a": "Corvinus, öz kaynaklı uluslararası öğrenciler için ücretlerin öğrenim süresince aynı kaldığını yazıyor. Ücretlere konaklama, sağlık sigortası ve yemek dahil değil.",
+  "scope": [
+    "/universite/macaristan/corvinus-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

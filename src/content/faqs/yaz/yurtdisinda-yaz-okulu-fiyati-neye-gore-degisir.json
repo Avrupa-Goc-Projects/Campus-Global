@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışında yaz okulu fiyatı neye göre değişir?",
+  "a": "Fiyat programın süresine ve haftalık ders saatine, ülkeye ve şehre, konaklama türüne (homestay, rezidans ya da yurt), gezi paketinin dahil olup olmadığına ve transfer ile sigortaya göre değişiyor. İyi bir teklifte program ücreti, gezi paketi, konaklama, transfer ve sigorta ayrı satırlarda yazılır; benzer görünen iki paketi bu satırlar üzerinden karşılaştır.",
+  "scope": [
+    "/yaz-okulu/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

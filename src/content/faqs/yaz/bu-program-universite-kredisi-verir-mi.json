@@ -1,0 +1,10 @@
+{
+  "q": "Bu program üniversite kredisi verir mi?",
+  "a": "Bazı kampüs akademileri sertifika, katılım belgesi veya öğretmen yorumu sunabilir; resmî üniversite kredisi ise her programda bulunmaz. Kredi, transkript veya transfer iddiası varsa yazılı broşür ve kurum politikası mutlaka okunmalıdır.",
+  "scope": [
+    "/yaz-okulu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

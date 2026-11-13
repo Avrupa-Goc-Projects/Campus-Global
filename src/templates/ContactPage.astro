@@ -1,0 +1,144 @@
+---
+// Contact template T13 `/iletisim/` (plan 9.1, mock c-hikaye/iletisim, gen-c/pg_iletisim.py).
+// Fixed order: Breadcrumbs > Hero(contact) > Facts ("Bize ulaşmanın dört
+// yolu") > SubChooser ("Seni nasıl arayalım?") + QuestionForm > OfficeCards #ofisler > Faq >
+// RelatedCards > LeadForm. NAP values come from src/data/site.ts and the offices collection, never
+// from hand-typed strings. Hero text, rail stories and FAQ refs: src/content/pages/core/iletisim.md.
+// JSON-LD: ContactPage (pageTypeFor), BreadcrumbList and FAQPage from the same visible items.
+// Offices: an address shows only for a verified office (OfficeCards); no LocalBusiness here.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import SubChooser, { type SubOption } from '@/components/sections/SubChooser.astro';
+import Facts, { type FactItem } from '@/components/blocks/Facts.astro';
+import OfficeCards from '@/components/blocks/OfficeCards.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { loadStories } from '@/components/sections/stories';
+import { site } from '@/data/site';
+import { resolveWhatsApp, sharedWhatsApp, waDisplay, waUrl } from '@/data/whatsapp';
+import { faqPage } from '@/lib/jsonld';
+import { isProd, need } from '@/lib/placeholder';
+import { resolveSeo } from '@/lib/seo';
+import { loadFaqItems, type RelatedInput } from './page-data';
+import { knownRelated, lowerFirst, type CoreEntry } from './core-data';
+import { getOffices, toCardData } from './office-data';
+
+interface Props {
+  entry: CoreEntry;
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const where = `page ${data.path}`;
+const stories = await loadStories(data.sections.stories.map((s) => s.id));
+const faqs = await loadFaqItems(data.sections.faqs, where);
+const seo = resolveSeo(entry, { jsonld: [faqPage(data.path, faqs)] });
+
+// Offices in the mock order (İstanbul, Ankara, İzmir, Bursa, Antalya, Adana). Card data goes
+// through WP-11's toCardData(), so an address the live site prints (Ankara) shows here as on
+// /ofisler/ankara/; offices without an address get a chip on preview (OfficeCards).
+const offices = (await getOffices()).map((o) => o.data);
+const cards = offices.map(toCardData);
+const cities = offices.map((o) => o.cityName).join(', ');
+const hours = lowerFirst(site.hours.label);
+// Mock lead: "Şu an doğrulanmış adres yalnızca Ankara için var; diğer ofislerin adresi eklenecek."
+// Built from the data; "doğrulanmış" only when every office with an address is verified (Ankara
+// is, per the user's answer of 2026-11-04).
+const addressed = offices.filter((o) => o.address !== null);
+const withAddress = addressed.map((o) => o.cityName);
+const addressWord = addressed.every((o) => o.verified) ? 'doğrulanmış adres' : 'adres bilgisi';
+// UX pass A13: visitors read one plain sentence; the internal address status is a preview-only note
+// that shows with the gap chips (?gaps=1).
+const officeLead = withAddress.length === offices.length ? undefined : 'Randevu ve yol tarifi için bizi ara.';
+const officeNote =
+  withAddress.length === offices.length || isProd
+    ? undefined
+    : withAddress.length === 0
+      ? 'Ofis adresleri eklenecek.'
+      : `Şu an ${addressWord} yalnızca ${withAddress.join(', ')} için var; diğer ofislerin adresi eklenecek.`;
+
+const facts: FactItem[] = [
+  { value: String(offices.length), label: `şehirde ofis: ${cities}` },
+  { value: site.phone.display, label: `telefon, ${hours}` },
+  { value: 'E-posta', label: site.email },
+  { value: 'Online', label: 'istersen ofise gelmeden görüşme' },
+];
+
+// WhatsApp option: the three sheet lines (dil, uni, veli). User answer 2026-11-04: one shared
+// number for now, so the copy must not promise separate lines; a null line is a Q3 gap.
+const waGap = (['dil', 'uni', 'veli'] as const).some((l) => resolveWhatsApp(l).isGap);
+if (waGap) need(null, 'whatsapp-lines');
+const waText = 'Dil ve yaz okulu, üniversite ve yüksek lisans ve veli soruları için ayrı hatlar planlıyoruz';
+const waDetail = !waGap && sharedWhatsApp()
+  ? `<p>Tüm konular için WhatsApp hattımız ${waDisplay(resolveWhatsApp('genel').number)}. Konunu seç, mesajın konu bilgisiyle birlikte açılsın.</p><a class="link mt-3 inline-block" href="${waUrl('genel').replace(/&/g, '&amp;')}" data-wa>WhatsApp’tan yaz</a>`
+  : !waGap
+  ? '<p>Dil ve yaz okulu, üniversite ve yüksek lisans ve veli soruları için ayrı hatlarımız var. Konunu seç, doğru danışmana yaz.</p>'
+  : isProd
+    ? `<p>${waText}.</p>`
+    : `<p>${waText}: <span class="ph" data-gap="whatsapp-lines">[veri: WhatsApp hatları]</span>.</p>`;
+
+const options: SubOption[] = [
+  {
+    icon: 'phone',
+    name: 'Beni arayın',
+    hint: 'Telefon numaramı bırakayım',
+    detail: 'Formu doldurursan danışmanın seni arar. Hedefini ve takvimini kısaca konuşursunuz.',
+  },
+  { icon: 'message-circle', name: 'WhatsApp’tan yazayım', hint: 'Konuya göre doğru danışmana', detail: waDetail },
+  {
+    icon: 'map-pin',
+    name: 'Ofise geleyim',
+    hint: `${offices.length} şehirden birinde yüz yüze`,
+    detail:
+      '<p>Aşağıdaki listeden şehrini seç. İlk görüşmeye ailenle birlikte gelebilirsin.</p><a href="#ofisler" class="link mt-3 inline-block">Ofislere git</a>',
+  },
+  {
+    icon: 'video',
+    name: 'Online görüşelim',
+    hint: 'Ofise gelmeden',
+    detail: 'İlk görüşmeyi online de yapabiliriz. Randevu gününü arama sırasında seçersin.',
+  },
+];
+
+// Mock related cards (dil hub, uni hub, yl hub, yaz okulu İngiltere), Option B paths.
+const related: RelatedInput[] = knownRelated(
+  [
+    { path: '/dil-okullari/', icon: 'languages', title: 'Dil okulları', text: 'Ülke ve kurs türlerine genel bakış.' },
+    { path: '/universite/', icon: 'graduation-cap', title: 'Üniversite', text: 'Ülke ülke giriş rehberi.' },
+    { path: '/yuksek-lisans/', icon: 'book-open', title: 'Yüksek lisans', text: 'Master, MBA ve graduate programları.' },
+    { path: '/yaz-okulu/ingiltere/', icon: 'sun', title: 'Yaz okulu', text: 'Yaş grubuna göre yaz programları.' },
+  ],
+  where,
+);
+---
+<BaseLayout seo={seo} stories={stories}>
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero
+    variant="contact"
+    pill={data.pill}
+    h1={data.h1}
+    lead={data.lead}
+    trust={[
+      { icon: 'phone', text: `${site.phone.display}, ${hours}` },
+    ]}
+    railTitle="Önce bizimle gidenleri dinle"
+    micro="Mesajını okuyup sana dönüyoruz."
+    stories={stories}
+  />
+  <Facts items={facts} title="Bize ulaşmanın dört yolu" gapKey="facts.iletisim" />
+  <SubChooser
+    qid="iletch"
+    title="Seni nasıl arayalım?"
+    lead="Birine dokun; ne olacağını kısaca anlatalım. Formu sağdan da doldurabilirsin."
+    question="Hangisi sana yakın?"
+    options={options}
+    template={data.template}
+    storiesButton={stories.length > 0}
+  />
+  <OfficeCards offices={cards} title="Ofislerimiz" lead={officeLead} note={officeNote} />
+  <Faq items={faqs} title="Aklına takılanlar" lead="İlk görüşmeden önce sık sorulanlar." art={false} />
+  <RelatedCards items={related} title="Görüşmeden önce göz at" lead="Program sayfalarında bir ön fikir edin." where={data.path} />
+  <LeadForm template={data.template} />
+</BaseLayout>

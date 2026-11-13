@@ -1,0 +1,10 @@
+{
+  "q": "Belçika’da asgari ücret yaşa göre değişir mi?",
+  "a": "Ulusal taban (CAO 43), 18 yaş ve üstü tam zamanlı çalışanlar için 2022’den beri tek bir tutar. Öğrenci sözleşmesiyle çalışan 18-20 yaş öğrenciler CAO 43’ün kapsamında değil; onlar ve 18 yaşından küçükler için, sektör sözleşmesinde ayrı kural yoksa tamamlayıcı CAO 50 devreye giriyor.",
+  "scope": [
+    "/ulkeler/belcika/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

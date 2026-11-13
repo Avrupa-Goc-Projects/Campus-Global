@@ -1,0 +1,10 @@
+{
+  "q": "Kanada öğrenci vizesi için hesapta ne kadar para gerekir?",
+  "a": "IRCC’nin 1 Eylül 2026 ve sonrasındaki başvurular için tablosunda tek başına başvuran için ilk yıl geçim tutarı 23.448 Kanada doları; bu tutara öğrenim ücreti ve ulaşım girmiyor, yani ücret ve uçak bileti üstüne ekleniyor. IRCC tutarı her yıl güncelliyor, Quebec için ayrı kural var; başvurmadan önce tabloyu IRCC sayfasından kontrol et.",
+  "scope": [
+    "/ulkeler/kanada/vize/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

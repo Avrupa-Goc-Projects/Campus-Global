@@ -1,0 +1,60 @@
+{
+  "campus": "browns-english-brisbane",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "BROWNS English Language School, 2027 Adult Fees (Course Fees, Service/Other Fees, Student Accommodation ve Homestay Fees, Brisbane sütunu)",
+  "extraFees": [{ "name": "Başvuru ücreti", "amount": 270 }],
+  "notIncluded": [
+    "Kaynak (resource) ücreti, süreye göre: 1-8 hafta 200 AUD, 9-17 hafta 290 AUD, 18-24 hafta 375 AUD, 25+ hafta 450 AUD",
+    "Konaklama yerleştirme ücreti (konaklama seçersen): 320 AUD"
+  ],
+  "accommodation": [
+    { "type": "Ev sahibi aile, tek kişilik oda, tam pansiyon", "perWeek": 475 },
+    { "type": "Ev sahibi aile, tek kişilik oda, yarım pansiyon", "perWeek": 405 },
+    { "type": "Ev sahibi aile, çift kişilik (twin-share) oda, tam pansiyon", "perWeek": 420 },
+    { "type": "Ev sahibi aile, çift kişilik (twin-share) oda, yarım pansiyon", "perWeek": 350 },
+    { "type": "Student One apartmanı (5 yatak odalı), tek kişilik oda", "perWeek": 520, "weeksMin": 1, "weeksMax": 4 },
+    { "type": "Student One apartmanı (5 yatak odalı), tek kişilik oda", "perWeek": 505, "weeksMin": 5, "weeksMax": 11 },
+    { "type": "Student One apartmanı (5 yatak odalı), tek kişilik oda", "perWeek": 495, "weeksMin": 12 }
+  ],
+  "courses": [
+    {
+      "course": "Intensive General English (haftada 20 saat sınıf ve 5 saat Accelerate)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 560 },
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 535 },
+        { "weeksMin": 13, "weeksMax": 17, "pricePerWeek": 500 },
+        { "weeksMin": 18, "weeksMax": 24, "pricePerWeek": 480 },
+        { "weeksMin": 25, "weeksMax": 36, "pricePerWeek": 470 },
+        { "weeksMin": 37, "weeksMax": 52, "pricePerWeek": 450 }
+      ]
+    },
+    {
+      "course": "IELTS Exam Preparation (1-20 hafta, haftada 20 saat sınıf ve 5 saat Accelerate)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 560 },
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 535 },
+        { "weeksMin": 13, "weeksMax": 17, "pricePerWeek": 500 },
+        { "weeksMin": 18, "weeksMax": 20, "pricePerWeek": 480 }
+      ]
+    },
+    {
+      "course": "Advanced English Academic Practice (5-36 hafta, haftada 20 saat sınıf)",
+      "bands": [
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 535 },
+        { "weeksMin": 13, "weeksMax": 17, "pricePerWeek": 500 },
+        { "weeksMin": 18, "weeksMax": 24, "pricePerWeek": 480 },
+        { "weeksMin": 25, "weeksMax": 36, "pricePerWeek": 470 }
+      ]
+    },
+    {
+      "course": "General English Part-Time (okulun listesinde “Part-Time”)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 495 },
+        { "weeksMin": 5, "weeksMax": 12, "pricePerWeek": 465 },
+        { "weeksMin": 13, "weeksMax": 17, "pricePerWeek": 450 }
+      ]
+    }
+  ]
+}

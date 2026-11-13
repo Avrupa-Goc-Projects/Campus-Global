@@ -1,0 +1,10 @@
+{
+  "q": "TOLC tek bir sınav mı?",
+  "a": "Hayır. TOLC farklı alanlara göre değişen sınav ailesidir. Hedef bölümün hangi TOLC türünü istediği üniversitenin güncel şartnamesinden kontrol edilmelidir.",
+  "scope": [
+    "/universite/italya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

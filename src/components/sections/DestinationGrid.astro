@@ -1,0 +1,62 @@
+---
+// C15 destinations "location stickers" `section#ulkeler` (home: mock index.html lines 1047-1078
+// with filter chips; inner hubs: lib.py country_tiles, no chips). Tiles resolve through
+// resolveTiles() (destinations.ts): gated by countryLines, links via resolveLink(). Counts are
+// computed at build time; filter.ts only toggles `hidden`. The section is absent without tiles.
+// Preview marks tiles of unconfirmed country/line pairs with a small "koşullu" chip (plan 8.3).
+// When every tile is conditional, one chip next to the heading replaces the per-tile chips, so the
+// grid keeps the mock's name-only tiles; each such `li` still carries data-conditional.
+import Flag from '@/components/ui/Flag.astro';
+import { line as lineRec, type LineId } from '@/data/nav';
+import { filterCounts, resolveTiles, type TileInput } from './destinations';
+
+interface Props {
+  tiles: TileInput[];
+  title?: string;
+  lead?: string;
+  /** Home filter chips; omit on inner pages. */
+  filters?: { line: LineId | 'all'; label: string }[];
+  /** Highlight the title (`.hl`), as some inner pages do. */
+  highlight?: boolean;
+  /** Show the preview-only "koşullu" chip on unconfirmed tiles (default true). */
+  conditionalBadge?: boolean;
+}
+
+const {
+  tiles: input,
+  title = 'Nereye gitmek istersin?',
+  lead,
+  filters,
+  highlight = false,
+  conditionalBadge = true,
+} = Astro.props;
+const tiles = resolveTiles(input);
+const home = Array.isArray(filters) && filters.length > 0;
+const counts = home ? filterCounts(tiles, filters) : [];
+const key = (l: LineId | 'all') => (l === 'all' ? 'all' : (lineRec(l).mockKey ?? l));
+const allConditional = conditionalBadge && tiles.every((t) => t.conditional);
+const tileBadge = conditionalBadge && !allConditional;
+---
+{tiles.length > 0 && (
+  <section id="ulkeler" class="soft-panel" aria-labelledby="dest-title" data-cg={home ? 'filter reveal' : 'reveal'}>
+    <div class="mx-auto max-w-[1200px] px-5 py-14 md:px-8 md:py-20 cg-py">
+      <div class={home ? 'max-w-[44rem]' : 'sec-head'}>
+        <h2 id="dest-title" class="h2">{highlight ? <span class="hl">{title}</span> : title}</h2>
+        {allConditional && <p class="mt-2" data-gap-host><span class="cg-ornek" title="Ülke ve program eşleşmeleri henüz onay bekliyor">koşullu</span></p>}
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      {home && (
+        <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Programa göre süz">
+          {filters.map((f, i) => (
+            <button type="button" class="fchip" data-filter={key(f.line)} aria-pressed={i === 0 ? 'true' : 'false'}>{f.label} <span class="fcount">{counts[i]}</span></button>
+          ))}
+        </div>
+      )}
+      <ul class:list={['dest-grid', home ? 'mt-6' : 'mt-8']} id={home ? 'dest-grid' : undefined}>
+        {tiles.map((t) => (
+          <li data-programs={home ? t.programs.join(' ') : undefined} data-conditional={allConditional && t.conditional ? '' : undefined}><a class="dest" href={t.href} {...(home ? Object.fromEntries(Object.entries(t.lineHrefs).map(([k, h]) => [`data-href-${k}`, h])) : {})}>{t.flag && <Flag code={t.flag} />}<span class="min-w-0"><span class="dest-name">{t.name}{tileBadge && t.conditional && <span data-gap-host> <span class="cg-ornek" data-conditional>koşullu</span></span>}</span><span class="dest-tags">{t.tags}</span></span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}

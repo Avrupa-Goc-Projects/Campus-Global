@@ -1,0 +1,10 @@
+{
+  "q": "TOEFL İngiltere öğrenci vizesi için SELT olarak kabul edilir mi?",
+  "a": "GOV.UK’un güvenli İngilizce sınavı (SELT) sayfasında onaylı sağlayıcılar Trinity College London, IELTS SELT Consortium, LANGUAGECERT, Pearson ve PSI olarak sayılıyor; TOEFL sınavları bu listede yok. Üniversitenin kabul şartı ayrı bir konudur. İngiltere hedefliyorsan hangi yolun geçerli olduğunu üniversitenin bildirimiyle ve GOV.UK sayfasıyla teyit et.",
+  "scope": [
+    "/sinavlar/toefl/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

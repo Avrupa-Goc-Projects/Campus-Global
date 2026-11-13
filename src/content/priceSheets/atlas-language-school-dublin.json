@@ -1,0 +1,55 @@
+{
+  "campus": "atlas-language-school-dublin",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Atlas Language School, Price List 2026 (PDF, v4 Dec 2025), s. 2: Atlas Dublin (General English & Exam Preparation, Additional Fees, Accommodation, Residence) ve s. 7: Useful Info",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 75 },
+    { "name": "PEL öğrenci koruma ücreti (AB dışı öğrenciler)", "amount": 50 },
+    { "name": "Ders kitabı (ilk kitap, zorunlu)", "amount": 40 }
+  ],
+  "notIncluded": [
+    "Sonraki ders kitapları: yeni dönem başında ya da seviye değişiminde kitap başına 40 EUR",
+    "Konaklama yerleştirme ücreti: 75 EUR (aile yanı ya da rezidans seçersen)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 295 },
+    { "type": "Aile yanı (homestay), tek kişilik oda, kendi yemeğini yapma", "perWeek": 270 },
+    { "type": "Atlas Rathmines rezidansı, tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 395 },
+    { "type": "Brickfield Lane rezidansı, tek kişilik özel banyolu (en-suite) oda, kendi yemeğini yapma", "perWeek": 430 }
+  ],
+  "courses": [
+    {
+      "course": "General English Fluency, GE20 (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 300 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 270 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 240 }
+      ]
+    },
+    {
+      "course": "General English Fluency Plus, GE26 (haftada 20 grup dersi ve 6 öğleden sonra grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 365 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 335 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 305 }
+      ]
+    },
+    {
+      "course": "General English Fluency Intensive, GE26INT (haftada 20 grup dersi ve 6 öğleden sonra birebir ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 550 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 520 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 490 }
+      ]
+    },
+    {
+      "course": "FCE, CAE ya da IELTS hazırlık, tam zamanlı (FCE20, CAE20, IELTS20; haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 325 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 290 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 260 }
+      ]
+    }
+  ]
+}

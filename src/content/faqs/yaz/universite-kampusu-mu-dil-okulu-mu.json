@@ -1,0 +1,11 @@
+{
+  "q": "Üniversite kampüsü mü dil okulu mu?",
+  "a": "İki paket farklı hedeflere hizmet eder. Dil okulu konuşma ve genel İngilizce pratiğini öne çıkarırken, kampüs akademisi üniversite ortamı, proje ve akademik keşif deneyimi sunabilir.",
+  "scope": [
+    "/yaz-okulu/kanada/",
+    "/yaz-okulu/amerika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

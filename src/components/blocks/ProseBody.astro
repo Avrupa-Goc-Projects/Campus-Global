@@ -1,0 +1,46 @@
+---
+// Markdown body of a `pages` entry for the non-guide templates (DetailPage T03/T04/T05/T07, PricePage
+// T06, LineHubPage T02/T03H). Content-clusters plan 6.2: long-form, sourced copy under the structured
+// mock blocks. Renders nothing when the entry has no body, so the existing data-only pages are
+// unchanged. Same visual language as GuidePage: `.prose-cg` column, dashed teal separator, "Son
+// güncelleme" line and the sources list (only official sources the writer opened, plan 6.1).
+import { render } from 'astro:content';
+import { formatDate, formatIsoDate } from '@/lib/format';
+import type { PageEntry } from '@/templates/page-data';
+import BodyAside from './BodyAside.astro';
+import { tocOf } from '@/templates/page-data';
+
+interface Props {
+  entry: PageEntry;
+  /** Accessible name of the section (the body carries its own H2s). */
+  label?: string;
+}
+
+const { entry, label = 'Ayrıntılı bilgi' } = Astro.props;
+const hasBody = (entry.body ?? '').trim().length > 0;
+const rendered = hasBody ? await render(entry) : null;
+const Body = rendered ? rendered.Content : null;
+const toc = rendered ? tocOf(rendered.headings) : [];
+const sources = entry.data.sources;
+---
+{Body && (
+  <section class="section" aria-label={label} data-cg="reveal" data-prose-body>
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8 lg:grid lg:grid-cols-[minmax(0,46rem)_280px] lg:gap-16">
+      <article class="max-w-[46rem]" id="icerik" data-cg="mfold" data-mfold-h="640">
+        <div class="prose-cg"><Body /></div>
+        <div class="mt-10 grid gap-1.5 border-t border-dashed border-teal-200 pt-5 micro" data-byline>
+          <p><b>Son güncelleme:</b> <time datetime={formatIsoDate(entry.data.updatedDate)}>{formatDate(entry.data.updatedDate)}</time></p>
+        </div>
+        {sources.length > 0 && (
+          <div class="mt-6 micro" data-sources>
+            <p><b>Kaynaklar</b></p>
+            <ul class="mt-1.5 grid gap-1">{sources.map((src) => (
+              <li><a class="link" href={src.url} rel="noopener">{src.name}</a></li>
+            ))}</ul>
+          </div>
+        )}
+      </article>
+      <BodyAside toc={toc} />
+    </div>
+  </section>
+)}

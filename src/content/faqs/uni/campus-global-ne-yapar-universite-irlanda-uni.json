@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global ne yapar?",
+  "a": "Okul listesi, dil takvimi, vize dosyası ve konaklama kararını birlikte planlamaya destek olur.",
+  "scope": [
+    "/universite/irlanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

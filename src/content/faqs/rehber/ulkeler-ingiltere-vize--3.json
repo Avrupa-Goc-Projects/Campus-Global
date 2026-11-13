@@ -1,0 +1,10 @@
+{
+  "q": "İngiltere vize başvurusu için hesapta ne kadar para gerekir?",
+  "a": "GOV.UK’a göre ilk akademik yılın ders ücreti artı yaşam gideri gerekir. Yaşam gideri Londra kursları için ayda 1.529 £, Londra dışı için ayda 1.171 £ ve en fazla 9 ay üzerinden hesaplanır (Kasım 2026 itibarıyla). Tutar en az 28 gün üst üste hesapta durmalıdır.",
+  "scope": [
+    "/ulkeler/ingiltere/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

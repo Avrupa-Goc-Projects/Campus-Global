@@ -1,0 +1,68 @@
+---
+// Home template T01 (plan 9.1, mock C index.html). Section order is fixed and was reviewed by the
+// user: Hero (8 rings, inline player at lg) > LaneChooser + QuestionForm >
+// ProofPanel > Process(full) > StoryCards > DestinationGrid(filter) > RelatedCards (tools strip) > MiniProofBar > LeadForm.
+// Sample-only blocks gate themselves (D5): in production the ticker, the hero photo cards, the
+// rings, the counters, the reviews and the story cards are absent, and the page keeps the hero,
+// the chooser and form, the ICEF + map proof, the process, the destinations (confirmed lines
+// only) and the lead form. SEO fields, H1 and lead come from src/content/pages/core/home.md;
+// the rest of the copy is the mock copy in src/components/sections/defaults.ts.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/sections/Hero.astro';
+import SocialProofToast from '@/components/sections/SocialProofToast.astro';
+import LaneChooser from '@/components/sections/LaneChooser.astro';
+import ProofPanel from '@/components/sections/ProofPanel.astro';
+import Process from '@/components/sections/Process.astro';
+import StoryCards from '@/components/sections/StoryCards.astro';
+import DestinationGrid from '@/components/sections/DestinationGrid.astro';
+import MiniProofBar from '@/components/sections/MiniProofBar.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import { loadStories } from '@/components/sections/stories';
+import { homeDestinations, homeFilters, homeHeroCopy, homeProcessSteps } from '@/components/sections/defaults';
+import { ticker } from '@/data/proof';
+import { resolveSeo } from '@/lib/seo';
+import type { CoreEntry } from './core-data';
+
+interface Props {
+  entry: CoreEntry;
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const seo = resolveSeo(entry);
+// The 8 home stories in homeOrder; the same array feeds the rail, the viewer and the cards.
+const stories = await loadStories();
+// Tools strip (content-clusters plan 4.3, UX pass A10): the three tools that ship in production
+// (robot, NC, eligibility) and the best-countries comparison, as related cards on a white section,
+// so it does not stack a second mint slab under the destinations panel.
+const homeTools = ['/araclar/yks-ile-almanya-tercih-robotu/', '/araclar/nc-hesaplama/', '/araclar/uygunluk-kontrolu/', '/ulkeler/okumak-icin-en-iyi-ulkeler/'];
+---
+<BaseLayout seo={seo} stories={stories}>
+  <Hero
+    variant="home"
+    eyebrow={homeHeroCopy.eyebrow}
+    h1={data.h1}
+    lead={data.lead}
+    railTitle={homeHeroCopy.railTitle}
+    stories={stories}
+    emphasis={{ phrase: 'kendi planını', type: 'box' }}
+    trust={[]}
+    showMicro={false}
+    railNote={false}
+  />
+  {/* 2026-11-05: the 'Son sonuçlar' strip became a bottom-left social proof notification. */}
+  <SocialProofToast items={ticker} />
+  <LaneChooser template="T01" storiesButton={stories.length > 0} />
+  <ProofPanel />
+  <Process variant="full" steps={homeProcessSteps} />
+  <StoryCards stories={stories} />
+  <DestinationGrid
+    tiles={homeDestinations}
+    filters={homeFilters}
+    lead="Ülkeye dokun; okulları, bütçe kalemlerini ve başvuru takvimini o ülkenin sayfasında anlatıyoruz."
+  />
+  <RelatedCards items={homeTools} title="Görüşmeden önce kendin bak" lead="Ücretsiz araçlar ve karşılaştırma: sonucu görmek için kişisel bilgi gerekmez." where="/" />
+  <MiniProofBar />
+  <LeadForm template="T01" />
+</BaseLayout>

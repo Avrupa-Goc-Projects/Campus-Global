@@ -1,0 +1,79 @@
+---
+// Per-school price table of a country price page (T06): one row per school and course with the weekly
+// price for the shortest and the longest stay, the day the school's list was checked and a link to the
+// campus page (full bands, fees, source). Built from the same rows as the campus pages, in each
+// school's own currency. Renders nothing without entries.
+import { formatIso, formatMoney, type Currency } from '@/components/tools/price-math';
+import { href } from '@/lib/urls';
+import type { SchoolListItem, SummaryLine } from '@/lib/schools/model';
+
+interface Entry {
+  item: SchoolListItem;
+  currency: Currency;
+  /** ISO date of the last check against the school's list. */
+  checked?: string;
+  sourceUrl?: string;
+  lines: SummaryLine[];
+}
+
+interface Props {
+  title: string;
+  lead?: string;
+  entries: Entry[];
+  id?: string;
+}
+
+const { title, lead, entries, id = 'okul-fiyatlari' } = Astro.props;
+const shown = entries.filter((e) => e.lines.length > 0);
+---
+{shown.length > 0 && (
+  <section id={id} class="section" aria-labelledby={`${id}-title`} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={`${id}-title`} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      <div class="ss-wrap mt-8" role="region" aria-label="Okul okul haftalık fiyatlar" tabindex="0">
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th scope="col">Okul</th>
+              <th scope="col">Kurs</th>
+              <th scope="col">En kısa süre</th>
+              <th scope="col">En uzun süre</th>
+              <th scope="col">Son kontrol</th>
+            </tr>
+          </thead>
+          <tbody>
+            {shown.flatMap((entry) =>
+              entry.lines.map((line, i) => (
+                <tr>
+                  {i === 0 && (
+                    <th scope="rowgroup" rowspan={entry.lines.length}>
+                      <a class="link" href={href(entry.item.path)}>{entry.item.name}</a><small>{entry.item.cityName}</small>
+                    </th>
+                  )}
+                  <td>{line.course}</td>
+                  <td><b>{formatMoney(line.short.price, entry.currency)}</b><small>{line.short.label}</small></td>
+                  <td><b>{formatMoney(line.long.price, entry.currency)}</b><small>{line.long.label}</small></td>
+                  <td>{entry.checked ? (entry.sourceUrl ? <a class="link" href={entry.sourceUrl} rel="noopener"><time datetime={entry.checked}>{formatIso(entry.checked)}</time></a> : <time datetime={entry.checked}>{formatIso(entry.checked)}</time>) : null}</td>
+                </tr>
+              )),
+            )}
+          </tbody>
+        </table>
+      </div>
+      <p class="micro mt-4">Tutarlar kişi başı ve haftalık, her okulun kendi para biriminde. Kaynak, okulun kendi fiyat listesidir; tarihe tıklayınca liste açılır.</p>
+    </div>
+  </section>
+)}
+
+<style>
+  .ss-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px var(--color-teal-100); }
+  .ss-table { width: 100%; min-width: 40rem; border-collapse: collapse; font-size: 0.9375rem; }
+  .ss-table th, .ss-table td { padding: 0.8rem 1rem; text-align: left; vertical-align: top; border-top: 1px solid var(--color-ink-100); }
+  .ss-table thead th { border-top: 0; background: var(--color-teal-50); color: var(--color-teal-900); font-weight: 720; white-space: nowrap; }
+  .ss-table tbody th { min-width: 11rem; font-weight: 700; }
+  .ss-table small { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--color-ink-700); }
+  .ss-table td b { font-variant-numeric: tabular-nums; }
+</style>

@@ -1,0 +1,10 @@
+{
+  "q": "Bochum Üniversitesi’nde hangi Almanca belgeleri kabul ediliyor?",
+  "a": "RUB yalnızca belirli belgeleri kabul ediyor: tek sınavda en az 16 puanlı TestDaF, DSH-2 ya da DSH-3, DSD II, Goethe C2 ya da ZOP, KDS veya GDS, ÖSD C1, telc Deutsch C1 Hochschule ve Feststellungsprüfung’un Almanca bölümü.",
+  "scope": [
+    "/universite/almanya/bochum-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

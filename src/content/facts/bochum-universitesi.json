@@ -1,0 +1,135 @@
+{
+  "topic": "bochum-universitesi",
+  "title": "Bochum Üniversitesi (RUB): dönem katkı payı, başvuru dönemleri ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "students",
+      "label": "Kayıtlı öğrenci sayısı (RUB rakamlar sayfası)",
+      "value": "37.653 öğrenci",
+      "amount": 37653,
+      "validFrom": "sayfanın Mayıs 2026 revizyonuna göre",
+      "sourceName": "Ruhr-Universität Bochum, Facts and figures",
+      "sourceUrl": "https://uni.ruhr-uni-bochum.de/en/facts-and-figures",
+      "quote": "37,653 students are enrolled at RUB.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "international-students",
+      "label": "Uluslararası öğrenci sayısı (RUB rakamlar sayfası)",
+      "value": "6.739 uluslararası öğrenci",
+      "amount": 6739,
+      "validFrom": "sayfanın Mayıs 2026 revizyonuna göre",
+      "sourceName": "Ruhr-Universität Bochum, Facts and figures",
+      "sourceUrl": "https://uni.ruhr-uni-bochum.de/en/facts-and-figures",
+      "quote": "6,739 international students are studying at RUB.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-contribution",
+      "label": "Dönem katkı payı (sosyal katkı), 2026/27 kış dönemi: AKAFÖ 130 euro, AStA 23,20 euro, semester bileti 226,80 euro; öğrenim harcı değil",
+      "value": "380 euro",
+      "amount": 380,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi",
+      "sourceName": "Ruhr-Universität Bochum, Re-registration and social contribution",
+      "sourceUrl": "https://studium.ruhr-uni-bochum.de/en/re-registration-and-social-contribution",
+      "quote": "The social contribution for the winter semester 2026/2027 totals 380 euros.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-winter",
+      "label": "Lisans ve devlet sınavı programları, kış dönemi çevrimiçi başvuru aralığı (AB dışı adaylar)",
+      "value": "Mayıs başı - 15 Temmuz",
+      "validFrom": "2027/28 kış dönemi başlangıcı için sayfa 'zamanı gelince duyurulacak' diyor",
+      "sourceName": "Ruhr-Universität Bochum, Application for International Prospective Students",
+      "sourceUrl": "https://studium.ruhr-uni-bochum.de/en/application-international-prospective-students",
+      "quote": "Bachelor's/State Examination: from the beginning of May to 15 July",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-winter",
+      "label": "Master, kış dönemi çevrimiçi başvuru aralığı (AB dışı adaylar)",
+      "value": "Haziran başı - 15 Temmuz",
+      "sourceName": "Ruhr-Universität Bochum, Application for International Prospective Students",
+      "sourceUrl": "https://studium.ruhr-uni-bochum.de/en/application-international-prospective-students",
+      "quote": "Master's: from the beginning of June to 15 July",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-summer",
+      "label": "Lisans, yaz dönemi çevrimiçi başvuru aralığı, kontenjanlı programlar (AB dışı adaylar)",
+      "value": "Kasım başı - 15 Ocak",
+      "sourceName": "Ruhr-Universität Bochum, Application for non-EU citizens",
+      "sourceUrl": "https://studium.ruhr-uni-bochum.de/en/application-non-eu-citizens",
+      "quote": "For the summer semester from the beginning of November to January 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-summer",
+      "label": "Master, yaz dönemi çevrimiçi başvuru aralığı (AB dışı adaylar)",
+      "value": "Aralık başı - 15 Ocak",
+      "sourceName": "Ruhr-Universität Bochum, Application for International Prospective Students",
+      "sourceUrl": "https://studium.ruhr-uni-bochum.de/en/application-international-prospective-students",
+      "quote": "Master's: from the beginning of December to 15 January",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-wait",
+      "label": "Yurt odası bekleme süresi (AKAFÖ yurtları)",
+      "value": "altı aya kadar",
+      "validFrom": "RUB'un yurt sayfasına göre",
+      "sourceName": "Ruhr-Universität Bochum, Student Halls",
+      "sourceUrl": "https://studium.ruhr-uni-bochum.de/en/student-halls",
+      "quote": "you might have to wait up to six months to be allocated a room",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "rent-range",
+      "label": "Aylık kira aralığı (RUB'un maliyet sayfasındaki tahmin)",
+      "value": "yaklaşık 350-700 euro",
+      "unit": "EUR/month",
+      "validFrom": "üniversitenin tahmini",
+      "sourceName": "Ruhr-Universität Bochum, Costs for studying at Ruhr University Bochum",
+      "sourceUrl": "https://international.ruhr-uni-bochum.de/en/costs-studying-ruhr-university-bochum",
+      "quote": "Rent (approx. 350-700€)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "261. sırada (eşit sıra)",
+      "sourceName": "Times Higher Education, Ruhr University Bochum profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/ruhr-university-bochum",
+      "quote": "World University Rankings 2027 =261st",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-computer-science-2026",
+      "label": "THE konu sıralaması 2026, bilgisayar bilimleri",
+      "value": "101-125 aralığında",
+      "sourceName": "Times Higher Education, Ruhr University Bochum profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/ruhr-university-bochum",
+      "quote": "Computer Science 2026 101-125th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-psychology-2026",
+      "label": "THE konu sıralaması 2026, psikoloji",
+      "value": "71. sırada (eşit sıra)",
+      "sourceName": "Times Higher Education, Ruhr University Bochum profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/ruhr-university-bochum",
+      "quote": "Psychology 2026 =71st",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-engineering-2026",
+      "label": "THE konu sıralaması 2026, mühendislik",
+      "value": "201-250 aralığında",
+      "sourceName": "Times Higher Education, Ruhr University Bochum profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/ruhr-university-bochum",
+      "quote": "Engineering 2026 201-250th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

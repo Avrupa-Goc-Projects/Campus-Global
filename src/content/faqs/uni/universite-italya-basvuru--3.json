@@ -1,0 +1,10 @@
+{
+  "q": "İtalya üniversite başvurusu hangi sırayla yapılır?",
+  "a": "Önce program seçilir ve üniversitenin başvuru ya da ön değerlendirme adımı yapılır. Ardından Universitaly ön kaydı, üniversite onayı, vize başvurusu, kayıt ve oturum izni gelir. Her adımın tarihi üniversiteye göre değişebilir.",
+  "scope": [
+    "/universite/italya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

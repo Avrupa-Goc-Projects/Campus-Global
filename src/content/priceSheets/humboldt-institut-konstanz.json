@@ -1,0 +1,27 @@
+{
+  "campus": "humboldt-institut-konstanz",
+  "validFrom": "2027-01-03",
+  "validUntil": "2028-03-20",
+  "source": "Humboldt-Institut, German Courses for Adults 2027 (Dates and fees, 09/2026), Konstanz (Constance): PDF sayfa 1 (Intensive 30, konaklamasız ve konaklamalı)",
+  "extraFees": [],
+  "notIncluded": [
+    "Yaz ek ücreti (konaklamalı paket, 13 Haziran - 21 Ağustos 2027, yalnızca 10 haftadan kısa kurslar): haftada 50 EUR"
+  ],
+  "accommodation": [],
+  "courses": [
+    {
+      "course": "Intensive 30, konaklamasız (haftada 30 ders, 2 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 9, "pricePerWeek": 395 },
+        { "weeksMin": 10, "weeksMax": 52, "pricePerWeek": 360 }
+      ]
+    },
+    {
+      "course": "Intensive 30, öğrenci yurdu ve tam pansiyon paketi (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 9, "pricePerWeek": 1235 },
+        { "weeksMin": 10, "weeksMax": 52, "pricePerWeek": 995 }
+      ]
+    }
+  ]
+}

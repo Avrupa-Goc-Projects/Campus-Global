@@ -1,0 +1,10 @@
+{
+  "q": "Ofise ailemle birlikte gelebilir miyim?",
+  "a": "Elbette. İlk görüşmeye ailenle birlikte gelebilirsin; velinin soruları da aynı görüşmede cevaplanır.",
+  "scope": [
+    "/iletisim/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

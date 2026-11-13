@@ -1,0 +1,54 @@
+{
+  "topic": "malta-ulke-bilgileri",
+  "title": "Malta: nüfus, yüzölçümü ve UNESCO alanları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Malta nüfusu (2025 sonu tahmini, Malta ve Gozo)",
+      "value": "588.254 kişi",
+      "amount": 588254,
+      "unit": "persons",
+      "validFrom": "2025 sonu tahmini (NSO, 9 Temmuz 2026)",
+      "sourceName": "NSO Malta, World Population Day: 11 July 2026 (NR 120/2026)",
+      "sourceUrl": "https://nso.gov.mt/world-population-day-11-july-2026/",
+      "quote": "The estimated total population of Malta and Gozo stood at 588,254 at the end of 2025, up by 2.4 per cent when compared to the previous year.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "net-migration-2025",
+      "label": "Malta’da 2025’teki toplam net göç",
+      "value": "13.906 kişi",
+      "amount": 13906,
+      "unit": "persons",
+      "validFrom": "2025 yılı (NSO, 9 Temmuz 2026)",
+      "sourceName": "NSO Malta, World Population Day: 11 July 2026 (NR 120/2026)",
+      "sourceUrl": "https://nso.gov.mt/world-population-day-11-july-2026/",
+      "quote": "The population increase in 2025 was driven by a total net migration of 13,906 persons.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "area",
+      "label": "Malta yüzölçümü",
+      "value": "316 km²",
+      "amount": 316,
+      "unit": "km2",
+      "validFrom": "Eurostat 2026 verisi",
+      "sourceName": "Avrupa Birliği, EU countries: Malta",
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/malta_en",
+      "quote": "Geographical size: 316 km 2",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "unesco-mt-sites",
+      "label": "Malta’nın UNESCO Dünya Mirası Listesi’ndeki alanları",
+      "value": "3 alan",
+      "amount": 3,
+      "unit": "sites",
+      "sourceName": "UNESCO World Heritage Convention, Malta",
+      "sourceUrl": "https://whc.unesco.org/en/statesparties/mt",
+      "quote": "Properties inscribed on the World Heritage List 3",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Danışman okuldan komisyon alıyorsa bu sorun mudur?",
+  "a": "Tek başına sorun olmak zorunda değildir; önemli olan bu ilişkinin açık şekilde paylaşılmasıdır. Aile, okul listesinin hangi kriterlerle hazırlandığını, alternatiflerin neden önerildiğini ve danışmanlık ücretinin hangi hizmetleri kapsadığını yazılı olarak görebilmelidir.",
+  "scope": [
+    "/lise/danisman-secimi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

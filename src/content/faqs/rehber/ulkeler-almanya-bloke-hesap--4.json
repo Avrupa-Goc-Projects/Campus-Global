@@ -1,0 +1,10 @@
+{
+  "q": "Almanya bloke hesap için hangi banka ya da sağlayıcı seçilmeli?",
+  "a": "Almanya Dışişleri Bakanlığı sağlayıcı önermiyor ve eski listesini kaldırdı. Seçerken açılış teyidinin toplam ve aylık tutarı göstermesine, ücretlere, iade koşullarına ve destek hattına bak; temsilciliğin kabul ettiği biçimde açılış şart.",
+  "scope": [
+    "/ulkeler/almanya/bloke-hesap/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

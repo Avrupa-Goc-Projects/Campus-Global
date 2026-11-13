@@ -1,0 +1,10 @@
+{
+  "q": "NC her üniversitede aynı mı?",
+  "a": "Hayır. Kontenjan, başvuran profili, eyalet ve üniversite politikasına göre değişebilir. Geçmiş kesim puanları fikir verir; ancak garanti oluşturmaz.",
+  "scope": [
+    "/universite/almanya/nc-puani/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

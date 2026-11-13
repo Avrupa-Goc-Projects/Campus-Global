@@ -1,0 +1,287 @@
+{
+  "topic": "turk-vatandaslari-vize-listesi",
+  "title": "Dışişleri Bakanlığı’nın Türk pasaportu vize listesi: vizesiz, e-vize, sınırda vize ve vizeli ülkelerden örnekler",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "gurcistan",
+      "label": "Gürcistan: umuma mahsus (bordo) pasaport",
+      "value": "bir yıla kadar vizesiz",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus, diplomatik, hizmet ve hususî pasaport hamili vatandaşlarımız bir yıla kadar seyahatlerinde vizeden muaftırlar.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gurcistan-sigorta",
+      "label": "Gürcistan: zorunlu seyahat sigortası (1 Ocak 2026’dan beri)",
+      "value": "zorunlu seyahat sigortası",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "1 Ocak 2026 tarihi itibariyle Gürcistan’a umuma mahsus pasaportla veya kimlik kartıyla seyahat edecek vatandaşlarımızın zorunlu seyahat (sağlık ve kaza) sigortası yaptırmaları gerekmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "japonya",
+      "label": "Japonya: umuma mahsus pasaport",
+      "value": "90 gün vizesiz",
+      "amount": 90,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus, hizmet, hususi ve diplomatik pasaport hamilleri 90 gün süreyle vizeden muaftır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "guney-kore",
+      "label": "Güney Kore: umuma mahsus pasaport",
+      "value": "90 güne kadar vizesiz (umuma mahsus pasaport)",
+      "amount": 90,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus pasaport hamili Türk vatandaşları 90 güne kadar ikamet süreli seyahatlerinde vizeden muaftır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "guney-kore-keta",
+      "label": "Güney Kore: seyahat öncesi K-ETA kaydı",
+      "value": "K-ETA kaydı gerekli",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Öte yandan, vatandaşlarımızın Kore'ye seyahatleri öncesinde Elektronik Seyahat Yetkilendirme (k-eta) kaydını www.k-eta.go.kr internet adresinden başvuru yaparak tamamlamaları gerekmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sirbistan",
+      "label": "Sırbistan: umuma mahsus pasaport",
+      "value": "180 gün içinde 90 güne kadar vizesiz",
+      "amount": 90,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamilleri 180 gün içinde 90 günü aşmamak kaydıyla, anılan ülkeye yapacakları seyahatlerinde vizeden muaftır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "arnavutluk",
+      "label": "Arnavutluk: umuma mahsus pasaport",
+      "value": "90 gün vizesiz",
+      "amount": 90,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamilleri 90 gün süreyle vizeden muaftır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tayland",
+      "label": "Tayland: umuma mahsus pasaport, 15 Eylül 2026’dan itibaren",
+      "value": "vize muafiyeti süresi 30 gün",
+      "amount": 30,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "15 Eylül 2026 tarihinden itibaren geçerli olmak üzere umuma mahsus pasaport hamili vatandaşlarımızın turistik seyahatlerinde vize muafiyeti süresi 30 gündür.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "suudi-arabistan",
+      "label": "Suudi Arabistan: umuma mahsus pasaport",
+      "value": "turistik e-vize",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus ve hizmet pasaportu hamili vatandaşlarımız vizeye tabi olup, turistik amaçlı e-vizelerini \" https://visa.visitsaudi.com \" internet adresinden, Suudi Arabistan'a varışlarında havalimanlarında bulunan e-vize kabinlerinden veya anılan ülkenin Türkiye'de bulunan temsilciliklerinden",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bahreyn",
+      "label": "Bahreyn: umuma mahsus pasaport",
+      "value": "30 günlük e-vize",
+      "amount": 30,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus pasaport hamilleri vizeye tabi olup, 30 gün süreli vizelerini Bahreyn’e seyahatlerinden önce e-vize olarak alabilmektedirler.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tayvan",
+      "label": "Tayvan: umuma mahsus pasaport",
+      "value": "30 güne kadar ücretsiz e-vize",
+      "amount": 30,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus ve hususî pasaport hamili vatandaşlarımızın 30 güne kadar ikamet süreli tek girişli vizelerini e-vize olarak (ücretsiz) almaları mümkündür. Havalimanında (varışta) vize uygulaması 15 Ocak 2026 tarihi itibarıyla sona ermiştir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "guney-afrika",
+      "label": "Güney Afrika: umuma mahsus pasaport",
+      "value": "30 güne kadar, sınırda kaşe",
+      "amount": 30,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamili vatandaşlarımız 30 güne kadar süreli vizelerini sınır kapılarından kaşe tatbiki şeklinde ve harçsız olarak alabilmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "maldivler",
+      "label": "Maldivler: umuma mahsus pasaport",
+      "value": "30 gün, sınırda harçsız",
+      "amount": 30,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamili vatandaşlarımız vizeye tabi olup, 30 gün süreli vizelerini sınır kapılarından harçsız olarak alabilmektedirler.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dominik",
+      "label": "Dominik Cumhuriyeti: umuma mahsus pasaport",
+      "value": "Havalimanında 30 gün süreli vize alınabiliyor",
+      "amount": 30,
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus pasaport hamili vatandaşlarımız vizeye tabi olup, havalimanında 30 gün süreli vize alınabilmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "misir",
+      "label": "Mısır: umuma mahsus pasaport",
+      "value": "sınır kapılarında vize alınabiliyor",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Mısır’a seyahat eden vatandaşlarımız sınır kapılarında vize alabilmektedirler.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "abd",
+      "label": "Amerika Birleşik Devletleri: umuma mahsus pasaport",
+      "value": "Vizeye tabi (umuma mahsus pasaport)",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamilleri vizeye tabidir. Hizmet, Hususi ve Diplomatik Pasaport hamilleri vizeye tabidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "kanada",
+      "label": "Kanada: umuma mahsus pasaport",
+      "value": "Vizeye tabi (umuma mahsus pasaport)",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamilleri vizeye tabidir. Diplomatik, Hizmet ve Hususi Pasaport hamilleri vizeye tabidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ingiltere",
+      "label": "İngiltere: umuma mahsus pasaport",
+      "value": "Vizeye tabi (umuma mahsus pasaport)",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Diplomatik, hususî, hizmet ve umuma mahsus pasaport hamili vatandaşlarımız vizeye tabidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "almanya",
+      "label": "Almanya: umuma mahsus pasaport",
+      "value": "Vizeye tabi (umuma mahsus pasaport)",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamilleri vizeye tabidir. Hususi, Hizmet ve Diplomatik Pasaport hamilleri ise 180 gün içinde 90 günü aşmamak kaydıyla, anılan ülkeye yapacakları seyahatlerinde vizeden muaftır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "avustralya",
+      "label": "Avustralya: umuma mahsus pasaport",
+      "value": "Vizeye tabi (umuma mahsus pasaport)",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma Mahsus Pasaport hamilleri vizeye tabidir. Hususi, Hizmet ve Diplomatik Pasaport hamilleri vizeye tabidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "yeni-zelanda",
+      "label": "Yeni Zelanda: umuma mahsus pasaport",
+      "value": "Vizeye tabi (umuma mahsus pasaport)",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Umuma mahsus, hizmet, hususi ve diplomatik pasaport hamilleri vizeye tabidir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sadece-turistik",
+      "label": "Listedeki bilgilerin kapsamı",
+      "value": "yalnızca turistik amaçlı tek giriş vizeleri",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Yukarıda yer alan bilgiler sadece turistik amaçlı tek giriş vizeleri için geçerlidir. Öğrenim, çalışma, çok girişli vize, uzun süreli ikamet vb. nedenlerle yapılacak seyahatlere ilişkin vize uygulamaları hakkında gidilecek ülkenin temsilciliğinden bilgi alınması, resmi göreve atananların ise Bakanlığımız ile irtibata geçmeleri gerekmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ogrenim-vizesi-suresi",
+      "label": "Çalışma ve öğrenim vizelerinin süresi",
+      "value": "2-3 ay veya daha uzun",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Çalışma ve öğrenim amaçlı vizelerin alınması ülkeden ülkeye değişmekle beraber, 2-3 ay veya daha uzun bir zaman sürebilir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ret",
+      "label": "Vize reddi ve gerekçe",
+      "value": "ret gerekçesini açıklama zorunluluğu yok",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Vize başvurunuz reddedilebilir. Ret nedenini açıklama zorunluluğu bulunmamakla beraber, bazı ülkeler yazılı ve/veya sözlü açıklama yapmaktadır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "garanti-yok",
+      "label": "Dışişleri sayfasındaki bilgilerin güncelliği",
+      "value": "güncellik garantisi yok",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "T.C. Dışişleri Bakanlığı internet sitesinde yayınlanan bilgilerin güncelliği, doğruluğu ve tamlığı konusunda azami özen gösterilmekle birlikte, T.C. Dışişleri Bakanlığı bu konuda hiçbir sorumluluk kabul etmemekte ve yasal olarak hiçbir garanti vermemektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "schengen-serbest",
+      "label": "Schengen: bir ülkenin vizesiyle diğerine serbest geçiş",
+      "value": "tek Schengen vizesi",
+      "validFrom": "Dışişleri sayfasında tarih yok; 12 Kasım 2026’da okundu",
+      "sourceName": "T.C. Dışişleri Bakanlığı, Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "sourceUrl": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "quote": "Bir yabancı Schengen bölgesine üye ülkelerden birinin vizesi ile girdiğinde diğerine serbestçe seyahat edebilmektedir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "schengen-basvuru-konsolosluk",
+      "label": "Schengen: birden fazla ülkeye gidilecekse başvuru yeri",
+      "value": "en uzun kalacağın ülkenin konsolosluğu",
+      "validFrom": "AB Komisyonu sayfası 2 Aralık 2025 tarihli",
+      "sourceName": "Avrupa Komisyonu (İç İşleri), Applying for a Schengen visa",
+      "sourceUrl": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+      "quote": "apply at the consulate of the country where you will spend the longest time",
+      "checked": "2026-11-12"
+    }
+  ]
+}

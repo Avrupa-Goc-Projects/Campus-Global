@@ -1,0 +1,89 @@
+{
+  "topic": "toronto-sehir-bilgileri",
+  "title": "Toronto şehir bilgileri: nüfus, alan ve toplu taşıma ücreti",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2021",
+      "label": "Toronto şehri nüfusu (2021 sayımı)",
+      "value": "2.794.356 kişi",
+      "amount": 2794356,
+      "unit": "persons",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Toronto, City (C)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Population, 2021 2,794,356",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "growth-2016-2021",
+      "label": "Nüfus değişimi, 2016-2021",
+      "value": "yüzde 2,3",
+      "amount": 2.3,
+      "unit": "percent",
+      "validFrom": "2016-2021 arası",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Toronto, City (C)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Population percentage change, 2016 to 2021 2.3",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "land-area",
+      "label": "Toronto şehri kara alanı",
+      "value": "631,10 km²",
+      "amount": 631.1,
+      "unit": "square kilometres",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Toronto, City (C)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Land area in square kilometres 631.10",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "density-2021",
+      "label": "Nüfus yoğunluğu",
+      "value": "kilometrekarede 4.427,8 kişi",
+      "amount": 4427.8,
+      "unit": "persons per square kilometre",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Toronto, City (C)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Population density per square kilometre 4,427.8",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "immigrants-2021",
+      "label": "Göçmen olarak gelmiş kişi sayısı (özel hanelerde, yüzde 25 örneklem)",
+      "value": "1.286.140 kişi",
+      "amount": 1286140,
+      "unit": "persons",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Toronto, City (C)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Immigrants 1,286,140",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ttc-presto-fare",
+      "label": "TTC yetişkin tek biniş ücreti (PRESTO kart)",
+      "value": "3,30 Kanada doları",
+      "amount": 3.3,
+      "unit": "CAD/ride",
+      "sourceName": "Toronto Transit Commission (TTC), Fares and passes",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "quote": "PRESTO card $3.30 $2.35 $2.25 $3.30* $2.10",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ttc-monthly-cap",
+      "label": "TTC aylık ücret tavanı",
+      "value": "ayda 47 ücret",
+      "amount": 47,
+      "unit": "fares/month",
+      "sourceName": "Toronto Transit Commission (TTC), Fares and passes",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "quote": "Once you reach 47 eligible TTC fares in a calendar month, the rest of your TTC trips that month are free.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

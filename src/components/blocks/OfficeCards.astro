@@ -1,0 +1,84 @@
+---
+// Office cards `section#ofisler.soft-panel` (mock iletisim "Ofislerimiz"): `li.office` with city,
+// district and a `dl` of Adres / Telefon / Saat. Rules (plan 8.4, gates.ts):
+// - The address shows only for a `verified` office. Otherwise preview shows the amber chip and
+//   production prints "Adres bilgisi için arayın" next to the phone (copy TODO(client) Q2).
+// - Phone and hours fall back to the central line and hours in site.ts, as the mock does.
+// - A missing district is a chip on preview and is left out in production; a headquarters office
+//   without a district shows 'Merkez' instead (the district gap is still recorded).
+// One office (OfficePage, WP-11) renders as a single wide card.
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { site } from '@/data/site';
+import { isProd, need } from '@/lib/placeholder';
+
+export interface OfficeCardData {
+  slug: string;
+  cityName: string;
+  district: string | null;
+  /** Headquarters marker: a card without a district shows the live site's 'Merkez' label. */
+  isHeadquarters?: boolean | null;
+  address: { street: string; postalCode: string | null; locality: string; region: string } | null;
+  phone: string | null;
+  openingHours: Array<{ days: string[]; opens: string; closes: string }> | null;
+  verified: boolean;
+}
+
+interface Props {
+  offices: OfficeCardData[];
+  title?: string;
+  lead?: string;
+  /** Internal preview note under the lead (hidden with the gap chips unless ?gaps=1). */
+  note?: string;
+  id?: string;
+}
+
+const { offices, title = 'Ofislerimiz', lead, note, id = 'ofisler' } = Astro.props;
+
+const DAY: Record<string, string> = { Mo: 'Pzt', Tu: 'Sal', We: 'Çar', Th: 'Per', Fr: 'Cum', Sa: 'Cmt', Su: 'Paz' };
+const WEEKDAYS = ['Mo', 'Tu', 'We', 'Th', 'Fr'];
+function hoursText(spec: OfficeCardData['openingHours']): string {
+  if (!spec || spec.length === 0) return site.hours.label;
+  return spec
+    .map((h) => {
+      const days = h.days.length === 5 && WEEKDAYS.every((d) => h.days.includes(d)) ? 'Hafta içi' : h.days.map((d) => DAY[d] ?? d).join(', ');
+      return `${days} ${h.opens}-${h.closes}`;
+    })
+    .join(' · ');
+}
+function telOf(phone: string): string {
+  const digits = phone.replace(/\D/g, '');
+  return `+90${digits.replace(/^(90|0)/, '')}`;
+}
+
+const cards = offices.map((o) => ({
+  ...o,
+  place: o.district ?? (o.isHeadquarters ? 'Merkez' : null),
+  addressText: o.verified && o.address
+    ? `${o.address.street}, ${[o.address.postalCode, `${o.address.locality}/${o.address.region}`].filter(Boolean).join(' ')}`
+    : null,
+  phoneDisplay: o.phone ?? site.phone.display,
+  phoneTel: o.phone ? telOf(o.phone) : site.phone.tel,
+  hours: hoursText(o.openingHours),
+}));
+// Production renders no chip, so the gaps are recorded here for the gap report.
+for (const o of cards) {
+  if (!o.district) need(null, `office.${o.slug}.district`);
+  if (!o.addressText) need(null, `office.${o.slug}.address`);
+}
+const single = cards.length === 1;
+---
+{cards.length > 0 && (
+  <section id={id} class="soft-panel" aria-labelledby="ofis-title" data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8 py-14 md:py-20 cg-py">
+      <div class="sec-head">
+        <h2 id="ofis-title" class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+        {note && !isProd && <p class="micro mt-2" data-gap-host>{note}</p>}
+      </div>
+      <ul class:list={['mt-8 grid gap-4', !single && 'md:grid-cols-2 lg:grid-cols-3 office-row']}>{cards.map((o) => (
+        <li class="office"><h3 class="h3">{o.cityName}</h3>{o.place ? <p class="text-sm font-semibold text-teal-800">{o.place}</p> : !isProd && <p class="text-sm font-semibold text-teal-800" data-gap-host><Ph key={`office.${o.slug}.district`} label={`${o.cityName} ofisi semti`} /></p>}<dl><div><dt>Adres</dt><dd><Icon name="map-pin" /><span>{o.addressText ?? (isProd ? 'Adres bilgisi için arayın' : <><Ph key={`office.${o.slug}.address`} label={`${o.cityName} ofisi adresi`} /><span data-gap-alt>Adres bilgisi için arayın</span></>)}</span></dd></div><div><dt>Telefon</dt><dd><Icon name="phone" /><a href={`tel:${o.phoneTel}`}>{o.phoneDisplay}</a></dd></div><div><dt>Saat</dt><dd><Icon name="clock" /><span>{o.hours}</span></dd></div></dl></li>
+      ))}</ul>
+    </div>
+  </section>
+)}

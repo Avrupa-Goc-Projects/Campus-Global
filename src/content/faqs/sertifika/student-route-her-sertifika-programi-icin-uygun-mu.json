@@ -1,0 +1,10 @@
+{
+  "q": "Student route her sertifika programı için uygun mu?",
+  "a": "Hayır. Programın seviyesi, süresi, kurumun sponsor lisansı ve başvuru koşulları belirleyicidir. Student route beklentisi varsa kurumun CAS düzenleme yetkisi ve güncel GOV.UK kriterleri kontrol edilmelidir.",
+  "scope": [
+    "/sertifika/ingiltere/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

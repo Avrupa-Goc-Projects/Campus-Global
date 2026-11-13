@@ -1,0 +1,10 @@
+{
+  "q": "Şartlı kabul, kesin kayıt demek midir?",
+  "a": "Hayır. Şartlı kabul, koşulu yerine getirmene bağlı bir ön onaydır. Örneğin Erfurt, DSH-2, DSH-3 ya da eşdeğer sınavın derse başlamadan önce geçilmesini ister. Koşulu sağlamazsan dereceli programa başlayamazsın.",
+  "scope": [
+    "/universite/almanya/sartli-kabul/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

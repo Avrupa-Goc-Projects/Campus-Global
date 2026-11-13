@@ -1,0 +1,131 @@
+{
+  "topic": "wuppertal-universitesi",
+  "title": "Wuppertal Üniversitesi (BUW): harç, dönem katkı payı, başvuru dönemleri ve dil kursu",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "tuition",
+      "label": "Öğrenim harcı (bilgisayar bilimleri bölümünün SSS sayfası)",
+      "value": "Öğrenim harcı yok",
+      "sourceName": "Bergische Universität Wuppertal, Computer Science FAQ",
+      "sourceUrl": "https://cs.uni-wuppertal.de/en/computer-science/faq/",
+      "quote": "There are no tuition fees, but there is a semester fee of approximately 360 euros per semester.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-fee",
+      "label": "Dönem katkı payı (uluslararası öğrenci işleri sayfasındaki güncel tutar, dönem belirtilmemiş)",
+      "value": "358,05 euro",
+      "amount": 358.05,
+      "unit": "EUR/semester",
+      "sourceName": "Bergische Universität Wuppertal, Semester Fee & Re-registration (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/services-for-students/semester-fee-re-registration/",
+      "quote": "Amount: €358.05",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "german-course-fee",
+      "label": "Üniversitenin hazırlık Almanca kursu ücreti (dönem başına)",
+      "value": "500 euro",
+      "amount": 500,
+      "sourceName": "Bergische Universität Wuppertal, Master (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/master/",
+      "quote": "A fee of 500.00 euros per semester",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dsh-fee",
+      "label": "Wuppertal’da DSH sınav ücreti",
+      "value": "150 euro",
+      "amount": 150,
+      "sourceName": "Bergische Universität Wuppertal, Bachelor (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/bachelor/",
+      "quote": "Applicants are required to pay a fee of €150 for taking the DSH.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-winter",
+      "label": "Lisans, kış dönemi başvuru aralığı (uni-assist)",
+      "value": "15 Mayıs - 15 Temmuz",
+      "sourceName": "Bergische Universität Wuppertal, Bachelor (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/bachelor/",
+      "quote": "For the winter semester: 15.05.-15.07.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-summer",
+      "label": "Lisans, yaz dönemi başvuru aralığı (uni-assist)",
+      "value": "15 Kasım - 15 Ocak",
+      "sourceName": "Bergische Universität Wuppertal, Bachelor (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/bachelor/",
+      "quote": "For the summer semester: 15.11.-15.01.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-winter",
+      "label": "Master, kış dönemi standart başvuru aralığı (uni-assist)",
+      "value": "15 Mayıs - 15 Temmuz",
+      "sourceName": "Bergische Universität Wuppertal, Master (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/master/",
+      "quote": "Regular winter semester: 15 May – 15 July",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-summer",
+      "label": "Master, yaz dönemi standart başvuru aralığı (uni-assist)",
+      "value": "15 Kasım - 15 Ocak",
+      "sourceName": "Bergische Universität Wuppertal, Master (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/master/",
+      "quote": "Regular summer semester: 15 November – 15 January",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "testas-scores",
+      "label": "TestAS ile giriş için gereken puanlar (çekirdek test ve alan modülü)",
+      "value": "çekirdek testte en az 95 (kâğıt) ya da 75 (dijital), alan modülünde en az 100",
+      "sourceName": "Bergische Universität Wuppertal, University admission via TestAS (IntSek)",
+      "sourceUrl": "https://intsek.uni-wuppertal.de/en/application/bachelor/university-admission-via-testas/",
+      "quote": "Anyone who can demonstrate a standard score of at least 95 (paper-based TestAS) or 75 (digital TestAS) in the TestAS core test and a score of at least 100 (paper-based or digital TestAS) in the TestAS subject module",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "programmes",
+      "label": "Program sayısı (2025/26 kış dönemi başlangıç haberi)",
+      "value": "110’dan fazla program",
+      "amount": 110,
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Bergische Universität Wuppertal, New impetus for the winter semester (haber)",
+      "sourceUrl": "https://www.uni-wuppertal.de/en/news/detail/mit-neuen-impulsen-ins-wintersemester/",
+      "quote": "In total, over 20,000 people will then enrol on one of the more than 110 degree programmes at the University of Wuppertal.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-places",
+      "label": "Studierendenwerk (Hochschul-Sozialwerk) Wuppertal yurt kapasitesi",
+      "value": "1.217 yer",
+      "amount": 1217,
+      "sourceName": "Hochschul-Sozialwerk Wuppertal, Wohnen",
+      "sourceUrl": "https://www.hochschul-sozialwerk-wuppertal.de/wohnen/",
+      "quote": "bietet Ihnen das Studierendenwerk Wuppertal preiswerten Wohnraum in einem unserer modernen Wohnheime, in denen wir 1.217 Plätze für Studierende anbieten.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "601-650 aralığında",
+      "sourceName": "Times Higher Education, University of Wuppertal profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-wuppertal",
+      "quote": "World University Rankings 2027 601-650th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-physical-sciences-2026",
+      "label": "THE konu sıralaması 2026, fiziksel bilimler",
+      "value": "301-400 aralığında",
+      "sourceName": "Times Higher Education, University of Wuppertal profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-wuppertal",
+      "quote": "Physical Sciences 2026 301-400th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

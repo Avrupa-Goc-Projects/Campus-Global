@@ -1,0 +1,8 @@
+{
+  "id": "humboldt-institut",
+  "name": "Humboldt-Institut",
+  "site": "https://www.humboldt-institut.org/en/",
+  "accreditations": ["Resmî TestDaF ve telc sınav merkezi (Berlin)", "Bildungsurlaub (eğitim izni) olarak tanınan kurslar"],
+  "partner": false,
+  "summary": "Humboldt-Institut, yetişkinler için Berlin-Mitte ve Konstanz merkezlerinde yoğun Almanca kursları sunan, ayrıca genç ve çocuk programları olan, e.V. (dernek) statülü bir dil okuludur."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "telc sınav ücreti ne kadar?",
+  "a": "telc’in sınav sayfalarında merkezi bir ücret rakamı yer almıyor. Ücreti sınav merkezi belirler; kayıttan önce yazılı olarak iste. Deneme sınavı ise telc sitesinde ücretsiz indirilebilir.",
+  "scope": [
+    "/sinavlar/telc/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

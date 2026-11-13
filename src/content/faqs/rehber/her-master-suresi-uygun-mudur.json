@@ -1,0 +1,10 @@
+{
+  "q": "Her master süresi uygun mudur?",
+  "a": "Hayır; program süresi, kampüs tipi ve ülke kurallarına bağlıdır.",
+  "scope": [
+    "/rehber/mezuniyet-sonrasi-calisma-izni/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

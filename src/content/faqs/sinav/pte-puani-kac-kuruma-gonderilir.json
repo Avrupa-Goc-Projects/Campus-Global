@@ -1,0 +1,10 @@
+{
+  "q": "PTE puanı kaç kuruma gönderilir?",
+  "a": "İstediğin kadar kuruma. Pearson puanların dijital olduğunu ve myPTE hesabından dilediğin sayıda kuruma ücretsiz gönderilebildiğini yazıyor.",
+  "scope": [
+    "/sinavlar/pte-academic/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

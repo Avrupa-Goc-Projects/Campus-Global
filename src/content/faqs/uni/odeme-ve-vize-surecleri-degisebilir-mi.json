@@ -1,0 +1,10 @@
+{
+  "q": "Ödeme ve vize süreçleri değişebilir mi?",
+  "a": "Evet. Bankacılık, ödeme ve vize süreçleri dönemsel olarak değişebilir; güncel teyit gerekir.",
+  "scope": [
+    "/universite/rusya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

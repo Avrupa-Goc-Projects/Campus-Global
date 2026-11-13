@@ -1,0 +1,10 @@
+{
+  "q": "Szeged Üniversitesi İngilizce program sunuyor mu?",
+  "a": "Üniversite, uluslararası öğrenciler için lisans, yüksek lisans, bölünmemiş ve doktora programları listeliyor. Hangi programların İngilizce yürütüldüğünü üniversitenin uluslararası programlar sayfasından tek tek kontrol etmek gerekiyor.",
+  "scope": [
+    "/universite/macaristan/szeged/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da yüksek lisans için not ortalaması kaç olmalı?",
+  "a": "DAAD Türkiye, tüm master programları için geçerli ortak bir ortalama şartı olmadığını yazıyor. Bazı programlar sayısal bir eşik koyar: TU Dortmund’un Data Science programı Alman notu olarak en az 2,7 karşılığı bir bitirme notu istiyor. Hedef programın kabul sayfasını oku.",
+  "scope": [
+    "/yuksek-lisans/almanya/sartlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,194 @@
+---
+// Preview-only dev pages: /dev/brand/ (token and type specimen, replaces the scaffold brand.astro)
+// and /dev/kitchen/ + /dev/kitchen-inner/ (WP-06 KitchenSink, home and inner variants). getStaticPaths() returns [] in production, so neither
+// page exists in a DEPLOY_ENV=production build. Standalone document on purpose: it does not use
+// BaseLayout, so it never enters the site chrome, sitemap rules or routeIndex.
+import type { GetStaticPaths } from 'astro';
+import { Font } from 'astro:assets';
+import '@/styles/global.css';
+import { isProd } from '@/lib/placeholder';
+import { iconNames } from '@/data/icons';
+import { flagCodes } from '@/components/ui/flag-codes';
+import Icon from '@/components/ui/Icon.astro';
+import Flag from '@/components/ui/Flag.astro';
+import Button from '@/components/ui/Button.astro';
+import Pill from '@/components/ui/Pill.astro';
+import Ph from '@/components/ui/Ph.astro';
+import SampleBadge from '@/components/ui/SampleBadge.astro';
+import Hl from '@/components/ui/Hl.astro';
+import Container from '@/components/ui/Container.astro';
+import Section from '@/components/ui/Section.astro';
+import SoftPanel from '@/components/ui/SoftPanel.astro';
+import KitchenSink from '@/components/dev/KitchenSink.astro';
+
+export const getStaticPaths = (() => {
+  if (isProd) return [];
+  return [{ params: { page: 'brand' } }, { params: { page: 'kitchen' } }, { params: { page: 'kitchen-inner' } }];
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.params;
+const title = page === 'kitchen' ? 'Kitchen sink (dev)' : page === 'kitchen-inner' ? 'Kitchen sink, inner (dev)' : 'Brand tokens (dev)';
+
+const scales = ['teal', 'red', 'amber', 'ink'] as const;
+const steps = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
+const pinned: Record<string, number[]> = { teal: [400, 500], red: [400, 500], amber: [300], ink: [900, 950] };
+const weights = [300, 400, 500, 560, 600, 620, 640, 650, 680, 700, 720, 740, 750, 780, 800, 900];
+const specimen = 'Çağrı, İzmir’de öğrenci; şu an Malta’da ılık bir güz yaşıyor. ĞÜŞİÖÇ ğüşıöç';
+const lira = 'Fiyat: ₺12.500 / 1.250 ₺ / €320';
+---
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="only light" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>{title}</title>
+    <Font cssVariable="--font-figtree" preload={[{ subset: 'latin', style: 'normal' }]} />
+    <meta name="theme-color" content="#ECFAF7" />
+  </head>
+  <body>
+    <main id="main">
+      {page === 'kitchen' ? (
+        <KitchenSink />
+      ) : page === 'kitchen-inner' ? (
+        <KitchenSink variant="inner" />
+      ) : (
+        <>
+          <SoftPanel labelledby="brand-title">
+            <Container class="py-14 md:py-20 cg-py">
+              <Pill text="Dev · önizleme" icon="sparkles" class="mb-4" />
+              <h1 id="brand-title" class="h1"><Hl>Campus Global tasarım dili</Hl></h1>
+              <p class="lead mt-4">Yön C (Hikâye) token, yazı, ikon ve bayrak örnekleri. Sadece önizlemede vardır.</p>
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <Button href="#ikonlar" size="lg">Ücretsiz danışmanlık al</Button>
+                <Button href="tel:+902129092034" variant="soft" size="lg" icon="phone">0212 909 20 34</Button>
+                <Button variant="soft" size="sm" icon="play" data-open-stories>Hikâyeleri izle</Button>
+                <Button variant="soft" icon="message-circle" iconClass="text-teal-700" data-wa>WhatsApp’tan yaz</Button>
+                <Button iconEnd="arrow-right">Devam et</Button>
+              </div>
+              <img class="mt-8" src="/brand/campus-global-logo.png" alt="Campus Global" width="250" height="83" />
+            </Container>
+          </SoftPanel>
+
+          <Section labelledby="tokens-title">
+            <Container>
+              <div class="sec-head">
+                <h2 id="tokens-title" class="h2">Renkler</h2>
+                <p class="lead mt-3">Halkalı kutular logodan ölçülen piksel değerleridir.</p>
+              </div>
+              {scales.map((name) => (
+                <div class="mt-8">
+                  <h3 class="h3">{name}</h3>
+                  <div class="mt-3 grid grid-cols-6 gap-2 sm:grid-cols-11">
+                    {steps.map((s) => (
+                      <div class="text-xs">
+                        <div
+                          class:list={['h-14 rounded-2xl', pinned[name]?.includes(s) && 'ring-2 ring-offset-2 ring-ink-950']}
+                          style={`background: var(--color-${name}-${s}); box-shadow: 0 0 0 1px var(--color-ink-100)`}
+                        />
+                        <div class="mt-1 font-semibold">{s}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+              <div class="mt-8 flex flex-wrap gap-4 text-sm">
+                <div class="h-20 w-40 rounded-3xl bg-white p-3" style="box-shadow: var(--shadow-sticker)">--shadow-sticker</div>
+                <div class="h-20 w-40 rounded-3xl bg-white p-3" style="box-shadow: var(--shadow-lift)">--shadow-lift</div>
+                <div class="h-20 w-40 rounded-3xl p-3" style="background: var(--color-charcoal); color: #FFFFFF">charcoal</div>
+              </div>
+            </Container>
+          </Section>
+
+          <SoftPanel labelledby="type-title">
+            <Container class="py-14 md:py-20 cg-py">
+              <div class="sec-head">
+                <h2 id="type-title" class="h2"><Hl>Figtree ağırlıkları</Hl></h2>
+                <p class="lead mt-3">Değişken font, wght 300-900. 560 ile 780 arası her adım ayrı görünmeli.</p>
+              </div>
+              <ul class="mt-6 grid gap-2">
+                {weights.map((w) => (
+                  <li class="text-xl" style={`font-weight: ${w}`}>
+                    <span class="inline-block w-14 text-sm text-ink-700">{w}</span>{specimen}
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-6 text-2xl font-bold" data-lira-test>{lira}</p>
+              <p class="micro mt-2">₺ işareti Figtree’de yoksa “Inter Lira” alt kümesinden gelir (src/styles/global.css).</p>
+              <div class="mt-8 grid gap-3">
+                <p class="h1">H1 başlık ölçeği</p>
+                <p class="h2">H2 başlık ölçeği</p>
+                <p class="h3">H3 başlık ölçeği</p>
+                <p class="lead">Lead metin: yurtdışı eğitim planını birlikte yazalım.</p>
+                <p class="micro">Micro metin ve <a class="link" href="#ikonlar">bağlantı</a>.</p>
+                <p class="text-body-sm">text-body-sm (0.98rem)</p>
+                <p class="text-body-xs">text-body-xs (0.95rem)</p>
+              </div>
+            </Container>
+          </SoftPanel>
+
+          <Section labelledby="ui-title">
+            <Container>
+              <div class="sec-head">
+                <h2 id="ui-title" class="h2">Küçük parçalar</h2>
+              </div>
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <Pill text="Dil okulları · Ülke rehberi" />
+                <ul class="flex flex-wrap gap-2"><Pill tone="ink" icon="badge-check" text="ICEF IAS #7081" /></ul>
+                <span>4,9 Google<SampleBadge /></span>
+                <span class="relative inline-block h-10 w-24 rounded-full bg-ink-50"><SampleBadge variant="ring" /></span>
+                <Ph key="dev.example" label="örnek eksik değer" />
+                <Ph key="dev.example-small" label="WhatsApp hattı" class="text-[0.8125rem]" />
+              </div>
+            </Container>
+          </Section>
+
+          <SoftPanel id="ikonlar" labelledby="icons-title">
+            <Container class="py-14 md:py-20 cg-py">
+              <div class="sec-head">
+                <h2 id="icons-title" class="h2">İkonlar ({iconNames.length})</h2>
+                <p class="lead mt-3">Lucide, derleme anında satır içi SVG.</p>
+              </div>
+              <ul class="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-6" data-icon-grid>
+                {iconNames.map((n) => (
+                  <li class="flex items-center gap-2 rounded-2xl bg-white p-3 text-sm">
+                    <Icon name={n} class="text-teal-700" />
+                    <span>{n}</span>
+                  </li>
+                ))}
+              </ul>
+            </Container>
+          </SoftPanel>
+
+          <Section id="ulkeler-dev" labelledby="flags-title">
+            <Container>
+              <div class="sec-head">
+                <h2 id="flags-title" class="h2">Bayraklar ({flagCodes.length})</h2>
+              </div>
+              <ul class="dest-grid mt-6">
+                {flagCodes.map((c) => (
+                  <li>
+                    <span class="dest">
+                      <Flag code={c} />
+                      <span class="min-w-0"><span class="dest-name">{c}</span><span class="dest-tags">round</span></span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-6 flex flex-wrap items-center gap-2">
+                {flagCodes.map((c) => <Flag code={c} variant="chip" />)}
+              </p>
+            </Container>
+          </Section>
+
+          <div class="prose-cg mx-auto max-w-[1200px] px-5 py-14 md:px-8">
+            <h2>Uzun metin (prose-cg)</h2>
+            <p>KVKK ve rehber sayfalarının gövde metni bu sınıfla gelir. <a href="#ikonlar">Bağlantı</a> ve <strong>kalın</strong> metin.</p>
+            <ul><li>Birinci madde</li><li>İkinci madde</li></ul>
+          </div>
+        </>
+      )}
+    </main>
+  </body>
+</html>

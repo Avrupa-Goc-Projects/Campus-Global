@@ -1,0 +1,128 @@
+---
+// C18 footer (mock index.html lines 1198-1261). Markup and classes follow the mock, plus the
+// cg-extra hook classes cg-footer-grid, cg-footer-list and cg-footer-contact (they replace the
+// `.site-footer > .grid`, `ul.grid` and `p.flex a` selectors). Data: site.ts (NAP, social),
+// the offices collection (branch rows, footer address) and footer.ts (links, copy).
+// Missing client values follow decision U1: a `.ph` chip on preview, omitted in production.
+// A branch without a district but flagged isHeadquarters shows the live site's 'Merkez' label
+// (orchestrator decision in 11-phaseF-handoff); its district gap stays in the office data.
+// The chips are written here instead of through <Ph>: Ph calls need(), and the footer renders
+// after BaseLayout has taken the page's gap snapshot, so those keys would land in the NEXT
+// page's cg-gaps meta. Each chip carries data-gap="<key>" (same markup as Ph) for the report.
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import { site } from '@/data/site';
+import { localHref, localTargets, resolveEntries, resolveLink } from '@/data/nav';
+import {
+  footerAddressOffice,
+  footerBlurb,
+  footerBranchOrder,
+  footerGuides,
+  footerPrograms,
+  footerSocial,
+} from '@/data/footer';
+import { applyPageGates } from '@/lib/gates';
+import { isProd } from '@/lib/placeholder';
+import { resolveWhatsApp, waDisplay, waUrl } from '@/data/whatsapp';
+
+await applyPageGates();
+const programs = resolveEntries(footerPrograms);
+const guides = resolveEntries(footerGuides);
+const parentsHref = localHref('parents');
+
+const offices = await getCollection('offices');
+const bySlug = new Map(offices.map((o) => [o.data.slug, o.data]));
+const branches = footerBranchOrder
+  .map((slug) => bySlug.get(slug))
+  .filter((o): o is NonNullable<typeof o> => o !== undefined);
+
+const addressOffice = bySlug.get(footerAddressOffice);
+const addr = addressOffice?.address ?? null;
+// Mock format: "<street>, <postal code> <district>/<city>".
+const addressLine = addr
+  ? `${addr.street}, ${[addr.postalCode, `${addr.locality}/${addr.region}`].filter(Boolean).join(' ')}`
+  : null;
+
+const socials = footerSocial.map((s) => ({ ...s, url: site.social[s.key] }));
+const anySocial = socials.some((s) => s.url !== null);
+// Preview: a social block that holds only gap chips is hidden with them unless ?gaps=1 (UX pass A3).
+const socialGapHost = anySocial ? {} : { 'data-gap-host': '' };
+// The block shows chips on preview; in production only real profiles render.
+const showSocialBlock = anySocial || !isProd;
+// WhatsApp line from src/data/whatsapp.ts. While the 'genel' number is null (isGap), preview shows
+// the gap chip and production leaves the line out.
+const wa = resolveWhatsApp('genel');
+const whatsappNumber: string | null = wa.isGap ? null : waDisplay(wa.number);
+const whatsappHref = waUrl('genel');
+
+const kvkkHref = resolveLink('/kvkk/');
+const cookiesHref = resolveLink('/cerez-politikasi/');
+const year = new Date().getFullYear();
+---
+<footer class="site-footer" id="iletisim" data-hide-cta data-cg="ftacc">
+  <div class="mx-auto grid max-w-[1200px] gap-10 px-5 py-12 md:grid-cols-2 md:px-8 md:py-16 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1.3fr] lg:gap-8 cg-footer-grid">
+    <div>
+      <span class="logo-tile"><img src="/brand/campus-global-logo.png" alt={site.name} width="500" height="166" class="h-9 w-auto" loading="lazy" decoding="async" /></span>
+      <p class="mt-4 max-w-[22rem] text-[0.98rem] text-ink-700">{footerBlurb}</p>
+    </div>
+    <div>
+      <h3>Programlar</h3>
+      <ul class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-[0.95rem] md:grid-cols-1 cg-footer-list">
+        {programs.map((l) => <li><a href={l.href} data-program={l.program}>{l.label}</a></li>)}
+      </ul>
+    </div>
+    <div>
+      <h3>Rehberler</h3>
+      <ul class="mt-3 grid gap-2 text-[0.95rem] cg-footer-list">
+        {guides.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        <li><a href={parentsHref} data-parent-link data-local-anchor={localTargets.parents.anchor}>Veliler için</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Şubeler</h3>
+      <ul class="mt-3 text-[0.95rem]">
+        {branches.map((o) => (
+          <li class="branch"><span>{o.cityName}</span><span>{o.district ?? (o.isHeadquarters ? 'Merkez' : !isProd && <span class="ph" data-gap={`office.${o.slug}.district`}>[veri: semt]</span>)}</span></li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h3>İletişim</h3>
+      <address class="mt-3 grid gap-2 text-[0.95rem] not-italic">
+        {addressLine ? <p class="text-ink-700">{addressLine}</p> : !isProd && <p class="text-ink-700" data-gap-host><span class="ph" data-gap={`office.${footerAddressOffice}.address`}>[veri: adres]</span></p>}
+        <a class="inline-flex items-center gap-2 font-semibold" href={`tel:${site.phone.tel}`}><Icon name="phone" class="text-teal-700" />{site.phone.display}</a>
+        <a class="inline-flex items-center gap-2 font-semibold" href={`mailto:${site.email}`}><Icon name="mail" class="text-teal-700" />{site.email}</a>
+        {whatsappNumber ? (
+          <a class="inline-flex items-center gap-2 font-semibold" href={whatsappHref} data-wa><Icon name="message-circle" class="text-teal-700" />WhatsApp: {whatsappNumber}</a>
+        ) : (
+          !isProd && <p class="inline-flex items-center gap-2" data-gap-host><Icon name="message-circle" class="text-teal-700" />WhatsApp: <span class="ph" data-gap="whatsapp.genel">[veri: WhatsApp numarası]</span></p>
+        )}
+        <p class="inline-flex items-center gap-2 text-ink-700"><Icon name="clock" class="text-teal-700" />{site.hours.label}</p>
+      </address>
+      {showSocialBlock && (
+        <Fragment>
+          <p class="mt-4 text-sm font-semibold" {...socialGapHost}>Bizi takip et</p>
+          <p class="mt-2 flex flex-wrap gap-2 text-sm cg-footer-contact" {...socialGapHost}>
+            {socials.map((s) =>
+              s.url ? (
+                <a class="font-semibold text-teal-700 hover:underline" href={s.url} rel="noopener">{s.label}</a>
+              ) : (
+                !isProd && <span class="ph" data-gap={`site.social.${s.key}`}>[veri: {s.gapLabel}]</span>
+              ),
+            )}
+          </p>
+        </Fragment>
+      )}
+    </div>
+  </div>
+  <div class="border-t border-teal-100">
+    <div class="mx-auto flex max-w-[1200px] flex-col gap-3 px-5 py-5 text-sm text-ink-700 md:flex-row md:items-center md:justify-between md:px-8">
+      <p>© {year} {site.name}. Tüm hakları saklıdır.</p>
+      <p class="flex flex-wrap gap-x-5 gap-y-2 cg-footer-contact">
+        {kvkkHref && <a id="kvkk" class="hover:underline" href={kvkkHref}>KVKK aydınlatma metni</a>}
+        {cookiesHref && <a class="hover:underline" href={cookiesHref}>Çerez politikası</a>}
+        <a class="inline-flex items-center gap-1 hover:underline" href="#top"><Icon name="arrow-up" />Başa dön</a>
+      </p>
+    </div>
+  </div>
+</footer>

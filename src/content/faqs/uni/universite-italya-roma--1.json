@@ -1,0 +1,10 @@
+{
+  "q": "Sapienza üniversitesi hangi şehirde?",
+  "a": "Sapienza, İtalya’nın başkenti Roma’da. Roma’daki diğer büyük üniversiteler arasında Tor Vergata ve devlet dışı LUISS var. Programının yerleşkesi bazı bölümlerde farklı olabilir; örneğin Sapienza’nın bazı programları Latina ve Rieti yerleşkelerinde yürütülüyor.",
+  "scope": [
+    "/universite/italya/roma/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

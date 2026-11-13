@@ -1,0 +1,10 @@
+{
+  "q": "Krakow’da öğrenci yurdu yeterli mi?",
+  "a": "Üniversite yurtları en ekonomik seçenek olabilir ama kontenjan sınırlıdır ve her öğrenciye garanti edilmez. Kabulden sonra yurt başvuru tarihini öğrenmek ve yedek olarak özel kiralama seçeneklerine bakmak iyi olur.",
+  "scope": [
+    "/universite/polonya/krakow/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

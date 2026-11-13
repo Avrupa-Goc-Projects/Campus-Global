@@ -1,0 +1,51 @@
+{
+  "campus": "elc-schools-eastbourne",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ELC Schools, Course Dates and Prices 2027 (ELC Eastbourne bölümü: General English, Study Year Programme, Accommodation fees ve Other fees; PDF sayfa 12-15)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 100 }],
+  "accommodation": [
+    { "type": "Aile yanı, yarım pansiyon (kahvaltı ve akşam yemeği), tek kişilik oda, ortak banyo", "perWeek": 190 },
+    { "type": "Aile yanı, yarım pansiyon, tek kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 270 },
+    { "type": "Aile yanı, yarım pansiyon, çift kişilik oda, ortak banyo", "perWeek": 165 },
+    { "type": "Aile yanı, yarım pansiyon, çift kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 215 },
+    { "type": "Aile yanı, yalnızca kahvaltı, tek kişilik oda, ortak banyo", "perWeek": 160 },
+    { "type": "Aile yanı, mutfak kullanımlı (self-catering), tek kişilik oda, ortak banyo", "perWeek": 155 }
+  ],
+  "courses": [
+    {
+      "course": "General English GE25 (haftada 25 ders, 18,75 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 345 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 340 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 335 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 325 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 315 }
+      ]
+    },
+    {
+      "course": "General English GE30 (haftada 30 ders, 22,5 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 390 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 380 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 360 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 350 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 340 }
+      ]
+    },
+    {
+      "course": "Study Year Programme SYP25 (haftada 25 ders, en az 24 hafta)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 33, "pricePerWeek": 270 },
+        { "weeksMin": 34, "weeksMax": 52, "pricePerWeek": 255 }
+      ]
+    },
+    {
+      "course": "Study Year Programme SYP30 (haftada 30 ders, en az 24 hafta)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 33, "pricePerWeek": 315 },
+        { "weeksMin": 34, "weeksMax": 52, "pricePerWeek": 300 }
+      ]
+    }
+  ]
+}

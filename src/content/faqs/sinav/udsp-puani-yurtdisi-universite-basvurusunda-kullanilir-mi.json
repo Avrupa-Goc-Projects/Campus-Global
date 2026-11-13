@@ -1,0 +1,10 @@
+{
+  "q": "UDSP puanı yurtdışı üniversite başvurusunda kullanılır mı?",
+  "a": "Bu amaçla yapılmıyor. MEB’in kılavuzu sınavı yalnızca Türkiye’deki liselerde uluslararası diploma ve sertifika programına kabul için tanımlıyor; yurtdışındaki üniversiteler dil yeterliliği için IELTS, TOEFL ya da PTE gibi kendi kabul ettikleri sınavları istiyor.",
+  "scope": [
+    "/sinavlar/udsp/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

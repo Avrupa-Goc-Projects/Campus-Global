@@ -1,0 +1,10 @@
+{
+  "q": "Dil seviyesi düşükse sertifika programına başlanabilir mi?",
+  "a": "Bazı kurumlar koşullu kabul veya dil köprüsü sunabilir. Fakat ana programa geçiş için belirli İngilizce ya da yerel dil seviyesinin tamamlanması gerekebilir. Bu nedenle dil planı başvuru takviminden ayrı düşünülmemelidir.",
+  "scope": [
+    "/sertifika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "İsviçre’de üniversite ücretsiz mi?",
+  "a": "Hayır. ETH ve EPFL dönem harcı alıyor ve 2025 güzünden beri oturum şartlarını sağlamayan yabancı öğrencilere üç katını uyguluyor. Kantonal üniversitelerin harcı kuruma göre değişiyor.",
+  "scope": [
+    "/universite/isvicre/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "telc sınavı nedir?",
+  "a": "telc, Avrupa Ortak Başvuru Çerçevesi’nin bütün seviyelerinde dil sertifikaları veren, kâr amacı gütmeyen bir sınav kuruluşudur. Almanca sınavları yazılı ve sözlü bölümden oluşur. Üniversite başvurusu için kullanılan sürüm telc Deutsch C1 Hochschule’dir.",
+  "scope": [
+    "/sinavlar/telc/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

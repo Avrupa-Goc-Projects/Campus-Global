@@ -1,0 +1,49 @@
+{
+  "campus": "navitas-perth",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Navitas English, Tuition Fees 2026 (Perth sütunları) ve Homestay & Accommodation Service Fees from January 2026 (Perth sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti (Enrolment Fee)", "amount": 290 }],
+  "weeklyFees": [{ "label": "Ders materyali", "amount": 20, "maxWeeks": 24 }],
+  "notIncluded": [
+    "Aile yanı yerleştirme ücreti (konaklama istersen): 370 AUD",
+    "4 haftadan kısa kalışta tek kişilik aile yanı için ek ücret: haftada 30 AUD (Perth’te her zaman uygulanır)"
+  ],
+  "accommodation": [
+    { "type": "Standart aile yanı, tek kişilik oda, yarım pansiyon", "perWeek": 380 },
+    { "type": "Standart aile yanı, birlikte gelenler için ortak oda, yarım pansiyon", "perWeek": 350 },
+    { "type": "VIP aile yanı, tek kişilik oda, özel banyo", "perWeek": 440 },
+    { "type": "Kendi yemeğini yapacağın aile yanı, tek kişilik oda", "perWeek": 310 },
+    { "type": "Kendi yemeğini yapacağın aile yanı, birlikte gelenler için ortak oda", "perWeek": 280 }
+  ],
+  "courses": [
+    {
+      "course": "General English, gündüz (1-60 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 60, "pricePerWeek": 555 }]
+    },
+    {
+      "course": "General English, akşam (1-60 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 60, "pricePerWeek": 470 }]
+    },
+    {
+      "course": "IELTS Preparation, gündüz (1-30 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 30, "pricePerWeek": 555 }]
+    },
+    {
+      "course": "IELTS Preparation, akşam (1-30 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 30, "pricePerWeek": 470 }]
+    },
+    {
+      "course": "Cambridge Preparation, gündüz (9-12 hafta)",
+      "bands": [{ "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 555 }]
+    },
+    {
+      "course": "Cambridge Preparation, akşam (9-12 hafta)",
+      "bands": [{ "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 470 }]
+    },
+    {
+      "course": "Academic English, gündüz (10 hafta)",
+      "bands": [{ "weeksMin": 10, "weeksMax": 10, "pricePerWeek": 555 }]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "İtalya vizesi reddedilirse ödediğim ücret iade edilir mi?",
+  "a": "İstanbul Başkonsolosluğu’na göre vize ücreti başvurunun idari işlemi için alındığından vize reddedilse de iade edilmez; yalnızca başvuru kabul edilemez sayılırsa (ör. konsolosluk yetkili değilse ya da uygun bir başvuru formu yoksa) iade edilir. iDATA hizmet bedeli de ret durumunda iade edilmez.",
+  "scope": [
+    "/ulkeler/italya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

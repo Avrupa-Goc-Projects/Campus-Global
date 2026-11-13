@@ -1,0 +1,56 @@
+---
+// NC calculator island (X2, /araclar/nc-hesaplama/): converts a foreign average grade to the German
+// scale with the modified Bavarian formula (KMK resolution, see nc-math.ts). Left: the `.lead-card`
+// with three number fields (Nmax, Nmin, Nd; the user types all three, there is no country preset).
+// Right: the result (appears first, no personal data asked) and, under it, the tool's own LeadForm
+// (variant `calc`) which carries the inputs and the result as `calc`. Without JS the fields are inert
+// and the form still reaches CG.
+// Contract (conventions section 12): default export, props { entry, template }.
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import ToolShell from './ToolShell.astro';
+import { convertText } from './nc-math';
+import { FIELD_LABEL, resultHtml, type NcFieldKey } from './nc-view';
+import type { PageEntry } from '@/templates/page-data';
+
+interface Props {
+  entry?: PageEntry;
+  template?: string;
+}
+
+const { template = 'T10' } = Astro.props;
+
+const fields: Array<{ key: NcFieldKey; hint: string; placeholder: string }> = [
+  { key: 'nmax', hint: 'Not sistemindeki en iyi not. Örneğin 100 üzerinden sistemde 100.', placeholder: 'Örn. 100' },
+  { key: 'nmin', hint: 'Geçmek için gereken en düşük not. Örneğin 50.', placeholder: 'Örn. 50' },
+  { key: 'nd', hint: 'Diplomandaki genel not ortalaması.', placeholder: 'Örn. 85' },
+];
+const empty = { nmax: '', nmin: '', nd: '' };
+const first = resultHtml(convertText(empty), empty, false);
+---
+<ToolShell tool="/araclar/nc-hesaplama/" id="hesaplama" cg="nc-calc" title="Üç notu gir, Alman notunu gör">
+  <div class="lead-card" data-nc-root>
+    <div class="grid gap-4">
+      {fields.map((f) => (
+        <div>
+          <label class="field-label" for={`nc-${f.key}`}>{FIELD_LABEL[f.key]}</label>
+          <input id={`nc-${f.key}`} class="input" type="text" inputmode="decimal" autocomplete="off" placeholder={f.placeholder} data-nc-field={f.key} aria-describedby={`nc-${f.key}-hint nc-${f.key}-err`}>
+          <p class="micro mt-1" id={`nc-${f.key}-hint`}>{f.hint}</p>
+          <p class="err" id={`nc-${f.key}-err`} data-nc-err={f.key} hidden></p>
+        </div>
+      ))}
+    </div>
+    <div class="mt-5 flex flex-wrap gap-3">
+      <button type="button" class="btn btn-soft btn-sm" data-nc-example>Örnek değerleri doldur</button>
+      <button type="button" class="btn btn-soft btn-sm" data-nc-clear>Temizle</button>
+    </div>
+    <p class="micro mt-4">Örnek değerler yalnızca formülü göstermek içindir; hiçbir ülkenin ya da diplomanın resmî eşik değeri değildir.</p>
+    <noscript><p class="micro mt-4">Hesaplama için tarayıcında JavaScript açık olmalı. İstersen yan taraftaki formu doldur, notunu danışmanımız senin yerine çevirsin.</p></noscript>
+  </div>
+  <div slot="aside">
+    <LeadForm variant="calc" program="uni" country="almanya" template={template}>
+      <div slot="calc" class="tool-aside mb-6">
+        <div data-nc-result aria-live="polite" set:html={first} />
+      </div>
+    </LeadForm>
+  </div>
+</ToolShell>

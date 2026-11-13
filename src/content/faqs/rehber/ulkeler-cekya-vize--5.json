@@ -1,0 +1,10 @@
+{
+  "q": "Çekya öğrenci vizesi kaç günde çıkar?",
+  "a": "Dışişleri Bakanlığı öğrenim amaçlı oturum izni için yasal işlem süresini 60 gün olarak verir; Study in Czechia da genellikle 60 güne kadar bir süre belirtir. Eksik belge süreyi uzatır. Bu yüzden kabul belgeni alır almaz randevu kaydını yapmak ve dosyayı tam teslim etmek gerekir.",
+  "scope": [
+    "/ulkeler/cekya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

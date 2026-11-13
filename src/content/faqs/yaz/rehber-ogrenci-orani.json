@@ -1,0 +1,10 @@
+{
+  "q": "Rehber öğrenci oranı?",
+  "a": "Rehber öğrenci oranı yaş grubuna, ülkeye, aktivite yoğunluğuna ve okul politikasına göre değişir. Sözlü bilgi yerine sözleşmede veya program dosyasında kaç öğrenciye kaç yetişkin refakatçi düştüğü yazılı teyit edilmelidir.",
+  "scope": [
+    "/yaz-okulu/veli-rehberi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

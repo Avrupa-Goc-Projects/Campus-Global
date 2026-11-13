@@ -1,0 +1,10 @@
+{
+  "q": "uni-assist başvurusu kaç euro?",
+  "a": "uni-assist ilk seçilen program için 75 euro, her ek program için 30 euro işlem ücreti alıyor. Ücret program başına ödenir ve yeni bir dönem için tekrar başvurduğunda yeniden alınır. Tüm üniversiteler uni-assist kullanmaz; kanalı üniversitenin kendi sayfasından teyit et.",
+  "scope": [
+    "/yuksek-lisans/almanya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

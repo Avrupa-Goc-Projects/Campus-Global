@@ -1,0 +1,140 @@
+{
+  "topic": "westminster-universitesi",
+  "title": "Westminster Üniversitesi: Eylül 2027 ücretleri, sabit ücret kuralı, IELTS ve Türkiye şartları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-cs",
+      "label": "Computer Science BSc Honours, uluslararası öğrenci yıllık ücreti",
+      "value": "19.000 sterlin",
+      "amount": 19000,
+      "unit": "GBP/year",
+      "validFrom": "Eylül 2027 girişi (kurs sayfasındaki ücret)",
+      "sourceName": "University of Westminster, Computer Science BSc Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/computer-science-and-engineering-courses/2027-28/september/full-time/computer-science-bsc-honours",
+      "quote": "International Fees £19,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-business",
+      "label": "Business Management BA Honours, uluslararası öğrenci yıllık ücreti",
+      "value": "19.000 sterlin",
+      "amount": 19000,
+      "unit": "GBP/year",
+      "validFrom": "Eylül 2027 girişi (kurs sayfasındaki ücret)",
+      "sourceName": "University of Westminster, Business Management BA Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/business-and-management-courses/2027-28/september/full-time/business-management-ba-honours",
+      "quote": "International Fees £19,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-law",
+      "label": "Law LLB Honours, uluslararası öğrenci yıllık ücreti",
+      "value": "19.000 sterlin",
+      "amount": 19000,
+      "unit": "GBP/year",
+      "validFrom": "Eylül 2027 girişi (kurs sayfasındaki ücret)",
+      "sourceName": "University of Westminster, Law LLB Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/law-llb-honours",
+      "quote": "International Fees £19,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-architecture",
+      "label": "Architecture BA Honours, uluslararası öğrenci yıllık ücreti",
+      "value": "19.000 sterlin",
+      "amount": 19000,
+      "unit": "GBP/year",
+      "validFrom": "Eylül 2027 girişi (kurs sayfasındaki ücret)",
+      "sourceName": "University of Westminster, Architecture BA Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/architecture-interiors-and-planning-courses/2027-28/september/full-time/architecture-ba-honours",
+      "quote": "International Fees £19,000",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-foundation-year",
+      "label": "Üniversitenin kendi Foundation yılı için standart uluslararası ücret (level 3)",
+      "value": "17.600 sterlin",
+      "amount": 17600,
+      "unit": "GBP",
+      "validFrom": "2026-27 akademik yılı",
+      "sourceName": "University of Westminster, Fees",
+      "sourceUrl": "https://www.westminster.ac.uk/study/fees-and-funding/fees",
+      "quote": "if you are classified as international you will pay the standard international fee of £17,600 for the Foundation year (level 3) for the 2026-27 academic session",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-fixed",
+      "label": "Uluslararası öğrenci ücretinin kayıttan sonra değişip değişmediği (Computer Science BSc kurs sayfası)",
+      "value": "Kayıttan sonra yıllık ücret aynı kalıyor, uluslararası ücret artırılmıyor",
+      "sourceName": "University of Westminster, Computer Science BSc Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/computer-science-and-engineering-courses/2027-28/september/full-time/computer-science-bsc-honours",
+      "quote": "When you have enrolled with us, your annual tuition fees will remain the same throughout your studies with us. We do not increase International tuition fees.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-deferral",
+      "label": "Kaydı erteleyen öğrencinin ilk yıl ücreti (Computer Science BSc kurs sayfası)",
+      "value": "Ertelersen ilk yıl ücreti, kayıt olduğun yılın ücreti olur ve bugünkünden yüksek olabilir",
+      "sourceName": "University of Westminster, Computer Science BSc Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/computer-science-and-engineering-courses/2027-28/september/full-time/computer-science-bsc-honours",
+      "quote": "if you defer your place, the first year’s tuition fees will be those of the academic year in which you enrol, which may be higher than the fee shown for this year",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-cs",
+      "label": "IELTS şartı, Computer Science BSc Honours",
+      "value": "IELTS 6,0 genel, her bölümde 5,5",
+      "sourceName": "University of Westminster, Computer Science BSc Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/computer-science-and-engineering-courses/2027-28/september/full-time/computer-science-bsc-honours",
+      "quote": "If your first language is not English, you will need an IELTS of 6.0 overall, with 5.5 in each component.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-law",
+      "label": "IELTS şartı, Law LLB Honours",
+      "value": "IELTS 6,0 genel, yazmada 6,0, diğer bölümlerde 5,5",
+      "sourceName": "University of Westminster, Law LLB Honours (September 2027)",
+      "sourceUrl": "https://www.westminster.ac.uk/law-courses/2027-28/september/full-time/law-llb-honours",
+      "quote": "If your first language is not English, you will need an IELTS of 6.0 overall, with 6.0 in writing and 5.5 in the other components.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-ug-entry",
+      "label": "Türkiye’den lisans için üniversitenin yazdığı tipik akademik şart",
+      "value": "Lise Diploması, en az yüzde 60 ile 70 arası not ortalaması",
+      "sourceName": "University of Westminster, Turkey (international students)",
+      "sourceUrl": "https://www.westminster.ac.uk/international/your-country/turkey",
+      "quote": "Turkish Lise Diplomasi (High School Diploma) with a minimum GPA ranging from 60%–70%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-pg-entry",
+      "label": "Türkiye’den master için üniversitenin yazdığı tipik not şartı",
+      "value": "2:1 isteyen master için 4,0 üzerinden 2,7 ile 3,0; 2:2 isteyen master için 2,5 ile 2,7",
+      "sourceName": "University of Westminster, Turkey (international students)",
+      "sourceUrl": "https://www.westminster.ac.uk/international/your-country/turkey",
+      "quote": "Students applying for Master's courses requiring a UK Second Class Upper degree will need a GPA of 2.7/4.0 to 3.0/4.0. Students applying for courses requiring a UK Second Class Lower degree will need a GPA of 2.5/4.0 to 2.7/4.0",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-nations",
+      "label": "Öğrencilerin geldiği ülke sayısı",
+      "value": "160’tan fazla ülke",
+      "amount": 160,
+      "sourceName": "University of Westminster, Turkey (international students)",
+      "sourceUrl": "https://www.westminster.ac.uk/international/your-country/turkey",
+      "quote": "Our students join us from over 160 nations",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "801-1000. grup",
+      "sourceName": "Times Higher Education, University of Westminster",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-westminster",
+      "quote": "801–1000 th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Giessen Üniversitesi ücretli mi?",
+  "a": "Hayır, Hessen’de öğrenim harcı yok. JLU’da yalnızca her dönem ödenen katkı payını ödüyorsun; bu payın çoğu Deutschland semester bileti, kalanı öğrenci birliği, Studentenwerk ve idari ücret.",
+  "scope": [
+    "/universite/almanya/giessen-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

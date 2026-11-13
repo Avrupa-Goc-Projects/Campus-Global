@@ -1,0 +1,10 @@
+{
+  "q": "İngilizce lisans var mı?",
+  "a": "Evet, ancak her bölümde yaygın değildir. Program listesi şehir ve kurum bazında daraltılmalıdır.",
+  "scope": [
+    "/universite/ispanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Bremen üniversitesi kaçıncı sırada?",
+  "a": "Sıralama, kuruluşa, yıla ve ölçüte göre değişir; bu yüzden tek bir sıra vermiyoruz. Karşılaştırma yaparken sıralamanın hangi kuruluşa ve hangi yıla ait olduğuna bak, program ve dil şartını da hesaba kat.",
+  "scope": [
+    "/universite/almanya/bremen/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

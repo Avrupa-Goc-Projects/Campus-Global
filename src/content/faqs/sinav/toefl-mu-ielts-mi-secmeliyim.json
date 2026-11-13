@@ -1,0 +1,10 @@
+{
+  "q": "TOEFL mu IELTS mi seçmeliyim?",
+  "a": "Seçim hedef kurumun kabul listesine göre yapılmalıdır. ABD merkezli üniversite ve bazı akademik başvurularda TOEFL iBT sık tercih edilir; ancak birçok kurum IELTS sonucunu da kabul edebilir. Bu nedenle sınav seçmeden önce başvuru yapılacak okulun güncel şartnamesi, istenen minimum toplam skor ve bölüm bazlı eşik birlikte kontrol edilmelidir.",
+  "scope": [
+    "/sinavlar/toefl/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

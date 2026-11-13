@@ -1,0 +1,10 @@
+{
+  "q": "Okul sınav kaydı yapar mı?",
+  "a": "Bazı okullar sınav kayıt sürecinde destek verebilir, bazıları yalnızca hazırlık dersi sunar. Kayıt ücreti, sınav merkezi, tarih sorumluluğu ve iptal/değişiklik politikası baştan netleştirilmelidir.",
+  "scope": [
+    "/yaz-okulu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

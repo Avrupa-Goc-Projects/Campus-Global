@@ -1,0 +1,15 @@
+---
+// Mock section shell: `section.section` (white, 56/88px, 44px on phones) or `section.soft-panel`
+// (teal-50, 28/40px radius). Always labelled by its heading id (invariant 7 keeps ids such as
+// hero-title). Extra attributes (data-hide-cta, ...) pass through.
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends HTMLAttributes<'section'> {
+  id?: string;
+  labelledby: string;
+  soft?: boolean;
+  class?: string;
+}
+const { id, labelledby, soft = false, class: className, ...rest } = Astro.props;
+---
+<section id={id} class:list={[soft ? 'soft-panel' : 'section', className]} aria-labelledby={labelledby} {...rest}><slot /></section>

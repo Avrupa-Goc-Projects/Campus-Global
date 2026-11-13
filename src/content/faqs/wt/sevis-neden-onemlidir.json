@@ -1,0 +1,10 @@
+{
+  "q": "SEVIS neden önemlidir?",
+  "a": "SEVIS, değişim ziyaretçisi kaydının takip edildiği sistemdir. DS-2019 üzerindeki SEVIS ID, ödeme makbuzu ve vize dosyası bilgilerinin tutarlı olması gerekir.",
+  "scope": [
+    "/work-and-travel/j1-vizesi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

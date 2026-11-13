@@ -1,0 +1,10 @@
+{
+  "q": "UCAS’ta kaç tercih yapılır?",
+  "a": "En fazla beş tercih yapabilirsin; bunlar aynı ya da farklı üniversitelerden olabilir. Tıp, diş hekimliği, veteriner hekimliği veya veterinerlik bilimlerinde bu tercihlerden en fazla dördünü aynı alana verebilirsin, beşincisini başka bir bölüme kullanabilirsin.",
+  "scope": [
+    "/universite/ingiltere/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

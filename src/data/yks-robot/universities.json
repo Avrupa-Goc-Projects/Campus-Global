@@ -1,0 +1,1495 @@
+{
+  "source": "MyGermanUniversity public JSON endpoints",
+  "sourceUrl": "https://www.mygermanuniversity.com/universities",
+  "fetchedAt": "2026-08-02T10:36:46.451Z",
+  "remoteUniversityCount": 528,
+  "matchedUniversityCount": 94,
+  "unmatched": [
+    {
+      "id": "ffl-essen",
+      "name": "FFL Essen"
+    },
+    {
+      "id": "hs-gesundheit-bochum",
+      "name": "Hochschule für Gesundheit (Bochum)"
+    },
+    {
+      "id": "kisd-koeln",
+      "name": "Köln Uluslararası Tasarım Okulu (KISD)"
+    },
+    {
+      "id": "efa-bremen",
+      "name": "European Flight Academy"
+    },
+    {
+      "id": "srh-gera",
+      "name": "SRH Hochschule für Gesundheit Gera"
+    }
+  ],
+  "universities": {
+    "charite-berlin": {
+      "sourceName": "Charité - Universitätsmedizin Berlin",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Charite-Universitaetsmedizin-Berlin",
+      "type": "public",
+      "students": 10031,
+      "programs": 13,
+      "tuition": "Free - 5,775",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "91",
+        "name": "THE World University Ranking",
+        "bucket": 100
+      }
+    },
+    "fu-berlin": {
+      "sourceName": "Freie Universität Berlin",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Freie-Universitaet-Berlin",
+      "type": "public",
+      "students": 38397,
+      "programs": 208,
+      "tuition": "Free - 5,775",
+      "tags": [
+        "University of Excellence",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "57",
+        "name": "QS World University Rankings",
+        "bucket": 100
+      }
+    },
+    "uni-frankfurt": {
+      "sourceName": "Goethe University Frankfurt",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Goethe-University-Frankfurt",
+      "type": "public",
+      "students": 43461,
+      "programs": 224,
+      "tuition": "Free - 11,500",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "103",
+        "name": "THE World University Ranking",
+        "bucket": 250
+      }
+    },
+    "hu-berlin": {
+      "sourceName": "Humboldt-Universität zu Berlin",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Humboldt-Universitaet-zu-Berlin",
+      "type": "public",
+      "students": 35845,
+      "programs": 184,
+      "tuition": "Free - 10,000",
+      "tags": [
+        "University of Excellence",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "59",
+        "name": "THE World University Ranking",
+        "bucket": 100
+      }
+    },
+    "kit-karlsruhe": {
+      "sourceName": "Karlsruhe Institute of Technology (KIT)",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Karlsruhe-Institute-of-Technology-KIT",
+      "type": "public",
+      "students": 22007,
+      "programs": 116,
+      "tuition": "Free - 10,800",
+      "tags": [
+        "University of Excellence",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "48",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 100
+      }
+    },
+    "uni-hannover": {
+      "sourceName": "Leibniz Universität Hannover",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Leibniz-Universitaet-Hannover",
+      "type": "public",
+      "students": 26074,
+      "programs": 192,
+      "tuition": "Free - 4,050",
+      "tags": [
+        "Top 250 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "173",
+        "name": "QS World University Rankings – Sustainability",
+        "bucket": 250
+      }
+    },
+    "lmu-muenchen": {
+      "sourceName": "LMU - Ludwig-Maximilians-Universität München",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/LMU-Ludwig-Maximilians-Universitaet-Muenchen",
+      "type": "public",
+      "students": 53609,
+      "programs": 307,
+      "tuition": "Free - 10,000",
+      "tags": [
+        "University of Excellence",
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "17",
+        "name": "THE World University Ranking",
+        "bucket": 100
+      }
+    },
+    "rwth-aachen": {
+      "sourceName": "RWTH Aachen University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/RWTH-Aachen-University",
+      "type": "public",
+      "students": 47521,
+      "programs": 183,
+      "tuition": "Free - 11,666",
+      "tags": [
+        "University of Excellence",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "SCM Journal List Ranking",
+        "bucket": 100
+      }
+    },
+    "tu-berlin": {
+      "sourceName": "Technische Universität Berlin",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Universitaet-Berlin",
+      "type": "public",
+      "students": 34550,
+      "programs": 137,
+      "tuition": "Free - 6,600",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "41",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 100
+      }
+    },
+    "tu-braunschweig": {
+      "sourceName": "Technische Universität Braunschweig",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Universitaet-Braunschweig",
+      "type": "public",
+      "students": 15632,
+      "programs": 116,
+      "tuition": "Free",
+      "tags": [
+        "Top 250 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "201-300",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 250
+      }
+    },
+    "tu-darmstadt": {
+      "sourceName": "TU Darmstadt",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/TU-Darmstadt",
+      "type": "public",
+      "students": 24310,
+      "programs": 125,
+      "tuition": "Free - 7,000",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 100
+      }
+    },
+    "tu-dresden": {
+      "sourceName": "Technische Universität Dresden",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Universitaet-Dresden",
+      "type": "public",
+      "students": 27812,
+      "programs": 228,
+      "tuition": "Free - 4,500",
+      "tags": [
+        "University of Excellence",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "QS World University Rankings – Sustainability",
+        "bucket": 100
+      }
+    },
+    "tu-muenchen": {
+      "sourceName": "TUM Technical University of Munich",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/TUM-Technical-University-of-Munich",
+      "type": "public",
+      "students": 53970,
+      "programs": 175,
+      "tuition": "Free - 13,400",
+      "tags": [
+        "University of Excellence",
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "QS World University Rankings",
+        "bucket": 100
+      }
+    },
+    "uni-bonn": {
+      "sourceName": "University of Bonn",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Bonn",
+      "type": "public",
+      "students": 34744,
+      "programs": 226,
+      "tuition": "Free - 9,900",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "68",
+        "name": "THE World University Ranking",
+        "bucket": 100
+      }
+    },
+    "uni-freiburg": {
+      "sourceName": "University of Freiburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Freiburg",
+      "type": "public",
+      "students": 24135,
+      "programs": 193,
+      "tuition": "Free - 7,500",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "39",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 100
+      }
+    },
+    "uni-goettingen": {
+      "sourceName": "University of Göttingen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Goettingen",
+      "type": "public",
+      "students": 26824,
+      "programs": 209,
+      "tuition": "Free - 9,186",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "82",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 100
+      }
+    },
+    "uni-hamburg": {
+      "sourceName": "Universität Hamburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Universitaet-Hamburg",
+      "type": "public",
+      "students": 43110,
+      "programs": 341,
+      "tuition": "Free - 5,500",
+      "tags": [
+        "Excellence clusters",
+        "Top 150 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "132",
+        "name": "Times Higher Education Ranking",
+        "bucket": 250
+      }
+    },
+    "uni-heidelberg": {
+      "sourceName": "Heidelberg University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Heidelberg-University",
+      "type": "public",
+      "students": 30603,
+      "programs": 193,
+      "tuition": "Free - 8,000",
+      "tags": [
+        "University of Excellence",
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "23",
+        "name": "THE World University Ranking",
+        "bucket": 100
+      }
+    },
+    "uni-koeln": {
+      "sourceName": "University of Cologne",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Cologne",
+      "type": "public",
+      "students": 47238,
+      "programs": 357,
+      "tuition": "Free - 14,833",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "62",
+        "name": "QS World University Rankings – Sustainability",
+        "bucket": 100
+      }
+    },
+    "uni-konstanz": {
+      "sourceName": "University of Konstanz",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Konstanz",
+      "type": "public",
+      "students": 10063,
+      "programs": 92,
+      "tuition": "Free - 2,500",
+      "tags": [
+        "University of Excellence",
+        "Top 200 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "158",
+        "name": "THE Interdisciplinary Science Ranking",
+        "bucket": 250
+      }
+    },
+    "uni-leipzig": {
+      "sourceName": "Leipzig University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Leipzig-University",
+      "type": "public",
+      "students": 30528,
+      "programs": 233,
+      "tuition": "Free - 7,984",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "201-300",
+        "name": "Academic Ranking of World Universities (ARWU)",
+        "bucket": 250
+      }
+    },
+    "uni-stuttgart": {
+      "sourceName": "University of Stuttgart",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Stuttgart",
+      "type": "public",
+      "students": 20620,
+      "programs": 157,
+      "tuition": "Free - 4,550",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 100
+      }
+    },
+    "uni-tuebingen": {
+      "sourceName": "University of Tübingen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Tuebingen",
+      "type": "public",
+      "students": 28258,
+      "programs": 282,
+      "tuition": "Free - 2,400",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "98",
+        "name": "THE World University Ranking",
+        "bucket": 100
+      }
+    },
+    "uni-wuppertal": {
+      "sourceName": "University of Wuppertal",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Wuppertal",
+      "type": "public",
+      "students": 20724,
+      "programs": 247,
+      "tuition": "Free - 6,900",
+      "tags": [
+        "Top 400 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "386",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 500
+      }
+    },
+    "uni-erlangen-nuernberg": {
+      "sourceName": "FAU Erlangen-Nürnberg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/FAU-Erlangen-Nuernberg",
+      "type": "public",
+      "students": 40382,
+      "programs": 268,
+      "tuition": "Free - 9,917",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 100
+      }
+    },
+    "uni-giessen": {
+      "sourceName": "Justus Liebig University Giessen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Justus-Liebig-University-Giessen",
+      "type": "public",
+      "students": 25000,
+      "programs": 219,
+      "tuition": "Free - 14,550",
+      "tags": [
+        "Top 550 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "501-600",
+        "name": "Academic Ranking of World Universities (ARWU)",
+        "bucket": 100
+      }
+    },
+    "tu-bergakademie-freiberg": {
+      "sourceName": "TU Bergakademie Freiberg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/TU-Bergakademie-Freiberg",
+      "type": "public",
+      "students": 4113,
+      "programs": 73,
+      "tuition": "Free - 6,000",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "387",
+        "name": "QS World University Rankings",
+        "bucket": 500
+      }
+    },
+    "tu-brandenburg": {
+      "sourceName": "Brandenburg University of Technology Cottbus-Senftenberg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Brandenburg-University-of-Technology-Cottbus-Senftenberg",
+      "type": "public",
+      "students": 7019,
+      "programs": 66,
+      "tuition": "Free - 4,500",
+      "tags": [
+        "Top 1800 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "1312",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    },
+    "tu-clausthal": {
+      "sourceName": "Clausthal University of Technology",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Clausthal-University-of-Technology",
+      "type": "public",
+      "students": 2759,
+      "programs": 37,
+      "tuition": "Free",
+      "tags": [
+        "Top 100 national"
+      ],
+      "ranking": null
+    },
+    "tu-dortmund": {
+      "sourceName": "TU Dortmund University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/TU-Dortmund-University",
+      "type": "public",
+      "students": 29454,
+      "programs": 254,
+      "tuition": "Free - 4,995",
+      "tags": [
+        "Top 200 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "250",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 250
+      }
+    },
+    "tu-hamburg": {
+      "sourceName": "Universität Hamburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Universitaet-Hamburg",
+      "type": "public",
+      "students": 43110,
+      "programs": 341,
+      "tuition": "Free - 5,500",
+      "tags": [
+        "Excellence clusters",
+        "Top 150 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "132",
+        "name": "Times Higher Education Ranking",
+        "bucket": 250
+      }
+    },
+    "tu-ilmenau": {
+      "sourceName": "Technische Universität Ilmenau",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Universitaet-Ilmenau",
+      "type": "public",
+      "students": 4134,
+      "programs": 50,
+      "tuition": "Free",
+      "tags": [
+        "Top 1050 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "1001–1200",
+        "name": "THE World University Ranking",
+        "bucket": 1000
+      }
+    },
+    "uni-bielefeld": {
+      "sourceName": "Bielefeld University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Bielefeld-University",
+      "type": "public",
+      "students": 23433,
+      "programs": 203,
+      "tuition": "Free - 3,600",
+      "tags": [
+        "Top 200 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "398",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 500
+      }
+    },
+    "uni-bremen": {
+      "sourceName": "University of Bremen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Bremen",
+      "type": "public",
+      "students": 17793,
+      "programs": 155,
+      "tuition": "Free - 3,625",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "36",
+        "name": "Young Nature Index",
+        "bucket": 100
+      }
+    },
+    "uni-saarland": {
+      "sourceName": "Saarland University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Saarland-University",
+      "type": "public",
+      "students": 15684,
+      "programs": 175,
+      "tuition": "Free - 7,250",
+      "tags": [
+        "Top 150 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "144",
+        "name": "The World’s Top Universities",
+        "bucket": 250
+      }
+    },
+    "uni-duisburg-essen": {
+      "sourceName": "University of Duisburg-Essen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Duisburg-Essen",
+      "type": "public",
+      "students": 37567,
+      "programs": 301,
+      "tuition": "Free - 9,315",
+      "tags": [
+        "Top 350 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "301-400",
+        "name": "Academic Ranking of World Universities (ARWU)",
+        "bucket": 100
+      }
+    },
+    "uni-kassel": {
+      "sourceName": "University of Kassel",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Kassel",
+      "type": "public",
+      "students": 20286,
+      "programs": 150,
+      "tuition": "Free - 4,000",
+      "tags": [
+        "Top 450 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "432",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 500
+      }
+    },
+    "uni-kiel": {
+      "sourceName": "Kiel University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Kiel-University",
+      "type": "public",
+      "students": 24936,
+      "programs": 210,
+      "tuition": "Free - 4,500",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "201-300",
+        "name": "Academic Ranking of World Universities (ARWU)",
+        "bucket": 250
+      }
+    },
+    "uni-mannheim": {
+      "sourceName": "Technische Hochschule Mannheim",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Hochschule-Mannheim",
+      "type": "public",
+      "students": 5073,
+      "programs": 46,
+      "tuition": "1,500 - 4,475",
+      "tags": [
+        "Top 2150 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "2146",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    },
+    "uni-marburg": {
+      "sourceName": "Marburg University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Marburg-University",
+      "type": "public",
+      "students": 20532,
+      "programs": 203,
+      "tuition": "Free - 5,500",
+      "tags": [
+        "Top 250 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "243",
+        "name": "The World’s Top Universities",
+        "bucket": 250
+      }
+    },
+    "uni-oldenburg": {
+      "sourceName": "University of Oldenburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Oldenburg",
+      "type": "public",
+      "students": 14670,
+      "programs": 174,
+      "tuition": "Free - 9,375",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "60",
+        "name": "Young Nature Index",
+        "bucket": 100
+      }
+    },
+    "uni-paderborn": {
+      "sourceName": "Paderborn University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Paderborn-University",
+      "type": "public",
+      "students": 17064,
+      "programs": 250,
+      "tuition": "Free",
+      "tags": [
+        "Top 150 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "144",
+        "name": "Young Nature Index",
+        "bucket": 250
+      }
+    },
+    "uni-potsdam": {
+      "sourceName": "University of Potsdam",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Potsdam",
+      "type": "public",
+      "students": 19696,
+      "programs": 188,
+      "tuition": "Free - 5,650",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "17",
+        "name": "Times Higher Education Young University Rankings",
+        "bucket": 100
+      }
+    },
+    "uni-regensburg": {
+      "sourceName": "Universität Regensburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Universitaet-Regensburg",
+      "type": "public",
+      "students": 20202,
+      "programs": 189,
+      "tuition": "Free - 6,983",
+      "tags": [
+        "Excellence clusters",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "234",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 250
+      }
+    },
+    "uni-siegen": {
+      "sourceName": "University of Siegen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Siegen",
+      "type": "public",
+      "students": 14439,
+      "programs": 244,
+      "tuition": "Free - 9,225",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "83",
+        "name": "Young Nature Index",
+        "bucket": 100
+      }
+    },
+    "uni-ulm": {
+      "sourceName": "Ulm University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Ulm-University",
+      "type": "public",
+      "students": 9814,
+      "programs": 80,
+      "tuition": "Free - 3,000",
+      "tags": [
+        "Top 250 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "242",
+        "name": "The World’s Top Universities",
+        "bucket": 250
+      }
+    },
+    "uni-weimar": {
+      "sourceName": "Bauhaus-Universität Weimar",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Bauhaus-Universitaet-Weimar",
+      "type": "public",
+      "students": 3821,
+      "programs": 39,
+      "tuition": "Free - 3,055",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "438",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 500
+      }
+    },
+    "dshs-koeln": {
+      "sourceName": "German Sport University Cologne",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/German-Sport-University-Cologne",
+      "type": "public",
+      "students": 6117,
+      "programs": 29,
+      "tuition": "Free - 2,850",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "2275",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    },
+    "uni-lueneburg": {
+      "sourceName": "Leuphana University Lüneburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Leuphana-University-Lueneburg",
+      "type": "public",
+      "students": 9620,
+      "programs": 93,
+      "tuition": "Free - 7,875",
+      "tags": [
+        "Top 150 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "102",
+        "name": "Times Higher Education Young University Rankings",
+        "bucket": 250
+      }
+    },
+    "uni-augsburg": {
+      "sourceName": "University of Augsburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Augsburg",
+      "type": "public",
+      "students": 18788,
+      "programs": 139,
+      "tuition": "Free - 19,750",
+      "tags": [
+        "Top 500 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "497",
+        "name": "The World’s Top Universities",
+        "bucket": 500
+      }
+    },
+    "uni-bamberg": {
+      "sourceName": "University of Bamberg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Bamberg",
+      "type": "public",
+      "students": 10129,
+      "programs": 155,
+      "tuition": "Free - 3,113",
+      "tags": [
+        "Top 600 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "591-600",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "uni-erfurt": {
+      "sourceName": "University of Erfurt",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Erfurt",
+      "type": "public",
+      "students": 5477,
+      "programs": 93,
+      "tuition": "Free - 1,900",
+      "tags": [
+        "Top 750 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "eh-berlin": {
+      "sourceName": "Technische Universität Berlin",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Universitaet-Berlin",
+      "type": "public",
+      "students": 34550,
+      "programs": 137,
+      "tuition": "Free - 6,600",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "41",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 100
+      }
+    },
+    "eh-ludwigsburg": {
+      "sourceName": "Protestant University of Applied Sciences Ludwigsburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Protestant-University-of-Applied-Sciences-Ludwigsburg",
+      "type": "run by church",
+      "students": 1144,
+      "programs": 15,
+      "tuition": "Free",
+      "tags": [],
+      "ranking": null
+    },
+    "fh-muenster": {
+      "sourceName": "University of Münster",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Muenster",
+      "type": "public",
+      "students": 41962,
+      "programs": 277,
+      "tuition": "Free - 7,300",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "92",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 100
+      }
+    },
+    "fh-aachen": {
+      "sourceName": "FH Aachen University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/FH-Aachen-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 14083,
+      "programs": 90,
+      "tuition": "Free - 6,167",
+      "tags": [],
+      "ranking": null
+    },
+    "fh-dortmund": {
+      "sourceName": "Dortmund University of Applied Sciences and Arts",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Dortmund-University-of-Applied-Sciences-and-Arts",
+      "type": "public",
+      "students": 13451,
+      "programs": 69,
+      "tuition": "Free - 1,750",
+      "tags": [
+        "Top 750 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "haw-hamburg": {
+      "sourceName": "HAW Hamburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/HAW-Hamburg",
+      "type": "public",
+      "students": 17054,
+      "programs": 73,
+      "tuition": "Free - 2,567",
+      "tags": [
+        "Top 2550 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "2501",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    },
+    "hawk-hildesheim": {
+      "sourceName": "University of Hildesheim",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Hildesheim",
+      "type": "public",
+      "students": 7784,
+      "programs": 89,
+      "tuition": "Free",
+      "tags": [
+        "Top 750 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "hs-albstadt-sigmaringen": {
+      "sourceName": "Albstadt-Sigmaringen University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Albstadt-Sigmaringen-University",
+      "type": "public",
+      "students": 2614,
+      "programs": 38,
+      "tuition": "Free - 5,000",
+      "tags": [
+        "Top 750 worldwide",
+        "Top 150 national"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "hs-anhalt": {
+      "sourceName": "Anhalt University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Anhalt-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 7070,
+      "programs": 81,
+      "tuition": "Free - 4,000",
+      "tags": [
+        "Top 750 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "hs-augsburg": {
+      "sourceName": "University of Augsburg",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Augsburg",
+      "type": "public",
+      "students": 18788,
+      "programs": 139,
+      "tuition": "Free - 19,750",
+      "tags": [
+        "Top 500 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "497",
+        "name": "The World’s Top Universities",
+        "bucket": 500
+      }
+    },
+    "hs-bremen": {
+      "sourceName": "University of Bremen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Bremen",
+      "type": "public",
+      "students": 17793,
+      "programs": 155,
+      "tuition": "Free - 3,625",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "36",
+        "name": "Young Nature Index",
+        "bucket": 100
+      }
+    },
+    "hs-duesseldorf": {
+      "sourceName": "University of Applied Sciences Düsseldorf",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Applied-Sciences-Duesseldorf",
+      "type": "public",
+      "students": 11018,
+      "programs": 45,
+      "tuition": "Free",
+      "tags": [],
+      "ranking": null
+    },
+    "hs-fulda": {
+      "sourceName": "Fulda University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Fulda-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 9655,
+      "programs": 71,
+      "tuition": "Free",
+      "tags": [
+        "Top 100 national"
+      ],
+      "ranking": null
+    },
+    "hft-stuttgart": {
+      "sourceName": "University of Stuttgart",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Stuttgart",
+      "type": "public",
+      "students": 20620,
+      "programs": 157,
+      "tuition": "Free - 4,550",
+      "tags": [
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "THE University Impact Ranking (Indicator \"Industry, Innovation and Infrastructure\"s)",
+        "bucket": 100
+      }
+    },
+    "hs-furtwangen": {
+      "sourceName": "Furtwangen University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Furtwangen-University",
+      "type": "public",
+      "students": 4200,
+      "programs": 65,
+      "tuition": "Free - 5,900",
+      "tags": [
+        "Top 150 national"
+      ],
+      "ranking": null
+    },
+    "hs-heilbronn": {
+      "sourceName": "Heilbronn University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Heilbronn-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 8493,
+      "programs": 75,
+      "tuition": "Free - 4,725",
+      "tags": [
+        "Top 950 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "901+",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "hs-karlsruhe": {
+      "sourceName": "HKA - Karlsruhe University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/HKA-Karlsruhe-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 7141,
+      "programs": 48,
+      "tuition": "Free - 4,500",
+      "tags": [
+        "Top 50 national"
+      ],
+      "ranking": null
+    },
+    "hs-kempten": {
+      "sourceName": "Kempten University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Kempten-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 5000,
+      "programs": 46,
+      "tuition": "Free - 5,966",
+      "tags": [],
+      "ranking": null
+    },
+    "hs-mannheim": {
+      "sourceName": "Technische Hochschule Mannheim",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Hochschule-Mannheim",
+      "type": "public",
+      "students": 5073,
+      "programs": 46,
+      "tuition": "1,500 - 4,475",
+      "tags": [
+        "Top 2150 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "2146",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    },
+    "hs-muenchen": {
+      "sourceName": "Hochschule München University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Hochschule-Muenchen-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 18791,
+      "programs": 88,
+      "tuition": "Free - 5,250",
+      "tags": [
+        "Top 100 national"
+      ],
+      "ranking": null
+    },
+    "hs-rosenheim": {
+      "sourceName": "Rosenheim Technical University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Rosenheim-Technical-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 7400,
+      "programs": 61,
+      "tuition": "Free - 3,350",
+      "tags": [],
+      "ranking": null
+    },
+    "hs-trier": {
+      "sourceName": "Trier University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Trier-University",
+      "type": "public",
+      "students": 10357,
+      "programs": 157,
+      "tuition": "Free - 700",
+      "tags": [
+        "Top 2250 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "1863",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    },
+    "htwg-konstanz": {
+      "sourceName": "University of Konstanz",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Konstanz",
+      "type": "public",
+      "students": 10063,
+      "programs": 92,
+      "tuition": "Free - 2,500",
+      "tags": [
+        "University of Excellence",
+        "Top 200 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "158",
+        "name": "THE Interdisciplinary Science Ranking",
+        "bucket": 250
+      }
+    },
+    "th-deggendorf": {
+      "sourceName": "Deggendorf Institute of Technology",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Deggendorf-Institute-of-Technology",
+      "type": "public",
+      "students": 9100,
+      "programs": 87,
+      "tuition": "500 - 3,600",
+      "tags": [
+        "Top 750 worldwide"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "th-ingolstadt": {
+      "sourceName": "Technische Hochschule Ingolstadt",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Hochschule-Ingolstadt",
+      "type": "public",
+      "students": 8600,
+      "programs": 86,
+      "tuition": "Free - 4,925",
+      "tags": [
+        "Top 550 worldwide"
+      ],
+      "ranking": {
+        "rank": "501-600",
+        "name": "THE Interdisciplinary Science Ranking",
+        "bucket": 1000
+      }
+    },
+    "th-koeln": {
+      "sourceName": "TH Köln – University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/TH-Koeln-–-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 21000,
+      "programs": 117,
+      "tuition": "Free - 3,750",
+      "tags": [
+        "Top 750 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "701-900",
+        "name": "QS World University Rankings: Europe",
+        "bucket": 1000
+      }
+    },
+    "th-nuernberg": {
+      "sourceName": "Technische Hochschule Nürnberg Georg Simon Ohm",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Hochschule-Nuernberg-Georg-Simon-Ohm",
+      "type": "public",
+      "students": 13000,
+      "programs": 132,
+      "tuition": "Free - 9,000",
+      "tags": [],
+      "ranking": null
+    },
+    "tu-wildau": {
+      "sourceName": "Technical University of Applied Sciences Wildau",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technical-University-of-Applied-Sciences-Wildau",
+      "type": "public",
+      "students": 3585,
+      "programs": 43,
+      "tuition": "Free - 3,150",
+      "tags": [
+        "Top 100 national"
+      ],
+      "ranking": null
+    },
+    "westfaelische-hs": {
+      "sourceName": "Westfälische Hochschule - Westphalian University of Applied Sciences",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Westfaelische-Hochschule-Westphalian-University-of-Applied-Sciences",
+      "type": "public",
+      "students": 9000,
+      "programs": 96,
+      "tuition": "Free - 2,694",
+      "tags": [],
+      "ranking": null
+    },
+    "burg-giebichenstein-halle": {
+      "sourceName": "Burg Giebichenstein Halle University of Art and Design",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Burg-Giebichenstein-Halle-University-of-Art-and-Design",
+      "type": "public",
+      "students": 1249,
+      "programs": 30,
+      "tuition": "Free",
+      "tags": [],
+      "ranking": null
+    },
+    "folkwang-essen": {
+      "sourceName": "Folkwang University of the Arts",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Folkwang-University-of-the-Arts",
+      "type": "public",
+      "students": 1615,
+      "programs": 40,
+      "tuition": "Free",
+      "tags": [],
+      "ranking": null
+    },
+    "hfbk-dresden": {
+      "sourceName": "Technische Universität Dresden",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Technische-Universitaet-Dresden",
+      "type": "public",
+      "students": 27812,
+      "programs": 228,
+      "tuition": "Free - 4,500",
+      "tags": [
+        "University of Excellence",
+        "Top 100 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "1",
+        "name": "QS World University Rankings – Sustainability",
+        "bucket": 100
+      }
+    },
+    "hfg-karlsruhe": {
+      "sourceName": "Karlsruhe University of Arts and Design",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Karlsruhe-University-of-Arts-and-Design",
+      "type": "public",
+      "students": null,
+      "programs": 5,
+      "tuition": "1,500",
+      "tags": [],
+      "ranking": null
+    },
+    "hs-fresenius": {
+      "sourceName": "Charlotte Fresenius University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Charlotte-Fresenius-University",
+      "type": "private",
+      "students": 312,
+      "programs": 2,
+      "tuition": "6,270 - 7,470",
+      "tags": [],
+      "ranking": null
+    },
+    "hfbk-hamburg": {
+      "sourceName": "University of Fine Arts Hamburg (HFBK)",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Fine-Arts-Hamburg-HFBK",
+      "type": "public",
+      "students": 971,
+      "programs": 6,
+      "tuition": "Free",
+      "tags": [],
+      "ranking": null
+    },
+    "hfg-schwaebisch-gmuend": {
+      "sourceName": "Hochschule für Gestaltung Schwäbisch Gmünd",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Hochschule-fuer-Gestaltung-Schwaebisch-Gmuend",
+      "type": "public",
+      "students": 660,
+      "programs": 6,
+      "tuition": "Free - 1,500",
+      "tags": [],
+      "ranking": null
+    },
+    "hgb-leipzig": {
+      "sourceName": "Academy of Fine Arts Leipzig",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Academy-of-Fine-Arts-Leipzig",
+      "type": "public",
+      "students": 542,
+      "programs": 5,
+      "tuition": "Free - 550",
+      "tags": [],
+      "ranking": null
+    },
+    "hfk-bremen": {
+      "sourceName": "University of Bremen",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/University-of-Bremen",
+      "type": "public",
+      "students": 17793,
+      "programs": 155,
+      "tuition": "Free - 3,625",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 50 national"
+      ],
+      "ranking": {
+        "rank": "36",
+        "name": "Young Nature Index",
+        "bucket": 100
+      }
+    },
+    "kh-berlin-weissensee": {
+      "sourceName": "weißensee kunsthochschule berlin",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/weißensee-kunsthochschule-berlin",
+      "type": "public",
+      "students": 834,
+      "programs": 13,
+      "tuition": "Free - 2,820",
+      "tags": [],
+      "ranking": null
+    },
+    "abk-stuttgart": {
+      "sourceName": "Staatliche Akademie der Bildenden Künste Karlsruhe",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Staatliche-Akademie-der-Bildenden-Kuenste-Karlsruhe",
+      "type": "public",
+      "students": 360,
+      "programs": 6,
+      "tuition": "1,500",
+      "tags": [],
+      "ranking": null
+    },
+    "udk-berlin": {
+      "sourceName": "Berlin University of the Arts",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Berlin-University-of-the-Arts",
+      "type": "public",
+      "students": 4146,
+      "programs": 69,
+      "tuition": "Free - 3,133",
+      "tags": [
+        "Top 50 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": null
+    },
+    "uni-witten-herdecke": {
+      "sourceName": "Witten/Herdecke University",
+      "sourceUrl": "https://www.mygermanuniversity.com/universities/Witten-Herdecke-University",
+      "type": "private",
+      "students": 3700,
+      "programs": 14,
+      "tuition": "3,372 - 11,040",
+      "tags": [
+        "Top 2300 worldwide",
+        "Top 100 national"
+      ],
+      "ranking": {
+        "rank": "1669",
+        "name": "Nature Index",
+        "bucket": 1000
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "topic": "isvec-asgari-ucret",
+  "title": "İsveç: yasal asgari ücret yok; toplu sözleşme alt ücretleri, çalışma izni maaş şartı ve öğrenci çalışma sınırı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "work-permit-salary",
+      "label": "Çalışma izni için asgari aylık maaş şartı (medyan maaşın yüzde 90’ı)",
+      "value": "34.470 İsveç kronu",
+      "amount": 34470,
+      "unit": "SEK/month",
+      "validFrom": "16 Haziran 2026’dan beri geçerli medyan maaşa göre (kural 1 Haziran 2026’dan beri)",
+      "sourceName": "Migrationsverket (İsveç Göç Kurumu), Salary requirements for a work permit",
+      "sourceUrl": "https://www.migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html",
+      "quote": "Based on the current median salary, the current salary requirement for a work permit is SEK 34,470 per month.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "work-permit-salary-exempt",
+      "label": "Muaf gruplar (ilk çalışma iznini öğrenci oturum izniyle isteyenler dahil) için asgari aylık maaş şartı (medyan maaşın yüzde 75’i)",
+      "value": "28.725 İsveç kronu",
+      "amount": 28725,
+      "unit": "SEK/month",
+      "validFrom": "16 Haziran 2026’dan beri geçerli medyan maaşa göre",
+      "sourceName": "Migrationsverket (İsveç Göç Kurumu), Salary requirements for a work permit",
+      "sourceUrl": "https://www.migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html",
+      "quote": "16 June 2026 SEK 38,300 SEK 34,470 SEK 28,725 16 June 2026– now",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "median-salary",
+      "label": "İsveç’te medyan aylık maaş (Migrationsverket’in kullandığı SCB rakamı)",
+      "value": "38.300 İsveç kronu",
+      "amount": 38300,
+      "unit": "SEK/month",
+      "validFrom": "16 Haziran 2026’da güncellenen rakam",
+      "sourceName": "Migrationsverket (İsveç Göç Kurumu), Salary requirements for a work permit (Median salary in Sweden tablosu)",
+      "sourceUrl": "https://www.migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html",
+      "quote": "16 June 2026 SEK 38,300 SEK 34,470 SEK 28,725 16 June 2026– now",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "collective-agreement-coverage",
+      "label": "Toplu sözleşme kapsamındaki çalışanların payı",
+      "value": "yüzde 88",
+      "amount": 88,
+      "unit": "percent",
+      "validFrom": "son yılların toplam oranı (Medlingsinstitutet)",
+      "sourceName": "Medlingsinstitutet (İsveç Ulusal Arabuluculuk Kurumu), EU:s minimilönedirektiv",
+      "sourceUrl": "https://www.mi.se/lonebildning/eus-minimilonedirektiv",
+      "quote": "Under ett antal år har täckningsgraden totalt sett varit 88 procent.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "lowest-wage-retail-2023",
+      "label": "Perakende sektörü toplu sözleşmesinde 20 yaşındaki çalışan için en düşük ücret",
+      "value": "24.258 İsveç kronu",
+      "amount": 24258,
+      "unit": "SEK",
+      "validFrom": "2023 (AB raporlamasındaki son yıl)",
+      "sourceName": "Medlingsinstitutet, EU:s minimilönedirektiv (Lägstalöner i kollektivavtal 2023 tablosu)",
+      "sourceUrl": "https://www.mi.se/lonebildning/eus-minimilonedirektiv",
+      "quote": "Detaljhandel 24 258 12%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "lowest-wage-hotel-2023",
+      "label": "Otel ve restoran sektörü toplu sözleşmesinde 20 yaşındaki çalışan için en düşük ücret",
+      "value": "24.207 İsveç kronu",
+      "amount": 24207,
+      "unit": "SEK",
+      "validFrom": "2023 (AB raporlamasındaki son yıl)",
+      "sourceName": "Medlingsinstitutet, EU:s minimilönedirektiv (Lägstalöner i kollektivavtal 2023 tablosu)",
+      "sourceUrl": "https://www.mi.se/lonebildning/eus-minimilonedirektiv",
+      "quote": "Hotell- och restaurangverksamhet 24 207 31%*",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "lowest-wage-care-2023",
+      "label": "Bakım ve sosyal hizmetler sektörü toplu sözleşmesinde 20 yaşındaki çalışan için en düşük ücret",
+      "value": "20.220 İsveç kronu",
+      "amount": 20220,
+      "unit": "SEK",
+      "validFrom": "2023 (AB raporlamasındaki son yıl)",
+      "sourceName": "Medlingsinstitutet, EU:s minimilönedirektiv (Lägstalöner i kollektivavtal 2023 tablosu)",
+      "sourceUrl": "https://www.mi.se/lonebildning/eus-minimilonedirektiv",
+      "quote": "Vård och omsorg; sociala tjänster 20 220 2%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-weekly-hours",
+      "label": "Lisans ve yüksek lisans öğrencisinin dönem içinde haftalık çalışma sınırı",
+      "value": "dönem içinde haftada en fazla 15 saat",
+      "amount": 15,
+      "unit": "hours/week",
+      "validFrom": "11 Haziran 2026 ve sonrasında verilen oturum izinleri için",
+      "sourceName": "Migrationsverket (İsveç Göç Kurumu), Your application for a residence permit for studies has been approved",
+      "sourceUrl": "https://www.migrationsverket.se/en/you-have-received-a-decision/study/your-application-has-been-approved.html",
+      "quote": "If you are studying at bachelor's or master's level, you may work a maximum of 15 hours per week in Sweden. This applies if your residence permit was granted on or after 11 June 2026.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-maintenance-2026",
+      "label": "Yükseköğretim oturum izni için aylık geçim şartı",
+      "value": "en az 10.656 İsveç kronu",
+      "amount": 10656,
+      "unit": "SEK/month",
+      "validFrom": "2026’da yapılan başvurular için",
+      "sourceName": "Migrationsverket (İsveç Göç Kurumu), Apply for a residence permit for studies at higher education",
+      "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+      "quote": "The maintenance requirement is at least SEK 10,656 per month, if you applied in 2026",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+---
+// C17 full lead form `#ucretsiz-danismanlik` (mock C, markup, ids and classes kept).
+// A real <form method="post" action="/api/lead"> that works without JS (the Worker answers a form
+// POST with a 303 to /tesekkurler/); forms.ts adds validation and the JSON send.
+// Variants (plan 8.4):
+//   full         two columns: steps and alternative contacts, then the form card (home and inner pages)
+//   office       full + a preselected office and a preferred-day field (form kind `office`)
+//   calc         only the card, plus the `calc` slot above the fields (price calculator result)
+//   eligibility  like calc, for the eligibility tool
+// Tools put their state as JSON into the hidden `calc` input (id `f-calc`); forms.ts sends it as `calc`.
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import LeadHidden from './LeadHidden.astro';
+import { site } from '@/data/site';
+import { href } from '@/lib/urls';
+import { countryOptions, countryValue, DAY_OPTIONS, PROGRAM_OPTIONS, programValue, UNDECIDED } from '@/lib/lead/options';
+import type { FormKind } from '@/lib/lead/config';
+
+type LineId = Parameters<typeof programValue>[0];
+
+interface Props {
+  variant?: 'full' | 'calc' | 'eligibility' | 'office';
+  /** Page line id (`uni`, `dil`, ...): preselects the program. */
+  program?: LineId;
+  /** Country id (`malta`) or Turkish name: preselects the country. */
+  country?: string;
+  who?: 'student' | 'parent';
+  /** Office slug for the `office` variant (preselected). */
+  office?: string;
+  /** H2 of the left column, for example "Malta için planını yazalım". */
+  title?: string;
+  /** Lead sentence under the H2. */
+  intro?: string;
+  /** Page template id for the payload. */
+  template?: string;
+  /** Link to the offices page in the alternative contacts. Default: on every page except home. */
+  officesLink?: boolean;
+}
+
+const {
+  variant = 'full',
+  program,
+  country,
+  who = 'student',
+  office,
+  title = 'Planını birlikte yazalım',
+  intro = 'Dört kısa soru. Gönderdiğinde danışmanın seni arar.',
+  template,
+  officesLink = Astro.url.pathname !== '/',
+}: Props = Astro.props;
+
+const parent = who === 'parent';
+const t = (student: string, parentText: string) => (parent ? parentText : student);
+const formKind: FormKind = variant === 'full' ? 'lead' : variant;
+const twoColumns = variant === 'full' || variant === 'office';
+const programSelected = programValue(program);
+const countrySelected = countryValue(country);
+const offices = variant === 'office' ? await getCollection('offices') : [];
+const officeOptions = offices
+  .map((o) => ({ value: o.data.slug, label: o.data.cityName }))
+  .sort((a, b) => a.label.localeCompare(b.label, 'tr'));
+const kvkkHref = href('/kvkk/');
+const officesHref = officesLink ? href('/ofisler/') : null;
+const Wrapper = twoColumns ? 'section' : 'div';
+const phoneErr = 'Telefon numarası eksik: başında 0 ile 11 hane ';
+const phoneExample = '. Örnek biçim: 05XX XXX XX XX';
+---
+<Wrapper id="ucretsiz-danismanlik" class:list={[twoColumns && 'section']} aria-labelledby={twoColumns ? 'lead-title' : undefined} data-hide-cta data-lead-variant={variant}>
+  <div class:list={[twoColumns && 'mx-auto grid max-w-[1200px] items-start gap-10 px-5 md:px-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-16']}>
+    {twoColumns && (
+      <div>
+        <h2 id="lead-title" class="h2">{title}</h2>
+        <p class="lead mt-3">{intro}</p>
+        <h3 class="h3 mt-8">Formu gönderince ne olur?</h3>
+        <ol class="next-steps mt-4">
+          <li><span class="step-num">1</span><div><p class="font-bold">Danışmanın seni arar.</p><p class="text-[0.98rem] text-ink-700">Hedefini ve takvimini kısaca konuşursunuz.</p></div></li>
+          <li><span class="step-num">2</span><div><p class="font-bold">Ön görüşme gününü seçersin.</p><p class="text-[0.98rem] text-ink-700">{site.officeCount} şehirden birinde ofiste ya da online.</p></div></li>
+          <li><span class="step-num">3</span><div><p class="font-bold">Planın yazılı olarak sende olur.</p><p class="text-[0.98rem] text-ink-700">Kalem kalem bütçe, okul listesi ve başvuru takvimi.</p></div></li>
+        </ol>
+        <div class="alt-contact mt-8">
+          <p class="text-sm font-semibold text-ink-700">Form doldurmak istemiyor musun?</p>
+          <a href={`tel:${site.phone.tel}`}><Icon name="phone" />Ara: {site.phone.display}</a>
+          <button type="button" data-wa><Icon name="message-circle" />WhatsApp’tan yaz</button>
+          <a href={`mailto:${site.email}`}><Icon name="mail" />{site.email}</a>
+          {officesHref && <a href={officesHref}><Icon name="map-pin" />{site.officeCount} şehirdeki ofislerimiz</a>}
+        </div>
+      </div>
+    )}
+
+    <div>
+      {variant !== 'full' && variant !== 'office' && <slot name="calc" />}
+      <form
+        class="lead-card"
+        id="lead-form"
+        method="post"
+        action="/api/lead"
+        aria-labelledby="lead-form-title"
+        data-cg="forms"
+        data-lead
+      >
+        <LeadHidden form={formKind} section="ucretsiz-danismanlik" template={template} />
+        <input type="hidden" name="who" value={who} />
+        {!twoColumns && <input type="hidden" name="calc" id="f-calc" value="" />}
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <p class="h3" id="lead-form-title">Ücretsiz danışmanlık</p>
+          <div class="flex flex-col items-start gap-1 sm:items-end">
+            <span class="text-xs font-semibold text-ink-700" id="who-label">Formu kim dolduruyor?</span>
+            <div class="seg" role="group" aria-labelledby="who-label">
+              <button type="button" data-who="student" aria-pressed={!parent ? 'true' : 'false'}>Öğrenciyim</button>
+              <button type="button" data-who="parent" aria-pressed={parent ? 'true' : 'false'}>Veliyim</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <label class="field-label" for="f-name" data-l-student="Adın soyadın" data-l-parent="Adınız soyadınız">{t('Adın soyadın', 'Adınız soyadınız')}</label>
+            <input id="f-name" name="name" class="input" autocomplete="name" placeholder="Ad ve soyad" aria-describedby="f-name-err" required minlength="2">
+            <p class="err" id="f-name-err" hidden><Icon name="circle-alert" /><span>Ad soyad alanı boş.</span></p>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="field-label" for="f-phone">Telefon</label>
+            <input id="f-phone" name="phone" class="input" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XX XXX XX XX" aria-describedby="f-phone-err" required>
+            <p class="err" id="f-phone-err" hidden><Icon name="circle-alert" /><span data-l-student={`${phoneErr}yaz${phoneExample}`} data-l-parent={`${phoneErr}yazın${phoneExample}`}>{phoneErr}{t('yaz', 'yazın')}{phoneExample}</span></p>
+          </div>
+          <div>
+            <label class="field-label" for="f-program" data-l-student="İlgilendiğin program" data-l-parent="İlgilendiğiniz program">{t('İlgilendiğin program', 'İlgilendiğiniz program')}</label>
+            <select id="f-program" name="program" class="select">
+              <option value="" selected={programSelected === null}>Seç</option>
+              {PROGRAM_OPTIONS.map((o) => <option value={o.value} selected={o.value === programSelected}>{o.label}</option>)}
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="f-country">Hedef ülke</label>
+            <select id="f-country" name="country" class="select">
+              <option value="" selected={countrySelected === null}>Seç</option>
+              {countryOptions(countrySelected).map((o) => <option value={o.value} selected={o.value === countrySelected}>{o.label}</option>)}
+              <option value={UNDECIDED}>Henüz karar vermedim</option>
+            </select>
+          </div>
+          {variant === 'office' && (
+            <>
+              <div>
+                <label class="field-label" for="f-office">Hangi ofis?</label>
+                <select id="f-office" name="office" class="select">
+                  <option value="" selected={!office}>Seç</option>
+                  {officeOptions.map((o) => <option value={o.value} selected={o.value === office}>{o.label}</option>)}
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="f-day" data-l-student="Hangi gün gelmek istersin?" data-l-parent="Hangi gün gelmek istersiniz?">{t('Hangi gün gelmek istersin?', 'Hangi gün gelmek istersiniz?')}</label>
+                <select id="f-day" name="preferred_day" class="select">
+                  <option value="" selected>Seç</option>
+                  {DAY_OPTIONS.map((o) => <option value={o.value}>{o.label}</option>)}
+                </select>
+              </div>
+            </>
+          )}
+        </div>
+
+        <div class="mt-5">
+          <label class="check"><input type="checkbox" id="f-kvkk" name="kvkk" value="1" aria-describedby="f-kvkk-err" required><span><a href={kvkkHref} target="_blank" rel="noopener">KVKK aydınlatma metnini</a> okudum, benimle iletişime geçilmesini kabul ediyorum.</span></label>
+          <p class="err" id="f-kvkk-err" hidden><Icon name="circle-alert" /><span>Devam etmek için KVKK onayı gerekli.</span></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg mt-5 w-full">Ücretsiz danışmanlık al</button>
+        <p class="mt-3 text-center text-sm text-ink-700">İlk görüşme ücretsiz. {site.hours.label} arası dönüyoruz.</p>
+      </form>
+    </div>
+  </div>
+</Wrapper>

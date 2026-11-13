@@ -1,0 +1,26 @@
+---
+// C03 thin top bar (mock index.html lines 505-518). Values come from site.ts.
+// "Veliler için": the static href is the parent section of /nasil-calisiyoruz/; boot.ts swaps it
+// for #nasil-calisiyoruz when the page has a process section (mock behaviour), and the process
+// module (WP-06) switches the tab and the form to "parent" on click (data-parent-link).
+import Icon from '@/components/ui/Icon.astro';
+import { site } from '@/data/site';
+import { localHref, localTargets } from '@/data/nav';
+import { applyPageGates } from '@/lib/gates';
+
+await applyPageGates();
+const parentsHref = localHref('parents');
+---
+<div class="topbar">
+  <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-1.5 md:px-8">
+    <div class="flex min-w-0 items-center gap-5">
+      <span class="tb-item"><Icon name="badge-check" class="text-teal-700" />ICEF akrediteli acente, IAS #{site.icef.iasId}</span>
+      <span class="tb-item hidden md:inline-flex"><Icon name="map-pin" class="text-teal-700" />{site.officeCount} şehirde ofis, istersen online</span>
+    </div>
+    <div class="flex shrink-0 items-center gap-5">
+      <a class="tb-link" href={parentsHref} data-parent-link data-local-anchor={localTargets.parents.anchor}><Icon name="users" />Veliler için</a>
+      <a class="tb-item hidden font-semibold text-ink-950 md:inline-flex" href={`tel:${site.phone.tel}`}><Icon name="phone" class="text-teal-700" />{site.phone.display}</a>
+      <span class="tb-item hidden lg:inline-flex"><Icon name="clock" class="text-teal-700" />{site.hours.label}</span>
+    </div>
+  </div>
+</div>

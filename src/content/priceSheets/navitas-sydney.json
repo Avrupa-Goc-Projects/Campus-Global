@@ -1,0 +1,45 @@
+{
+  "campus": "navitas-sydney",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Navitas English, Tuition Fees 2026 (Sydney sütunları) ve Homestay & Accommodation Service Fees from January 2026 (Sydney sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti (Enrolment Fee)", "amount": 290 }],
+  "weeklyFees": [{ "label": "Ders materyali", "amount": 20, "maxWeeks": 24 }],
+  "accommodation": [
+    { "type": "Standart aile yanı, tek kişilik oda, yarım pansiyon", "perWeek": 410 },
+    { "type": "Standart aile yanı, birlikte gelenler için ortak oda, yarım pansiyon", "perWeek": 380 },
+    { "type": "VIP aile yanı, tek kişilik oda, özel banyo", "perWeek": 470 },
+    { "type": "Kendi yemeğini yapacağın aile yanı, tek kişilik oda", "perWeek": 340 },
+    { "type": "Kendi yemeğini yapacağın aile yanı, birlikte gelenler için ortak oda", "perWeek": 310 }
+  ],
+  "courses": [
+    {
+      "course": "General English, gündüz (haftada 20 saat, 1-60 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 60, "pricePerWeek": 590 }]
+    },
+    {
+      "course": "General English, akşam (haftada 20 saat, 1-60 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 60, "pricePerWeek": 490 }]
+    },
+    {
+      "course": "IELTS Preparation, gündüz (1-30 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 30, "pricePerWeek": 590 }]
+    },
+    {
+      "course": "IELTS Preparation, akşam (1-30 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 30, "pricePerWeek": 490 }]
+    },
+    {
+      "course": "Cambridge Preparation, gündüz (9-12 hafta)",
+      "bands": [{ "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 590 }]
+    },
+    {
+      "course": "Cambridge Preparation, akşam (9-12 hafta)",
+      "bands": [{ "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 490 }]
+    },
+    {
+      "course": "Academic English, gündüz (10 hafta)",
+      "bands": [{ "weeksMin": 10, "weeksMax": 10, "pricePerWeek": 590 }]
+    }
+  ]
+}

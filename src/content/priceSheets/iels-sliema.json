@@ -1,0 +1,64 @@
+{
+  "campus": "iels-sliema",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "IELS Price List 2027, Core Courses ve Adult Accommodation tabloları (PDF sayfa 2-4)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 55 }],
+  "notIncluded": ["Ders kitabı ve materyal (zorunlu): her 8 haftalık çalışma için 35 EUR"],
+  "accommodation": [
+    { "type": "Days Inn otel odası, çift kişilik, özel banyo, yalnızca oda", "perWeek": 266, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Days Inn otel odası, çift kişilik, özel banyo, yalnızca oda", "perWeek": 252, "weeksMin": 8 },
+    { "type": "Days Inn otel odası, tek kişilik, özel banyo, yalnızca oda", "perWeek": 462, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Days Inn otel odası, tek kişilik, özel banyo, yalnızca oda", "perWeek": 455, "weeksMin": 8 },
+    { "type": "IELS Lodge, üç kişilik oda, ortak banyo, yalnızca oda", "perWeek": 238, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "IELS Lodge, üç kişilik oda, ortak banyo, yalnızca oda", "perWeek": 224, "weeksMin": 8 },
+    { "type": "IELS Lodge, çift kişilik oda, ortak banyo, yalnızca oda", "perWeek": 252, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "IELS Lodge, çift kişilik oda, ortak banyo, yalnızca oda", "perWeek": 238, "weeksMin": 8 },
+    { "type": "IELS Lodge, tek kişilik oda, ortak banyo, yalnızca oda", "perWeek": 413, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "IELS Lodge, tek kişilik oda, ortak banyo, yalnızca oda", "perWeek": 406, "weeksMin": 8 },
+    { "type": "Aile yanı (Host Home), ortak oda, ortak banyo, yarım pansiyon", "perWeek": 329, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı (Host Home), ortak oda, ortak banyo, yarım pansiyon", "perWeek": 324, "weeksMin": 8 },
+    { "type": "Aile yanı (Host Home), tek kişilik oda, ortak banyo, yarım pansiyon", "perWeek": 413, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı (Host Home), tek kişilik oda, ortak banyo, yarım pansiyon", "perWeek": 399, "weeksMin": 8 },
+    { "type": "Aile yanı (Host Home), tek kişilik oda, özel banyo, yarım pansiyon", "perWeek": 518, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı (Host Home), tek kişilik oda, özel banyo, yarım pansiyon", "perWeek": 490, "weeksMin": 8 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders, 15 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 300 },
+        { "weeksMin": 8, "weeksMax": 20, "pricePerWeek": 275 },
+        { "weeksMin": 21, "weeksMax": 52, "pricePerWeek": 250 }
+      ]
+    },
+    {
+      "course": "General English 30+ (haftada 20 ders, 30 yaş ve üzeri)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 300 },
+        { "weeksMin": 8, "weeksMax": 20, "pricePerWeek": 275 },
+        { "weeksMin": 21, "weeksMax": 52, "pricePerWeek": 250 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 30 ders, 22,5 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 425 },
+        { "weeksMin": 8, "weeksMax": 20, "pricePerWeek": 370 },
+        { "weeksMin": 21, "weeksMax": 52, "pricePerWeek": 325 }
+      ]
+    },
+    {
+      "course": "Mini-Group English (haftada 20 ders, en çok 7 kişilik grup)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 410 },
+        { "weeksMin": 8, "weeksMax": 20, "pricePerWeek": 350 },
+        { "weeksMin": 21, "weeksMax": 52, "pricePerWeek": 325 }
+      ]
+    },
+    {
+      "course": "Business English (haftada 20 ders, en az B1)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 315 }]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "campus": "english-path-birmingham",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP Birmingham sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 50 }],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 45 GBP, 5-11 hafta 85 GBP, 12-23 hafta 130 GBP, 24 hafta ve üzeri 175 GBP",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 45 GBP",
+    "Banka havalesi ücreti: Türkiye’den ödemede 45 GBP, diğer tüm ülkelerden 25 GBP (TransferMate ile ödemede alınmıyor)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (Standard), tek kişilik oda, yalnızca kahvaltı", "perWeek": 210 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, yarım pansiyon", "perWeek": 240 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, yemek dahil değil (self-catering)", "perWeek": 210 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, yalnızca kahvaltı (iki öğrenci birlikte)", "perWeek": 195 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, yarım pansiyon (iki öğrenci birlikte)", "perWeek": 220 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, yemek dahil değil (iki öğrenci birlikte)", "perWeek": 190 },
+    { "type": "Öğrenci yurdu Studio 1, tek kişilik stüdyo (okula yaklaşık 20 dk)", "perWeek": 350, "weeksMin": 1, "weeksMax": 3 },
+    { "type": "Öğrenci yurdu Studio 1, tek kişilik stüdyo (okula yaklaşık 20 dk)", "perWeek": 300, "weeksMin": 4 },
+    { "type": "Öğrenci yurdu Ensuite 1, tek kişilik en suite oda (okula yaklaşık 20 dk)", "perWeek": 295, "weeksMin": 4 }
+  ],
+  "courses": [
+    {
+      "course": "Classic Morning (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 380 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 345 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 290 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning (haftada 27 ders, Skill dersi dahil, 09:00-13:30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 435 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 365 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 330 }
+      ]
+    }
+  ]
+}

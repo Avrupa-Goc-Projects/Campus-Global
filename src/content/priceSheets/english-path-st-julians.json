@@ -1,0 +1,70 @@
+{
+  "campus": "english-path-st-julians",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP Malta sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 50 }],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 47 EUR, 5-11 hafta 94 EUR, 12-23 hafta 141 EUR, 24 hafta ve üzeri 188 EUR; Super-intensive için 4 haftaya kadar 94 EUR, 5-11 hafta 188 EUR",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 35 EUR",
+    "İade edilebilir depozito (yurt ya da paylaşımlı apartman için): 150 EUR",
+    "Eko vergisi (konaklama yerinde ödenir): kişi başı geceliği 1,50 EUR, en fazla 22,50 EUR",
+    "Banka havalesi ücreti: Türkiye’den ödemede 50 EUR, diğer tüm ülkelerden 30 EUR (TransferMate ile ödemede alınmıyor)"
+  ],
+  "accommodation": [
+    { "type": "Öğrenci yurdu Campus Hub, tek kişilik en suite oda (okula otobüsle yaklaşık 20 dk)", "perWeek": 375 },
+    { "type": "Öğrenci yurdu Campus Hub, iki kişilik en suite oda (okula otobüsle yaklaşık 20 dk)", "perWeek": 250 },
+    { "type": "Paylaşımlı apartman, ortak banyolu iki kişilik oda, düşük sezon (27 Eylül - 4 Haziran)", "perWeek": 220 },
+    { "type": "Paylaşımlı apartman, ortak banyolu iki kişilik oda, yüksek sezon (5 Haziran - 26 Eylül)", "perWeek": 310 }
+  ],
+  "courses": [
+    {
+      "course": "Classic Morning (haftada 20 ders, 09:00-12:15; Genel İngilizce ya da iş İngilizcesi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 295 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 255 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 190 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 160 }
+      ]
+    },
+    {
+      "course": "Classic Afternoon (haftada 20 ders, 13:45-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 240 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 200 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 190 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 160 }
+      ]
+    },
+    {
+      "course": "Classic Evening (haftada 20 ders, 17:30-20:45; yalnızca 1-35 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 200 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 160 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 130 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning (haftada 25 ders, Skill dersi dahil, 09:00-13:30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 405 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 315 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 265 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 200 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Afternoon (haftada 25 ders, Skill dersi dahil, 12:30-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 285 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 245 },
+        { "weeksMin": 24, "weeksMax": 35, "pricePerWeek": 265 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 200 }
+      ]
+    },
+    {
+      "course": "Super-intensive (haftada 40 ders, 09:00-17:00; yalnızca 1-11 hafta)",
+      "bands": [{ "weeksMin": 1, "weeksMax": 11, "pricePerWeek": 535 }]
+    }
+  ]
+}

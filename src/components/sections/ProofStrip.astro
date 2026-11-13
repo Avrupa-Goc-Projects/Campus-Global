@@ -1,0 +1,51 @@
+---
+// C16 inner proof strip, right after the hero (gen-c/proof.py strip_for, e.g. universite/hub
+// lines 672-680). Per-line figures and results are invented samples (src/data/proof.ts strips),
+// so in production the strip is absent (plan 8.3). Counters ship their final text. On a country page
+// (`country`, ISO code) only that country's results show; with none the results row is left out.
+// No ICEF pill (user 2026-11-10): the top bar and the home proof panel carry ICEF.
+import Icon from '@/components/ui/Icon.astro';
+import Flag from '@/components/ui/Flag.astro';
+import SampleBadge from '@/components/ui/SampleBadge.astro';
+import { isFlagCode } from '@/components/ui/flag-codes';
+import { stripFor, stripGoogleRating, type StripKey } from '@/data/proof';
+import { showSamples } from '@/lib/gates';
+import { countAttrs, figureText, type Figure } from './proof-format';
+
+interface Props {
+  /** lines.json id of the page, or `iletisim` for the contact page. */
+  line: StripKey | string;
+  /** ISO alpha-2 code of the page's country; filters the sample results to that country. */
+  country?: string;
+}
+
+const strip = stripFor(Astro.props.line);
+const { country } = Astro.props;
+const results = strip ? (country ? strip.results.filter((r) => r.flag === country) : strip.results) : [];
+const show = strip !== null && (!strip.isSample || showSamples());
+const stats: { fig: Figure; label: string }[] = show && strip
+  ? [
+      ...strip.stats.map((s) => ({ fig: { value: s.value, kind: s.kind } as Figure, label: s.label })),
+      { fig: stripGoogleRating as Figure, label: 'Google puanı' },
+    ]
+  : [];
+---
+{show && strip && (
+  <section class="cg-strip" aria-label={strip.title} data-cg="counters reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="cg-strip-box">
+        <p class="cg-strip-t"><Icon name="shield-check" /><span>{strip.title}</span>{strip.isSample && <SampleBadge />}</p>
+        <ul class="cg-strip-stats">
+          {stats.map((s) => <li><b><span {...countAttrs(s.fig)}>{figureText(s.fig)}</span></b><span>{s.label}</span></li>)}
+        </ul>
+        {results.length > 0 && (
+          <ul class="cg-strip-res" aria-label={strip.isSample ? 'Örnek sonuçlar' : 'Sonuçlar'}>
+            {results.map((r) => (
+              <li class="cg-res cg-res-sm">{isFlagCode(r.flag) && <Flag code={r.flag} variant="chip" />}<span class="cg-res-t"><b>{r.who}</b> · {r.what}</span><Icon name="badge-check" class="cg-res-ok" /></li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  </section>
+)}

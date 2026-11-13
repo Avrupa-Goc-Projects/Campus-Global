@@ -1,0 +1,102 @@
+{
+  "campus": "anglo-continental-bournemouth",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Anglo-Continental, Prospectus 2027 (PDF), s. 9-10: Intensive Courses 2027 ve Long-Term Intensive Courses 2027 tabloları (G-1.20, G-1.30, G-1.20L, G-1.30L) ile bu tablolardaki Accommodation fees",
+  "accommodation": [
+    {
+      "type": "Standart aile yanı (homestay), 18 yaş ve üzeri tek kişilik oda, kahvaltı ve akşam yemeği her gün, hafta sonu hafif öğle yemeği",
+      "perWeek": 245,
+      "weeksMin": 2,
+      "weeksMax": 2
+    },
+    {
+      "type": "Standart aile yanı (homestay), 18 yaş ve üzeri tek kişilik oda, kahvaltı ve akşam yemeği her gün, hafta sonu hafif öğle yemeği",
+      "perWeek": 205,
+      "weeksMin": 3,
+      "weeksMax": 60,
+      "after": {
+        "weeks": 2,
+        "total": 490
+      }
+    }
+  ],
+  "courses": [
+    {
+      "course": "G-1.20 General English (haftada 20 ders, 2-60 hafta)",
+      "bands": [
+        {
+          "weeksMin": 2,
+          "weeksMax": 2,
+          "pricePerWeek": 390
+        },
+        {
+          "weeksMin": 3,
+          "weeksMax": 60,
+          "pricePerWeek": 300,
+          "after": {
+            "weeks": 2,
+            "total": 780
+          }
+        }
+      ]
+    },
+    {
+      "course": "G-1.30 General English (haftada 30 ders, 2-60 hafta)",
+      "bands": [
+        {
+          "weeksMin": 2,
+          "weeksMax": 2,
+          "pricePerWeek": 510
+        },
+        {
+          "weeksMin": 3,
+          "weeksMax": 60,
+          "pricePerWeek": 420,
+          "after": {
+            "weeks": 2,
+            "total": 1020
+          }
+        }
+      ]
+    },
+    {
+      "course": "G-1.20L uzun dönem (haftada 20 ders, 20-60 hafta)",
+      "bands": [
+        {
+          "weeksMin": 20,
+          "weeksMax": 20,
+          "pricePerWeek": 269
+        },
+        {
+          "weeksMin": 21,
+          "weeksMax": 60,
+          "pricePerWeek": 260,
+          "after": {
+            "weeks": 20,
+            "total": 5380
+          }
+        }
+      ]
+    },
+    {
+      "course": "G-1.30L uzun dönem (haftada 30 ders, 20-60 hafta)",
+      "bands": [
+        {
+          "weeksMin": 20,
+          "weeksMax": 20,
+          "pricePerWeek": 369
+        },
+        {
+          "weeksMin": 21,
+          "weeksMax": 60,
+          "pricePerWeek": 360,
+          "after": {
+            "weeks": 20,
+            "total": 7380
+          }
+        }
+      ]
+    }
+  ]
+}

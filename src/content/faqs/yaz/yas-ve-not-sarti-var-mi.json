@@ -1,0 +1,10 @@
+{
+  "q": "Yaş ve not şartı var mı?",
+  "a": "Akademi programlarında yaş, sınıf seviyesi, not ortalaması veya İngilizce yeterlilik şartı görülebilir. Programın sosyal yaz kampı mı yoksa seçmeli akademik yaz okulu mu olduğu bu şartları belirler.",
+  "scope": [
+    "/yaz-okulu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

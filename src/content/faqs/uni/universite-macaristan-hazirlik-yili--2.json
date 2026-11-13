@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da hazırlık yılını bitirince ana programa geçiş otomatik mi?",
+  "a": "Hayır, kural üniversiteye göre değişir. Debrecen, belirli not ortalamasını sağlayan öğrencilerin kabulünü kendi sayfasında güvence altına alıyor; bu ortalamaya ulaşmayanlar için güvence yok. Kendi hedef üniversitenin kuralını teklif mektubunda yazılı oku.",
+  "scope": [
+    "/universite/macaristan/hazirlik-yili/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

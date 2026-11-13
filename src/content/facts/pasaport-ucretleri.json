@@ -1,0 +1,139 @@
+{
+  "topic": "pasaport-ucretleri",
+  "title": "Türkiye umuma mahsus (bordo) pasaport harç ve defter bedeli",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "harc-6-ay",
+      "label": "6 aylık pasaport: harç bedeli",
+      "value": "2.806,50 TL",
+      "amount": 2806.5,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "6 Ay 2.806,50 TL 1.351,00 TL 4.157,50 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "harc-1-yil",
+      "label": "1 yıllık pasaport: harç bedeli",
+      "value": "4.103,00 TL",
+      "amount": 4103,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "1 Yıl 4.103,00 TL 1.351,00 TL 5.454,00 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "harc-2-yil",
+      "label": "2 yıllık pasaport: harç bedeli",
+      "value": "6.698,50 TL",
+      "amount": 6698.5,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "2 Yıl 6.698,50 TL 1.351,00 TL 8.049,50 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "harc-3-yil",
+      "label": "3 yıllık pasaport: harç bedeli",
+      "value": "9.516,00 TL",
+      "amount": 9516,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "3 Yıl 9.516,00 TL 1.351,00 TL 10.867,00 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "harc-3-yil-uzeri",
+      "label": "3 yıldan uzun (ulusal tabloda “3+ Yıl”) pasaport: harç bedeli",
+      "value": "13.410,40 TL",
+      "amount": 13410.4,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "3+ Yıl 13.410,40 TL 1.351,00 TL 14.761,40 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "defter-bedeli",
+      "label": "Pasaport defter bedeli (her süre için aynı)",
+      "value": "1.351,00 TL",
+      "amount": 1351,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "6 Ay 2.806,50 TL 1.351,00 TL 4.157,50 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "toplam-6-ay",
+      "label": "6 aylık pasaport: toplam (harç + defter)",
+      "value": "4.157,50 TL",
+      "amount": 4157.5,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "6 Ay 2.806,50 TL 1.351,00 TL 4.157,50 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "toplam-1-yil",
+      "label": "1 yıllık pasaport: toplam (harç + defter)",
+      "value": "5.454,00 TL",
+      "amount": 5454,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "1 Yıl 4.103,00 TL 1.351,00 TL 5.454,00 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "toplam-2-yil",
+      "label": "2 yıllık pasaport: toplam (harç + defter)",
+      "value": "8.049,50 TL",
+      "amount": 8049.5,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "2 Yıl 6.698,50 TL 1.351,00 TL 8.049,50 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "toplam-3-yil",
+      "label": "3 yıllık pasaport: toplam (harç + defter)",
+      "value": "10.867,00 TL",
+      "amount": 10867,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "3 Yıl 9.516,00 TL 1.351,00 TL 10.867,00 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "toplam-3-yil-uzeri",
+      "label": "3 yıldan uzun (ulusal tabloda “3+ Yıl”) pasaport: toplam (harç + defter)",
+      "value": "14.761,40 TL",
+      "amount": 14761.4,
+      "unit": "TRY",
+      "validFrom": "2026 yılı (sayfa başlığı: Başvuru Ücretleri (2026))",
+      "sourceName": "NVİ randevu sistemi, Başvuru Ücretleri (2026), Pasaport Harç ve Defter Bedeli (sütunlar: Süre, Harç, Defter, Toplam)",
+      "sourceUrl": "https://randevu.nvi.gov.tr/pages/applicationprices",
+      "quote": "3+ Yıl 13.410,40 TL 1.351,00 TL 14.761,40 TL",
+      "checked": "2026-11-10"
+    }
+  ]
+}

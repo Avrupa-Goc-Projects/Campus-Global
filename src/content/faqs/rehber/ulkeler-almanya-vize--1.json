@@ -1,0 +1,10 @@
+{
+  "q": "Almanya öğrenci vizesi kaç günde çıkar?",
+  "a": "Tek bir süre yok. Türkiye’deki Alman temsilciliklerinin bilgi notu, öğrenci adayı vizesi için giriş vizesinin genellikle dört ila altı hafta sonra verildiğini yazıyor ve kabul belgesinin incelemeyi kolaylaştırdığını belirtiyor. Başka temsilcilikler daha kısa ya da daha uzun süre bildirebiliyor. Kabulü aldıktan hemen sonra başvurup süreye tampon koymak en güvenli yol.",
+  "scope": [
+    "/ulkeler/almanya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

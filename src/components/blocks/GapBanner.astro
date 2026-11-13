@@ -1,0 +1,18 @@
+---
+// Preview-only amber banner for a `pages` entry with non-empty dataGaps (plan section 7: built on
+// preview with a visible banner, skipped in production). Same amber dashed `.ph` look as the
+// "[veri: ...]" chips, no new visual language. Renders nothing in production.
+import { pageShowsGapBanner } from '@/lib/gates';
+
+interface Props {
+  gaps: readonly string[];
+}
+
+const { gaps } = Astro.props;
+const show = pageShowsGapBanner({ dataGaps: gaps });
+---
+{show && (
+  <div class="mx-auto max-w-[1200px] px-5 pt-4 md:px-8" role="note" data-gap-banner={gaps.join(',')}>
+    <p class="ph">[veri bekleniyor: {gaps.join(', ')}] Bu sayfa yalnızca önizlemede yayında.</p>
+  </div>
+)}

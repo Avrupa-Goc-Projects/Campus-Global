@@ -1,0 +1,10 @@
+{
+  "q": "Uni assist yüksek lisans başvurusunda da kullanılır mı?",
+  "a": "Evet, yüksek lisans başvuruları da aynı sistemle yapılabilir; My assist hesabı, belge yükleme, ücret ve VPD mantığı benzerdir. Hangi programların uni-assist üzerinden alındığını hedef üniversite belirler.",
+  "scope": [
+    "/universite/almanya/uni-assist/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

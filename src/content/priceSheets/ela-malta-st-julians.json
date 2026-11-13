@@ -1,0 +1,43 @@
+{
+  "campus": "ela-malta-st-julians",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Berlitz | English Language Academy Malta, 2027 Price List (elamalta.com/prices): Main Courses ve Fees tabloları",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 40 }
+  ],
+  "notIncluded": [
+    "Yüksek sezon ek ücreti (Haziran, Temmuz, Ağustos): kişi başı haftada 50 EUR",
+    "Dijital ders materyali: ilk seviye 35 EUR, her ek seviye 25 EUR (okul ilgili olduğunda alınan ek ücret olarak yazıyor)"
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 260 },
+        { "weeksMin": 8, "weeksMax": 52, "pricePerWeek": 240 }
+      ]
+    },
+    {
+      "course": "Intensive General English (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 340 },
+        { "weeksMin": 8, "weeksMax": 52, "pricePerWeek": 320 }
+      ]
+    },
+    {
+      "course": "Business English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 290 },
+        { "weeksMin": 8, "weeksMax": 52, "pricePerWeek": 265 }
+      ]
+    },
+    {
+      "course": "Intensive Business English (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 435 },
+        { "weeksMin": 8, "weeksMax": 52, "pricePerWeek": 410 }
+      ]
+    }
+  ]
+}

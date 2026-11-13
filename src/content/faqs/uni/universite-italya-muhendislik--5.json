@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da mühendislik testi hangi dilde yapılıyor?",
+  "a": "Torino’nun TIL-I testi İtalyanca ya da İngilizce yapılabiliyor. Milano’nun TOL testi İtalyanca; CEnT-S ise İngilizce bir testtir ve Milano bunu alternatif olarak kabul ediyor.",
+  "scope": [
+    "/universite/italya/muhendislik/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

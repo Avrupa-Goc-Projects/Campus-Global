@@ -1,0 +1,11 @@
+{
+  "slug": "sat",
+  "name": "SAT ve ACT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat",
+  "cgOffersCourse": null,
+  "cgOffersMock": null,
+  "relatedLines": [
+    "uni",
+    "lise"
+  ]
+}

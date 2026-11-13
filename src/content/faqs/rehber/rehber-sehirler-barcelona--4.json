@@ -1,0 +1,10 @@
+{
+  "q": "Barcelona ile Türkiye arasında saat farkı kaç saat?",
+  "a": "Kışın 2 saat, yaz saati döneminde 1 saat; Türkiye ileride. Bu bizim hesabımız: Türkiye yıl boyu UTC+3 kullanıyor, Barcelona kışın UTC+1, yazın UTC+2.",
+  "scope": [
+    "/rehber/sehirler/barcelona/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

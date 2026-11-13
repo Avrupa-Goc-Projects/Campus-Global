@@ -1,0 +1,53 @@
+{
+  "key": "mt_dil",
+  "sub": "Malta, dil okulu",
+  "place": "Malta",
+  "flag": "mt",
+  "railLabel": "Malta",
+  "railSub": "Dil okulu",
+  "homeOrder": null,
+  "formProgram": "dil",
+  "formCountry": "Malta",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-mt1.jpg",
+      "alt": "Örnek görsel: Malta’da limana bakan bir terasta oturan genç bir kadın",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "sampleText": "İlk kez yurtdışına çıkıyordum, konaklama aklımdaydı.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-mt2.jpg",
+      "alt": "Örnek görsel: Deniz kenarındaki masalarda oturan insanlar, karşıda Valletta",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: okul, konaklama ve vize adımları]",
+      "sampleText": "Okulu ve konaklamayı aynı görüşmede birlikte seçtik.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-mt3.jpg",
+      "alt": "Örnek görsel: Denize inen bir patika",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "sampleText": "Sınıfta her gün konuşuyorum, artık çekinmiyorum.",
+      "end": true
+    }
+  ],
+  "thumb": "../../assets/samples/sample-mt1-thumb.jpg",
+  "card": {
+    "quote": "[veri: öğrenci yorumu]",
+    "byline": "[veri: öğrenci adı, yaşı, şehri]"
+  },
+  "sampleMention": "Zeynep T., 20, İstanbul",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

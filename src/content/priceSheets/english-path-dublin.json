@@ -1,0 +1,71 @@
+{
+  "campus": "english-path-dublin",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "English Path, Price List 2026 (v9i), EP Dublin sayfası: Courses, Accommodation, Fees & facts",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 75 }],
+  "notIncluded": [
+    "Materyal ücreti (süreye göre): 4 haftaya kadar 50 EUR, 5-11 hafta 100 EUR, 12-23 hafta 150 EUR, 24 hafta ve üzeri 200 EUR; Super-intensive için 4 haftaya kadar 100 EUR, 5-11 hafta 200 EUR",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): 75 EUR",
+    "Banka havalesi ücreti: Türkiye’den ödemede 50 EUR, diğer tüm ülkelerden 30 EUR. Okul vize gerektiren öğrencilerin tüm ödemelerini yalnızca TransferMate ile yapmasını istiyor (doğrudan havale kabul edilmiyor).",
+    "Sigorta: okul listede “mandatory” yazıyor, 170 EUR; hangi kurslar için geçerli olduğu yazmıyor, okuldan teyit et",
+    "PEL ücreti: okul listede “mandatory” yazıyor, 50 EUR; hangi kurslar için geçerli olduğu yazmıyor, okuldan teyit et"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (Standard), tek kişilik oda, yarım pansiyon", "perWeek": 285 },
+    { "type": "Aile yanı (Standard), tek kişilik oda, tam pansiyon", "perWeek": 300 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, yarım pansiyon (iki öğrenci birlikte)", "perWeek": 275 },
+    { "type": "Aile yanı (Standard), iki kişilik oda, tam pansiyon (iki öğrenci birlikte)", "perWeek": 290 },
+    { "type": "Niche Residence, tek kişilik stüdyo (okula yaklaşık 10 dk yürüyüş)", "perWeek": 900, "weeksMin": 1, "weeksMax": 4 },
+    { "type": "Niche Residence, tek kişilik stüdyo (okula yaklaşık 10 dk yürüyüş)", "perWeek": 770, "weeksMin": 5, "weeksMax": 7 },
+    { "type": "Niche Residence, tek kişilik stüdyo (okula yaklaşık 10 dk yürüyüş)", "perWeek": 590, "weeksMin": 8 },
+    { "type": "Niche Residence, çift kişilik stüdyo (iki öğrenci birlikte, okula yaklaşık 10 dk yürüyüş)", "perWeek": 480, "weeksMin": 1, "weeksMax": 4 },
+    { "type": "Niche Residence, çift kişilik stüdyo (iki öğrenci birlikte, okula yaklaşık 10 dk yürüyüş)", "perWeek": 430, "weeksMin": 5, "weeksMax": 7 },
+    { "type": "Niche Residence, çift kişilik stüdyo (iki öğrenci birlikte, okula yaklaşık 10 dk yürüyüş)", "perWeek": 325, "weeksMin": 8 },
+    { "type": "Royal Marine Hotel, tek kişilik oda, kahvaltı dahil, Ocak-Mart (okula yaklaşık 6 dk yürüyüş)", "perWeek": 900 },
+    { "type": "Royal Marine Hotel, tek kişilik oda, kahvaltı dahil, Nisan-Aralık (okula yaklaşık 6 dk yürüyüş)", "perWeek": 1200 },
+    { "type": "Royal Marine Hotel, iki kişilik oda, kahvaltısız, Ocak-Mart (iki öğrenci birlikte, okula yaklaşık 6 dk yürüyüş)", "perWeek": 500 },
+    { "type": "Royal Marine Hotel, iki kişilik oda, kahvaltısız, Nisan-Aralık (iki öğrenci birlikte, okula yaklaşık 6 dk yürüyüş)", "perWeek": 650 }
+  ],
+  "courses": [
+    {
+      "course": "Classic Morning (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 6, "pricePerWeek": 380 },
+        { "weeksMin": 7, "weeksMax": 12, "pricePerWeek": 360 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 280 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Morning (haftada 25 ders, Skill dersi dahil, 09:00-13:30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 6, "pricePerWeek": 440 },
+        { "weeksMin": 7, "weeksMax": 12, "pricePerWeek": 420 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 365 }
+      ]
+    },
+    {
+      "course": "Classic Afternoon (haftada 20 ders, 13:45-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 6, "pricePerWeek": 270 },
+        { "weeksMin": 7, "weeksMax": 12, "pricePerWeek": 250 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 230 }
+      ]
+    },
+    {
+      "course": "Semi-intensive Afternoon (haftada 25 ders, Skill dersi dahil, 12:30-17:00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 6, "pricePerWeek": 315 },
+        { "weeksMin": 7, "weeksMax": 12, "pricePerWeek": 295 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 275 }
+      ]
+    },
+    {
+      "course": "Super-intensive (haftada 40 ders, 09:00-17:00; yalnızca 1-12 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 6, "pricePerWeek": 590 },
+        { "weeksMin": 7, "weeksMax": 12, "pricePerWeek": 550 }
+      ]
+    }
+  ]
+}

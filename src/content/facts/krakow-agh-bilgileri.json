@@ -1,0 +1,137 @@
+{
+  "topic": "krakow-agh-bilgileri",
+  "title": "Kraków ve AGH: nüfus, öğrenim ücretleri, yurt",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-mid-2026",
+      "label": "Kraków nüfusu, 30 Haziran 2026 (GUS verisi)",
+      "value": "819.493 kişi",
+      "amount": 819493,
+      "unit": "persons",
+      "validFrom": "30 Haziran 2026 itibarıyla",
+      "sourceName": "Kraków Belediyesi, Kraków w liczbach (GUS verileri)",
+      "sourceUrl": "https://strategia.krakow.pl/253604,artykul,krakow-w-liczbach.html",
+      "quote": "Dane GUS – 2026 rok - dane na dzień 30 czerwca 2026 r. Liczba ludności: 819 493 (w tym 435 178 kobiet; 384 315 mężczyzn)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "population-2025",
+      "label": "Kraków nüfusu, 2025 (GUS verisi)",
+      "value": "816.614 kişi",
+      "amount": 816614,
+      "unit": "persons",
+      "validFrom": "2025 yıllık veri",
+      "sourceName": "Kraków Belediyesi, Kraków w liczbach (GUS verileri)",
+      "sourceUrl": "https://strategia.krakow.pl/253604,artykul,krakow-w-liczbach.html",
+      "quote": "Dane GUS – 2025 rok Liczba ludności: 816 614 (w tym 433 891 kobiet; 382 723 mężczyzn)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "agh-students",
+      "label": "AGH öğrenci sayısı (üniversitenin kendi anlatımı)",
+      "value": "yaklaşık 21.000 öğrenci",
+      "amount": 21000,
+      "unit": "persons",
+      "sourceName": "AGH University of Krakow, Admissions & Studies",
+      "sourceUrl": "https://www.agh.edu.pl/en/admissions-studies",
+      "quote": "AGH University educates around 21,000 students and offers nearly 70 fields of study at 18 faculties.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "agh-english-programmes",
+      "label": "AGH’de tamamen İngilizce yürütülen derece programı sayısı",
+      "value": "23 program",
+      "amount": 23,
+      "unit": "programmes",
+      "sourceName": "AGH University of Krakow, Admissions & Studies",
+      "sourceUrl": "https://www.agh.edu.pl/en/admissions-studies",
+      "quote": "We currently offer 23 degree programmes taught entirely in English",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-bachelor-computer-science",
+      "label": "AGH lisans, Computer Science (İngilizce), 2026/2027 dönem başına öğrenim ücreti",
+      "value": "dönem başına 3.000 euro",
+      "amount": 3000,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "AGH University of Krakow, Fees (Semestral tuition fees for full-time studies in the academic year 2026/2027)",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/studies/fees",
+      "quote": "Computer Science EUR 3000/semester not available",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-bachelor-mechanical",
+      "label": "AGH lisans, Mechanical Engineering (İngilizce), 2026/2027 dönem başına öğrenim ücreti",
+      "value": "dönem başına 1.725 euro",
+      "amount": 1725,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "AGH University of Krakow, Fees (Semestral tuition fees for full-time studies in the academic year 2026/2027)",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/studies/fees",
+      "quote": "Mechanical Engineering EUR 1725/semester not available",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-bachelor-space",
+      "label": "AGH lisans, Space Engineering (İngilizce), 2026/2027 dönem başına öğrenim ücreti",
+      "value": "dönem başına 1.250 euro",
+      "amount": 1250,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "AGH University of Krakow, Fees (Semestral tuition fees for full-time studies in the academic year 2026/2027)",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/studies/fees",
+      "quote": "Space Engineering EUR 1250/semester not available",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-master-mining",
+      "label": "AGH yüksek lisans, Mining Engineering (İngilizce), 2026/2027 dönem başına öğrenim ücreti",
+      "value": "dönem başına 2.500 euro",
+      "amount": 2500,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "AGH University of Krakow, Fees (Semestral tuition fees for full-time studies in the academic year 2026/2027)",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/studies/fees",
+      "quote": "Mining Engineering not available EUR 2500/semester",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-master-management",
+      "label": "AGH yüksek lisans, International Management (İngilizce), 2026/2027 dönem başına öğrenim ücreti",
+      "value": "dönem başına 3.500 euro",
+      "amount": 3500,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 akademik yılı",
+      "sourceName": "AGH University of Krakow, Fees (Semestral tuition fees for full-time studies in the academic year 2026/2027)",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/studies/fees",
+      "quote": "International Management not available EUR 3500/semester",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "recruitment-fee",
+      "label": "AGH başvuru (recruitment) ücreti, lisans, AGH’nin matematik sınavına girilmiyorsa, seçilen her alan için",
+      "value": "85 zloti",
+      "amount": 85,
+      "unit": "PLN/declaration",
+      "validFrom": "2026/2027 akademik yılı başvuru dönemi",
+      "sourceName": "AGH University of Krakow, Fees (Semestral tuition fees for full-time studies in the academic year 2026/2027)",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/studies/fees",
+      "quote": "PLN 85 for each declared field of study if you do not take the math exam organized by the AGH University;",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-students",
+      "label": "AGH öğrenci yurtlarında kalan öğrenci sayısı (AGH’nin kendi anlatımı)",
+      "value": "7.000’den fazla öğrenci",
+      "amount": 7000,
+      "unit": "persons",
+      "validFrom": "Sayfa tarihi 22.11.2023",
+      "sourceName": "AGH University of Krakow, Dormitories",
+      "sourceUrl": "https://www.international.agh.edu.pl/en/dormitories",
+      "quote": "Over 7,000 students live in 20 student dormitories.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

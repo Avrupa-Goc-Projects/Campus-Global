@@ -1,0 +1,27 @@
+{
+  "topic": "essay-nedir",
+  "title": "Essay (deneme yazısı) ve başvuru essay’i: resmî uzunluk sınırı örnekleri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "uc-piq-choice",
+      "label": "University of California: kişisel içgörü sorusu sayısı ve cevaplanacak soru",
+      "value": "8 sorudan 4’ünü cevaplama",
+      "sourceName": "University of California, Personal insight questions",
+      "sourceUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/personal-insight-questions.html",
+      "quote": "You will have 8 questions to choose from. You must respond to only 4 of the 8 questions.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "uc-piq-words",
+      "label": "University of California: kişisel içgörü cevabı kelime sınırı",
+      "value": "cevap başına en fazla 350 kelime",
+      "amount": 350,
+      "unit": "words",
+      "sourceName": "University of California, Personal insight questions",
+      "sourceUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/personal-insight-questions.html",
+      "quote": "Each response is limited to a maximum of 350 words.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

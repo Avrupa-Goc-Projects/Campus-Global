@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da bölgeyi neye göre seçmeliyim?",
+  "a": "Okula yakın yaşamak bütçeyi artırabilir; uzak bölgeler ise ulaşım süresini uzatır. Günlük rutini gerçekçi hesaplayıp okul ile konaklama arasındaki mesafeyi gerçek ulaşım süresiyle ölçmek gerekir.",
+  "scope": [
+    "/dil-okullari/ingiltere/londra/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

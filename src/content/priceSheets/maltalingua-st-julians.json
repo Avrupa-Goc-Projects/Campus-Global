@@ -1,0 +1,71 @@
+{
+  "campus": "maltalingua-st-julians",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Maltalingua Adult Prices 2026, Course Prices ve Accommodation Prices tabloları (haftalık fiyat = yazılan toplam / hafta sayısı)",
+  "extraFees": [],
+  "notIncluded": ["Havalimanı transferi (okul apartmanı ve aile yanı için zorunlu): geliş 25 EUR, gidiş-dönüş 45 EUR"],
+  "accommodation": [
+    { "type": "Okul apartmanı, ortak (twin) oda, kendin yemek yaparsın, düşük sezon", "perWeek": 196 },
+    { "type": "Okul apartmanı, standart tek kişilik oda, düşük sezon", "perWeek": 301 },
+    { "type": "Okul apartmanı, superior tek kişilik oda, düşük sezon", "perWeek": 392 },
+    { "type": "Aile yanı, ortak (twin) oda, yarım pansiyon, düşük sezon", "perWeek": 287 },
+    { "type": "Aile yanı, standart tek kişilik oda, yarım pansiyon, düşük sezon", "perWeek": 364 },
+    { "type": "Aile yanı, superior tek kişilik oda, yarım pansiyon, düşük sezon", "perWeek": 469 },
+    { "type": "Öğretmenin evinde, ortak (twin) oda, yarım pansiyon, düşük sezon", "perWeek": 399 },
+    { "type": "Öğretmenin evinde, standart tek kişilik oda, yarım pansiyon, düşük sezon", "perWeek": 490 }
+  ],
+  "courses": [
+    {
+      "course": "Standard General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 1, "pricePerWeek": 234 },
+        { "weeksMin": 2, "weeksMax": 3, "pricePerWeek": 225 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 219 },
+        { "weeksMin": 8, "weeksMax": 10, "pricePerWeek": 216 },
+        { "weeksMin": 11, "weeksMax": 12, "pricePerWeek": 212 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 207 }
+      ]
+    },
+    {
+      "course": "Intensive General English (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 1, "pricePerWeek": 343 },
+        { "weeksMin": 2, "weeksMax": 3, "pricePerWeek": 323 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 312 },
+        { "weeksMin": 8, "weeksMax": 10, "pricePerWeek": 302 },
+        { "weeksMin": 11, "weeksMax": 12, "pricePerWeek": 292 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 282 }
+      ]
+    },
+    {
+      "course": "Standard Business English (haftada 20 ders, 1-8 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 1, "pricePerWeek": 387 },
+        { "weeksMin": 2, "weeksMax": 3, "pricePerWeek": 369 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 359 },
+        { "weeksMin": 8, "weeksMax": 8, "pricePerWeek": 349 }
+      ]
+    },
+    {
+      "course": "Intensive Business English (haftada 30 ders, 1-8 hafta)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 1, "pricePerWeek": 478 },
+        { "weeksMin": 2, "weeksMax": 3, "pricePerWeek": 465 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 452 },
+        { "weeksMin": 8, "weeksMax": 8, "pricePerWeek": 439 }
+      ]
+    },
+    {
+      "course": "Exam Preparation: IELTS, FCE, CAE (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 1, "pricePerWeek": 349 },
+        { "weeksMin": 2, "weeksMax": 3, "pricePerWeek": 330 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 319 },
+        { "weeksMin": 8, "weeksMax": 10, "pricePerWeek": 308 },
+        { "weeksMin": 11, "weeksMax": 12, "pricePerWeek": 298 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 288 }
+      ]
+    }
+  ]
+}

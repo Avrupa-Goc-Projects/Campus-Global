@@ -1,0 +1,10 @@
+{
+  "q": "Lisans ve yüksek lisans için aynı öğrenci vizesi mi alınıyor?",
+  "a": "Evet, ikisi de “Eğitim - Kayıt” vizesidir. Fark belge setindedir: lisansta lise diploması ve YKS sonuç belgesi, yüksek lisansta lisans diploması ve transkript ya da Diploma Supplement istenir.",
+  "scope": [
+    "/ulkeler/italya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

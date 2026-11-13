@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan öğrenci oturum izni kaç yıl geçerli olur?",
+  "a": "Göç makamına göre öğrenim amaçlı oturum izni en az bir yıl için verilir; program bir yıldan kısaysa programın süresine göre düzenlenir. İzin en fazla üç yıl için verilebilir, uzatma da en az bir, en fazla üç yıl içindir. İzin süresi pasaportunun geçerlilik süresini aşamaz.",
+  "scope": [
+    "/ulkeler/macaristan/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "TOEFL nedir, TOEFL iBT ne demek?",
+  "a": "TOEFL, ETS tarafından yönetilen ve İngilizceyi okuma, dinleme, yazma ve konuşma bölümleriyle ölçen bir sınavdır. iBT, sınavın internet tabanlı yani bilgisayarda yapılan formatı demektir; test merkezinde ya da evden (Home Edition) alınabilir. Ocak 2026’dan beri skorlar 1-6 ölçeğinde verilir ve geçiş döneminde raporda 0-120 karşılığı da yer alır.",
+  "scope": [
+    "/sinavlar/toefl/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

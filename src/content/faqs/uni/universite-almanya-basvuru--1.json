@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da üniversite başvurusu nasıl yapılır?",
+  "a": "Önce hedef programın başvuru kanalını öğrenirsin: doğrudan üniversite portalı, uni-assist ya da merkezi kontenjan sistemi. Sonra giriş yeterliliğini ve dil belgesini kontrol eder, belgeleri tercümeli hazırlar, başvuruyu yükler ve ücreti ödersin. Kanal her üniversitede aynı değildir.",
+  "scope": [
+    "/universite/almanya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Kaç okula başvurmak gerekir?",
+  "a": "Tek bir doğru sayı yoktur. Genelde reach, match ve safety dengesi kurularak risk dağıtılır. Bütçe, başvuru ücreti, burs beklentisi ve ülke çeşitliliği sayı kararını etkiler.",
+  "scope": [
+    "/rehber/yurtdisi-universite-basvurusu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

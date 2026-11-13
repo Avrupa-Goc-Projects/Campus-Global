@@ -1,0 +1,12 @@
+{
+  "slug": "ielts",
+  "name": "IELTS",
+  "officialUrl": "https://www.ielts.org/",
+  "cgOffersCourse": null,
+  "cgOffersMock": null,
+  "relatedLines": [
+    "dil",
+    "uni",
+    "yl"
+  ]
+}

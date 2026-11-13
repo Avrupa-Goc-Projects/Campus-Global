@@ -1,0 +1,10 @@
+{
+  "q": "Kapsam sonradan değişir mi?",
+  "a": "Yeni ülke, yeni okul grubu, ek sınav veya ek başvuru turu eklendiğinde kapsam ve takvim yeniden netleştirilmelidir.",
+  "scope": [
+    "/yuksek-lisans/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

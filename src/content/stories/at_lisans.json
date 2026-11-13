@@ -1,0 +1,48 @@
+{
+  "key": "at_lisans",
+  "sub": "Avusturya, lisans",
+  "place": "Avusturya",
+  "flag": "at",
+  "railLabel": "Avusturya",
+  "railSub": "Lisans",
+  "homeOrder": 2,
+  "formProgram": "uni",
+  "formCountry": "Avusturya",
+  "parent": false,
+  "slides": [
+    {
+      "video": "6sLfcNwXYkw",
+      "alt": "Öğrencimiz Ege, Avusturya’da bir salonda koltukta oturmuş konuşuyor",
+      "kicker": "Başlarken",
+      "title": "Bir yıl Türkiye’de okudu, sonra başvurdu",
+      "text": "YKS’den sonra bir yıl bilgisayar mühendisliği okudu; o sırada başvurdu, ertesi yıl Johannes Kepler Üniversitesi’nde İngilizce yapay zekâya başladı.",
+      "end": false
+    },
+    {
+      "video": "OUCVBwqht_8",
+      "alt": "Öğrencimiz Ege, aynı salonda koltukta oturmuş belgelerini anlatıyor",
+      "kicker": "Süreçte",
+      "title": "Yeşil pasaportla geldi",
+      "text": "Banka hesabı ve sağlık sigortası gibi belgeleri hazırladı, vizeye oradaki belediye binasından başvurdu.",
+      "end": false
+    },
+    {
+      "video": "TVKTVBVVK1s",
+      "alt": "Öğrencimiz Batuhan, Avusturya’da camlı bir binanın önünde konuşuyor",
+      "kicker": "Şimdi",
+      "title": "En çok güvenliğe şaşırdı",
+      "text": "Batuhan bu kadar güvenli olmasını beklemiyordu; sistem düzenli. Bir de güneşin azlığından söz ediyor.",
+      "end": true
+    }
+  ],
+  "card": {
+    "quote": "Orada okurken de buraya başvurdum ve ertesi sene buraya geldim.",
+    "byline": "Ege"
+  },
+  "consent": {
+    "written": true,
+    "date": "2026-11-12",
+    "ref": "owner confirmation 2026-11-12: consent obtained by Campus Global"
+  },
+  "isSample": false
+}

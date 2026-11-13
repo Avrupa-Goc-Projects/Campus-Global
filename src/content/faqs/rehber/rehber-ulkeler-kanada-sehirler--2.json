@@ -1,0 +1,10 @@
+{
+  "q": "Kanada’da kaç eyalet var?",
+  "a": "Kanada’da 10 eyalet (province) ve 3 bölge (territory) var. Bölgeler Yukon, Kuzeybatı Toprakları ve Nunavut; bazı eyaletlerde başkent en büyük şehir değil, örneğin British Columbia’nın başkenti Victoria.",
+  "scope": [
+    "/rehber/ulkeler/kanada/sehirler/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

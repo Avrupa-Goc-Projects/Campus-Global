@@ -1,0 +1,10 @@
+{
+  "q": "Almanya öğrenci vizesi için sağlık sigortası gerekli mi?",
+  "a": "Evet. Alman temsilciliklerinin öğrenim vizesi kontrol listesinde yeterli sağlık sigortası kanıtı yer alıyor. Yasal sigorta ikamet ve kayıttan sonra geçerli olduğu için kayıttan önce giriş yapacaksan özel sigorta gerekiyor; seyahat sigortası uzun süreli kalışlarda kapsam dışı bırakılabiliyor.",
+  "scope": [
+    "/ulkeler/almanya/ogrenci-sigortasi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

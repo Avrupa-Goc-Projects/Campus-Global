@@ -1,0 +1,59 @@
+{
+  "campus": "elc-schools-chester",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ELC Schools, Course Dates and Prices 2027 (ELC Chester bölümü: General English, Examination Preparation, Study Year Programme, Accommodation fees ve Other fees; PDF sayfa 8-11)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 100 }],
+  "accommodation": [
+    { "type": "Aile yanı, yarım pansiyon (kahvaltı ve akşam yemeği), tek kişilik oda, ortak banyo", "perWeek": 195 },
+    { "type": "Aile yanı, yarım pansiyon, tek kişilik oda, özel banyo", "perWeek": 275 },
+    { "type": "Aile yanı, yarım pansiyon, çift kişilik oda, ortak banyo", "perWeek": 170 },
+    { "type": "Aile yanı, yarım pansiyon, çift kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 220 },
+    { "type": "Aile yanı, yalnızca kahvaltı, tek kişilik oda, ortak banyo", "perWeek": 150 },
+    { "type": "Aile yanı, yalnızca kahvaltı, tek kişilik oda, özel banyo", "perWeek": 220 },
+    { "type": "Aile yanı, yalnızca kahvaltı, çift kişilik oda, ortak banyo", "perWeek": 140 },
+    { "type": "Aile yanı, yalnızca kahvaltı, çift kişilik oda, özel banyo (kontenjan sınırlı)", "perWeek": 185 },
+    { "type": "Öğrenci rezidansı, 18 yaş ve üzeri, tek kişilik özel banyolu daire odası, ortak mutfak, kendi yemeğini yapma, en az 2 hafta", "perWeek": 250, "weeksMin": 2 },
+    { "type": "Öğrenci rezidansı, 18 yaş ve üzeri, tek kişilik özel banyolu daire odası, özel mutfak, kendi yemeğini yapma, en az 2 hafta", "perWeek": 290, "weeksMin": 2 },
+    { "type": "Öğrenci rezidansı, 18 yaş ve üzeri, çift kişilik özel banyolu daire odası, özel mutfak, kendi yemeğini yapma, en az 2 hafta", "perWeek": 170, "weeksMin": 2 }
+  ],
+  "courses": [
+    {
+      "course": "General English GE20 (haftada 20 ders, 15 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 290 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 280 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 275 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 265 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 260 }
+      ]
+    },
+    {
+      "course": "General English GE28 (haftada 28 ders, 21 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 380 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 370 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 350 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 335 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 320 }
+      ]
+    },
+    {
+      "course": "General English ve IELTS hazırlığı GEI28 (haftada 28 ders, 21 saat)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 4, "pricePerWeek": 380 },
+        { "weeksMin": 5, "weeksMax": 7, "pricePerWeek": 370 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 350 },
+        { "weeksMin": 12, "weeksMax": 19, "pricePerWeek": 335 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 320 }
+      ]
+    },
+    {
+      "course": "Study Year Programme SYP (haftada 28 ders, en az 24 hafta)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 33, "pricePerWeek": 300 },
+        { "weeksMin": 34, "weeksMax": 52, "pricePerWeek": 275 }
+      ]
+    }
+  ]
+}

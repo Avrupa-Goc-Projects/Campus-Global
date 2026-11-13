@@ -1,0 +1,20 @@
+{
+  "id": "concorde-international-canterbury",
+  "school": "concorde-international",
+  "country": "ingiltere",
+  "city": "canterbury",
+  "cityName": "Canterbury",
+  "address": "Hawks Lane, Canterbury, Kent, CT1 2NU, İngiltere",
+  "pricesUrl": "https://www.concorde-int.com/wp-content/uploads/2026/10/Adult-price-2027-v3.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır, pound cinsindendir. Okul listeyi “Year round adult courses, Canterbury, 03 January - 19 December 2027 (Sunday arrivals)” başlığıyla yayımlıyor: varış pazar günü, kurslar her pazartesi başlıyor; fiyat haftalık ders saatine (15, 21 ya da 25 saat) ve kalış süresine (1-4, 5-11, 12-23, 24 hafta ve üzeri) göre değişiyor. Okulun indirme sayfasında 2026 listesi de duruyor (4 Ocak - 18 Aralık 2026); ders ücretleri ve kayıt ücreti iki listede aynı, 2026 içinde başlayacak bir kurs için o liste geçerli.",
+    "Kayıt ücreti 98 GBP’dir, hesaplayıcının toplamına eklenir; okul bu ücretin tüm ders materyallerini kapsadığını ve iade edilmediğini yazıyor.",
+    "Sabah dersleri 09.00-10.30 ve 11.00-12.30 arasında haftada 15 saattir; öğleden sonra 13.45-15.15 dersi eklenince 21 saat, 15.30-16.30 dersi de eklenince 25 saat olur. Okul 2027 listesinde sınıfların en fazla 8-12 öğrenciden oluştuğunu (2026 listesinde 8-10) ve asgari yaşın 16 olduğunu yazıyor.",
+    "Okul resmî tatillerde (2027: 01/01, 26/03, 29/03, 03/05, 31/05 ve 30/08) ile Noel-Yılbaşı döneminde kapalıdır ve kapalı günler için ücret iadesi yapmaz. 21 hafta ve üzeri rezervasyonlarda Heathrow, Gatwick ve Stansted havalimanlarından Canterbury’ye varış transferi ücretsizdir.",
+    "Konaklama tabloya yalnızca tek tutar yazılan seçeneklerle girdi. Standart aile yanı (yarım pansiyon, tek kişilik oda) için okul 27 Haziran - 29 Ağustos 2027 arasında haftada 21 GBP, 19 Aralık 2027 - 2 Ocak 2028 arasında haftada 40 GBP ek ücret yazıyor; 16 ve 17 yaşındakiler için tam pansiyon ek ücreti haftada 25 GBP. Özel diyet (vegan, çölyak, glütensiz, helal ya da ciddi alerji) ek ücreti 31 GBP’dir. Şehir merkezindeki öğrenci yurdunda banyolu tek kişilik oda okulun listesinde “haftada 365 GBP’den” ve en az 2 hafta diye yazıldığı için tabloya alınmadı.",
+    "Öğleden sonra 10 saatlik English Language & Culture ve iş İngilizcesi dersleri ile Cambridge B2 First hazırlığı (tek tutar yazılıyor, kalış süresi sütunu yok), üniversiteye hazırlık (EAP, University Access), birebir dersler, şirketlere özel programlar, CELTA, yaz tatil kursları, genç ve aile programları tabloya alınmadı."
+  ]
+}

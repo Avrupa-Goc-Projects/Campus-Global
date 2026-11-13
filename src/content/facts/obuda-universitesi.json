@@ -1,0 +1,192 @@
+{
+  "topic": "obuda-universitesi",
+  "title": "Óbuda University: dönem ücretleri, başvuru ücreti, giriş sınavı, belgeler ve Stipendium Hungaricum",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (iade edilmez, her başvuruda ayrıca ödenir)",
+      "value": "150 euro başvuru ücreti",
+      "amount": 150,
+      "unit": "EUR",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Application fee: 150 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-cs-bsc",
+      "label": "BSc, Computer Science Engineering, AEA dışı öğrenci dönem ücreti",
+      "value": "3.200 euro (dönem başına, AEA dışı)",
+      "amount": 3200,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Computer Science Engineering | Cloud Service Technologies | 2,000 EUR | 3,200 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-electrical-bsc",
+      "label": "BSc, Electrical Engineering, AEA dışı öğrenci dönem ücreti",
+      "value": "3.000 euro (dönem başına, AEA dışı)",
+      "amount": 3000,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Electrical Engineering | Communication engineering | 2,000 EUR | 3,000 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-mechatronics-bsc",
+      "label": "BSc, Mechatronical Engineering, AEA dışı öğrenci dönem ücreti",
+      "value": "2.900 euro (dönem başına, AEA dışı)",
+      "amount": 2900,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Mechatronical Engineering | Intelligent Control Systems | 2,000 EUR | 2,900 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-business-bsc",
+      "label": "BSc, Business Administration and Management, AEA dışı öğrenci dönem ücreti",
+      "value": "2.900 euro (dönem başına, AEA dışı)",
+      "amount": 2900,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Business Administration and Management | Digital Manager | 2,000 EUR | 2,900 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-engmgmt-bsc",
+      "label": "BSc, Engineering Management, AEA dışı öğrenci dönem ücreti",
+      "value": "2.700 euro (dönem başına, AEA dışı)",
+      "amount": 2700,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Engineering Management | Projectmanagement | 2,000 EUR | 2,700 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-prep-bsc",
+      "label": "Hazırlık (Preparatory Undergraduate Program), AEA dışı öğrenci dönem ücreti",
+      "value": "3.000 euro (dönem başına, AEA dışı)",
+      "amount": 3000,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Preparatory Undergraduate Program | This program does not have specialisations | 1,900 EUR | 3,000 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-ai-msc",
+      "label": "MSc, Artificial Intelligence, AEA dışı öğrenci dönem ücreti",
+      "value": "3.600 euro (dönem başına, AEA dışı)",
+      "amount": 3600,
+      "unit": "EUR/semester",
+      "validFrom": "Sayfa \"Updated: 03.03.2026\" notuyla yayında; dönem başına, AEA dışı (Non-EEA) öğrenci",
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "Artificial Intelligence | Artificial Intelligence | 2,900 EUR | 3,600 EUR",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "refund-before-enrolment",
+      "label": "Kayıttan önce iade istenirse ödenen öğrenim ücretinden kesilen pay (vize reddi dahil)",
+      "value": "ödenen öğrenim ücretinden yüzde 15 kesinti",
+      "amount": 15,
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "a 15% Earnest money of the paid tuition fee will be deducted from the total sum",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "refund-after-enrolment",
+      "label": "Kayıttan sonra, akademik yılın ilk ayı içinde iade istenirse kesilen pay",
+      "value": "ödenen öğrenim ücretinden yüzde 20 kesinti",
+      "amount": 20,
+      "sourceName": "Óbuda University, Tuition fees",
+      "sourceUrl": "https://uni-obuda.hu/tuition-fees/",
+      "quote": "a 20% Earnest money of the paid tuition fee will be deducted",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-fall-2026",
+      "label": "Güz dönemi başvuru son günü (sayfada 2026 için yazan)",
+      "value": "Güz 2026 son başvuru günü 31 Mayıs 2026",
+      "validFrom": "2026 güz dönemi; bu tarih geçti",
+      "sourceName": "Óbuda University, How to apply",
+      "sourceUrl": "https://uni-obuda.hu/how-to-apply/",
+      "quote": "Application deadline: 31th May, 2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-bsc",
+      "label": "IELTS şartı, BSc (MSc için 6,0)",
+      "value": "IELTS 5,5 (lisans), 6,0 (master)",
+      "amount": 5.5,
+      "sourceName": "Óbuda University, Required documents",
+      "sourceUrl": "https://uni-obuda.hu/required-documents/",
+      "quote": "IELTS 5.5 6.0 7.0",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-bsc",
+      "label": "TOEFL iBT şartı, BSc ve MSc",
+      "value": "TOEFL iBT 72 (lisans ve master)",
+      "amount": 72,
+      "sourceName": "Óbuda University, Required documents",
+      "sourceUrl": "https://uni-obuda.hu/required-documents/",
+      "quote": "TOEFL IBT 72 72 95",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sh-call-2027-28",
+      "label": "2027/2028 akademik yılı Stipendium Hungaricum çağrısının yayımlanacağı ay",
+      "value": "2027/2028 akademik yılı çağrısı ve belgeleri SH sitesinde Kasım 2026’da yayımlanacak",
+      "sourceName": "Óbuda University, Stipendium Hungaricum",
+      "sourceUrl": "https://uni-obuda.hu/stipendium-hungaricum/",
+      "quote": "will be available on the scholarship programme’s website in November 2026",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-the-2027",
+      "label": "Toplam öğrenci sayısı (THE Dünya Sıralaması 2027 verisi)",
+      "value": "9.328 öğrenci",
+      "amount": 9328,
+      "validFrom": "THE Dünya Üniversiteleri Sıralaması 2027 verisi",
+      "sourceName": "Times Higher Education, Obuda University",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/obuda-university",
+      "quote": "Student total 9328 (1)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-share-the-2027",
+      "label": "Uluslararası öğrenci payı (THE Dünya Sıralaması 2027 verisi)",
+      "value": "yüzde 7",
+      "amount": 7,
+      "validFrom": "THE Dünya Üniversiteleri Sıralaması 2027 verisi",
+      "sourceName": "Times Higher Education, Obuda University",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/obuda-university",
+      "quote": "International student percentage 7% (1)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "701-800. grup",
+      "sourceName": "Times Higher Education, Obuda University",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/obuda-university",
+      "quote": "701–800 th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

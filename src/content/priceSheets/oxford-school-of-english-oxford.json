@@ -1,0 +1,64 @@
+{
+  "campus": "oxford-school-of-english-oxford",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Oxford School of English, Course Fees and Information 2027 (PDF sayfa 2-3: Courses, Accommodation, Other fees and notes)",
+  "extraFees": [{ "name": "Kayıt ücreti (enrolment fee)", "amount": 85 }],
+  "accommodation": [
+    { "type": "Aile yanı, çift kişilik oda, yarım pansiyon", "perWeek": 237 },
+    { "type": "Aile yanı, tek kişilik oda, yarım pansiyon", "perWeek": 257 },
+    { "type": "Aile yanı Executive, tek kişilik oda, yarım pansiyon", "perWeek": 315 },
+    { "type": "Üniversite yurdu, tek kişilik banyolu oda, ortak mutfak (yalnızca Temmuz-Ağustos)", "perWeek": 360 },
+    { "type": "OSE rezidansı, 2 yatak odalı apartman, banyolu, mutfaklı (self-catering)", "perWeek": 389 }
+  ],
+  "courses": [
+    {
+      "course": "General English, Morning 15 (haftada 15 saat, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 345 },
+        { "weeksMin": 5, "weeksMax": 8, "pricePerWeek": 327 },
+        { "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 312 },
+        { "weeksMin": 13, "weeksMax": 19, "pricePerWeek": 296 },
+        { "weeksMin": 20, "weeksMax": 27, "pricePerWeek": 278 },
+        { "weeksMin": 28, "weeksMax": 35, "pricePerWeek": 262 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 235 }
+      ]
+    },
+    {
+      "course": "General English, Afternoon 15 (haftada 15 saat, öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 224 },
+        { "weeksMin": 5, "weeksMax": 8, "pricePerWeek": 212 },
+        { "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 202 },
+        { "weeksMin": 13, "weeksMax": 19, "pricePerWeek": 190 },
+        { "weeksMin": 20, "weeksMax": 27, "pricePerWeek": 180 },
+        { "weeksMin": 28, "weeksMax": 35, "pricePerWeek": 169 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 150 }
+      ]
+    },
+    {
+      "course": "General English, Morning 20 (haftada 20 saat, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 411 },
+        { "weeksMin": 5, "weeksMax": 8, "pricePerWeek": 389 },
+        { "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 371 },
+        { "weeksMin": 13, "weeksMax": 19, "pricePerWeek": 351 },
+        { "weeksMin": 20, "weeksMax": 27, "pricePerWeek": 332 },
+        { "weeksMin": 28, "weeksMax": 35, "pricePerWeek": 311 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 280 }
+      ]
+    },
+    {
+      "course": "General English, Intensive 30 (haftada 30 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 516 },
+        { "weeksMin": 5, "weeksMax": 8, "pricePerWeek": 491 },
+        { "weeksMin": 9, "weeksMax": 12, "pricePerWeek": 466 },
+        { "weeksMin": 13, "weeksMax": 19, "pricePerWeek": 440 },
+        { "weeksMin": 20, "weeksMax": 27, "pricePerWeek": 415 },
+        { "weeksMin": 28, "weeksMax": 35, "pricePerWeek": 390 },
+        { "weeksMin": 36, "weeksMax": 52, "pricePerWeek": 353 }
+      ]
+    }
+  ]
+}

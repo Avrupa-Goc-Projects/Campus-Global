@@ -1,0 +1,10 @@
+{
+  "q": "İsveç çalışma izni için maaş şartı ne kadar?",
+  "a": "Migrationsverket’e göre 1 Haziran 2026’dan beri maaşın medyan maaşın en az yüzde 90’ı olması gerekiyor; kontrol günü bu aylık 34.470 kron ediyordu. Bu bir göç kuralı, asgari ücret değil.",
+  "scope": [
+    "/ulkeler/isvec/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "TOLC sınavı hangi dilde yapılıyor?",
+  "a": "TOLC İtalyanca yürütülen bölümler için düzenleniyor; TOLC-I örneğinde olduğu gibi ayrıca bir İngilizce bölümü de içerebiliyor. İngilizce yürütülen programlar için kullanılan CEnT-S ise tamamen İngilizcedir; okuma bölümündeki metinler B2 düzeyindedir.",
+  "scope": [
+    "/sinavlar/tolc-cent-s/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

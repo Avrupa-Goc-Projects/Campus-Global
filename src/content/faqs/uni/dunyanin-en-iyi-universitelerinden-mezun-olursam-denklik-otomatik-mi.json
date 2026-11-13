@@ -1,0 +1,10 @@
+{
+  "q": "Dünyanın en iyi üniversitelerinden mezun olursam denklik otomatik mi?",
+  "a": "Otomatik demek doğru olmaz. YÖK’ün kuralına göre öğrenime başladığın yıl en az üç kabul edilen sıralamada ilk dört yüzlük dilimde yer alan kurumların diplomalarına, Türk sisteminde eşdeğer bir program varsa, doğrudan denklik işlemi yapılıyor. Tıp, diş hekimliği, eczacılık ve hukukta ayrı eşikler var; güncel metin YÖK’te.",
+  "scope": [
+    "/universite/dunya-universite-siralamasi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

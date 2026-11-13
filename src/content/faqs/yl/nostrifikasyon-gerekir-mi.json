@@ -1,0 +1,10 @@
+{
+  "q": "Nostrifikasyon gerekir mi?",
+  "a": "Bazı kurumlar diploma denkliği veya nostrifikasyon isteyebilir. Gerekiyorsa belge çevirisi ve resmî işlem süresi başvuru takvimine eklenmelidir.",
+  "scope": [
+    "/yuksek-lisans/cekya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

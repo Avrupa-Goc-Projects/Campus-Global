@@ -1,0 +1,10 @@
+{
+  "q": "Sıralamada üst sıradaki üniversiteye girmek zor mu?",
+  "a": "Sıralama kabul zorluğunu doğrudan göstermez. Zorluğu programın kontenjanı, not ve dil şartları belirler. Hedef programın resmî sayfasındaki şartları kontrol et ve yedek seçenekler belirle.",
+  "scope": [
+    "/universite/almanya/en-iyi-universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

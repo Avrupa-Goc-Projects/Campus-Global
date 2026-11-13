@@ -1,0 +1,10 @@
+{
+  "q": "Budapeşte’deki üniversiteler için ücret ne kadar?",
+  "a": "Okula ve programa göre değişir. BME’nin 2026/27 sayfasına göre AB dışı vatandaşların lisans ücreti çoğunlukla yarıyıl başına 3.200 ile 3.500 euro. Diğer okulların ücretini kendi sayfalarından kontrol et.",
+  "scope": [
+    "/universite/macaristan/budapeste/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

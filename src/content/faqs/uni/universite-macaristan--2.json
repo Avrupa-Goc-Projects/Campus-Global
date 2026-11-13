@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan’da üniversite okumak için YKS gerekir mi?",
+  "a": "Debrecen Üniversitesi’nin resmî belge listesinde YKS sonucu yer almıyor. Yine de bu, tüm Macaristan üniversiteleri için genel kural değildir; her üniversite ve program kendi koşullarını yazar, bu yüzden hedef programın sayfasını kontrol etmek gerekir.",
+  "scope": [
+    "/universite/macaristan/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

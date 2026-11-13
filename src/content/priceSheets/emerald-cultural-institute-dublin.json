@@ -1,0 +1,66 @@
+{
+  "campus": "emerald-cultural-institute-dublin",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Emerald Cultural Institute, Price List 2027 (Integrated English kursları, Accommodation ve “do NOT include” fee tablosu)",
+  "extraFees": [{ "name": "Kurs kayıt ücreti", "amount": 100 }],
+  "notIncluded": [
+    "Ders kitabı (fiyata dahil değil): 55 EUR",
+    "Konaklama yerleştirme ücreti (konaklama alırsan): kişi başı 100 EUR",
+    "Banka ücreti (AB dışındaki banka hesabından ödemede): 35 EUR"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 300 },
+    { "type": "Aile yanı, iki kişilik oda paylaşımı, yarım pansiyon (müsaitliğe bağlı)", "perWeek": 275 }
+  ],
+  "courses": [
+    {
+      "course": "Integrated English, GEN1 (haftada 20 ders, grup)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 390 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 365 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 340 }
+      ]
+    },
+    {
+      "course": "Integrated English Plus Individual Tuition, GEN2 (20 grup dersi ve 5 birebir ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 810 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 775 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 750 }
+      ]
+    },
+    {
+      "course": "Integrated English Plus Speaking Skills, GEN4 (haftada 26 grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 485 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 455 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 430 }
+      ]
+    },
+    {
+      "course": "Cambridge Preparation FCE ve CAE, GEN5A (haftada 20 grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 390 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 365 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 340 }
+      ]
+    },
+    {
+      "course": "IELTS Preparation, GEN5B (haftada 20 grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 390 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 365 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 340 }
+      ]
+    },
+    {
+      "course": "Integrated English Plus Examination, Business ve EAP, GEN6, GEN7, GEN8 (haftada 26 grup dersi)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 4, "pricePerWeek": 485 },
+        { "weeksMin": 5, "weeksMax": 11, "pricePerWeek": 455 },
+        { "weeksMin": 12, "weeksMax": 24, "pricePerWeek": 430 }
+      ]
+    }
+  ]
+}

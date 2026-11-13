@@ -1,0 +1,57 @@
+---
+// Consent banner (plan 11.6, open question Q11: copy and look need user approval; the mock has none).
+// Bottom card in the WhatsApp sheet style (same .sheet-card look), equal-weight "Kabul et" and
+// "Reddet". Hidden until consent.ts finds no stored choice, so without JS it never shows and no
+// analytics load. The root also anchors the always-on modules (attribution, consent).
+import Icon from '@/components/ui/Icon.astro';
+import { href } from '@/lib/urls';
+
+const policyHref = href('/cerez-politikasi/');
+---
+<div class="cg-consent" id="cg-consent" hidden role="region" aria-labelledby="cg-consent-title" data-cg="attribution consent">
+  <div class="sheet-card cg-consent-card">
+    <div class="flex items-start gap-3">
+      <span class="poll-ico"><Icon name="shield-check" /></span>
+      <div>
+        <p id="cg-consent-title" class="h3">Çerez tercihin</p>
+        <p class="mt-1 text-[0.95rem] text-ink-700">
+          Siteyi geliştirmek için ölçüm çerezleri kullanmak istiyoruz. Sen seçmeden hiçbiri çalışmaz.
+          <a class="link" href={policyHref}>Çerez politikası</a>
+        </p>
+      </div>
+    </div>
+    <div class="cg-consent-actions">
+      <button type="button" class="btn btn-soft" data-consent="deny">Reddet</button>
+      <button type="button" class="btn btn-soft" data-consent="grant">Kabul et</button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .cg-consent {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 96;
+    display: flex;
+    justify-content: center;
+    padding: 0 0.75rem calc(0.75rem + env(safe-area-inset-bottom));
+    pointer-events: none;
+  }
+  .cg-consent[hidden] { display: none; }
+  .cg-consent-card {
+    pointer-events: auto;
+    max-width: 460px;
+    border-radius: 24px;
+    padding-bottom: 1.25rem;
+    box-shadow: var(--shadow-sticker), 0 0 0 1px var(--color-ink-100);
+  }
+  .cg-consent-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+    margin-top: 1rem;
+  }
+  @media (min-width: 1024px) {
+    .cg-consent { justify-content: flex-start; padding-left: 1.25rem; }
+  }
+</style>

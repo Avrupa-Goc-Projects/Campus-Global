@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da İngilizce programların giriş testi de İngilizce mi?",
+  "a": "Bazı testler İngilizce: CISIA’nın CEnT-S testi İngilizce yapılıyor ve Politecnico di Milano bunu alternatif olarak kabul ediyor. Torino’nun TIL-I ve TIL-A testleri İtalyanca ya da İngilizce seçilebiliyor. Her üniversite kendi çağrısında belirler.",
+  "scope": [
+    "/universite/italya/ingilizce-programlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

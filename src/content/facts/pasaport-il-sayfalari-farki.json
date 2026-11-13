@@ -1,0 +1,30 @@
+{
+  "topic": "pasaport-il-sayfalari-farki",
+  "title": "NVİ il sayfalarında ulusal tablodan ayrılan satırlar",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "edirne-10-yil-harc",
+      "label": "Edirne il sayfası: “10 Yıl” satırı, harç",
+      "value": "13.410,40 TL",
+      "amount": 13410.4,
+      "unit": "TRY",
+      "validFrom": "01.01.2026 (sayfa tarihi)",
+      "sourceName": "NVİ, Edirne İl Nüfus ve Vatandaşlık Müdürlüğü, 2026 Yılı Harç ve Hizmet Bedelleri (sütunlar: Süre, Harç Bedeli, Defter Bedeli, Toplam)",
+      "sourceUrl": "https://nvi.gov.tr/edirne/2026-yili-harc-ve-hizmet-bedelleri",
+      "quote": "10 Yıl 13.410,40 TL 1.351,00 TL 14.761,40 TL",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "zonguldak-6-ay-harc",
+      "label": "Zonguldak il sayfası: 6 aylık satır, harç (toplamla tutmuyor)",
+      "value": "2.860,50 TL",
+      "amount": 2860.5,
+      "unit": "TRY",
+      "sourceName": "NVİ, Zonguldak İl Nüfus ve Vatandaşlık Müdürlüğü, Harç ve Hizmet Bedelleri (sütunlar: Süre, Harç Bedeli, Defter Bedeli, Toplam)",
+      "sourceUrl": "https://nvi.gov.tr/zonguldak/harc-ve-hizmet-bedelleri",
+      "quote": "6 Ay 2.860,50TL 1.351,00 TL 4.157,50 TL",
+      "checked": "2026-11-10"
+    }
+  ]
+}

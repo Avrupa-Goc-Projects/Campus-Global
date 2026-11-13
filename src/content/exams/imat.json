@@ -1,0 +1,10 @@
+{
+  "slug": "imat",
+  "name": "IMAT (International Medical Admissions Test)",
+  "officialUrl": "https://www.universitaly.it/",
+  "cgOffersCourse": null,
+  "cgOffersMock": null,
+  "relatedLines": [
+    "uni"
+  ]
+}

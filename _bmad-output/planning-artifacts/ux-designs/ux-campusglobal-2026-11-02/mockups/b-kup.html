@@ -1,0 +1,1463 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yurtdışı eğitim danışmanlığı | Campus Global (Yön B · Küp)</title>
+<meta name="description" content="Dil okulu, üniversite ve yüksek lisans için okul seçimi, başvuru, vize ve varış: Campus Global ile tek ekip, yazılı plan. İlk görüşme ücretsiz.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7/css/flag-icons.min.css">
+<style>
+/*
+  Campus Global homepage mock. Direction B "Küp" (cube brand system), 2026-11-02.
+
+  Colors (every hex value used in this file)
+    Ink      950 #041A24  900 #063242  800 #2F4C59  700 #416372  600 #547B8B  500 #6C94A4
+             400 #97C0D1  300 #ABCEDC  200 #C8DFE8  100 #E4EFF3   50 #F3F8FA
+    Teal     400 #03D6BA (logo facet, glow, fills with ink text)   500 #00A29B (logo facet)
+             700 #006D65 (teal text on white, 6.22)   800 #00534E   300 #69DFCD   200 #A6EBDD
+             100 #D7F4ED    50 #ECFAF7
+    Red      400 #FF4A33 (logo facet)   500 #F61E00 (logo facet)   600 #D71900 (CTA, white text 5.21)
+             700 #AF1200 (CTA hover, error text)    50 #FFF4F2 (error field fill)
+    Amber    300 #FFB703 (stars and the dashed outline of [veri: ...] placeholders, nothing else)
+    Charcoal #434041 (logo dot, ribbon)    White #FFFFFF
+
+  Fonts (Google Fonts, latin-ext subset checked for Turkish)
+    Plus Jakarta Sans 400-800: display (800) and body/UI. Geometric roots, close to the wordmark.
+
+  Geometry
+    Every facet is measured from the logo cube (campus-global-logo.png): the hexagon's half-width is
+    0.923 x its half-height, so every diagonal on the page uses rise/run 0.5418 (about 28.5 degrees).
+    Containers miss their upper-right corner like the logo does; the logo dot marks what is "yours".
+*/
+@layer theme, base, components, utilities;
+
+@layer theme {
+  :root {
+    --color-ink-50: #F3F8FA; --color-ink-100: #E4EFF3; --color-ink-200: #C8DFE8; --color-ink-300: #ABCEDC;
+    --color-ink-400: #97C0D1; --color-ink-500: #6C94A4; --color-ink-600: #547B8B; --color-ink-700: #416372;
+    --color-ink-800: #2F4C59; --color-ink-900: #063242; --color-ink-950: #041A24;
+    --color-teal-50: #ECFAF7; --color-teal-100: #D7F4ED; --color-teal-200: #A6EBDD; --color-teal-300: #69DFCD;
+    --color-teal-400: #03D6BA; --color-teal-500: #00A29B; --color-teal-700: #006D65; --color-teal-800: #00534E;
+    --color-red-50: #FFF4F2; --color-red-400: #FF4A33; --color-red-500: #F61E00; --color-red-600: #D71900;
+    --color-red-700: #AF1200;
+    --color-amber-300: #FFB703;
+    --color-charcoal: #434041;
+    --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --header-h: 72px;
+  }
+}
+
+@layer components {
+  /* ---------- Base ---------- */
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: #FFFFFF; color: var(--color-ink-950);
+    font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.6;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  [hidden] { display: none !important; }
+  /* Small reset so the mock holds even before Tailwind's preflight arrives */
+  *, *::before, *::after { box-sizing: border-box; }
+  h1, h2, h3, h4, p, figure, blockquote, ul, ol { margin: 0; padding: 0; }
+  ul, ol { list-style: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; }
+  img, svg { display: block; max-width: 100%; }
+  section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
+  ::selection { background: var(--color-teal-400); color: var(--color-ink-950); }
+  :focus-visible { outline: 3px solid var(--focus, var(--color-teal-700)); outline-offset: 3px; }
+  .on-dark { --focus: var(--color-teal-400); }
+
+  .wrap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 16px; }
+  @media (min-width: 640px) { .wrap { padding-inline: 28px; } }
+  @media (min-width: 1024px) { .wrap { padding-inline: 40px; } }
+
+  .visually-hidden {
+    position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+  .skip {
+    position: absolute; left: 12px; top: -80px; z-index: 100; padding: 10px 14px;
+    background: var(--color-ink-950); color: #FFFFFF; font-weight: 600; text-decoration: none;
+  }
+  .skip:focus { top: 12px; }
+  .ico { width: 1.15em; height: 1.15em; flex: none; }
+
+  /* ---------- Type ---------- */
+  .h2 {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(2rem, 1.35rem + 2.1vw, 3.25rem); line-height: 1.06; letter-spacing: -0.032em;
+    text-wrap: balance;
+  }
+  /* Single-column grids use minmax(0, 1fr) so no child can push a track past its container */
+  .section-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; max-width: 46rem; }
+  .section-head p { max-width: 40rem; color: var(--color-ink-700); font-size: 1.125rem; line-height: 1.6; }
+  .on-dark .section-head p { color: var(--color-ink-300); }
+
+  /* ---------- [veri: ...] placeholder: never mistaken for real data ---------- */
+  .veri {
+    display: inline-block; padding: .08em .45em; vertical-align: baseline;
+    font-family: var(--font-sans); font-weight: 600; font-size: .9em; line-height: 1.35; letter-spacing: 0;
+    color: inherit; background: rgba(255, 183, 3, .12);
+    border: 1.5px dashed var(--color-amber-300); border-radius: 4px; white-space: normal; max-width: 100%;
+  }
+  .veri--block { display: block; padding: .55em .75em; white-space: normal; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    --bx: 16px; --by: 9px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 52px; padding: 0 24px;
+    font-family: var(--font-sans); font-weight: 600; font-size: 1rem; line-height: 1.2;
+    text-decoration: none; white-space: nowrap; cursor: pointer;
+    border: 1.5px solid transparent; border-radius: 4px;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+  }
+  .btn .ico { width: 18px; height: 18px; }
+  .btn--primary { background: var(--color-red-600); color: #FFFFFF; }
+  .btn--primary:hover { background: var(--color-red-700); }
+  .btn--ghost { background: transparent; color: #FFFFFF; border-color: rgba(3, 214, 186, .7); }
+  .btn--ghost:hover { background: rgba(3, 214, 186, .12); border-color: var(--color-teal-400); }
+  .btn--lg { --bx: 20px; --by: 11px; min-height: 58px; padding: 0 30px; font-size: 1.0625rem; }
+  .btn--sm { --bx: 12px; --by: 6.5px; min-height: 44px; padding: 0 18px; font-size: .9375rem; }
+  .btn--block { width: 100%; }
+
+  /* Logo dot in a cut corner. Offsets put it on the incircle of the cut triangle. */
+  .corner-dot {
+    position: absolute; top: var(--dot-o, 5.2px); right: var(--dot-o, 5.2px);
+    width: var(--dot, 12px); height: var(--dot, 12px); border-radius: 50%;
+    background: var(--color-charcoal); pointer-events: none;
+  }
+
+  /* ---------- Facet edges: logo-slope teeth between dark and white bands ---------- */
+  .edge-top, .edge-bottom { position: relative; }
+  .edge-top::before, .edge-bottom::after {
+    content: ""; position: absolute; left: 0; right: 0; z-index: 1; pointer-events: none;
+    height: var(--edge-h, 13px);
+    background-repeat: repeat-x; background-position: 50% 0;
+    background-size: var(--edge-w, 48px) var(--edge-h, 13px);
+  }
+  .edge-top::before {
+    top: -1px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 13' preserveAspectRatio='none'%3E%3Cpath d='M0 0H48L24 13Z' fill='%23fff'/%3E%3C/svg%3E");
+  }
+  .edge-bottom::after {
+    bottom: -1px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 13' preserveAspectRatio='none'%3E%3Cpath d='M0 13L24 0L48 13Z' fill='%23fff'/%3E%3C/svg%3E");
+  }
+  .edge-lg { --edge-w: 96px; --edge-h: 26px; }
+
+  /* ---------- Review ribbon (not part of the site) ---------- */
+  .ribbon { background: var(--color-charcoal); color: #FFFFFF; font-size: .8125rem; line-height: 1.45; }
+  .ribbon__row { display: flex; align-items: center; gap: 12px; padding-block: 7px; }
+  .ribbon__text { flex: 1; }
+  .ribbon__text strong { color: var(--color-teal-300); font-weight: 700; }
+  .ribbon__close {
+    flex: none; display: grid; place-items: center; width: 32px; height: 32px;
+    color: #FFFFFF; border-radius: 4px; cursor: pointer;
+  }
+  .ribbon__close:hover { background: rgba(255, 255, 255, .12); }
+
+  /* ---------- Top bar ---------- */
+  .topbar { background: var(--color-ink-950); color: var(--color-ink-200); font-size: .8125rem; line-height: 1.3; }
+  .topbar__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 20px; min-height: 36px; padding-block: 6px; }
+  .topbar__group { display: flex; align-items: center; gap: 20px; }
+  .topbar__item { display: inline-flex; align-items: center; gap: 7px; color: inherit; text-decoration: none; white-space: nowrap; }
+  .topbar__item .ico { width: 15px; height: 15px; color: var(--color-teal-400); }
+  a.topbar__item:hover { color: #FFFFFF; }
+  .topbar__wide, .topbar__wider { display: none; }
+  @media (min-width: 900px) { .topbar__wide { display: inline-flex; } }
+  @media (min-width: 1100px) { .topbar__wider { display: inline-flex; } }
+  @media (max-width: 400px) { .topbar { font-size: .75rem; } }
+  .topbar__xs { display: none; }
+  @media (min-width: 420px) { .topbar__xs { display: inline; } }
+
+  /* ---------- Header ---------- */
+  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--color-ink-100); }
+  @supports (backdrop-filter: blur(8px)) {
+    .site-header { background: rgba(255, 255, 255, .9); backdrop-filter: blur(10px) saturate(1.4); }
+  }
+  .header-row { display: flex; align-items: center; gap: 24px; height: var(--header-h); }
+  .brand { flex: none; display: block; }
+  .brand img { display: block; width: auto; height: 40px; }
+  @media (max-width: 639px) { :root { --header-h: 64px; } .brand img { height: 36px; } }
+  .site-nav { display: none; }
+  .header-actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+  .header-cta { display: none; }
+  @media (min-width: 640px) { .header-cta { display: inline-flex; } }
+  .menu-toggle {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px;
+    font-weight: 600; font-size: .9375rem; color: var(--color-ink-950); background: #FFFFFF;
+    border: 1.5px solid var(--color-ink-200); border-radius: 4px; cursor: pointer;
+  }
+  .menu-toggle .icon-close { display: none; }
+  .menu-toggle[aria-expanded="true"] .icon-open { display: none; }
+  .menu-toggle[aria-expanded="true"] .icon-close { display: block; }
+  .nav-link {
+    display: inline-flex; align-items: center; gap: 4px; padding: 6px 0;
+    font-weight: 600; font-size: .9375rem; color: var(--color-ink-900); white-space: nowrap;
+    text-decoration: none; background: none; border-bottom: 2px solid transparent; cursor: pointer;
+  }
+  .nav-link:hover { color: var(--color-teal-700); border-bottom-color: var(--color-teal-400); }
+  .nav-more { position: relative; }
+  .nav-more__btn .ico { width: 16px; height: 16px; transition: transform .2s ease; }
+  .nav-more__btn[aria-expanded="true"] .ico { transform: rotate(180deg); }
+  .nav-more__panel {
+    --bx: 28px; --by: 15px;
+    position: absolute; top: calc(100% + 14px); right: -12px; z-index: 5; min-width: 310px;
+    display: grid; gap: 2px; padding: 10px; background: #FFFFFF;
+    border: 1px solid var(--color-ink-100); border-radius: 4px;
+    box-shadow: 0 28px 50px -28px rgba(4, 26, 36, .4);
+  }
+  .nav-more__panel a { display: grid; gap: 2px; padding: 10px 12px; color: var(--color-ink-950); font-weight: 600; font-size: .9375rem; text-decoration: none; border-radius: 3px; }
+  .nav-more__panel a small { color: var(--color-ink-600); font-weight: 400; font-size: .8125rem; }
+  .nav-more__panel a:hover { background: var(--color-teal-50); }
+  .mobile-menu { max-height: calc(100dvh - var(--header-h)); overflow-y: auto; background: #FFFFFF; border-top: 1px solid var(--color-ink-100); }
+  .mobile-menu__inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 16px 24px; }
+  .mobile-menu__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+  .mobile-menu__list a { display: block; padding: 11px 0; color: var(--color-ink-950); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--color-ink-100); }
+  .mobile-menu__phone { display: inline-flex; align-items: center; gap: 8px; color: var(--color-ink-900); font-weight: 600; text-decoration: none; }
+  @media (min-width: 1240px) {
+    .site-nav { display: flex; align-items: center; gap: 22px; margin-left: 8px; }
+    .menu-toggle { display: none; }
+    .mobile-menu { display: none !important; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; overflow: hidden; color: #FFFFFF;
+    background: radial-gradient(56% 70% at 80% 46%, rgba(3, 214, 186, .10), transparent 70%), var(--color-ink-950);
+    padding-block: 36px 92px;
+  }
+  @media (min-width: 1024px) { .hero { padding-block: 60px 124px; } }
+  .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; align-items: center; }
+  @media (min-width: 1024px) { .hero__grid { grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 48px; } }
+  .hero__title {
+    max-width: 7.6em;
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(2.6rem, 1.25rem + 4.1vw, 5rem); line-height: 1.03; letter-spacing: -0.037em;
+  }
+  .hero__lede { max-width: 34rem; margin-top: 22px; color: var(--color-ink-200); font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem); line-height: 1.6; }
+  .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  @media (max-width: 639px) { .hero__actions .btn { flex: 1 1 100%; } }
+  .trust { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-top: 22px; color: var(--color-ink-200); font-size: .9375rem; }
+  .trust__item { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .trust__item > .ico { width: 18px; height: 18px; color: var(--color-teal-400); }
+  .stars { display: inline-flex; gap: 2px; color: var(--color-amber-300); }
+  .stars .ico { width: 16px; height: 16px; fill: currentColor; stroke: none; }
+  .hero__visual { position: relative; justify-self: center; width: min(100%, 340px); }
+  @media (min-width: 640px) { .hero__visual { width: min(100%, 440px); } }
+  @media (min-width: 1024px) { .hero__visual { width: min(100%, 560px); justify-self: end; } }
+  .hero-mark { display: block; width: 100%; height: auto; overflow: visible; }
+
+  /* One orchestrated moment: the mark assembles on load, the dot lands last. */
+  .hm-piece { transform-box: fill-box; transform-origin: 50% 50%; }
+  .hm-dot { transform-box: fill-box; transform-origin: 50% 50%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .hm-piece { animation: hm-in .95s cubic-bezier(.16, .84, .24, 1) both; animation-delay: var(--d, 0s); }
+    .hm-dot { animation: hm-dot .8s cubic-bezier(.34, 1.56, .64, 1) .95s both; }
+  }
+  @keyframes hm-in {
+    from { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)) scale(var(--sc, 1)); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes hm-dot {
+    from { opacity: 0; transform: translateY(-90px); }
+    55% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* ---------- Generic sections ---------- */
+  .section { padding-block: clamp(64px, 5vw + 40px, 112px); }
+  .section--dark { background: var(--color-ink-900); color: #FFFFFF; }
+
+  /* ---------- Segment and filter chips ---------- */
+  .seg { display: flex; gap: 8px; margin: 28px -16px 0; padding: 2px 16px 6px; overflow-x: auto; scrollbar-width: none; }
+  .seg::-webkit-scrollbar { display: none; }
+  @media (min-width: 640px) { .seg { flex-wrap: wrap; margin-inline: 0; padding-inline: 0; overflow: visible; } }
+  .seg__btn {
+    --bx: 12px; --by: 6.5px;
+    flex: none; min-height: 42px; padding: 0 16px; cursor: pointer;
+    font-family: var(--font-sans); font-weight: 600; font-size: .9375rem; line-height: 1;
+    color: var(--color-ink-900); background: #FFFFFF;
+    border: 1.5px solid var(--color-ink-200); border-radius: 4px;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+  }
+  .seg__btn:hover { border-color: var(--color-ink-500); }
+  .seg__btn[aria-pressed="true"] { color: #FFFFFF; background: var(--color-ink-950); border-color: var(--color-ink-950); }
+  .on-dark .seg__btn { color: #FFFFFF; background: transparent; border-color: rgba(255, 255, 255, .24); }
+  .on-dark .seg__btn:hover { border-color: rgba(255, 255, 255, .55); }
+  .on-dark .seg__btn[aria-pressed="true"] { color: var(--color-ink-950); background: var(--color-teal-400); border-color: var(--color-teal-400); }
+  .seg-status { min-height: 1.4em; margin-top: 10px; color: var(--color-ink-600); font-size: .875rem; }
+  .on-dark .seg-status { color: var(--color-ink-300); }
+
+  /* ---------- Program lanes: three cube faces, one per family ---------- */
+  .families { display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; margin-top: 26px; }
+  @media (min-width: 1024px) { .families { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+  .family { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-content: start; }
+  .family__head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1.5px solid var(--color-ink-950); }
+  .family__glyph { flex: none; width: 26px; height: 28px; }
+  .family__glyph .face-off { fill: none; stroke: var(--color-ink-300); stroke-width: 1.2; stroke-linejoin: round; }
+  .family__name { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; line-height: 1.15; letter-spacing: -0.015em; }
+  .family__count { margin-left: auto; color: var(--color-ink-600); font-size: .875rem; }
+  .family__list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 640px) and (max-width: 1023px) { .family__list { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } }
+
+  .lane {
+    --bx: 56px; --by: 30px;
+    position: relative; display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 16px;
+    background: var(--color-ink-50); border: 1.5px solid transparent; border-radius: 4px;
+    transition: background-color .2s ease, border-color .2s ease, opacity .25s ease;
+  }
+  .lane:hover { background: var(--color-teal-50); }
+  .lane__dot { opacity: 0; transform: translate(12px, -16px) scale(.3); transition: transform .38s cubic-bezier(.34, 1.56, .64, 1), opacity .2s ease; }
+  .lane:hover .lane__dot, .lane:focus-within .lane__dot, .lane.is-match .lane__dot { opacity: 1; transform: none; }
+  .lane__top { display: flex; align-items: center; gap: 12px; }
+  .hexbadge {
+    flex: none; display: grid; place-items: center; width: 40px; height: 43px;
+    color: var(--color-teal-800); background: var(--color-teal-100);
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    transition: background-color .2s ease, color .2s ease;
+  }
+  .hexbadge .ico { width: 20px; height: 20px; }
+  .lane__match { display: none; padding: 3px 8px; color: var(--color-ink-950); background: var(--color-teal-400); font-size: .75rem; font-weight: 700; border-radius: 3px; }
+  .lane__title { font-family: var(--font-display); font-weight: 700; font-size: 1.3125rem; line-height: 1.15; letter-spacing: -0.015em; }
+  .lane__text { color: var(--color-ink-700); font-size: .975rem; line-height: 1.55; }
+  .lane__meta { display: flex; align-items: center; gap: 8px; color: var(--color-ink-600); font-size: .875rem; line-height: 1.4; }
+  .lane__meta .ico { width: 16px; height: 16px; }
+  .lane__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--color-ink-100); }
+  .lane__link { padding: 8px 0; color: var(--color-ink-950); font-weight: 600; font-size: .9375rem; text-decoration: underline; text-decoration-color: var(--color-ink-300); text-underline-offset: 4px; }
+  .lane__link:hover { text-decoration-color: currentColor; }
+  .lane__cta { padding: 8px 0; color: var(--color-teal-700); background: none; font-family: var(--font-sans); font-weight: 600; font-size: .9375rem; line-height: 1.2; cursor: pointer; }
+  .lane__cta:hover { color: var(--color-teal-800); text-decoration: underline; text-underline-offset: 4px; }
+  .families.is-filtered .lane:not(.is-match) { opacity: .45; }
+  .families.is-filtered .lane.is-match { order: -1; background: #FFFFFF; border-color: var(--color-teal-500); }
+  .lane.is-match .lane__match { display: inline-flex; }
+  .lane.is-match .hexbadge { color: var(--color-ink-950); background: var(--color-teal-400); }
+  @media (max-width: 639px) {
+    .lane { padding: 16px 16px 10px; gap: 8px; }
+    .lane__text { display: none; }
+  }
+
+  /* ---------- Steps: the logo assembles one piece per step ---------- */
+  .steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; margin-top: 40px; }
+  @media (min-width: 1024px) { .steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; margin-top: 52px; } }
+  .step { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 18px; align-items: start; }
+  @media (min-width: 1024px) { .step { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+  .stage { grid-row: span 4; width: 64px; height: auto; overflow: visible; }
+  @media (min-width: 1024px) { .stage { grid-row: auto; width: 92px; margin-bottom: 8px; } }
+  .stage .slots * { fill: none; stroke: rgba(255, 255, 255, .26); stroke-width: 4.5; stroke-dasharray: 11 9; }
+  .stage .p1 { fill: var(--color-teal-400); }
+  .stage .p2 { fill: var(--color-teal-500); }
+  .stage .p3 { fill: var(--color-red-500); }
+  .stage .p4 { fill: var(--color-red-400); }
+  .stage .pd { fill: #FFFFFF; }
+  .stage .pc { transform-box: fill-box; transform-origin: 50% 50%; }
+  .stage--done { filter: drop-shadow(0 0 16px rgba(3, 214, 186, .35)); }
+  .stage .is-new { transition: opacity .55s ease, transform .75s cubic-bezier(.16, .84, .24, 1); transition-delay: calc(var(--i, 0) * 200ms + 120ms); }
+  .js .steps:not(.is-in) .is-new { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)); }
+  .step__num { color: var(--color-teal-300); font-size: .8125rem; font-weight: 600; }
+  .step__title { font-family: var(--font-display); font-weight: 700; font-size: 1.3125rem; line-height: 1.15; letter-spacing: -0.015em; }
+  .step__text { color: var(--color-ink-300); font-size: .975rem; line-height: 1.55; }
+  .step__out {
+    justify-self: start; display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; padding: 6px 10px;
+    color: var(--color-teal-200); background: rgba(3, 214, 186, .10); font-size: .8125rem; font-weight: 600; line-height: 1.3; border-radius: 3px;
+  }
+  .step__out .ico { width: 15px; height: 15px; color: var(--color-teal-400); }
+  .assure { display: flex; align-items: flex-start; gap: 14px; max-width: 56rem; margin-top: 48px; padding-top: 24px; color: var(--color-ink-200); border-top: 1px solid rgba(255, 255, 255, .12); }
+  .assure .ico { width: 26px; height: 26px; margin-top: 1px; color: var(--color-teal-400); }
+  .assure strong { color: #FFFFFF; }
+
+  /* ---------- Proof ---------- */
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 36px; border-block: 1.5px solid var(--color-ink-950); }
+  .stat { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 8px; min-width: 0; padding: 18px 10px 16px; border-left: 1px solid var(--color-ink-100); }
+  .stat > * { min-width: 0; }
+  .stat:first-child { padding-left: 0; border-left: 0; }
+  @media (min-width: 1024px) { .stat { padding: 28px 28px 26px; } }
+  .stat__value {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 1rem + 2.2vw, 3rem); line-height: 1; letter-spacing: -0.03em;
+  }
+  .stat__value .veri { font-size: clamp(.75rem, .6rem + .5vw, 1.0625rem); }
+  .stat__label { color: var(--color-ink-700); font-size: .875rem; line-height: 1.45; }
+  @media (min-width: 1024px) { .stat__label { font-size: 1rem; } }
+  .icef-note { display: flex; align-items: flex-start; gap: 10px; margin-top: 14px; color: var(--color-ink-700); font-size: .9375rem; line-height: 1.5; }
+  .icef-note .ico { width: 18px; height: 18px; margin-top: 2px; color: var(--color-teal-700); }
+  .icef-note > span { min-width: 0; }
+  .stat .stars .ico { width: clamp(12px, 1vw + 8px, 20px); height: clamp(12px, 1vw + 8px, 20px); }
+
+  .proof-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 40px; }
+  .proof-grid > * { min-width: 0; }
+  @media (min-width: 1024px) { .proof-grid { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 40px; align-items: start; } }
+  .proof-grid__title { margin-bottom: 14px; font-weight: 600; font-size: .9375rem; color: var(--color-ink-700); }
+  .stories { display: flex; gap: 14px; margin-inline: -16px; padding: 4px 16px 8px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .stories::-webkit-scrollbar { display: none; }
+  @media (min-width: 640px) { .stories { margin-inline: 0; padding-inline: 0; } }
+  .story { flex: none; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 6px; width: 128px; text-align: center; scroll-snap-align: start; }
+  .story__btn { position: relative; display: block; width: 112px; aspect-ratio: .923; cursor: pointer; background: none; }
+  .story__btn svg { display: block; width: 100%; height: 100%; }
+  .story__play { position: absolute; inset: 0; display: grid; place-items: center; color: #FFFFFF; }
+  .story__play .ico { width: 26px; height: 26px; fill: currentColor; }
+  .story__label { font-weight: 700; font-size: .9375rem; line-height: 1.3; }
+  .story .veri { font-size: .75rem; }
+  .quote {
+    --bx: 56px; --by: 30px;
+    position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 28px 26px 24px;
+    color: #FFFFFF; background: var(--color-ink-950); border-radius: 4px;
+  }
+  .quote__icon { width: 34px; height: 34px; color: var(--color-teal-400); }
+  .quote blockquote { font-family: var(--font-display); font-weight: 600; font-size: 1.375rem; line-height: 1.3; letter-spacing: -0.015em; }
+  .quote figcaption { display: flex; flex-wrap: wrap; gap: 8px; color: var(--color-ink-300); font-size: .875rem; }
+  .quote__link { justify-self: start; color: var(--color-teal-300); font-weight: 600; font-size: .9375rem; text-underline-offset: 4px; }
+
+  /* ---------- Destinations: flag on the top face of a logo-proportioned cube ---------- */
+  .dests-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 32px; }
+  .dests-head .seg { margin-top: 0; }
+  .dests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+  @media (min-width: 640px) { .dests { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .dests { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; } }
+  .dest {
+    --bx: 28px; --by: 15px;
+    display: flex; flex-direction: column; gap: 4px; padding: 18px 16px 16px;
+    color: #FFFFFF; text-decoration: none;
+    background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .09); border-radius: 4px;
+    transition: background-color .2s ease, border-color .2s ease;
+  }
+  .dest:hover { background: rgba(255, 255, 255, .08); border-color: rgba(3, 214, 186, .5); }
+  .dest__name { margin-top: 14px; font-family: var(--font-display); font-weight: 700; font-size: 1.1875rem; line-height: 1.15; letter-spacing: -0.015em; }
+  .dest__tags { color: var(--color-ink-300); font-size: .8125rem; line-height: 1.4; }
+  .flagcube { --s: 28px; position: relative; display: block; width: calc(var(--s) * 1.846); height: calc(var(--s) * 2); transition: transform .3s cubic-bezier(.16, .84, .24, 1), filter .3s ease; }
+  @media (min-width: 1024px) { .flagcube { --s: 30px; } }
+  .flagcube > span { position: absolute; display: block; width: var(--s); height: var(--s); }
+  .flagcube__left { left: 0; top: calc(var(--s) * .5); background: var(--color-teal-500); transform-origin: 0 0; transform: matrix(.923, .5, 0, 1, 0, 0); }
+  .flagcube__right { left: calc(var(--s) * .923); top: var(--s); background: var(--color-teal-700); transform-origin: 0 0; transform: matrix(.923, -.5, 0, 1, 0, 0); }
+  .flagcube__top { left: calc(var(--s) * .423); top: 0; overflow: hidden; transform-origin: 50% 50%; transform: scale(1.3054, .7071) rotate(-45deg); }
+  .dest:hover .flagcube { transform: translateY(-5px); filter: drop-shadow(0 10px 12px rgba(3, 214, 186, .28)); }
+  .dests-more { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 22px; color: var(--color-ink-300); font-size: .9375rem; }
+  .dests-more a { color: var(--color-teal-300); font-weight: 600; text-underline-offset: 4px; }
+
+  /* ---------- Lead form ---------- */
+  .lead { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  @media (min-width: 1024px) { .lead { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: start; } }
+  .lead__intro { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 16px; }
+  .lead__lede { color: var(--color-ink-700); font-size: 1.125rem; }
+  .lead__sub { margin-top: 8px; font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.015em; }
+  .next { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .next li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; align-items: start; }
+  .next__num {
+    display: grid; place-items: center; width: 34px; height: 37px;
+    color: var(--color-ink-950); background: var(--color-teal-100); font-weight: 700; font-size: .9375rem;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  }
+  .next p { padding-top: 5px; color: var(--color-ink-800); }
+  .alt-contact { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 10px; padding-top: 18px; border-top: 1px solid var(--color-ink-100); font-size: .9375rem; }
+  .alt-contact__title { font-weight: 700; }
+  .alt-link { display: flex; align-items: flex-start; gap: 10px; color: var(--color-ink-800); text-decoration: none; }
+  .alt-link .ico { width: 18px; height: 18px; margin-top: 3px; color: var(--color-teal-700); }
+  a.alt-link:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+  .lead__photo { display: none; }
+  @media (min-width: 1024px) { .lead__photo { position: relative; display: block; width: 230px; aspect-ratio: .923; margin-top: 18px; } }
+  .cphoto { width: 100%; height: 100%; clip-path: polygon(50% 0, 50% 50%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+  .cphoto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cphoto__dot { position: absolute; left: 75.2%; top: 25%; width: 22.5%; aspect-ratio: 1; border-radius: 50%; background: var(--color-charcoal); transform: translate(-50%, -50%); }
+
+  .form-card {
+    --bx: 72px; --by: 39px; --dot: 16px; --dot-o: 6.5px;
+    position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 26px 20px 22px;
+    background: #FFFFFF; border: 1.5px solid var(--color-ink-200); border-radius: 6px;
+    box-shadow: 0 30px 60px -34px rgba(4, 26, 36, .45);
+  }
+  @media (min-width: 640px) { .form-card { padding: 34px 32px 28px; } }
+  .form-card__title { padding-right: 64px; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; line-height: 1.1; letter-spacing: -0.02em; }
+  .form-card__sub { margin-top: -10px; color: var(--color-ink-700); font-size: .9375rem; }
+  .form-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  @media (min-width: 640px) { .form-row--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .field label { color: var(--color-ink-900); font-weight: 600; font-size: .9375rem; }
+  .field input, .field select {
+    width: 100%; min-width: 0; max-width: 100%; min-height: 52px; padding: 0 14px;
+    font-family: var(--font-sans); font-size: 1rem; line-height: 1.3; color: var(--color-ink-950);
+    background-color: #FFFFFF; border: 1.5px solid var(--color-ink-200); border-radius: 6px;
+    transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+  }
+  .field select {
+    appearance: none; padding-right: 42px; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23416372' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center;
+  }
+  .field input::placeholder { color: var(--color-ink-500); }
+  .field input:hover, .field select:hover { border-color: var(--color-ink-500); }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--color-teal-700); box-shadow: 0 0 0 3px rgba(3, 214, 186, .35); }
+  .field__error { display: none; align-items: flex-start; gap: 6px; color: var(--color-red-700); font-size: .875rem; font-weight: 500; line-height: 1.4; }
+  .field__error .ico { width: 16px; height: 16px; margin-top: 1px; }
+  .is-error .field__error { display: flex; }
+  .field.is-error input, .field.is-error select { background-color: var(--color-red-50); border-color: var(--color-red-600); }
+  .field.is-error input:focus, .field.is-error select:focus { box-shadow: 0 0 0 3px rgba(215, 25, 0, .2); }
+  .field.is-prefilled select { border-color: var(--color-teal-500); box-shadow: 0 0 0 3px rgba(3, 214, 186, .35); }
+  .field__hint { display: none; color: var(--color-teal-700); font-size: .8125rem; font-weight: 600; }
+  .field.is-prefilled .field__hint { display: block; }
+  .check { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 6px 12px; align-items: start; color: var(--color-ink-700); font-size: .875rem; line-height: 1.5; }
+  .check input { width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--color-teal-700); cursor: pointer; }
+  .check label a { color: var(--color-ink-950); font-weight: 600; text-underline-offset: 3px; }
+  .check .field__error { grid-column: 2; }
+  .form-note { display: flex; align-items: center; gap: 8px; color: var(--color-ink-600); font-size: .8125rem; }
+  .form-note .ico { width: 15px; height: 15px; }
+  .form-success {
+    --bx: 72px; --by: 39px; --dot: 16px; --dot-o: 6.5px;
+    position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 34px 30px;
+    background: var(--color-teal-50); border: 1.5px solid var(--color-teal-500); border-radius: 6px;
+  }
+  .form-success .ico { width: 34px; height: 34px; color: var(--color-teal-700); }
+  .form-success h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; letter-spacing: -0.02em; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { position: relative; padding: 76px 0 28px; color: var(--color-ink-300); background: var(--color-ink-950); font-size: .9375rem; }
+  .footer-grid { display: grid; gap: 36px 28px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-brand { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 16px; max-width: 26rem; }
+  /* Below 1100px: branches and contact take the full row so the email never has to squeeze into a half column */
+  .footer-branches, .footer-contact { grid-column: 1 / -1; }
+  .footer-branches .footer-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
+  @media (min-width: 1100px) {
+    .footer-grid { grid-template-columns: 1.35fr 1fr 1fr 1fr 1.3fr; }
+    .footer-brand, .footer-branches, .footer-contact { grid-column: auto; }
+    .footer-branches .footer-list { grid-template-columns: minmax(0, 1fr); }
+  }
+  .logo-tile { --bx: 24px; --by: 13px; justify-self: start; display: inline-block; padding: 12px 16px; background: #FFFFFF; border-radius: 4px; }
+  .logo-tile img { display: block; width: auto; height: 40px; }
+  .footer-icef { display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; font-weight: 600; }
+  .footer-icef .ico { width: 18px; height: 18px; color: var(--color-teal-400); }
+  .footer-title { margin-bottom: 12px; color: #FFFFFF; font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem; letter-spacing: -0.01em; }
+  .footer-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .footer-list a { color: var(--color-ink-300); text-decoration: none; }
+  .footer-list a:hover { color: #FFFFFF; text-decoration: underline; text-underline-offset: 3px; }
+  .branch { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+  .branch small { color: var(--color-ink-500); font-size: .8125rem; }
+  .contact-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .contact-list li { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+  .contact-list li > a, .contact-list li > span { min-width: 0; overflow-wrap: break-word; }
+  .contact-list .ico { width: 17px; height: 17px; margin-top: 3px; color: var(--color-teal-400); }
+  .contact-list a { color: #FFFFFF; text-decoration: none; font-weight: 600; }
+  .contact-list a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; margin-top: 52px; padding-top: 20px; color: var(--color-ink-400); font-size: .8125rem; border-top: 1px solid rgba(255, 255, 255, .1); }
+  .footer-bottom nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .footer-bottom a { color: var(--color-ink-300); text-decoration: none; }
+  .footer-bottom a:hover { color: #FFFFFF; }
+
+  /* ---------- Mobile action bar (Ara, WhatsApp, Ücretsiz danışmanlık) ---------- */
+  .action-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    display: grid; grid-template-columns: 72px 72px minmax(0, 1fr); gap: 8px;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(4, 26, 36, .97); border-top: 1px solid rgba(255, 255, 255, .1);
+    visibility: visible; transition: transform .3s ease, visibility 0s linear 0s;
+  }
+  /* Hidden while the hero CTA, the form or the footer is on screen; visibility keeps it out of the tab order */
+  .action-bar.is-hidden { transform: translateY(115%); visibility: hidden; transition: transform .3s ease, visibility 0s linear .3s; }
+  .action-bar__btn {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 52px;
+    color: #FFFFFF; font-weight: 600; font-size: .75rem; line-height: 1.1; text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, .16); border-radius: 4px;
+  }
+  .action-bar__btn .ico { width: 20px; height: 20px; color: var(--color-teal-400); }
+  .action-bar__btn--primary { --bx: 16px; --by: 9px; flex-direction: row; font-size: .9375rem; background: var(--color-red-600); border-color: transparent; }
+  @media (max-width: 1023px) { body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); } }
+  @media (min-width: 1024px) { .action-bar { display: none; } }
+
+  /* ---------- Bevel corners where supported (Chrome 139+); plain 4px radius elsewhere ---------- */
+  @supports (corner-shape: bevel) {
+    .btn, .bevel, .seg__btn {
+      border-radius: 0 var(--bx, 16px) 0 0 / 0 var(--by, 9px) 0 0;
+      corner-shape: bevel;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .01ms !important; }
+    .js .steps:not(.is-in) .is-new { opacity: 1; transform: none; }
+  }
+}
+</style>
+<style>
+  /* Third-party override, unlayered on purpose: flag-icons ships unlayered CSS that would beat layered rules. */
+  .flagcube .fi { position: absolute; inset: 0; width: 100%; height: 100%; line-height: 1; background-size: cover; outline: 1px solid rgba(255, 255, 255, .35); outline-offset: -1px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --color-ink-50: #F3F8FA; --color-ink-100: #E4EFF3; --color-ink-200: #C8DFE8; --color-ink-300: #ABCEDC;
+    --color-ink-400: #97C0D1; --color-ink-500: #6C94A4; --color-ink-600: #547B8B; --color-ink-700: #416372;
+    --color-ink-800: #2F4C59; --color-ink-900: #063242; --color-ink-950: #041A24;
+    --color-teal-50: #ECFAF7; --color-teal-100: #D7F4ED; --color-teal-200: #A6EBDD; --color-teal-300: #69DFCD;
+    --color-teal-400: #03D6BA; --color-teal-500: #00A29B; --color-teal-600: #00877C; --color-teal-700: #006D65;
+    --color-teal-800: #00534E; --color-teal-900: #003C38; --color-teal-950: #002524;
+    --color-red-50: #FFF4F2; --color-red-100: #FFE7E2; --color-red-200: #FFCDC4; --color-red-300: #FFB0A2;
+    --color-red-400: #FF4A33; --color-red-500: #F61E00; --color-red-600: #D71900; --color-red-700: #AF1200;
+    --color-red-800: #890B00; --color-red-900: #640500; --color-red-950: #420200;
+    --color-amber-50: #FDF6E9; --color-amber-300: #FFB703; --color-amber-700: #7C5500;
+    --color-charcoal: #434041;
+    --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /* Font swap (2026-11-02): Plus Jakarta Sans replaces the previous display and body fonts. */
+  .hero__title, .h2 { font-weight: 800; }
+  body { font-variant-ligatures: no-common-ligatures; }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<!-- Shared SVG definitions (kept rendered at 0x0 so gradients resolve) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03D6BA"/>
+      <stop offset=".45" stop-color="#00A29B"/>
+      <stop offset=".7" stop-color="#F61E00"/>
+      <stop offset="1" stop-color="#FF4A33"/>
+    </linearGradient>
+    <symbol id="ringShape" viewBox="0 0 112 121.3">
+      <polygon points="56,2.5 109.67,31.57 109.67,89.73 56,118.8 2.33,89.73 2.33,31.57" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" stroke-linejoin="round"/>
+      <polygon points="56,11.05 101.78,35.85 101.78,85.45 56,110.25 10.22,85.45 10.22,35.85" fill="#041A24" stroke="#FFB703" stroke-width="1.5" stroke-dasharray="5 4"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Review ribbon -->
+<div class="ribbon" id="ribbon" role="note">
+  <div class="wrap ribbon__row">
+    <p class="ribbon__text"><strong>Yön B · Küp:</strong> Logodaki küp tüm sayfanın grafik dili olur; adımlar ilerledikçe parçalar birleşip logoyu tamamlar, gençlere iddialı, ailelere sağlam bir marka sesi verir.</p>
+    <button class="ribbon__close" id="ribbonClose" type="button" aria-label="Notu kapat"><i data-lucide="x" class="ico"></i></button>
+  </div>
+</div>
+
+<!-- Top bar -->
+<div class="topbar on-dark">
+  <div class="wrap topbar__row">
+    <p class="topbar__item"><i data-lucide="badge-check" class="ico"></i><span>ICEF akrediteli<span class="topbar__xs"> ajans</span>, IAS #7081</span></p>
+    <p class="topbar__item topbar__wide"><i data-lucide="map-pin" class="ico"></i>İstanbul, Ankara, İzmir, Bursa, Antalya ve Adana’da ofis</p>
+    <div class="topbar__group">
+      <a class="topbar__item" href="tel:+902129092034"><i data-lucide="phone" class="ico"></i>0212 909 20 34</a>
+      <a class="topbar__item topbar__wide" href="#iletisim"><i data-lucide="message-circle" class="ico"></i>WhatsApp</a>
+      <span class="topbar__item topbar__wider"><i data-lucide="clock" class="ico"></i>Hafta içi 09:00-18:30</span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top"><img src="https://campusglobal.com.tr/campus-global-logo.png" width="500" height="166" alt="Campus Global"></a>
+    <nav class="site-nav" aria-label="Programlar">
+      <a class="nav-link" href="#programlar">Dil okulları</a>
+      <a class="nav-link" href="#programlar">Üniversite</a>
+      <a class="nav-link" href="#programlar">Yüksek lisans</a>
+      <a class="nav-link" href="#programlar">Lise</a>
+      <a class="nav-link" href="#programlar">Yaz okulu</a>
+      <a class="nav-link" href="#programlar">Work &amp; Travel</a>
+      <div class="nav-more">
+        <button class="nav-link nav-more__btn" id="moreBtn" type="button" aria-expanded="false" aria-controls="morePanel">Diğer programlar<i data-lucide="chevron-down" class="ico"></i></button>
+        <div class="nav-more__panel bevel" id="morePanel" hidden>
+          <a href="#programlar">Diploma &amp; sertifika<small>Kariyer odaklı meslek programları</small></a>
+          <a href="#programlar">Work &amp; Study<small>Okurken yasal çalışma izni olan ülkeler</small></a>
+          <a href="#programlar">Teach in USA<small>Öğretmenler için Amerika’da öğretmenlik</small></a>
+          <a href="#programlar">Sınav hazırlığı<small>IELTS, TOEFL iBT, SAT, GRE / GMAT</small></a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--primary btn--sm header-cta" href="#form">Ücretsiz danışmanlık al</a>
+      <button class="menu-toggle" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">
+        <i data-lucide="menu" class="ico icon-open"></i><i data-lucide="x" class="ico icon-close"></i><span>Menü</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <div class="wrap mobile-menu__inner">
+      <ul class="mobile-menu__list">
+        <li><a href="#programlar">Dil okulları</a></li>
+        <li><a href="#programlar">Üniversite</a></li>
+        <li><a href="#programlar">Yüksek lisans</a></li>
+        <li><a href="#programlar">Lise</a></li>
+        <li><a href="#programlar">Yaz okulu</a></li>
+        <li><a href="#programlar">Work &amp; Travel</a></li>
+        <li><a href="#programlar">Work &amp; Study</a></li>
+        <li><a href="#programlar">Diploma &amp; sertifika</a></li>
+        <li><a href="#programlar">Teach in USA</a></li>
+        <li><a href="#programlar">Sınav hazırlığı</a></li>
+        <li><a href="#ulkeler">Ülkeler</a></li>
+        <li><a href="#iletisim">Şubeler ve iletişim</a></li>
+      </ul>
+      <a class="btn btn--primary btn--block" href="#form">Ücretsiz danışmanlık al</a>
+      <a class="mobile-menu__phone" href="tel:+902129092034"><i data-lucide="phone" class="ico"></i>0212 909 20 34, hafta içi 09:00-18:30</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero edge-bottom edge-lg on-dark" aria-labelledby="heroTitle">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="heroTitle">Yurtdışı eğitim hayalini, sağlam bir plana çevir.</h1>
+        <p class="hero__lede">Dil okulu, üniversite ya da yüksek lisans: okulunu, bütçeni, vizeni ve varışını tek ekiple, yazılı bir planla netleştiriyoruz. İlk görüşme ücretsiz, sürpriz masraf yok.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#form">Ücretsiz danışmanlık al</a>
+          <a class="btn btn--ghost btn--lg" href="#programlar">Hangi program bana uygun?</a>
+        </div>
+        <div class="trust">
+          <span class="trust__item"><i data-lucide="badge-check" class="ico"></i>ICEF akrediteli ajans, IAS #7081</span>
+          <span class="trust__item">
+            <span class="stars" aria-hidden="true"><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i></span>
+            <span class="veri">[veri: Google puanı]</span> Google’da <span class="veri">[veri: yorum sayısı]</span> yorum
+          </span>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <svg class="hero-mark" viewBox="0 0 600 620" role="img" aria-labelledby="hmTitle">
+          <title id="hmTitle">Campus Global küpü: dört renkli yüz, açık köşede logo noktası ve köşenin alt yarısında keplerini havaya atan mezunlar</title>
+          <defs>
+            <radialGradient id="hmGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#03D6BA" stop-opacity=".22"/>
+              <stop offset=".6" stop-color="#03D6BA" stop-opacity=".05"/>
+              <stop offset="1" stop-color="#03D6BA" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="hmFade" cx="50%" cy="50%" r="50%">
+              <stop offset=".25" stop-color="#FFFFFF"/>
+              <stop offset="1" stop-color="#000000"/>
+            </radialGradient>
+            <mask id="hmGridMask" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="620">
+              <rect width="600" height="620" fill="url(#hmFade)"/>
+            </mask>
+            <clipPath id="hmOpening"><polygon points="300,310 530.75,185 530.75,435"/></clipPath>
+          </defs>
+          <!-- Isometric lattice on the logo slope; the hexagon vertices sit on its points -->
+          <path mask="url(#hmGridMask)" fill="none" stroke="#03D6BA" stroke-opacity=".14" stroke-width="1" vector-effect="non-scaling-stroke" d="M23.1 0V620M69.2 0V620M115.4 0V620M161.6 0V620M207.7 0V620M253.8 0V620M300 0V620M346.1 0V620M392.3 0V620M438.4 0V620M484.6 0V620M530.8 0V620M576.9 0V620M0 -302.5L600 22.5M0 -252.5L600 72.5M0 -202.5L600 122.5M0 -152.5L600 172.5M0 -102.5L600 222.5M0 -52.5L600 272.5M0 -2.5L600 322.5M0 47.5L600 372.5M0 97.5L600 422.5M0 147.5L600 472.5M0 197.5L600 522.5M0 247.5L600 572.5M0 297.5L600 622.5M0 347.5L600 672.5M0 397.5L600 722.5M0 447.5L600 772.5M0 497.5L600 822.5M0 547.5L600 872.5M0 597.5L600 922.5M0 322.5L600 -2.5M0 372.5L600 47.5M0 422.5L600 97.5M0 472.5L600 147.5M0 522.5L600 197.5M0 572.5L600 247.5M0 622.5L600 297.5M0 672.5L600 347.5M0 722.5L600 397.5M0 772.5L600 447.5M0 822.5L600 497.5M0 872.5L600 547.5M0 922.5L600 597.5M0 272.5L600 -52.5M0 222.5L600 -102.5M0 172.5L600 -152.5M0 122.5L600 -202.5M0 72.5L600 -252.5M0 22.5L600 -302.5"/>
+          <circle cx="300" cy="320" r="300" fill="url(#hmGlow)"/>
+          <!-- The lower half of the logo's open corner becomes a window onto the goal; the upper half stays open for the dot -->
+          <g class="hm-piece" style="--dx:40px;--dy:0px;--sc:1.05;--d:.18s">
+            <image href="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" x="67" y="50" width="600" height="400" preserveAspectRatio="xMidYMid slice" clip-path="url(#hmOpening)"/>
+          </g>
+          <!-- Four logo facets, exact brand colors -->
+          <polygon class="hm-piece" style="--dx:-21px;--dy:-34px;--d:.08s" points="300,60 69.25,185 300,310" fill="#03D6BA" stroke="#03D6BA" stroke-width="1" stroke-linejoin="round"/>
+          <polygon class="hm-piece" style="--dx:-40px;--dy:0px;--d:.16s" points="69.25,185 69.25,435 300,310" fill="#00A29B" stroke="#00A29B" stroke-width="1" stroke-linejoin="round"/>
+          <polygon class="hm-piece" style="--dx:-21px;--dy:34px;--d:.24s" points="69.25,435 300,560 300,310" fill="#F61E00" stroke="#F61E00" stroke-width="1" stroke-linejoin="round"/>
+          <polygon class="hm-piece" style="--dx:21px;--dy:34px;--d:.32s" points="300,560 530.75,435 300,310" fill="#FF4A33" stroke="#FF4A33" stroke-width="1" stroke-linejoin="round"/>
+          <!-- Loose facets on the same lattice, arriving -->
+          <polygon class="hm-piece" style="--dx:-46px;--dy:-30px;--d:.5s" points="69.25,35 23.1,60 69.25,85" fill="#03D6BA"/>
+          <polygon class="hm-piece" style="--dx:46px;--dy:30px;--d:.58s" points="530.75,485 576.9,510 530.75,535" fill="#FF4A33"/>
+          <polygon class="hm-piece" style="--dx:-40px;--dy:30px;--d:.62s" points="69.25,485 115.4,510 69.25,535" fill="#00A29B" fill-opacity=".85"/>
+          <polygon class="hm-piece" style="--dx:40px;--dy:-30px;--d:.66s" points="576.9,60 530.75,85 576.9,110" fill="#FFFFFF" fill-opacity=".16"/>
+          <!-- The logo dot lands last, in the open half of the corner, white as on a reversed logo; r=44 keeps a clear gap to the photo -->
+          <circle class="hm-dot" cx="416.5" cy="184.75" r="44" fill="#FFFFFF"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Program lanes ===== -->
+  <section class="section" id="programlar" aria-labelledby="lanesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="lanesTitle">Hangi program sana uygun?</h2>
+        <p>Durumunu seç, sana uyan programlar öne çıksın. Küpün her yüzü bir program ailesi: dil, akademik eğitim, kariyer.</p>
+      </div>
+
+      <div class="seg" role="group" aria-label="Durumunu seç">
+        <button class="seg__btn" type="button" data-seg="all" aria-pressed="true">Hepsi</button>
+        <button class="seg__btn" type="button" data-seg="lise" aria-pressed="false">Liseliyim</button>
+        <button class="seg__btn" type="button" data-seg="uni" aria-pressed="false">Üniversiteliyim</button>
+        <button class="seg__btn" type="button" data-seg="mezun" aria-pressed="false">Mezunum, çalışıyorum</button>
+        <button class="seg__btn" type="button" data-seg="veli" aria-pressed="false">Çocuğum için bakıyorum</button>
+      </div>
+      <p class="seg-status" id="laneStatus" aria-live="polite">10 programın hepsi görünüyor.</p>
+
+      <div class="families" id="laneFamilies">
+
+        <!-- Face 1: top face, teal-400 -->
+        <div class="family">
+          <div class="family__head">
+            <svg class="family__glyph" viewBox="0 0 26 28" aria-hidden="true">
+              <polygon points="13,1 25,7.5 13,14 1,7.5" fill="#03D6BA"/>
+              <polygon class="face-off" points="1,7.5 13,14 13,27 1,20.5"/>
+              <polygon class="face-off" points="13,14 25,7.5 25,20.5 13,27"/>
+            </svg>
+            <h3 class="family__name">Dil ve sınav</h3>
+            <span class="family__count">3 program</span>
+          </div>
+          <div class="family__list">
+            <article class="lane bevel" data-for="lise uni mezun veli">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="languages" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Dil okulları</h4>
+              <p class="lane__text">12 ülkede genel ve akademik İngilizce, IELTS ve TOEFL kursları; aile yanı, yurt ya da stüdyo konaklama.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Lise, üniversite, mezun ve çalışanlar</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Dil okulu" aria-label="Dil okulu için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="lise uni mezun">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="book-open-check" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Sınav hazırlığı</h4>
+              <p class="lane__text">IELTS, TOEFL iBT, SAT ve GRE / GMAT; hedef puanını okulun istediği eşiğe ve başvuru takvimine göre planlarız.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Başvurusu sınav sonucu isteyen herkes</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Sınav hazırlığı" aria-label="Sınav hazırlığı için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="lise uni veli">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="sun" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Yaz okulu</h4>
+              <p class="lane__text">Tatilde dil kursu ve kampüs deneyimi; yaşa uygun program ve konaklama seçenekleri.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Okul tatilindeki öğrenciler</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Yaz okulu" aria-label="Yaz okulu için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Face 2: left face, teal-500 -->
+        <div class="family">
+          <div class="family__head">
+            <svg class="family__glyph" viewBox="0 0 26 28" aria-hidden="true">
+              <polygon class="face-off" points="13,1 25,7.5 13,14 1,7.5"/>
+              <polygon points="1,7.5 13,14 13,27 1,20.5" fill="#00A29B"/>
+              <polygon class="face-off" points="13,14 25,7.5 25,20.5 13,27"/>
+            </svg>
+            <h3 class="family__name">Akademik eğitim</h3>
+            <span class="family__count">3 program</span>
+          </div>
+          <div class="family__list">
+            <article class="lane bevel" data-for="lise veli">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="graduation-cap" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Üniversite (lisans)</h4>
+              <p class="lane__text">Almanya, Hollanda, İngiltere, İtalya, Polonya ve Macaristan için başvuru takvimi, dil şartı ve mali belge planı.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Lise son sınıf öğrencileri ve mezunlar</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Üniversite (lisans)" aria-label="Üniversite için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="uni mezun">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="library" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Yüksek lisans</h4>
+              <p class="lane__text">MSc, MA, MBA ve doktora; program seçimi, essay ve mülakat turları, burs ve asistanlık seçenekleri.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Üniversite son sınıf öğrencileri ve mezunlar</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Yüksek lisans, MBA, doktora" aria-label="Yüksek lisans için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="lise veli">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="school" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Yurtdışında lise</h4>
+              <p class="lane__text">Lise eğitimine yurtdışında devam: okul ve konaklama seçimi, veli bilgilendirmesi ve takip tek dosyada.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Lise çağındaki öğrenciler ve veliler</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Yurtdışında lise" aria-label="Yurtdışında lise için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Face 3: right face, red-400 -->
+        <div class="family">
+          <div class="family__head">
+            <svg class="family__glyph" viewBox="0 0 26 28" aria-hidden="true">
+              <polygon class="face-off" points="13,1 25,7.5 13,14 1,7.5"/>
+              <polygon class="face-off" points="1,7.5 13,14 13,27 1,20.5"/>
+              <polygon points="13,14 25,7.5 25,20.5 13,27" fill="#FF4A33"/>
+            </svg>
+            <h3 class="family__name">Kariyer ve deneyim</h3>
+            <span class="family__count">4 program</span>
+          </div>
+          <div class="family__list">
+            <article class="lane bevel" data-for="uni">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="plane" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Work &amp; Travel</h4>
+              <p class="lane__text">Üniversite öğrencileri için yaz döneminde Amerika’da çalışma ve seyahat programı.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Üniversite öğrencileri</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Work &amp; Travel" aria-label="Work and Travel için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="uni mezun">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="briefcase" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Work &amp; Study</h4>
+              <p class="lane__text">Okurken yasal olarak çalışmaya izin veren ülkelerde dil ya da diploma programı.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Okurken çalışmak isteyenler</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Work &amp; Study" aria-label="Work and Study için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="uni mezun">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="award" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Diploma &amp; sertifika</h4>
+              <p class="lane__text">Kariyerine yön veren kısa ve orta süreli diploma ve sertifika programları.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Mezunlar ve çalışanlar</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Diploma ve sertifika" aria-label="Diploma ve sertifika için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+            <article class="lane bevel" data-for="mezun">
+              <span class="corner-dot lane__dot" aria-hidden="true"></span>
+              <div class="lane__top"><span class="hexbadge" aria-hidden="true"><i data-lucide="presentation" class="ico"></i></span><span class="lane__match">Sana uygun</span></div>
+              <h4 class="lane__title">Teach in USA</h4>
+              <p class="lane__text">Öğretmenler için Amerika’daki okullarda öğretmenlik programı.</p>
+              <p class="lane__meta"><i data-lucide="users" class="ico"></i>Öğretmenler</p>
+              <div class="lane__actions"><a class="lane__link" href="#programlar">Programı incele</a><button class="lane__cta" type="button" data-program="Teach in USA" aria-label="Teach in USA için danışmanlık al">Danışmanlık al</button></div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How we work ===== -->
+  <section class="section section--dark edge-top edge-bottom on-dark" id="nasil-calisiyoruz" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="stepsTitle">Nasıl çalışıyoruz</h2>
+        <p>Beş adımda, her adımın sonunda elinde yazılı bir çıktı olur. Parçalar yerine oturdukça planın tamamlanır; son parça sensin.</p>
+      </div>
+
+      <ol class="steps" id="steps">
+        <li class="step">
+          <svg class="stage" viewBox="84 72 332 356" aria-hidden="true">
+            <g class="slots"><polygon points="250,81 94,165.5 250,249.5"/><polygon points="94,165.5 94,334.5 250,249.5"/><polygon points="94,334.5 250,418 250,249.5"/><polygon points="250,418 406,334.5 250,249.5"/><circle cx="328" cy="165.5" r="35"/></g>
+            <polygon class="pc p1 is-new" style="--i:0;--dx:-40px;--dy:-60px" points="250,81 94,165.5 250,249.5"/>
+          </svg>
+          <span class="step__num">Adım 1</span>
+          <h3 class="step__title">Ön görüşme</h3>
+          <p class="step__text">Hedefini, bütçeni ve takvimini dinleriz. Ofiste ya da çevrimiçi, ücretsiz.</p>
+          <span class="step__out"><i data-lucide="file-check" class="ico"></i>Yazılı ön plan</span>
+        </li>
+        <li class="step">
+          <svg class="stage" viewBox="84 72 332 356" aria-hidden="true">
+            <g class="slots"><polygon points="250,81 94,165.5 250,249.5"/><polygon points="94,165.5 94,334.5 250,249.5"/><polygon points="94,334.5 250,418 250,249.5"/><polygon points="250,418 406,334.5 250,249.5"/><circle cx="328" cy="165.5" r="35"/></g>
+            <polygon class="pc p1" points="250,81 94,165.5 250,249.5"/>
+            <polygon class="pc p2 is-new" style="--i:1;--dx:-70px;--dy:0px" points="94,165.5 94,334.5 250,249.5"/>
+          </svg>
+          <span class="step__num">Adım 2</span>
+          <h3 class="step__title">Ülke ve okul seçimi</h3>
+          <p class="step__text">Önceliklerine göre puanlanmış bir kısa liste çıkarırız; tek taraflı yönlendirme yok.</p>
+          <span class="step__out"><i data-lucide="file-check" class="ico"></i>Kısa liste ve maliyet tablosu</span>
+        </li>
+        <li class="step">
+          <svg class="stage" viewBox="84 72 332 356" aria-hidden="true">
+            <g class="slots"><polygon points="250,81 94,165.5 250,249.5"/><polygon points="94,165.5 94,334.5 250,249.5"/><polygon points="94,334.5 250,418 250,249.5"/><polygon points="250,418 406,334.5 250,249.5"/><circle cx="328" cy="165.5" r="35"/></g>
+            <polygon class="pc p1" points="250,81 94,165.5 250,249.5"/>
+            <polygon class="pc p2" points="94,165.5 94,334.5 250,249.5"/>
+            <polygon class="pc p3 is-new" style="--i:2;--dx:-40px;--dy:60px" points="94,334.5 250,418 250,249.5"/>
+          </svg>
+          <span class="step__num">Adım 3</span>
+          <h3 class="step__title">Başvuru ve kabul</h3>
+          <p class="step__text">Evrak listesini adım adım çıkarır, başvuruyu ve son tarihleri biz takip ederiz.</p>
+          <span class="step__out"><i data-lucide="file-check" class="ico"></i>Başvuru takip dosyası</span>
+        </li>
+        <li class="step">
+          <svg class="stage" viewBox="84 72 332 356" aria-hidden="true">
+            <g class="slots"><polygon points="250,81 94,165.5 250,249.5"/><polygon points="94,165.5 94,334.5 250,249.5"/><polygon points="94,334.5 250,418 250,249.5"/><polygon points="250,418 406,334.5 250,249.5"/><circle cx="328" cy="165.5" r="35"/></g>
+            <polygon class="pc p1" points="250,81 94,165.5 250,249.5"/>
+            <polygon class="pc p2" points="94,165.5 94,334.5 250,249.5"/>
+            <polygon class="pc p3" points="94,334.5 250,418 250,249.5"/>
+            <polygon class="pc p4 is-new" style="--i:3;--dx:40px;--dy:60px" points="250,418 406,334.5 250,249.5"/>
+          </svg>
+          <span class="step__num">Adım 4</span>
+          <h3 class="step__title">Vize</h3>
+          <p class="step__text">Randevu, biyometri ve sağlık sigortası; eksik evrakı randevudan önce yakalarız.</p>
+          <span class="step__out"><i data-lucide="file-check" class="ico"></i>Vize evrak kontrolü</span>
+        </li>
+        <li class="step">
+          <svg class="stage stage--done" viewBox="84 72 332 356" aria-hidden="true">
+            <g class="slots"><polygon points="250,81 94,165.5 250,249.5"/><polygon points="94,165.5 94,334.5 250,249.5"/><polygon points="94,334.5 250,418 250,249.5"/><polygon points="250,418 406,334.5 250,249.5"/><circle cx="328" cy="165.5" r="35"/></g>
+            <polygon class="pc p1" points="250,81 94,165.5 250,249.5"/>
+            <polygon class="pc p2" points="94,165.5 94,334.5 250,249.5"/>
+            <polygon class="pc p3" points="94,334.5 250,418 250,249.5"/>
+            <polygon class="pc p4" points="250,418 406,334.5 250,249.5"/>
+            <circle class="pc pd is-new" style="--i:4;--dx:0px;--dy:-90px" cx="328" cy="165.5" r="35"/>
+          </svg>
+          <span class="step__num">Adım 5</span>
+          <h3 class="step__title">Varış ve sonrası</h3>
+          <p class="step__text">Havalimanı, konaklama, banka ve telefon hattı; dönem boyunca ulaşabileceğin bir danışman.</p>
+          <span class="step__out"><i data-lucide="file-check" class="ico"></i>Varış rehberi ve destek hattı</span>
+        </li>
+      </ol>
+
+      <div class="assure">
+        <i data-lucide="shield-check" class="ico"></i>
+        <p><strong>Baştan yazılı, sonradan sürpriz yok.</strong> Sözleşme, iptal ve erteleme koşullarını önceden yazılı paylaşıyoruz; bütçede her ücret kalemi ayrı satırda durur.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Proof ===== -->
+  <section class="section" id="hikayeler" aria-labelledby="proofTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="proofTitle">Gidenler anlatıyor</h2>
+        <p>Okul seçiminden ilk haftaya, her adımı yaşamış öğrencilerimizden kısa hikâyeler.</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <p class="stat__value"><span class="veri">[veri: öğrenci sayısı]</span></p>
+          <p class="stat__label">öğrenciyi yurtdışına uğurladık</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value"><span class="stars" aria-hidden="true"><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i><i data-lucide="star" class="ico"></i></span><span class="veri">[veri: Google puanı]</span></p>
+          <p class="stat__label">Google puanı, <span class="veri">[veri: yorum sayısı]</span> yorum</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value">IAS #7081</p>
+          <p class="stat__label">ICEF akrediteli ajans</p>
+        </div>
+      </div>
+      <p class="icef-note"><i data-lucide="badge-check" class="ico"></i><span>ICEF akrediteli bir ajansız: kaydımızı resmi IAS dizininde #7081 numarasıyla doğrulayabilirsin. <span class="veri">[veri: ICEF rozeti]</span></span></p>
+
+      <div class="proof-grid">
+        <div>
+          <p class="proof-grid__title">Her adım için bir öğrenci hikâyesi</p>
+          <ul class="stories">
+            <li class="story">
+              <button class="story__btn" type="button" aria-label="Okul seçimi hikâyesini izle"><svg viewBox="0 0 112 121.3" aria-hidden="true"><use href="#ringShape"/></svg><span class="story__play"><i data-lucide="play" class="ico"></i></span></button>
+              <span class="story__label">Okul seçimi</span><span class="veri">[veri: öğrenci adı]</span>
+            </li>
+            <li class="story">
+              <button class="story__btn" type="button" aria-label="Kabul günü hikâyesini izle"><svg viewBox="0 0 112 121.3" aria-hidden="true"><use href="#ringShape"/></svg><span class="story__play"><i data-lucide="play" class="ico"></i></span></button>
+              <span class="story__label">Kabul günü</span><span class="veri">[veri: öğrenci adı]</span>
+            </li>
+            <li class="story">
+              <button class="story__btn" type="button" aria-label="Vize randevusu hikâyesini izle"><svg viewBox="0 0 112 121.3" aria-hidden="true"><use href="#ringShape"/></svg><span class="story__play"><i data-lucide="play" class="ico"></i></span></button>
+              <span class="story__label">Vize randevusu</span><span class="veri">[veri: öğrenci adı]</span>
+            </li>
+            <li class="story">
+              <button class="story__btn" type="button" aria-label="İlk hafta hikâyesini izle"><svg viewBox="0 0 112 121.3" aria-hidden="true"><use href="#ringShape"/></svg><span class="story__play"><i data-lucide="play" class="ico"></i></span></button>
+              <span class="story__label">İlk hafta</span><span class="veri">[veri: öğrenci adı]</span>
+            </li>
+            <li class="story">
+              <button class="story__btn" type="button" aria-label="Bir dönem sonra hikâyesini izle"><svg viewBox="0 0 112 121.3" aria-hidden="true"><use href="#ringShape"/></svg><span class="story__play"><i data-lucide="play" class="ico"></i></span></button>
+              <span class="story__label">Bir dönem sonra</span><span class="veri">[veri: öğrenci adı]</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="quote bevel on-dark">
+          <span class="corner-dot" aria-hidden="true"></span>
+          <i data-lucide="quote" class="ico quote__icon"></i>
+          <blockquote><p><span class="veri veri--block">[veri: öğrenci yorumu]</span></p></blockquote>
+          <figcaption><span class="veri">[veri: öğrenci adı]</span><span class="veri">[veri: program, okul ve şehir]</span></figcaption>
+          <a class="quote__link" href="#hikayeler">Tüm hikâyeleri izle</a>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Destinations ===== -->
+  <section class="section section--dark edge-top edge-bottom on-dark" id="ulkeler" aria-labelledby="destTitle">
+    <div class="wrap">
+      <div class="dests-head">
+        <div class="section-head">
+          <h2 class="h2" id="destTitle">Nereye gitmek istersin?</h2>
+          <p>En çok tercih edilen ülkeler. Bir ülke seç, programlarını ve başvuru yolunu gör.</p>
+        </div>
+        <div class="seg" role="group" aria-label="Programa göre ülkeleri filtrele">
+          <button class="seg__btn" type="button" data-lane="all" aria-pressed="true">Hepsi</button>
+          <button class="seg__btn" type="button" data-lane="dil" aria-pressed="false">Dil okulu</button>
+          <button class="seg__btn" type="button" data-lane="uni" aria-pressed="false">Üniversite</button>
+          <button class="seg__btn" type="button" data-lane="yl" aria-pressed="false">Yüksek lisans</button>
+        </div>
+      </div>
+      <p class="seg-status" id="destStatus" aria-live="polite">Tüm ülkeler: 12 ülke görünüyor.</p>
+
+      <div class="dests">
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil uni"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-de"></span></span></span><span class="dest__name">Almanya</span><span class="dest__tags">Dil okulu, Üniversite</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil uni yl"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-gb"></span></span></span><span class="dest__name">İngiltere</span><span class="dest__tags">Dil okulu, Üniversite, Yüksek lisans</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil yl"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-us"></span></span></span><span class="dest__name">Amerika</span><span class="dest__tags">Dil okulu, Yüksek lisans, Work &amp; Travel</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil yl"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-ca"></span></span></span><span class="dest__name">Kanada</span><span class="dest__tags">Dil okulu, Yüksek lisans</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil yl"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-ie"></span></span></span><span class="dest__name">İrlanda</span><span class="dest__tags">Dil okulu, Yüksek lisans</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-mt"></span></span></span><span class="dest__name">Malta</span><span class="dest__tags">Dil okulu</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="uni yl"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-nl"></span></span></span><span class="dest__name">Hollanda</span><span class="dest__tags">Üniversite, Yüksek lisans</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil uni"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-it"></span></span></span><span class="dest__name">İtalya</span><span class="dest__tags">Dil okulu, Üniversite</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="uni"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-pl"></span></span></span><span class="dest__name">Polonya</span><span class="dest__tags">Üniversite</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="uni"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-hu"></span></span></span><span class="dest__name">Macaristan</span><span class="dest__tags">Üniversite</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil yl"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-au"></span></span></span><span class="dest__name">Avustralya</span><span class="dest__tags">Dil okulu, Yüksek lisans</span></a>
+        <a class="dest bevel" href="#ulkeler" data-lanes="dil"><span class="flagcube" aria-hidden="true"><span class="flagcube__left"></span><span class="flagcube__right"></span><span class="flagcube__top"><span class="fi fis fi-ae"></span></span></span><span class="dest__name">Dubai</span><span class="dest__tags">Dil okulu</span></a>
+      </div>
+      <p class="dests-more">Fransa, İspanya ve Güney Afrika’da da dil okulu seçeneklerimiz var. <a href="#ulkeler">Tüm ülkeleri gör</a></p>
+    </div>
+  </section>
+
+  <!-- ===== Lead form ===== -->
+  <section class="section" id="form" aria-labelledby="formHeading">
+    <div class="wrap lead">
+      <div class="lead__intro">
+        <h2 class="h2" id="formHeading">Planını birlikte kuralım</h2>
+        <p class="lead__lede">Formu doldur, danışmanın seni arasın. Hafta içi gelen formlara aynı gün dönüyoruz.</p>
+        <h3 class="lead__sub">Sonra ne olacak?</h3>
+        <ol class="next">
+          <li><span class="next__num">1</span><p>Danışmanın seni arar; hedefini, bütçeni ve takvimini dinler.</p></li>
+          <li><span class="next__num">2</span><p>Ön görüşmeyi ofiste ya da çevrimiçi yaparsınız. Ailen de katılabilir.</p></li>
+          <li><span class="next__num">3</span><p>Yazılı ön planını alırsın: ülke ve okul seçenekleri, bütçe aralığı, sınav ihtiyacı.</p></li>
+        </ol>
+        <div class="alt-contact">
+          <p class="alt-contact__title">Formla uğraşmak istemiyor musun?</p>
+          <a class="alt-link" href="tel:+902129092034"><i data-lucide="phone" class="ico"></i><span><strong>0212 909 20 34</strong>, hafta içi 09:00-18:30</span></a>
+          <p class="alt-link"><i data-lucide="message-circle" class="ico"></i><span>WhatsApp, dil okulu ve yaz okulu: <span class="veri">[veri: WhatsApp hattı]</span></span></p>
+          <p class="alt-link"><i data-lucide="message-circle" class="ico"></i><span>WhatsApp, üniversite ve yüksek lisans: <span class="veri">[veri: WhatsApp hattı]</span></span></p>
+          <p class="alt-link"><i data-lucide="map-pin" class="ico"></i><span>İstanbul, Ankara, İzmir, Bursa, Antalya ve Adana’da ofis; çevrimiçi görüşme de olur.</span></p>
+        </div>
+        <div class="lead__photo" aria-hidden="true">
+          <div class="cphoto"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="" width="1600" height="1067" loading="lazy"></div>
+          <span class="cphoto__dot"></span>
+        </div>
+      </div>
+
+      <div>
+        <form class="form-card bevel" id="leadForm" novalidate aria-labelledby="formTitle">
+          <span class="corner-dot" aria-hidden="true"></span>
+          <h3 class="form-card__title" id="formTitle">Ücretsiz danışmanlık formu</h3>
+          <p class="form-card__sub">Dört kısa alan ve bir onay. Gerisini telefonda konuşuruz.</p>
+
+          <div class="field">
+            <label for="f-name">Ad soyad</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Adın ve soyadın" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err"><i data-lucide="circle-alert" class="ico"></i>Adını ve soyadını yaz.</p>
+          </div>
+
+          <div class="field is-error">
+            <label for="f-phone">Telefon</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XX XXX XX XX" value="0532 41" required aria-invalid="true" aria-describedby="f-phone-err">
+            <p class="field__error" id="f-phone-err"><i data-lucide="circle-alert" class="ico"></i>Numara eksik görünüyor. 05XX XXX XX XX biçiminde 11 hane yaz.</p>
+          </div>
+
+          <div class="form-row form-row--2">
+            <div class="field">
+              <label for="f-program">İlgilendiğin program</label>
+              <select id="f-program" name="program" required aria-describedby="f-program-err f-program-hint">
+                <option value="">Seç</option>
+                <option>Dil okulu</option>
+                <option>Üniversite (lisans)</option>
+                <option>Yüksek lisans, MBA, doktora</option>
+                <option>Yurtdışında lise</option>
+                <option>Yaz okulu</option>
+                <option>Diploma ve sertifika</option>
+                <option>Work &amp; Study</option>
+                <option>Work &amp; Travel</option>
+                <option>Teach in USA</option>
+                <option>Sınav hazırlığı</option>
+                <option>Henüz karar vermedim</option>
+              </select>
+              <p class="field__hint" id="f-program-hint">Seçtiğin program forma eklendi.</p>
+              <p class="field__error" id="f-program-err"><i data-lucide="circle-alert" class="ico"></i>Bir program seç ya da “Henüz karar vermedim”i işaretle.</p>
+            </div>
+            <div class="field">
+              <label for="f-country">Hedef ülke</label>
+              <select id="f-country" name="country" required aria-describedby="f-country-err">
+                <option value="">Seç</option>
+                <option>Almanya</option>
+                <option>İngiltere</option>
+                <option>Amerika (ABD)</option>
+                <option>Kanada</option>
+                <option>İrlanda</option>
+                <option>Malta</option>
+                <option>Hollanda</option>
+                <option>İtalya</option>
+                <option>Polonya</option>
+                <option>Macaristan</option>
+                <option>Avustralya</option>
+                <option>Dubai (BAE)</option>
+                <option>Fransa</option>
+                <option>İspanya</option>
+                <option>Güney Afrika</option>
+                <option>Henüz karar vermedim</option>
+              </select>
+              <p class="field__error" id="f-country-err"><i data-lucide="circle-alert" class="ico"></i>Bir ülke seç ya da “Henüz karar vermedim”i işaretle.</p>
+            </div>
+          </div>
+
+          <div class="check">
+            <input id="f-kvkk" name="kvkk" type="checkbox" required aria-describedby="f-kvkk-err">
+            <label for="f-kvkk"><a href="#">KVKK Aydınlatma Metni</a>’ni okudum; danışmanlık için benimle telefon ve WhatsApp üzerinden iletişime geçilmesini kabul ediyorum.</label>
+            <p class="field__error" id="f-kvkk-err"><i data-lucide="circle-alert" class="ico"></i>Devam etmek için onay kutusunu işaretle.</p>
+          </div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Ücretsiz danışmanlık al</button>
+          <p class="form-note"><i data-lucide="lock" class="ico"></i>Bilgilerini yalnızca seninle iletişime geçmek için kullanırız.</p>
+        </form>
+
+        <div class="form-success bevel" id="formSuccess" role="status" tabindex="-1" hidden>
+          <span class="corner-dot" aria-hidden="true"></span>
+          <i data-lucide="circle-check" class="ico"></i>
+          <h3>Talebin bize ulaştı</h3>
+          <p>Danışmanın hafta içi aynı gün seni arayacak. Beklemek istemezsen 0212 909 20 34’ü arayabilirsin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer edge-top on-dark" id="iletisim">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo-tile bevel" href="#top"><img src="https://campusglobal.com.tr/campus-global-logo.png" width="500" height="166" alt="Campus Global" loading="lazy"></a>
+        <p>Yurtdışında dil okulu, üniversite ve yüksek lisans için okul seçimi, başvuru, vize ve varış: tek ekip, tek plan.</p>
+        <p class="footer-icef"><i data-lucide="badge-check" class="ico"></i>ICEF akrediteli ajans, IAS #7081</p>
+      </div>
+      <nav aria-labelledby="fProgramsTitle">
+        <h2 class="footer-title" id="fProgramsTitle">Programlar</h2>
+        <ul class="footer-list">
+          <li><a href="#programlar">Dil okulları</a></li>
+          <li><a href="#programlar">Üniversite (lisans)</a></li>
+          <li><a href="#programlar">Yüksek lisans</a></li>
+          <li><a href="#programlar">Yurtdışında lise</a></li>
+          <li><a href="#programlar">Yaz okulu</a></li>
+          <li><a href="#programlar">Diploma &amp; sertifika</a></li>
+          <li><a href="#programlar">Work &amp; Study</a></li>
+          <li><a href="#programlar">Work &amp; Travel</a></li>
+          <li><a href="#programlar">Teach in USA</a></li>
+          <li><a href="#programlar">Sınav hazırlığı</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="fCountriesTitle">
+        <h2 class="footer-title" id="fCountriesTitle">Ülkeler</h2>
+        <ul class="footer-list">
+          <li><a href="#ulkeler">Almanya</a></li>
+          <li><a href="#ulkeler">İngiltere</a></li>
+          <li><a href="#ulkeler">Amerika</a></li>
+          <li><a href="#ulkeler">Kanada</a></li>
+          <li><a href="#ulkeler">İrlanda</a></li>
+          <li><a href="#ulkeler">Malta</a></li>
+          <li><a href="#ulkeler">Hollanda</a></li>
+          <li><a href="#ulkeler">İtalya</a></li>
+          <li><a href="#ulkeler">Tüm ülkeler</a></li>
+        </ul>
+      </nav>
+      <div class="footer-branches">
+        <h2 class="footer-title">Şubeler</h2>
+        <ul class="footer-list">
+          <li class="branch"><a href="#iletisim">İstanbul</a><small>Merkez</small></li>
+          <li class="branch"><a href="#iletisim">Ankara</a><small>Çankaya</small></li>
+          <li class="branch"><a href="#iletisim">İzmir</a><small>Alsancak</small></li>
+          <li class="branch"><a href="#iletisim">Bursa</a><small>Nilüfer</small></li>
+          <li class="branch"><a href="#iletisim">Antalya</a><small>Konyaaltı</small></li>
+          <li class="branch"><a href="#iletisim">Adana</a><small>Seyhan</small></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h2 class="footer-title">İletişim</h2>
+        <ul class="contact-list">
+          <li><i data-lucide="phone" class="ico"></i><span><a href="tel:+902129092034">0212 909 20 34</a><br>Hafta içi 09:00-18:30</span></li>
+          <li><i data-lucide="mail" class="ico"></i><a href="mailto:info@campusglobal.com.tr">info@campusglobal.com.tr</a></li>
+          <li><i data-lucide="message-circle" class="ico"></i><span>WhatsApp: <span class="veri">[veri: WhatsApp numarası]</span></span></li>
+          <li><i data-lucide="map-pin" class="ico"></i><span>Ankara ofisi: Barbaros, Tunalı Hilmi Cad. No:81, Yavuz İş Merkezi 5. Kat D:9, 06660 Çankaya/Ankara</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Campus Global. Tüm hakları saklıdır.</p>
+      <nav aria-label="Yasal">
+        <a href="#">KVKK Aydınlatma Metni</a>
+        <a href="#">Çerez politikası</a>
+        <a href="#">Gizlilik</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky action bar: appears once the hero CTA has scrolled away, steps aside near the form and the footer -->
+<nav class="action-bar is-hidden" id="actionBar" aria-label="Hızlı iletişim">
+  <a class="action-bar__btn" href="tel:+902129092034"><i data-lucide="phone" class="ico"></i><span>Ara</span></a>
+  <a class="action-bar__btn" href="#iletisim" title="WhatsApp numarası henüz yok: [veri: WhatsApp numarası]"><i data-lucide="message-circle" class="ico"></i><span>WhatsApp</span></a>
+  <a class="action-bar__btn action-bar__btn--primary" href="#form">Ücretsiz danışmanlık</a>
+</nav>
+
+<script src="https://unpkg.com/lucide@1.66.0/dist/umd/lucide.min.js"></script>
+<script>
+(function () {
+  'use strict';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (window.lucide && typeof window.lucide.createIcons === 'function') {
+    window.lucide.createIcons();
+  }
+
+  function each(selector, fn) {
+    Array.prototype.forEach.call(document.querySelectorAll(selector), fn);
+  }
+
+  // Review ribbon
+  var ribbon = document.getElementById('ribbon');
+  var ribbonClose = document.getElementById('ribbonClose');
+  if (ribbon && ribbonClose) {
+    ribbonClose.addEventListener('click', function () { ribbon.remove(); });
+  }
+
+  // Mobile menu
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    mobileMenu.hidden = !open;
+    menuBtn.querySelector('span').textContent = open ? 'Kapat' : 'Menü';
+  }
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+    mobileMenu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  }
+
+  // Desktop "Diğer programlar" dropdown
+  var moreBtn = document.getElementById('moreBtn');
+  var morePanel = document.getElementById('morePanel');
+  function setMore(open) {
+    moreBtn.setAttribute('aria-expanded', String(open));
+    morePanel.hidden = !open;
+  }
+  if (moreBtn && morePanel) {
+    moreBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setMore(moreBtn.getAttribute('aria-expanded') !== 'true');
+    });
+    morePanel.addEventListener('click', function (e) { if (e.target.closest('a')) setMore(false); });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.nav-more')) setMore(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && moreBtn.getAttribute('aria-expanded') === 'true') { setMore(false); moreBtn.focus(); }
+    });
+  }
+
+  // Lane chooser: segment by the visitor's situation
+  var families = document.getElementById('laneFamilies');
+  var laneStatus = document.getElementById('laneStatus');
+  each('[data-seg]', function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-seg');
+      each('[data-seg]', function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      var count = 0;
+      each('.lane', function (card) {
+        var match = key !== 'all' && (' ' + card.getAttribute('data-for') + ' ').indexOf(' ' + key + ' ') > -1;
+        card.classList.toggle('is-match', match);
+        if (match) count += 1;
+      });
+      families.classList.toggle('is-filtered', key !== 'all');
+      laneStatus.textContent = key === 'all'
+        ? '10 programın hepsi görünüyor.'
+        : btn.textContent.trim() + ': sana uyan ' + count + ' program öne çıktı.';
+    });
+  });
+
+  // Destination filter
+  var destStatus = document.getElementById('destStatus');
+  each('[data-lane]', function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-lane');
+      each('[data-lane]', function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      var count = 0;
+      each('.dest', function (tile) {
+        var show = key === 'all' || (' ' + tile.getAttribute('data-lanes') + ' ').indexOf(' ' + key + ' ') > -1;
+        tile.hidden = !show;
+        if (show) count += 1;
+      });
+      destStatus.textContent = (key === 'all' ? 'Tüm ülkeler' : btn.textContent.trim()) + ': ' + count + ' ülke görünüyor.';
+    });
+  });
+
+  // Form
+  var form = document.getElementById('leadForm');
+  var success = document.getElementById('formSuccess');
+  var formSection = document.getElementById('form');
+  var nameInput = document.getElementById('f-name');
+  var phoneInput = document.getElementById('f-phone');
+  var programSelect = document.getElementById('f-program');
+  var countrySelect = document.getElementById('f-country');
+  var kvkk = document.getElementById('f-kvkk');
+
+  function phoneValid(value) {
+    var digits = value.replace(/\D/g, '');
+    return /^05\d{9}$/.test(digits) || /^5\d{9}$/.test(digits) || /^905\d{9}$/.test(digits);
+  }
+  function markField(el, invalid) {
+    var holder = el.closest('.field, .check');
+    if (holder) holder.classList.toggle('is-error', invalid);
+    el.setAttribute('aria-invalid', String(invalid));
+  }
+
+  // Lane cards prefill the program and bring the visitor to the form
+  each('[data-program]', function (btn) {
+    btn.addEventListener('click', function () {
+      programSelect.value = btn.getAttribute('data-program');
+      markField(programSelect, false);
+      var holder = programSelect.closest('.field');
+      holder.classList.add('is-prefilled');
+      window.setTimeout(function () { holder.classList.remove('is-prefilled'); }, 3200);
+      formSection.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      window.setTimeout(function () { nameInput.focus({ preventScroll: true }); }, reduceMotion ? 0 : 650);
+    });
+  });
+
+  if (form) {
+    phoneInput.addEventListener('input', function () { if (phoneValid(phoneInput.value)) markField(phoneInput, false); });
+    phoneInput.addEventListener('blur', function () { if (phoneInput.value.trim()) markField(phoneInput, !phoneValid(phoneInput.value)); });
+    nameInput.addEventListener('input', function () { if (nameInput.value.trim().length >= 3) markField(nameInput, false); });
+    programSelect.addEventListener('change', function () { if (programSelect.value) markField(programSelect, false); });
+    countrySelect.addEventListener('change', function () { if (countrySelect.value) markField(countrySelect, false); });
+    kvkk.addEventListener('change', function () { if (kvkk.checked) markField(kvkk, false); });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var checks = [
+        [nameInput, nameInput.value.trim().length >= 3],
+        [phoneInput, phoneValid(phoneInput.value)],
+        [programSelect, programSelect.value !== ''],
+        [countrySelect, countrySelect.value !== ''],
+        [kvkk, kvkk.checked]
+      ];
+      var firstInvalid = null;
+      checks.forEach(function (c) {
+        markField(c[0], !c[1]);
+        if (!c[1] && !firstInvalid) firstInvalid = c[0];
+      });
+      if (firstInvalid) { firstInvalid.focus(); return; }
+      form.hidden = true;
+      success.hidden = false;
+      success.focus();
+    });
+  }
+
+  // Sticky mobile bar: hidden while the hero CTA, the form or the footer is on screen
+  var bar = document.getElementById('actionBar');
+  var heroActions = document.querySelector('.hero__actions');
+  var footer = document.getElementById('iletisim');
+  if (bar) {
+    if (!('IntersectionObserver' in window)) {
+      bar.classList.remove('is-hidden');
+    } else {
+      var blockers = [];
+      var trackBlockers = function (entries) {
+        entries.forEach(function (entry) {
+          var i = blockers.indexOf(entry.target);
+          if (entry.isIntersecting && i === -1) blockers.push(entry.target);
+          if (!entry.isIntersecting && i > -1) blockers.splice(i, 1);
+        });
+        bar.classList.toggle('is-hidden', blockers.length > 0);
+      };
+      var heroObserver = new IntersectionObserver(trackBlockers);
+      if (heroActions) heroObserver.observe(heroActions);
+      var endObserver = new IntersectionObserver(trackBlockers, { rootMargin: '0px 0px -25% 0px' });
+      if (formSection) endObserver.observe(formSection);
+      if (footer) endObserver.observe(footer);
+    }
+  }
+
+  // Steps: the logo assembles one piece per step when the list scrolls into view
+  var steps = document.getElementById('steps');
+  if (steps) {
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      steps.classList.add('is-in');
+    } else {
+      var stepsObserver = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) { steps.classList.add('is-in'); stepsObserver.disconnect(); }
+      }, { threshold: 0.3 });
+      stepsObserver.observe(steps);
+    }
+  }
+})();
+</script>
+</body>
+</html>

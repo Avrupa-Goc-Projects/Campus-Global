@@ -1,0 +1,10 @@
+{
+  "q": "UCAS personal statement kaç karakter olmalı?",
+  "a": "UCAS’a göre statement üç soruya verilen cevaplardan oluşur ve toplam sınır 4.000 karakterdir. Her cevap için en az 350 karakter yazman gerekir; kalanı istediğin gibi dağıtabilirsin.",
+  "scope": [
+    "/universite/ingiltere/ucas/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışında yüksek lisans ne kadara mal olur?",
+  "a": "Tek bir rakam yok. Öğrenim ücreti ülkeye ve üniversiteye göre sıfırdan yılda binlerce euroya kadar değişir; üstüne yaşam gideri, vize için mali kanıt, sigorta ve ilk ay giderleri gelir. Toplamı hedef programın resmî ücretiyle ve ülkenin resmî mali kanıt tutarıyla hesapla.",
+  "scope": [
+    "/yuksek-lisans/maliyetler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

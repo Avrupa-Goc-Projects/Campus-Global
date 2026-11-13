@@ -1,0 +1,10 @@
+{
+  "q": "IMAT sonucu hangi ülkelerde geçerli?",
+  "a": "IMAT, İtalya’daki üniversitelerin İngilizce Tıp, Diş Hekimliği ve Veterinerlik programlarına kabul için kullanılır. IMAT’ın başka ülkelerin tıp başvurularında geçerli olduğunu gösteren resmî bir kaynak yok; hedef ülkenin kendi giriş şartına bak.",
+  "scope": [
+    "/sinavlar/imat/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

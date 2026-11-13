@@ -1,0 +1,11 @@
+{
+  "q": "Okul sigortası yeterli mi?",
+  "a": "Okul sigortası faydalı olabilir ancak tek başına yeterli kabul edilmemelidir. Poliçe limitleri, muafiyetler, diş tedavisi, özel hastane, spor kazası ve bagaj kapsamı ayrıca okunmalıdır.",
+  "scope": [
+    "/yaz-okulu/veli-rehberi/",
+    "/yaz-okulu/kanada/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Oxford’daki dil okulları Oxford Üniversitesi’ne mi bağlı?",
+  "a": "Hayır. Oxford International ve Oxford School of English bağımsız dil okulları; adlarındaki Oxford şehirden geliyor ve üniversiteye kabul sağlamıyorlar.",
+  "scope": [
+    "/rehber/sehirler/oxford/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

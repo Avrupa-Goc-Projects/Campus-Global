@@ -1,0 +1,10 @@
+{
+  "q": "İtalya üniversite kayıt tarihleri vize başvurusundan önce mi sonra mı?",
+  "a": "Sıra şöyledir: Universitaly’de ön kayıt, üniversitenin başvuruyu doğrulaması, vize başvurusu, vizenin çıkması ve ardından kayıt. Harç ödemesi ve kaydın tamamlanması vizeden sonra gelir.",
+  "scope": [
+    "/universite/italya/basvuru-takvimi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

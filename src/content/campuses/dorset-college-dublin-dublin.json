@@ -1,0 +1,22 @@
+{
+  "id": "dorset-college-dublin-dublin",
+  "school": "dorset-college-dublin",
+  "country": "irlanda",
+  "city": "dublin",
+  "cityName": "Dublin",
+  "address": "58 Great Charles Street, Dublin 1, D01 Y671, İrlanda",
+  "pricesUrl": "https://english.dorset.ie/price-list/",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "EUR",
+  "validityNote": "Okulun fiyat sayfası başlığında “Price List October 2026” yazıyor, aynı sayfadaki bir satır ise fiyatların “31/05/2026’ya kadar başlayan rezervasyonlar” için geçerli olduğunu söylüyor (“Prices apply to bookings starting until 31/05/2026”). İki ifade çelişiyor; biz listeyi 2026 sonuna kadar geçerli sayıyoruz. Tablo, İrlanda’daki ilk kursunu alan öğrenciler için okulun standart fiyatıdır; İrlanda’da ikinci kurs için okul ayrı bir teklif veriyor. Kayıttan önce güncel tutarı okuldan yazılı teyit et.",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır, euro cinsindendir; okul her kurs için haftada 15 saat yazıyor, bir ders 45 dakikadır. Öğleden sonra sınıfları B1 ve üzeri seviye içindir; İrlanda dışından rezervasyonda okul öğleden sonra sınıfını ancak seviyeni gösteren bir sınav belgesi ya da okulun yapacağı bir testle onaylayabiliyor.",
+    "Okul her kurs için 1-4, 5-13 ve 14-24 hafta sütunlarında haftalık fiyat, “25 Wks” sütununda ise 25 haftalık paketin toplamını yazıyor. Toplamlar hafta sayısına tam bölündüğü için haftalık tutara çevrildi (Genel İngilizce sabah 3.500 EUR / 25 = 140 EUR; öğleden sonra 3.250 EUR / 25 = 130 EUR; iş İngilizcesi sabah 3.855 EUR / 25 = 154,20 EUR; öğleden sonra 3.725 EUR / 25 = 149 EUR). Bu satır yalnızca 25 haftalık kalış içindir; 26 hafta ve üzeri için okul fiyat yazmıyor.",
+    "Okul zorunlu ücretleri tutarlar listesinde ayrı veriyor: kayıt ücreti 65 EUR, ders kitabı ve materyal 65 EUR, öğrenci koruma ücreti (P.E.L.) 150 EUR. Bunlar hesaplayıcının toplamına eklenir. P.E.L. okulun listesinde “Kasım 2026’dan itibaren” diye geçiyor.",
+    "Okul tıbbi sigortayı ve sınav ücretini zorunlu ücretler arasında sayıyor (“compulsory and must be added to the tuition price”) ve ayrıca uzun dönem öğrenci vizesi için şart koşuyor. Tıbbi sigorta (150 EUR) hesaplayıcının toplamına eklendi; sınav ücreti seçtiğin sınava göre değiştiği için toplamda yok: IELTS sınav ücreti 260 EUR, Trinity sınav ücreti 200 EUR’dur. Özel ders saati 65 EUR’dur (isteğe bağlı).",
+    "Konaklama tutarları düşük sezon (Eylül-Mayıs) içindir. Yüksek sezonda (Haziran-Ağustos) okul şu haftalık tutarları yazıyor: aile yanı tek kişilik yarım pansiyon 305 EUR, çift kişilik 285 EUR, rezidans tek kişilik banyolu 300 EUR, tek kişilik ortak banyo 290 EUR, çift kişilik banyolu 240 EUR, çift kişilik ortak banyo 230 EUR. Okul konaklamayı pazardan pazara, en az 4 hafta ve müsaitliğe bağlı olarak veriyor; çift kişilik oda yalnızca birlikte gelen iki kişiye açık. Yarım pansiyon hafta içi kahvaltı ve akşam yemeğini, hafta sonu üç öğünü kapsıyor.",
+    "Konaklama yerleştirme ücreti 65 EUR ve havalimanından alınış (her yön) 80 EUR’dur; ikisi de hesaplayıcının toplamında yoktur. Ek gece ücretleri düşük sezonda tek kişilik 38 EUR, çift kişilik 35 EUR’dur.",
+    "Genel İngilizce ile birlikte cuma öğleden sonraları alınan IELTS hazırlık modülü, Erasmus+ programları ve özel dersler tabloya alınmadı. Okul indirim ve “renewal” (yenileme) tekliflerini halka açık fiyat olarak yayımlamıyor."
+  ]
+}

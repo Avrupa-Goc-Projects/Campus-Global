@@ -1,0 +1,10 @@
+{
+  "q": "Sponsor onayı neden gerekli?",
+  "a": "İşverenin program kurallarına uygunluğu, güvenlik, ücret ve raporlama açısından sponsor tarafından kontrol edilmesi gerekir. Onaysız iş statü riski yaratabilir.",
+  "scope": [
+    "/work-and-travel/is-alanlari/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,25 @@
+# Cloudflare static assets headers. Single source (plan 12.4): preview/deploy.sh appends the preview
+# noindex rule to its own COPY of this file, never to this one.
+# A CSP is added after launch, once the third-party list is final.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+/flags/*
+  Cache-Control: public, max-age=2592000
+/brand/*
+  Cache-Control: public, max-age=2592000
+# inter-lira.woff2 must never change content under the same name: rename it when it is regenerated.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/tesekkurler/*
+  X-Robots-Tag: noindex
+/_redirects-report.md
+  X-Robots-Tag: noindex
+# Price calculator rows files: data for the page script, not search results. noindex keeps the file out
+# of the index without blocking the fetch (robots.txt must not disallow it: rendering needs it).
+/data/*
+  X-Robots-Tag: noindex

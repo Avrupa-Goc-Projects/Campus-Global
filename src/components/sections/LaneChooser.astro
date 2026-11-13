@@ -1,0 +1,91 @@
+---
+// C11 home lane chooser "poll" + the short form (mock index.html lines 666-786). Lane buttons carry
+// the mock key in data-program (lines.json mockKey) and feed the shared store (chooser.ts ->
+// src/lib/store.ts), which also fills the QuestionForm chip. Phones get the 2-column tile grid
+// from cg-extra.css. Detail text is in the HTML (hidden until chosen), as in the mock.
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import QuestionForm from './QuestionForm.astro';
+import { line, resolveLink } from '@/data/nav';
+import { isProd } from '@/lib/placeholder';
+import { homeLanes, homeMore, type Lane, type MoreLink } from './defaults';
+
+interface Props {
+  lanes?: Lane[];
+  more?: MoreLink[];
+  title?: string;
+  lead?: string;
+  question?: string;
+  /** Page preselection for the form (LineId / country). */
+  program?: string;
+  country?: string;
+  storiesButton?: boolean;
+  template?: string;
+}
+
+const {
+  lanes = homeLanes,
+  more = homeMore,
+  title = 'Sen hangi yoldasın?',
+  lead = 'Birini seç; o yolun ilk adımlarını ve gidebileceğin ülkeleri gösterelim. Kararsızsan da sorun değil, ilk görüşme tam bunun için.',
+  question = 'Yurtdışında ne yapmak istiyorsun?',
+  program,
+  country,
+  storiesButton,
+  template = 'T01',
+} = Astro.props;
+
+const rows = lanes.map((l) => ({ ...l, key: line(l.program).mockKey ?? l.program }));
+
+// "Başka bir yol mu arıyorsun?" links that render in this build (unbuilt routes drop out).
+const moreLinks = more
+  .map((m) => {
+    const path = m.path ?? (m.line ? line(m.line).hubPath : null);
+    const href = path ? resolveLink(path, m.onlyIfBuilt === true) : null;
+    return href ? { ...m, href } : null;
+  })
+  .filter((m): m is MoreLink & { href: string } => m !== null);
+---
+<section id="yolunu-sec" class="section" aria-labelledby="choose-title" data-cg="reveal">
+  <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+    <div class="max-w-[46rem]">
+      <h2 id="choose-title" class="h2">{title}</h2>
+      <p class="lead mt-3">{lead}</p>
+    </div>
+
+    <div class="mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-12">
+      <div class="poll" role="group" aria-labelledby="poll-q" data-cg="chooser">
+        <p class="poll-q" id="poll-q">{question}</p>
+        <ul class="poll-list">
+          {rows.map((l) => {
+            const gap = typeof l.places === 'string' ? null : l.places;
+            const showPlaces = typeof l.places === 'string' || !isProd;
+            return (
+              <li>
+                <button type="button" class="poll-opt" data-program={l.key} aria-pressed="false" aria-controls={`pd-${l.key}`}>
+                  <span class="poll-ico"><Icon name={l.icon} /></span>
+                  <span class="min-w-0"><span class="poll-name">{l.name}</span><span class="poll-hint">{l.hint}</span></span>
+                  <span class="poll-check" aria-hidden="true"><Icon name="check" /></span>
+                </button>
+                <div class="poll-detail" id={`pd-${l.key}`} hidden>
+                  <p>{l.detail}</p>
+                  {showPlaces ? (
+                    <p class="pd-places" {...(gap ? { 'data-gap-host': '' } : {})}><Icon name="map-pin" />{gap ? <Ph key={gap.key} label={gap.label} /> : <span>{l.places as string}</span>}</p>
+                  ) : gap && <Ph key={gap.key} label={gap.label} />}
+                  <a href="#soru" class="link mt-3 inline-block" data-ask>Bu yolu danışmana sor</a>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        {moreLinks.length > 0 && (
+          <p class="poll-more">Başka bir yol mu arıyorsun? {moreLinks.map((m, i) => (
+            <>{i > 0 && (i === moreLinks.length - 1 ? ' ve ' : ', ')}<a class="link" href={m.href}>{m.label}</a>{m.suffix}</>
+          ))} için de yanındayız.</p>
+        )}
+      </div>
+
+      <QuestionForm program={program} country={country} changeHref="#yolunu-sec" storiesButton={storiesButton} template={template} />
+    </div>
+  </div>
+</section>

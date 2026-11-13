@@ -1,0 +1,10 @@
+{
+  "q": "Varşova’da öğrenci kartı toplu taşımada indirim sağlar mı?",
+  "a": "Öğrenci kartı 26 yaşın altındakiler için yurt içi tren biletlerinde yüzde 51 yasal indirim sağlar. Şehir içi toplu taşıma indirimi şehre göre değişir, bu yüzden Varşova toplu taşıma işletmesinin koşullarını ayrıca kontrol etmelisin.",
+  "scope": [
+    "/universite/polonya/varsova/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

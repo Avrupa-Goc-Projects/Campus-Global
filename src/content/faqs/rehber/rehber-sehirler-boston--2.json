@@ -1,0 +1,10 @@
+{
+  "q": "Harvard ve MIT Boston’da mı?",
+  "a": "Hayır, ikisi de Boston’un karşı yakasındaki Cambridge şehrinde. Harvard kendi sayfasında Cambridge, Massachusetts’te kurulduğunu, MIT ise adresini Cambridge olarak yazıyor.",
+  "scope": [
+    "/rehber/sehirler/boston/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

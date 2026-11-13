@@ -1,0 +1,10 @@
+{
+  "q": "Transfer için not ortalaması önemli mi?",
+  "a": "Evet. Not ortalaması, ders başarıları ve bölüm uyumu önemlidir. Ancak yüksek not tek başına tüm kredi kabulünü garanti etmez.",
+  "scope": [
+    "/universite/lisans-tamamlama-avrupa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

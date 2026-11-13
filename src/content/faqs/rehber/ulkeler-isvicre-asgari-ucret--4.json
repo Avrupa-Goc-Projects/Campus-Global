@@ -1,0 +1,10 @@
+{
+  "q": "İsviçre’de öğrenciler çalışabilir mi?",
+  "a": "AB ve EFTA dışından gelen öğrenciler, derslerin başlamasından en erken altı ay sonra ve kanton onayıyla, tatiller dışında haftada en fazla 15 saat çalışabiliyor. Başvuruyu işveren yapıyor ve üniversitenin işin öğrenimle uyumlu olduğunu onaylaması gerekiyor.",
+  "scope": [
+    "/ulkeler/isvicre/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

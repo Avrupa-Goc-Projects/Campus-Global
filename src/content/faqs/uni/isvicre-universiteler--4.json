@@ -1,0 +1,10 @@
+{
+  "q": "İsviçre’de kabul şartları üniversiteden üniversiteye değişir mi?",
+  "a": "Evet. swissuniversities her üniversite için ayrı şart yazıyor ve her üniversitenin kendi yasal hükümlerinin belirleyici olduğunu belirtiyor. Örneğin St. Gallen seçme süreci ekliyor, USI özel şartlar seçeneği tanıyor.",
+  "scope": [
+    "/universite/isvicre/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

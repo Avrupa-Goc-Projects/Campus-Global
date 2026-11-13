@@ -1,0 +1,153 @@
+---
+// Application checklist block (plan 30 section 5, tool X7). Server-rendered from src/data/checklists.ts:
+// a `.cost`-style sticker card with native checkboxes (no JS needed to tick them or to print the page),
+// grouped items, a numbered citation per item and the official source list with access dates.
+// Optional progressive enhancement: a tiny script reveals a "Yazdır" button that prints only this card.
+//
+// Usage (the Wire stage places it, see overnight-notes/checklist.md):
+//   <Checklist country="italya" level="lisans" id="italya-belgeler" />
+// `level` limits the list to one level (items without `levels` always show); without it every item is
+// shown and level-specific items carry a "Lisans" / "Yüksek lisans" tag. Unknown country renders nothing.
+import Icon from '@/components/ui/Icon.astro';
+import { formatDate } from '@/lib/format';
+import { getChecklist, groupsForLevel, levelLabels, sourceNumbers, type ChecklistLevel } from '@/data/checklists';
+
+interface Props {
+  /** countries.json id with a checklist (`italya`, `almanya`, ...). */
+  country: string;
+  level?: ChecklistLevel;
+  /** Section H2; default "Başvuru belgeleri kontrol listesi". */
+  title?: string;
+  /** Section lead; default is the list's own lead. */
+  lead?: string;
+  /** Unique id on the page; prefixes the heading, checkbox and source ids. */
+  id?: string;
+}
+
+const { country, level, title = 'Başvuru belgeleri kontrol listesi', lead, id } = Astro.props;
+const list = getChecklist(country);
+const uid = id ?? `chk-${country}${level ? `-${level}` : ''}`;
+const groups = list ? groupsForLevel(list, level) : [];
+const nums = list ? sourceNumbers(list) : {};
+const iso = (d: string) => new Date(`${d}T00:00:00Z`);
+const refs = (src: string[]) => src.map((s) => ({ n: nums[s], id: s })).sort((a, b) => a.n - b.n);
+---
+{list && groups.length > 0 && (
+  <section id={uid} class="section" aria-labelledby={`${uid}-title`}>
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={`${uid}-title`} class="h2">{title}</h2>
+        <p class="lead mt-3">{lead ?? list.lead}</p>
+      </div>
+      <div class="mt-8 max-w-[52rem]">
+        <div class="chk" data-checklist>
+          <div class="cost-head chk-head">
+            <p class="chk-head-title"><Icon name="clipboard-check" />{list.title}{level && <span class="chk-tag chk-tag-head">{levelLabels[level]}</span>}</p>
+            <button type="button" class="chk-print" data-checklist-print hidden>Yazdır</button>
+          </div>
+          {list.deadline && (
+            <p class="chk-deadline"><Icon name="calendar-days" /><span>{list.deadline.text}{' '}<span class="chk-src">{refs(list.deadline.src).map((r, i) => (<>{i > 0 && ', '}<a href={`#${uid}-src-${r.id}`} aria-label={`Kaynak ${r.n}`}>{r.n}</a></>))}</span></span></p>
+          )}
+          {groups.map((g) => (
+            <fieldset class="chk-group">
+              <legend class="chk-legend"><Icon name={g.icon} />{g.title}</legend>
+              {g.lead && <p class="chk-group-lead">{g.lead}</p>}
+              <ul class="chk-list" role="list">
+                {g.items.map((it) => (
+                  <li class="chk-item">
+                    <input class="chk-box" type="checkbox" id={`${uid}-${it.id}`} autocomplete="off" />
+                    <div class="chk-body">
+                      <label class="chk-label" for={`${uid}-${it.id}`}>
+                        <span class="chk-text">{it.text}</span>
+                        {it.optional && <span class="chk-tag">Duruma göre</span>}
+                        {!level && it.levels && it.levels.length === 1 && <span class="chk-tag">{levelLabels[it.levels[0]]}</span>}
+                      </label>
+                      {it.note && <p class="chk-note">{it.note}</p>}
+                      <p class="chk-src">Kaynak: {refs(it.src).map((r, i) => (<>{i > 0 && ', '}<a href={`#${uid}-src-${r.id}`} aria-label={`Kaynak ${r.n}`}>{r.n}</a></>))}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </fieldset>
+          ))}
+          <div class="chk-sources">
+            <p class="chk-sources-title"><Icon name="badge-check" />Resmî kaynaklar</p>
+            <ol class="chk-sources-list">
+              {list.sources.map((s) => (
+                <li id={`${uid}-src-${s.id}`}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a> <span class="chk-access">(erişim: {formatDate(iso(s.accessed))})</span></li>
+              ))}
+            </ol>
+          </div>
+          <p class="cost-foot"><Icon name="calendar-days" /><span>Son güncelleme: <time datetime={list.updated}>{formatDate(iso(list.updated))}</time>. {list.disclaimer}</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+
+<style is:global>
+  .chk { overflow: hidden; border-radius: 26px; background: #FFFFFF; box-shadow: var(--shadow-sticker), 0 0 0 1px var(--color-ink-100); }
+  .chk-head { justify-content: space-between; flex-wrap: wrap; }
+  .chk-head-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; font-weight: 800; }
+  .chk-print { min-height: 44px; padding: 0.4rem 1rem; border-radius: 999px; background: #FFFFFF; color: var(--color-ink-950); font-size: 0.9375rem; font-weight: 750; box-shadow: 0 0 0 1px var(--color-teal-700); cursor: pointer; }
+  .chk-print:hover { background: var(--color-teal-50); }
+  .chk-print[hidden] { display: none; }
+  .chk-deadline { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.85rem 1.25rem; background: var(--color-amber-50); color: var(--color-amber-900); font-size: 0.9375rem; font-weight: 650; }
+  .chk-deadline .lucide { flex: none; margin-top: 0.2em; }
+  .chk-group { min-width: 0; margin: 0; padding: 1rem 1.25rem 0.4rem; border: 0; border-top: 1px dashed var(--color-teal-200); }
+  .chk-group:first-of-type { border-top: 0; }
+  .chk-legend { display: flex; align-items: center; gap: 0.5rem; padding: 0; font-size: 1.0625rem; font-weight: 800; color: var(--color-teal-800); }
+  .chk-group-lead { margin-top: 0.25rem; font-size: 0.9375rem; color: var(--color-ink-700); }
+  .chk-list { display: grid; margin-top: 0.4rem; }
+  .chk-item { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0.75rem; padding: 0.7rem 0; border-top: 1px dashed var(--color-ink-100); }
+  .chk-item:first-child { border-top: 0; }
+  .chk-box { width: 24px; height: 24px; margin: 0.1rem 0 0; accent-color: var(--color-teal-700); cursor: pointer; }
+  .chk-box:focus-visible { outline: 3px solid var(--color-teal-400); outline-offset: 2px; }
+  .chk-box:checked + .chk-body .chk-text { color: var(--color-ink-600); text-decoration: line-through; text-decoration-color: var(--color-teal-300); }
+  .chk-label { display: block; cursor: pointer; min-height: 28px; font-weight: 700; line-height: 1.45; }
+  .chk-tag { display: inline-block; margin-left: 0.5rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: var(--color-teal-50); color: var(--color-teal-800); font-size: 0.75rem; font-weight: 750; letter-spacing: 0.02em; vertical-align: 0.1em; white-space: nowrap; }
+  .chk-tag-head { margin-left: 0; background: #FFFFFF; }
+  .chk-note { margin-top: 0.25rem; font-size: 0.9375rem; line-height: 1.55; color: var(--color-ink-700); }
+  .chk-src { margin-top: 0.25rem; font-size: 0.8125rem; color: var(--color-ink-600); }
+  .chk-deadline .chk-src { display: inline; margin: 0; color: inherit; }
+  .chk-src a { display: inline-block; min-width: 1.5rem; text-align: center; font-weight: 750; color: var(--color-teal-700); text-decoration: underline; }
+  .chk-sources { padding: 1rem 1.25rem; border-top: 1px dashed var(--color-teal-200); font-size: 0.9375rem; }
+  .chk-sources-title { display: flex; align-items: center; gap: 0.5rem; font-weight: 800; color: var(--color-teal-800); }
+  .chk-sources-list { display: grid; gap: 0.35rem; margin-top: 0.5rem; padding-left: 1.25rem; list-style: decimal; }
+  .chk-sources-list a { color: var(--color-teal-700); font-weight: 650; text-decoration: underline; overflow-wrap: anywhere; }
+  .chk-access { color: var(--color-ink-600); white-space: nowrap; }
+
+  @media print {
+    .chk-print { display: none !important; }
+    .chk { border-radius: 0; box-shadow: none; }
+    .chk-head { background: none !important; border-bottom: 2px solid #000; }
+    .chk-group, .chk-item { break-inside: avoid; }
+    .chk-box { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; border: 1.5px solid #000; border-radius: 3px; background: #fff; }
+    .chk-box:checked { background: #000; }
+    .chk-sources-list a::after { content: " (" attr(href) ")"; font-weight: 400; text-decoration: none; }
+    html[data-print-chk] body * { visibility: hidden !important; }
+    html[data-print-chk] .chk[data-print-target], html[data-print-chk] .chk[data-print-target] * { visibility: visible !important; }
+    html[data-print-chk] .chk[data-print-target] { position: absolute; left: 0; top: 0; width: 100%; }
+  }
+</style>
+
+<script>
+  // Progressive enhancement: reveal the print buttons and print only the card that owns the button.
+  document.querySelectorAll<HTMLButtonElement>('[data-checklist-print]').forEach((btn) => {
+    btn.hidden = false;
+    btn.addEventListener('click', () => {
+      const card = btn.closest<HTMLElement>('[data-checklist]');
+      if (!card) return;
+      const root = document.documentElement;
+      card.setAttribute('data-print-target', '');
+      root.setAttribute('data-print-chk', '');
+      const done = () => {
+        card.removeAttribute('data-print-target');
+        root.removeAttribute('data-print-chk');
+        window.removeEventListener('afterprint', done);
+      };
+      window.addEventListener('afterprint', done);
+      window.print();
+    });
+  });
+</script>

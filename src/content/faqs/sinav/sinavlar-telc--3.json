@@ -1,0 +1,10 @@
+{
+  "q": "telc C1 Hochschule nedir, üniversitelerde kabul edilir mi?",
+  "a": "telc Deutsch C1 Hochschule, üniversite ve akademik kariyer için gereken Almanca becerilerini ölçen sürümdür. HRK ve KMK çerçevesi (RO-DT) bu sınavı Almanca dil kanıtı olarak sayar. Hedef üniversitenin kendi kabul listesini yine de kontrol et.",
+  "scope": [
+    "/sinavlar/telc/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

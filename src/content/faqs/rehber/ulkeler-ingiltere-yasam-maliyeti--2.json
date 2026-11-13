@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da öğrenci yaşam maliyeti neden daha yüksek hesaplanır?",
+  "a": "GOV.UK Londra’daki kurslar için vizede daha yüksek bir aylık tutar istiyor. Gerçek giderde kira ve ulaşım gibi kalemler şehre göre değişir; bu yüzden bütçeyi tek sayıyla değil, kalem kalem kurmak daha sağlıklıdır.",
+  "scope": [
+    "/ulkeler/ingiltere/yasam-maliyeti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

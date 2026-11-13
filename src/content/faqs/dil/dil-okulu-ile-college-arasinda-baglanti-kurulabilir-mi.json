@@ -1,0 +1,11 @@
+{
+  "q": "Dil okulu ile college arasında bağlantı kurulabilir mi?",
+  "a": "Bazı okullar college’larla pathway anlaşması sunar; geçiş koşulları kuruma göre değişir. Hedef college’ın başvuru tarihlerini ve istediği dil sınavı skorunu erkenden netleştir.",
+  "scope": [
+    "/dil-okullari/kanada/",
+    "/dil-okullari/kanada/toronto/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

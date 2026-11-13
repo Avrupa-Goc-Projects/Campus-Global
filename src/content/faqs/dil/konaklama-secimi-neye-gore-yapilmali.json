@@ -1,0 +1,10 @@
+{
+  "q": "Konaklama seçimi neye göre yapılmalı?",
+  "a": "Paris gibi büyük şehirlerde okul-konaklama mesafesi ve ulaşım hattı çok önemlidir. Aile yanı pratik sunabilir; rezidans sosyal çevre sağlayabilir. Depozito, yemek planı ve iptal koşulları yazılı olarak kontrol edilmelidir.",
+  "scope": [
+    "/dil-okullari/fransa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

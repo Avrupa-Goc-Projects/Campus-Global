@@ -1,0 +1,10 @@
+{
+  "q": "Almanya bloke hesap kaç TL eder?",
+  "a": "Tutar euro olarak belirlendiği için TL karşılığı, parayı yatırdığın günkü kura ve işlem masraflarına bağlıdır. Sağlayıcıdan ya da bankadan yatırmadan önce toplam maliyeti iste; sabit bir TL rakamı vermek yanıltıcı olur.",
+  "scope": [
+    "/ulkeler/almanya/bloke-hesap/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

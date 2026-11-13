@@ -1,0 +1,50 @@
+{
+  "campus": "did-deutsch-institut-berlin",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "did deutsch-institut, Price list 2027 Adults (Status 7 / 2026): sayfa 1 (General German | Group tuition ve Surcharges), sayfa 2 (Host Family / Hotel ve Student Residence, Berlin sütunu)",
+  "extraFees": [
+    { "name": "Kayıt ücreti (iade edilmez)", "amount": 50 }
+  ],
+  "notIncluded": [
+    "Ders materyali: yaklaşık ayda 30 EUR, düzeye göre (okul fiyata dahil saymıyor)",
+    "Yüksek sezon ek ücreti (5 Temmuz - 13 Ağustos 2027), 9 haftadan kısa rezervasyonlarda: haftada 35 EUR",
+    "Öğrenci yurdunu seçersen: tek seferlik hizmet bedeli 150 EUR ve iade edilen depozito 300 EUR"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, kahvaltı dahil", "perWeek": 275 },
+    { "type": "Aile yanı, tek kişilik oda, yarım pansiyon", "perWeek": 335 },
+    { "type": "Aile yanı, çift kişilik oda (Come2gether, iki kişi birlikte), kahvaltı dahil", "perWeek": 235 },
+    { "type": "Aile yanı, çift kişilik oda (Come2gether, iki kişi birlikte), yarım pansiyon", "perWeek": 285 },
+    { "type": "Özel oda, tek kişilik, kendi yemeğini yapma", "perWeek": 215 },
+    { "type": "Gençlik oteli, tek kişilik oda, kahvaltı dahil", "perWeek": 360 },
+    { "type": "Gençlik oteli, çift kişilik oda (Come2gether, iki kişi birlikte), kahvaltı dahil", "perWeek": 260 },
+    { "type": "Öğrenci yurdu, 1 yatak odalı daire, özel banyo ve mutfak (18+)", "perWeek": 500, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Öğrenci yurdu, 1 yatak odalı daire, özel banyo ve mutfak (18+)", "perWeek": 325, "weeksMin": 2, "weeksMax": 4 },
+    { "type": "Öğrenci yurdu, 1 yatak odalı daire, özel banyo ve mutfak (18+)", "perWeek": 300, "weeksMin": 5, "weeksMax": 8 },
+    { "type": "Öğrenci yurdu, 1 yatak odalı daire, özel banyo ve mutfak (18+)", "perWeek": 275, "weeksMin": 9 }
+  ],
+  "courses": [
+    {
+      "course": "Standard (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 200 },
+        { "weeksMin": 9, "weeksMax": 52, "pricePerWeek": 100, "after": { "weeks": 8, "total": 1600 } }
+      ]
+    },
+    {
+      "course": "Intensive (haftada 24 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 250 },
+        { "weeksMin": 9, "weeksMax": 52, "pricePerWeek": 150, "after": { "weeks": 8, "total": 2000 } }
+      ]
+    },
+    {
+      "course": "Premium (haftada 28 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 300 },
+        { "weeksMin": 9, "weeksMax": 52, "pricePerWeek": 200, "after": { "weeks": 8, "total": 2400 } }
+      ]
+    }
+  ]
+}

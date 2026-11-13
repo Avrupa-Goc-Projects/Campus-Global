@@ -1,0 +1,10 @@
+{
+  "q": "SAT şart mı?",
+  "a": "Bazı okullar SAT/ACT ister, bazıları test optional veya test blind politika uygular. Karar hedef okul listesine ve öğrencinin skor gücüne göre verilmelidir.",
+  "scope": [
+    "/universite/amerika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

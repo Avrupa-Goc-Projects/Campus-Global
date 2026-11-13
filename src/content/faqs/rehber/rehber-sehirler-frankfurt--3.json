@@ -1,0 +1,10 @@
+{
+  "q": "Frankfurt am Main ile Frankfurt (Oder) aynı şehir mi?",
+  "a": "Hayır, iki ayrı şehir. Frankfurt am Main Hessen’de, Main nehri kıyısında; Frankfurt (Oder) ise Brandenburg’da, Oder nehri kıyısında.",
+  "scope": [
+    "/rehber/sehirler/frankfurt/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

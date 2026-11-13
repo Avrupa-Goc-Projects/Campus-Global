@@ -1,0 +1,20 @@
+{
+  "slug": "antalya",
+  "cityName": "Antalya",
+  "district": "Konyaaltı",
+  "isHeadquarters": null,
+  "address": null,
+  "geo": null,
+  "phone": null,
+  "openingHours": null,
+  "mapUrl": null,
+  "googleBusinessUrl": null,
+  "photo": null,
+  "consultants": [],
+  "mapPin": {
+    "left": 26.05,
+    "top": 81,
+    "label": "b"
+  },
+  "verified": false
+}

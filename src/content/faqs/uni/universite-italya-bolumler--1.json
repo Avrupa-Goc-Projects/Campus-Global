@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da hangi bölümler giriş sınavıyla alıyor?",
+  "a": "Kontenjanlı programlar sınavla öğrenci alır. İngilizce tıpta ulusal bir sınav var; mühendislik ve ekonomide CISIA’nın CEnT-S testi ya da üniversitenin kendi testi, mimarlıkta ise üniversitenin giriş testi (Politecnico di Milano’da ARCHED) kullanılıyor. Hangi testin geçerli olduğunu programın o yılki çağrısından kontrol et.",
+  "scope": [
+    "/universite/italya/bolumler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

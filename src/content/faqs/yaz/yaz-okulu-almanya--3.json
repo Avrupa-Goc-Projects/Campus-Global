@@ -1,0 +1,10 @@
+{
+  "q": "Üniversite ziyareti var mı?",
+  "a": "Bazı akademi veya kültür programlarında üniversite kampüsü ziyareti opsiyonel olarak sunulur. Bu ziyaretin yalnızca şehir turu mu, yoksa bölüm tanıtımı ve öğrenci yaşamı anlatımı içeren daha akademik bir oturum mu olduğu önceden netleştirilmelidir.",
+  "scope": [
+    "/yaz-okulu/almanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Türkiye’den Çekya öğrenci vizesi ücretli mi?",
+  "a": "Dışişleri Bakanlığı’nın ücret tablosunda, anlaşmalara dayanan indirimli ücretler arasında Türkiye satırında uzun dönemli vize için “free” yazıyor; standart tutar 2.500 Çekya kronudur. Satır yalnızca uzun dönemli vizeyi kapsar, oturum izni ücretini ayrıca sormalısın. Güncel durumu başvurudan önce resmî sayfadan teyit et.",
+  "scope": [
+    "/ulkeler/cekya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

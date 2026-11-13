@@ -1,0 +1,55 @@
+{
+  "campus": "ilsc-dublin",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ILSC, Dublin fiyat listesi sayfası (2027 sekmesi: Standard Schedule, Full-time Schedule, Homestay, Other Program Fees)",
+  "extraFees": [
+    { "name": "Kayıt ücreti (iade edilmez)", "amount": 75 }
+  ],
+  "notIncluded": [
+    "Materyal ücreti (zorunlu): 1-4 hafta için 20 EUR, 5 hafta ve üzeri için haftada 5 EUR (en fazla 120 EUR)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, Standard oda, 18 yaş ve üstü, hafta içi kahvaltı ve akşam yemeği, hafta sonu 3 öğün, düşük sezon", "perWeek": 300 },
+    { "type": "Aile yanı, Twin oda, 18 yaş ve üstü, hafta içi kahvaltı ve akşam yemeği, hafta sonu 3 öğün, düşük sezon", "perWeek": 260 }
+  ],
+  "courses": [
+    {
+      "course": "Standard Morning (haftada 18 ders / 15 saat, Pzt-Per 09.00-12.50)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 310 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 280 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 250 }
+      ]
+    },
+    {
+      "course": "Standard Afternoon (haftada 18 ders / 15 saat, Pzt-Per 13.35-17.00)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 52, "pricePerWeek": 235 }
+      ]
+    },
+    {
+      "course": "Full-time Morning (haftada 22,5 ders / 19 saat, Pzt-Cum 09.00-12.50)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 370 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 340 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 310 }
+      ]
+    },
+    {
+      "course": "Dublin Experience (haftada 30 ders / 25 saat, Pzt-Cum 09.00-12.50 ve haftada iki öğleden sonra oturumu)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 410 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 380 }
+      ]
+    },
+    {
+      "course": "ILSC 30Plus (haftada 30 ders / 25 saat, Pzt-Cum 09.00-12.50 ve haftada iki öğleden sonra oturumu)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 52, "pricePerWeek": 410 }
+      ]
+    }
+  ]
+}

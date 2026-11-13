@@ -1,0 +1,10 @@
+{
+  "q": "TestAS Studienkolleg sınavının yerine geçer mi?",
+  "a": "Hayır. TestAS, g.a.s.t. tarafından yürütülen ayrı bir yetenek testidir ve bazı üniversiteler seçimde kullanır. Studienkolleg’in giriş testi ya da Feststellungsprüfung’ün yerini tutmaz.",
+  "scope": [
+    "/universite/almanya/studienkolleg-giris-sinavi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

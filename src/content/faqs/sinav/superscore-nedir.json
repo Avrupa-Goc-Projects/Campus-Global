@@ -1,0 +1,10 @@
+{
+  "q": "Superscore nedir?",
+  "a": "Superscore, farklı sınav tarihlerindeki en yüksek bölüm puanlarının bazı okullar tarafından birlikte değerlendirilmesidir. Her üniversite bu politikayı kabul etmez; okul listesi bazında kontrol edilmelidir.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

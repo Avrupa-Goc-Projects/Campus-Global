@@ -1,0 +1,1129 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yurtdışı eğitim danışmanlığı - Campus Global</title>
+<meta name="description" content="Dil okulu, lise, yaz okulu, lisans ve yüksek lisans için yurtdışı eğitim danışmanlığı. Hangi adımda kime, ne zaman ve ne kadar ödeyeceğiniz baştan yazılı.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="https://campusglobal.com.tr/Campus%20Global%20Logo%20Tek.png">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7/css/flag-icons.min.css">
+<script>
+  // Font comparison switch: ?font=inter|jakarta|figtree swaps the family through a CSS variable (no visible UI).
+  // Inter stays loaded in every case, so Figtree (which has no lira sign) falls back to Inter for U+20BA.
+  (function () {
+    var families = {
+      jakarta: 'Plus+Jakarta+Sans:wght@400..800',
+      figtree: 'Figtree:wght@400..800'
+    };
+    try {
+      var key = new URLSearchParams(window.location.search).get('font');
+      if (key && families[key]) {
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = 'https://fonts.googleapis.com/css2?family=' + families[key] + '&display=swap';
+        document.head.appendChild(link);
+        document.documentElement.setAttribute('data-font', key);
+      }
+    } catch (err) { /* keep the default font */ }
+  })();
+</script>
+<style>
+/*
+  Campus Global homepage.
+
+  Font: Inter (Google Fonts, variable: wght 400-700, opsz 14-32, latin + latin-ext; Turkish letters and the lira sign
+  are in the served files). Display sizes use opsz 32, tight tracking and cv11 (single-storey "a", as in the logo).
+  Common ligatures are off so "fi" can never swallow the dot of i (matters for the ?font= alternatives).
+
+  Colors (hex, role, WCAG contrast where it matters):
+    #FFFFFF  white      page surface, payment strip inside the route band
+    #ECFAF7  teal-50    the one colored band (route section)
+    #041A24  ink-950    primary text (17.8 on white)
+    #416372  ink-700    secondary text (6.5 on white, 6.0 on teal-50)
+    #6C94A4  ink-500    form control borders (3.3 on white)
+    #C8DFE8  ink-200    rules
+    #E4EFF3  ink-100    hairlines
+    #F3F8FA  ink-50     segmented control track, quiet hover
+    #006D65  teal-700   links, focus ring (6.2 on white, 5.8 on teal-50)
+    #00A29B  teal-500   route line (graphic)
+    #03D6BA  teal-400   route stops (rhombus from the logo's top facet)
+    #D71900  red-600    primary action only, white text 5.2
+    #AF1200  red-700    primary hover, error text and border (7.2 on white)
+    #FFF4F2  red-50     invalid field fill
+    #FFB703  amber-300  rating star fill
+    #B78200  amber-500  rating star outline
+
+  Radius steps: controls 12px, media 20px, pill for buttons only. Shadows only on overlays (dropdown).
+  Icons: Lucide v1.66.0 (ISC licence), inlined as an SVG sprite.
+*/
+
+@layer reset, base, components;
+
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; tab-size: 4; }
+  img, svg, video { display: block; max-width: 100%; }
+  img { height: auto; }
+  ul, ol { list-style: none; }
+  a { color: inherit; text-decoration: inherit; }
+  b, strong { font-weight: 600; }
+  h1, h2, h3, h4 { font-size: inherit; font-weight: inherit; }
+  button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; background: transparent; border-radius: 0; }
+  button { cursor: pointer; }
+  [hidden] { display: none !important; }
+}
+
+@layer base {
+  :root {
+    --white: #FFFFFF;
+    --teal-50: #ECFAF7;
+    --teal-100: #D7F4ED;
+    --teal-400: #03D6BA;
+    --teal-500: #00A29B;
+    --teal-700: #006D65;
+    --red-50: #FFF4F2;
+    --red-600: #D71900;
+    --red-700: #AF1200;
+    --amber-300: #FFB703;
+    --amber-500: #B78200;
+    --ink-50: #F3F8FA;
+    --ink-100: #E4EFF3;
+    --ink-200: #C8DFE8;
+    --ink-500: #6C94A4;
+    --ink-700: #416372;
+    --ink-950: #041A24;
+    --rule-mist: color-mix(in srgb, var(--teal-500) 22%, var(--teal-50));
+
+    --radius-control: 12px;
+    --radius-media: 20px;
+    --radius-pill: 999px;
+
+    --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  :root[data-font="jakarta"] { --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif; }
+  :root[data-font="figtree"] { --font-sans: "Figtree", "Inter", ui-sans-serif, system-ui, sans-serif; }
+
+  html { scroll-padding-top: 88px; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body {
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--ink-950);
+    background: var(--white);
+    font-optical-sizing: auto;
+    font-variant-ligatures: no-common-ligatures;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--teal-700); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+@layer components {
+  .shell { width: 100%; max-width: 1360px; margin-inline: auto; padding-inline: 20px; }
+  @media (min-width: 768px) { .shell { padding-inline: 40px; } }
+
+  .nowrap { white-space: nowrap; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .skip-link { position: absolute; left: 16px; top: -120px; z-index: 100; padding: 10px 16px; background: var(--white); color: var(--ink-950); border-radius: var(--radius-control); font-weight: 600; }
+  .skip-link:focus { top: 12px; }
+
+  .icon { flex: none; width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Type */
+  .h1 { font-size: clamp(2.375rem, 1.45rem + 2.6vw, 3.75rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.024em; font-variation-settings: "opsz" 32; text-wrap: balance; }
+  .h2 { font-size: clamp(1.875rem, 1.35rem + 1.5vw, 2.625rem); font-weight: 600; line-height: 1.12; letter-spacing: -0.02em; font-variation-settings: "opsz" 32; text-wrap: balance; }
+  :root:not([data-font]) .h1, :root:not([data-font]) .h2 { font-feature-settings: "cv11" 1; }
+  .lead { margin-top: 16px; max-width: 38em; font-size: 1.125rem; line-height: 1.55; color: var(--ink-700); }
+  @media (min-width: 1024px) { .lead { font-size: 1.1875rem; } }
+
+  /* Buttons and links */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 24px; border: 1.5px solid transparent; border-radius: var(--radius-pill); font-size: 1rem; font-weight: 600; line-height: 1.2; text-align: center; white-space: nowrap; transition: background-color 200ms ease, border-color 200ms ease; }
+  .btn-lg { min-height: 56px; padding: 0 30px; font-size: 1.0625rem; }
+  .btn-primary { background: var(--red-600); border-color: var(--red-600); color: var(--white); }
+  .btn-primary:hover { background: var(--red-700); border-color: var(--red-700); }
+  .btn-outline { border-color: var(--ink-950); color: var(--ink-950); }
+  .btn-outline:hover { background: var(--ink-50); }
+  .link-quiet { font-weight: 600; color: var(--teal-700); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; text-decoration-color: color-mix(in srgb, var(--teal-700) 35%, transparent); }
+  .link-quiet:hover { text-decoration-color: currentColor; }
+
+  /* Top bar */
+  .topbar { display: none; border-bottom: 1px solid var(--ink-100); font-size: 0.875rem; color: var(--ink-700); }
+  @media (min-width: 768px) { .topbar { display: block; } }
+  .topbar-inner { display: flex; align-items: center; justify-content: flex-end; gap: 24px; min-height: 40px; }
+  .topbar-cities { display: none; margin-right: auto; }
+  @media (min-width: 1100px) { .topbar-cities { display: block; } }
+  .topbar-contact { display: flex; align-items: center; gap: 24px; }
+  .topbar-contact a { display: inline-flex; align-items: center; gap: 8px; }
+  .topbar-contact a:hover { color: var(--teal-700); }
+  .topbar .icon { width: 16px; height: 16px; color: var(--teal-700); }
+
+  /* Header */
+  .site-header { position: sticky; top: 0; z-index: 40; background: rgb(255 255 255 / 0.96); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--ink-100); }
+  .header-inner { display: flex; align-items: center; gap: 12px; height: 64px; }
+  @media (min-width: 1024px) { .header-inner { height: 76px; } }
+  .brand { flex: none; display: block; border-radius: 6px; }
+  .brand img { width: auto; height: 36px; }
+  @media (min-width: 1024px) { .brand img { height: 42px; } }
+  .main-nav { display: none; margin-left: auto; }
+  .main-nav > ul { display: flex; align-items: center; gap: 2px; }
+  .nav-link { display: inline-flex; align-items: center; gap: 4px; padding: 8px 10px; border-radius: var(--radius-control); font-size: 0.9375rem; font-weight: 500; color: var(--ink-950); white-space: nowrap; }
+  .nav-link:hover { color: var(--teal-700); background: var(--teal-50); }
+  .nav-link .icon { width: 16px; height: 16px; transition: transform 150ms ease; }
+  .nav-link[aria-expanded="true"] .icon { transform: rotate(180deg); }
+  .has-menu { position: relative; }
+  .more-menu { position: absolute; top: calc(100% + 12px); right: 0; z-index: 50; min-width: 320px; padding: 8px; background: var(--white); border: 1px solid var(--ink-100); border-radius: var(--radius-control); box-shadow: 0 18px 40px -14px rgb(4 26 36 / 0.22); }
+  .more-menu a { display: block; padding: 11px 12px; border-radius: 8px; font-size: 0.9375rem; font-weight: 500; }
+  .more-menu a:hover { color: var(--teal-700); background: var(--teal-50); }
+  .header-cta { display: none; min-height: 44px; padding: 0 20px; font-size: 0.9375rem; }
+  .menu-btn { margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--ink-200); border-radius: var(--radius-control); color: var(--ink-950); }
+  .menu-btn .icon { width: 22px; height: 22px; }
+  .menu-btn .icon-close { display: none; }
+  .menu-btn[aria-expanded="true"] .icon-open { display: none; }
+  .menu-btn[aria-expanded="true"] .icon-close { display: block; }
+  @media (min-width: 768px) {
+    .header-cta { display: inline-flex; margin-left: auto; }
+    .menu-btn { margin-left: 4px; }
+  }
+  @media (min-width: 1280px) {
+    .main-nav { display: block; }
+    .header-cta { margin-left: 10px; }
+    .menu-btn { display: none; }
+  }
+  .mobile-menu { max-height: calc(100dvh - 64px); overflow-y: auto; border-top: 1px solid var(--ink-100); background: var(--white); }
+  .mobile-menu ul { padding-block: 6px; }
+  .mobile-menu li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--ink-100); font-size: 1.0625rem; font-weight: 500; }
+  .mm-contact { display: grid; gap: 16px; padding-block: 20px 28px; }
+  .mm-contact a { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .mm-contact .icon { width: 20px; height: 20px; color: var(--teal-700); }
+  @media (min-width: 1280px) { .mobile-menu { display: none !important; } }
+
+  /* Hero */
+  .hero { padding-block: 32px 56px; }
+  .hero-grid { display: grid; gap: 40px; }
+  .hero-dek { margin-top: 22px; max-width: 34em; font-size: 1.125rem; line-height: 1.55; color: var(--ink-700); }
+  .hero-actions { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
+  .hero-actions .btn { width: 100%; }
+  .trust-line { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 0.9375rem; color: var(--ink-700); }
+  .trust-line span { display: inline-flex; align-items: center; gap: 8px; }
+  .trust-line .icon { width: 17px; height: 17px; fill: var(--amber-300); stroke: var(--amber-500); stroke-width: 1.5; }
+  .hero-figure { display: flex; flex-direction: column; }
+  .hero-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 40% 70%; border-radius: var(--radius-media); background: var(--ink-50); }
+  .hero-figure figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--ink-700); }
+  @media (min-width: 640px) { .hero-actions .btn { width: auto; } }
+  @media (min-width: 1024px) {
+    .hero { padding-block: 40px 104px; }
+    .hero-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; min-height: 600px; }
+    .hero-copy { align-self: center; padding-block: 48px; }
+    .hero-dek { margin-top: 26px; font-size: 1.25rem; }
+    .hero-figure img { flex: 1 1 auto; min-height: 0; height: 100%; aspect-ratio: auto; object-position: 15% 72%; }
+  }
+  /* The one motion on the page: a soft fade when the hero loads */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-grid { animation: soft-fade 600ms ease-out both; }
+  }
+  @keyframes soft-fade { from { opacity: 0; } to { opacity: 1; } }
+
+  /* Programs */
+  .sec-programs { padding-block: 40px 72px; }
+  @media (min-width: 1024px) { .sec-programs { padding-block: 32px 112px; } }
+  .programs-head { display: grid; gap: 24px; }
+  @media (min-width: 1024px) { .programs-head { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 40px; } }
+  .filter { display: grid; gap: 10px; justify-items: start; }
+  @media (min-width: 1024px) { .filter { justify-items: end; } }
+  .filter-label { font-size: 0.875rem; font-weight: 600; color: var(--ink-700); }
+  .segmented { display: inline-flex; gap: 2px; padding: 4px; background: var(--ink-50); border: 1px solid var(--ink-100); border-radius: var(--radius-pill); }
+  .segmented button { padding: 9px 18px; border-radius: var(--radius-pill); font-size: 0.9375rem; font-weight: 500; color: var(--ink-700); white-space: nowrap; transition: background-color 150ms ease, color 150ms ease; }
+  .segmented button:hover { color: var(--ink-950); }
+  .segmented button[aria-pressed="true"] { background: var(--white); color: var(--ink-950); box-shadow: 0 0 0 1px var(--ink-200); }
+  @media (max-width: 639px) {
+    .filter { justify-items: stretch; }
+    .segmented { display: flex; }
+    .segmented button { flex: 1 1 auto; padding: 9px 8px; font-size: 0.875rem; }
+  }
+  .lane-status { min-height: 1.5em; font-size: 0.875rem; color: var(--ink-700); }
+  @media (min-width: 1024px) {
+    .filter { position: relative; }
+    .lane-status { position: absolute; top: 100%; right: 0; margin-top: 8px; min-height: 0; white-space: nowrap; }
+  }
+  .lane-grid { margin-top: 20px; display: grid; gap: 28px; }
+  @media (min-width: 640px) { .lane-grid { margin-top: 48px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; } }
+  @media (min-width: 1024px) { .lane-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 40px; } }
+  .lane { transition: opacity 200ms ease; }
+  .lane[data-dim="true"] { opacity: 0.35; }
+  .lane-link { display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 16px; align-content: start; border-radius: var(--radius-control); }
+  .lane-link:focus-visible { outline-offset: 8px; }
+  .lane-link img { grid-row: 1 / span 3; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: var(--focus, 50% 50%); border-radius: var(--radius-media); background: var(--ink-50); }
+  .lane-title { font-size: 1.25rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.012em; }
+  .lane-link:hover .lane-title { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; text-decoration-color: var(--teal-500); }
+  .lane-desc { margin-top: 6px; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-700); }
+  .lane-meta { margin-top: 8px; font-size: 0.8125rem; font-weight: 500; color: var(--teal-700); }
+  @media (min-width: 640px) {
+    .lane-link { display: block; }
+    .lane-link img { aspect-ratio: 3 / 2; object-position: 50% 50%; }
+    .lane-title { margin-top: 18px; font-size: 1.375rem; }
+    .lane-desc { margin-top: 8px; font-size: 1rem; line-height: 1.55; }
+    .lane-meta { margin-top: 10px; font-size: 0.875rem; }
+  }
+  .lanes-more { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--ink-100); font-size: 1rem; color: var(--ink-700); }
+  .lanes-more a { color: var(--ink-950); font-weight: 500; text-decoration: underline; text-decoration-color: var(--ink-200); text-underline-offset: 4px; }
+  .lanes-more a:hover { color: var(--teal-700); text-decoration-color: currentColor; }
+
+  /* Route: what happens, what you receive, what you pay, step by step */
+  .sec-route { padding-block: 80px; background: var(--teal-50); }
+  @media (min-width: 1024px) { .sec-route { padding-block: 120px; } }
+  .route-head { max-width: 46rem; }
+  .calc-example { margin-top: 28px; font-size: 0.9375rem; color: var(--ink-700); }
+  .calc-example strong { color: var(--ink-950); }
+  .ledger { margin-top: 36px; }
+  .ledger-labels { display: none; }
+  .step { position: relative; padding: 0 0 40px 44px; }
+  .step::before { content: ""; position: absolute; left: 13px; top: 25px; bottom: 0; width: 2px; background: var(--teal-500); }
+  .step:last-child { padding-bottom: 0; }
+  .step:last-child::before { display: none; }
+  .stop { position: absolute; left: 0; top: 5px; width: 28px; height: 16px; background: var(--teal-400); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+  .stop-end { left: -3px; top: -4px; width: 34px; height: 34px; background: none; clip-path: none; }
+  .stop-end img { width: 34px; height: 34px; }
+  .step-title { font-size: 1.25rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; }
+  .cell { margin-top: 14px; font-size: 0.9375rem; line-height: 1.55; }
+  .cell-label { display: block; margin-bottom: 4px; font-size: 0.8125rem; font-weight: 600; color: var(--ink-700); }
+  .cell-pay { padding: 14px 16px 16px; background: var(--white); border-radius: var(--radius-control); }
+  .pay-amount { font-size: 1.125rem; font-weight: 650; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .pay-note { margin-top: 4px; font-size: 0.875rem; line-height: 1.5; color: var(--ink-700); }
+  .ledger-foot { margin-top: 32px; max-width: 46rem; font-size: 1rem; font-weight: 500; }
+  @media (min-width: 768px) and (max-width: 1199px) {
+    .step { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; align-items: stretch; }
+    .step-head { grid-column: 1 / -1; }
+    .cell { margin-top: 16px; }
+    .cell-pay { margin-top: 2px; }
+  }
+  @media (min-width: 1200px) {
+    .ledger { display: grid; grid-template-columns: 148px repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(4, auto); margin-top: 44px; }
+    .ledger-labels { display: grid; grid-column: 1; grid-row: 1 / span 4; grid-template-rows: subgrid; }
+    .ledger-steps { display: grid; grid-column: 2 / -1; grid-row: 1 / span 4; grid-template-columns: subgrid; grid-template-rows: subgrid; }
+    .step { display: grid; grid-row: 1 / span 4; grid-template-rows: subgrid; padding: 0; }
+    .step::before { display: none; }
+    .step-head { position: relative; padding: 38px 24px 24px 0; }
+    .step-head::after { content: ""; position: absolute; top: 7px; left: 32px; right: 4px; height: 2px; background: var(--teal-500); }
+    .step:last-child .step-head::after { display: none; }
+    .stop { top: 0; }
+    .stop-end { top: -9px; }
+    .cell { margin: 0; padding: 18px 24px 18px 0; border-top: 1px solid var(--rule-mist); }
+    .cell .cell-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .cell-pay { padding: 20px 24px 22px 0; border-top: 0; border-radius: 0; }
+    .step:last-child .cell-pay { border-radius: 0 var(--radius-control) var(--radius-control) 0; }
+    .lab { padding: 18px 16px 18px 0; border-top: 1px solid var(--rule-mist); font-size: 0.875rem; font-weight: 600; color: var(--ink-700); }
+    .lab-head { padding: 0; border-top: 0; }
+    .lab-pay { padding: 20px 12px 20px 18px; border-top: 0; background: var(--white); border-radius: var(--radius-control) 0 0 var(--radius-control); color: var(--ink-950); }
+  }
+
+  /* Proof */
+  .sec-proof { padding-block: 80px 72px; }
+  @media (min-width: 1024px) { .sec-proof { padding-block: 120px 96px; } }
+  .proof-head { max-width: 46rem; }
+  .proof-head .lead a { white-space: nowrap; }
+  .proof-grid { margin-top: 48px; display: grid; gap: 40px; }
+  @media (min-width: 1024px) { .proof-grid { margin-top: 64px; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 72px; align-items: start; } }
+  .quote blockquote p { text-indent: -0.42em; }
+  .quote figcaption { margin-top: 14px; font-size: 0.9375rem; line-height: 1.45; color: var(--ink-700); }
+  .quote figcaption strong { display: block; color: var(--ink-950); }
+  .quote-lead blockquote { font-size: clamp(1.375rem, 1.05rem + 1vw, 1.875rem); font-weight: 450; line-height: 1.42; letter-spacing: -0.014em; }
+  .quote-lead figcaption { margin-top: 24px; }
+  .quote-list { display: grid; }
+  .quote-list .quote { padding-block: 24px; border-top: 1px solid var(--ink-100); }
+  .quote-list .quote:first-child { padding-top: 0; border-top: 0; }
+  .quote-list blockquote { font-size: 1.0625rem; line-height: 1.55; }
+  @media (min-width: 1024px) { .quote-list .quote:first-child { padding-top: 6px; } }
+
+  /* Countries */
+  .sec-dest { padding-block: 0; }
+  @media (min-width: 1024px) { .sec-dest { padding-top: 24px; } }
+  .dest-list { margin-top: 36px; display: grid; border-top: 1px solid var(--ink-200); }
+  @media (min-width: 640px) { .dest-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; } }
+  @media (min-width: 1024px) { .dest-list { margin-top: 44px; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; } }
+  .dest-list li { border-bottom: 1px solid var(--ink-100); }
+  .dest-list a { display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 14px; height: 100%; padding: 13px 0; border-radius: 4px; }
+  @media (min-width: 640px) { .dest-list a { padding: 16px 0; } }
+  .dest-flag { align-self: start; margin-top: 4px; font-size: 21px; border-radius: 2px; box-shadow: 0 0 0 1px var(--ink-100); }
+  .dest-name { display: block; font-size: 1.125rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+  .dest-list a:hover .dest-name { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; text-decoration-color: var(--teal-500); }
+  .dest-note { display: block; margin-top: 2px; font-size: 0.875rem; line-height: 1.5; color: var(--ink-700); }
+  @media (min-width: 640px) { .dest-note { font-size: 0.9375rem; } }
+  @media (min-width: 1024px) { .dest-list a { padding: 20px 0; } }
+
+  /* Lead form */
+  .sec-lead { padding-block: 72px 80px; }
+  @media (min-width: 1024px) { .sec-lead { padding-block: 104px 112px; } }
+  .lead-grid { display: grid; gap: 40px; }
+  @media (max-width: 1023px) {
+    .lead-grid { display: flex; flex-direction: column; gap: 0; }
+    .lead-copy { display: contents; }
+    .lead-form { order: 2; margin-top: 32px; }
+    .alt-contact { order: 3; }
+  }
+  @media (min-width: 1024px) { .lead-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 80px; align-items: start; } }
+  .alt-contact { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--ink-200); display: grid; gap: 12px; justify-items: start; }
+  .alt-contact p { font-size: 0.9375rem; color: var(--ink-700); }
+  .alt-contact a { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .alt-contact a:hover { color: var(--teal-700); }
+  .alt-contact .icon { width: 20px; height: 20px; color: var(--teal-700); }
+  .lead-form { padding: 24px 20px 28px; border: 1px solid var(--ink-200); border-radius: var(--radius-media); }
+  @media (min-width: 768px) { .lead-form { padding: 36px 40px 36px; } }
+  .field { display: grid; gap: 8px; margin-top: 20px; }
+  .form-body > .field:first-child { margin-top: 0; }
+  .field-row { display: grid; column-gap: 20px; }
+  @media (min-width: 640px) { .field-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .field label { font-size: 0.9375rem; font-weight: 600; }
+  .input { width: 100%; height: 52px; padding: 0 14px; background: var(--white); border: 1.5px solid var(--ink-500); border-radius: var(--radius-control); font-size: 1.0625rem; color: var(--ink-950); transition: border-color 150ms ease; }
+  .input::placeholder { color: var(--ink-500); opacity: 1; }
+  .input:hover { border-color: var(--ink-700); }
+  .input:focus-visible { outline: none; border-color: var(--teal-700); box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal-500) 35%, transparent); }
+  .field.is-invalid .input { border: 2px solid var(--red-700); background: var(--red-50); }
+  .field.is-invalid .input:focus-visible { box-shadow: 0 0 0 3px color-mix(in srgb, var(--red-600) 25%, transparent); }
+  .field-error { display: flex; align-items: flex-start; gap: 8px; font-size: 0.875rem; font-weight: 500; line-height: 1.45; color: var(--red-700); }
+  .field-error .icon { width: 18px; height: 18px; margin-top: 1px; }
+  .select-wrap { position: relative; }
+  .select-wrap select { appearance: none; -webkit-appearance: none; padding-right: 44px; cursor: pointer; }
+  .select-wrap .icon { position: absolute; right: 14px; top: 50%; width: 20px; height: 20px; transform: translateY(-50%); pointer-events: none; color: var(--ink-700); }
+  .check { margin-top: 24px; display: flex; align-items: flex-start; gap: 12px; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-700); }
+  .check input { flex: none; width: 20px; height: 20px; margin-top: 2px; accent-color: var(--teal-700); }
+  .check a { font-weight: 600; color: var(--teal-700); text-decoration: underline; text-underline-offset: 3px; }
+  .check-error { margin-top: 10px; }
+  .lead-form .btn { margin-top: 28px; width: 100%; }
+  .form-note { margin-top: 14px; font-size: 0.8125rem; color: var(--ink-700); text-align: center; }
+  .form-success { display: grid; gap: 12px; justify-items: start; }
+  .form-success:focus { outline: none; }
+  .form-success > .icon { width: 36px; height: 36px; color: var(--teal-700); }
+  .form-success h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
+  .form-success p { color: var(--ink-700); }
+  .form-success .form-note { margin-top: 4px; text-align: left; }
+
+  /* Footer */
+  .site-footer { padding-block: 64px 28px; border-top: 1px solid var(--ink-100); }
+  .footer-grid { display: grid; gap: 40px; }
+  @media (min-width: 768px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.35fr 1fr 1.1fr 1.25fr; gap: 48px; } }
+  .footer-brand > img { width: auto; height: 40px; }
+  .footer-brand > p { margin-top: 16px; max-width: 24rem; font-size: 0.9375rem; color: var(--ink-700); }
+  .icef { margin-top: 24px; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; align-items: center; }
+  .icef img { width: 56px; height: auto; mix-blend-mode: multiply; }
+  .icef p { font-size: 0.9375rem; font-weight: 600; line-height: 1.4; }
+  .icef a { display: inline-block; margin-top: 4px; font-size: 0.875rem; font-weight: 500; color: var(--teal-700); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--teal-700) 35%, transparent); }
+  .icef a:hover { text-decoration-color: currentColor; }
+  .footer-col h2 { margin-bottom: 16px; font-size: 0.9375rem; font-weight: 600; }
+  .footer-col li + li { margin-top: 10px; }
+  .footer-col a, .footer-col li { font-size: 0.9375rem; color: var(--ink-700); }
+  .footer-col a:hover { color: var(--teal-700); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 767px) {
+    .footer-programs ul { columns: 2; column-gap: 20px; }
+    .footer-programs li { break-inside: avoid; }
+    .footer-programs li + li { margin-top: 0; }
+    .footer-programs li { padding-bottom: 10px; }
+  }
+  .offices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; }
+  .footer-col .offices li + li { margin-top: 0; }
+  .offices strong { display: block; font-weight: 600; color: var(--ink-950); }
+  .offices span { font-size: 0.875rem; }
+  .contact-list li { overflow-wrap: anywhere; }
+  .footer-bottom { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--ink-100); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 0.875rem; color: var(--ink-700); }
+  .footer-bottom p { max-width: 52rem; }
+  .footer-bottom ul { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .footer-bottom a { text-decoration: underline; text-decoration-color: var(--ink-200); text-underline-offset: 3px; }
+  .footer-bottom a:hover { color: var(--teal-700); }
+
+  /* Mobile action bar: appears once the hero action has scrolled away, steps back over the form and the footer */
+  .mobile-bar { position: fixed; inset-inline: 0; bottom: 0; z-index: 45; display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 4px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: rgb(255 255 255 / 0.97); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--ink-100); transition: transform 200ms ease; }
+  .mobile-bar[data-hidden="true"] { transform: translateY(110%); visibility: hidden; transition: transform 200ms ease, visibility 0s linear 200ms; }
+  .bar-link { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 56px; min-height: 52px; padding: 0 4px; border-radius: var(--radius-control); font-size: 0.75rem; font-weight: 600; line-height: 1.2; color: var(--ink-950); }
+  .bar-link .icon { width: 20px; height: 20px; color: var(--teal-700); }
+  .bar-cta { min-height: 48px; padding: 0 14px; font-size: 0.9375rem; }
+  @media (max-width: 374px) { .bar-cta { padding: 0 10px; font-size: 0.875rem; } }
+  @media (min-width: 768px) { .mobile-bar { display: none; } }
+  @media (max-width: 767px) { body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); } }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<div class="topbar">
+  <div class="shell topbar-inner">
+    <p class="topbar-cities">6 şehirde yüz yüze görüşme: İstanbul, Ankara, İzmir, Bursa, Antalya ve Adana</p>
+    <ul class="topbar-contact">
+      <li><a href="tel:+902129092034"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>0212 909 20 34</a></li>
+      <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>WhatsApp’tan yazın</a></li>
+      <li>Hafta içi 09:00-18:30</li>
+    </ul>
+  </div>
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="shell header-inner">
+    <a href="#" class="brand" aria-label="Campus Global ana sayfa">
+      <img src="https://campusglobal.com.tr/campus-global-logo.png" alt="Campus Global" width="500" height="166">
+    </a>
+    <nav class="main-nav" aria-label="Programlar">
+      <ul>
+        <li><a class="nav-link" href="#">Dil okulları</a></li>
+        <li><a class="nav-link" href="#">Üniversite</a></li>
+        <li><a class="nav-link" href="#">Yüksek lisans</a></li>
+        <li><a class="nav-link" href="#">Lise</a></li>
+        <li><a class="nav-link" href="#">Yaz okulu</a></li>
+        <li><a class="nav-link" href="#">Work &amp; Travel</a></li>
+        <li class="has-menu">
+          <button type="button" class="nav-link" id="more-btn" aria-expanded="false" aria-controls="more-menu">Diğer programlar<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <ul class="more-menu" id="more-menu" hidden>
+            <li><a href="#">Diploma ve sertifika</a></li>
+            <li><a href="#">Work &amp; Study</a></li>
+            <li><a href="#">Teach in USA</a></li>
+            <li><a href="#">Sınav hazırlığı: IELTS, TOEFL iBT, SAT, GRE/GMAT</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <a href="#danismanlik" class="btn btn-outline header-cta">Ücretsiz danışmanlık al</a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menüyü aç">
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="shell">
+      <ul>
+        <li><a href="#">Dil okulları</a></li>
+        <li><a href="#">Üniversite (lisans)</a></li>
+        <li><a href="#">Yüksek lisans</a></li>
+        <li><a href="#">Yurtdışında lise</a></li>
+        <li><a href="#">Yaz okulu</a></li>
+        <li><a href="#">Work &amp; Travel</a></li>
+        <li><a href="#">Diploma ve sertifika</a></li>
+        <li><a href="#">Work &amp; Study</a></li>
+        <li><a href="#">Teach in USA</a></li>
+        <li><a href="#">Sınav hazırlığı</a></li>
+      </ul>
+      <div class="mm-contact">
+        <a href="tel:+902129092034"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>0212 909 20 34</a>
+        <a href="#"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>WhatsApp’tan yazın</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <h1 class="h1" id="hero-title">Yurtdışı eğitimde adım&nbsp;adım danışmanlık</h1>
+        <p class="hero-dek">Dil okulu, lise, yaz okulu, lisans ve yüksek lisans için okulu sizinle seçer, başvurudan varışa kadar takip ederiz. Kime, ne zaman ve ne kadar ödeyeceğiniz sözleşmeden önce yazılı olarak elinizde olur.</p>
+        <div class="hero-actions">
+          <a href="#danismanlik" class="btn btn-primary btn-lg" id="hero-cta">Ücretsiz danışmanlık al</a>
+          <a href="#rota" class="link-quiet">Adımları ve ödemeleri görün</a>
+        </div>
+        <p class="trust-line">
+          <span>ICEF akrediteli acente, IAS #7081</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Google’da 4,6 (94 yorum)</span>
+        </p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&amp;fit=crop&amp;w=1600&amp;q=80"
+             srcset="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w, https://images.unsplash.com/photo-1576495199011-eb94736d05d6?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w"
+             sizes="(min-width: 1360px) 520px, (min-width: 1024px) 40vw, 100vw"
+             alt="Bir üniversite kampüsünde çimenlerin arasından yürüyen öğrenciler, arkada cam cepheli bir bina"
+             width="1600" height="1064" fetchpriority="high">
+        <figcaption>Öğle arası, bir üniversite kampüsü.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec-programs" id="programlar" aria-labelledby="programs-title">
+    <div class="shell">
+      <div class="programs-head">
+        <h2 class="h2" id="programs-title">Dil okulundan doktoraya programlar</h2>
+        <div class="filter">
+          <p class="filter-label" id="filter-label">Kimin için bakıyorsunuz?</p>
+          <div class="segmented" role="group" aria-labelledby="filter-label">
+            <button type="button" data-filter="all" aria-pressed="true">Tümü</button>
+            <button type="button" data-filter="child" aria-pressed="false">Çocuğum için</button>
+            <button type="button" data-filter="self" aria-pressed="false">Kendim için</button>
+          </div>
+          <p class="lane-status" id="lane-status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <ul class="lane-grid">
+        <li class="lane" data-for="child self">
+          <a href="#" class="lane-link">
+            <img src="https://images.unsplash.com/photo-1736531966731-13a77c33b61b?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.74&amp;w=900&amp;h=600&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1736531966731-13a77c33b61b?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.74&amp;w=600&amp;h=400&amp;q=75 600w, https://images.unsplash.com/photo-1736531966731-13a77c33b61b?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.74&amp;w=900&amp;h=600&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 45vw, 96px"
+                 style="--focus: 82% 50%"
+                 alt="Malta’da limana bakan bir terasta kitap okuyan bir öğrenci, arkadan" width="900" height="600" loading="lazy" decoding="async">
+            <h3 class="lane-title">Dil okulları</h3>
+            <p class="lane-desc">Genel ya da akademik İngilizce, IELTS ve TOEFL hazırlığı. Aile yanı, yurt ya da stüdyo konaklama.</p>
+            <p class="lane-meta">12&nbsp;ülkede okul seçeneği</p>
+          </a>
+        </li>
+        <li class="lane" data-for="child self">
+          <a href="#" class="lane-link">
+            <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=75 600w, https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 45vw, 96px"
+                 alt="Öğrencilerle dolu, amfi düzeninde bir üniversite dersliği" width="900" height="600" loading="lazy" decoding="async">
+            <h3 class="lane-title">Üniversite (lisans)</h3>
+            <p class="lane-desc">Başvuru takvimi, dil şartı, belgeler ve bütçe her ülke için ayrı planlanır.</p>
+            <p class="lane-meta">Almanya, İngiltere, Hollanda, İtalya, Polonya, Macaristan</p>
+          </a>
+        </li>
+        <li class="lane" data-for="self">
+          <a href="#" class="lane-link">
+            <img src="https://images.unsplash.com/photo-1784359065403-93da31c36115?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1784359065403-93da31c36115?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=75 600w, https://images.unsplash.com/photo-1784359065403-93da31c36115?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 45vw, 96px"
+                 alt="Kalabalık bir kütüphane okuma salonunda dizüstü bilgisayarla çalışan öğrenciler" width="900" height="600" loading="lazy" decoding="async">
+            <h3 class="lane-title">Yüksek lisans</h3>
+            <p class="lane-desc">MSc, MA, MBA ve doktora. Essay ve mülakat için çok turlu geri bildirim, burs ve asistanlık seçenekleri.</p>
+            <p class="lane-meta">Amerika, İngiltere, Kanada, Hollanda, İrlanda, Avustralya</p>
+          </a>
+        </li>
+        <li class="lane" data-for="child">
+          <a href="#" class="lane-link">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=75 600w, https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 45vw, 96px"
+                 alt="Sınıfta sırtı dönük oturan lise öğrencileri, tahtanın önünde öğretmen" width="900" height="600" loading="lazy" decoding="async">
+            <h3 class="lane-title">Yurtdışında lise</h3>
+            <p class="lane-desc">Bir dönem, bir yıl ya da mezuniyete kadar. Denklik için gereken belgeleri baştan listeleriz.</p>
+            <p class="lane-meta">Amerika, Kanada, İngiltere, İrlanda</p>
+          </a>
+        </li>
+        <li class="lane" data-for="child">
+          <a href="#" class="lane-link">
+            <img src="https://images.unsplash.com/photo-1709805619372-40de3f158e83?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1709805619372-40de3f158e83?auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=75 600w, https://images.unsplash.com/photo-1709805619372-40de3f158e83?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 45vw, 96px"
+                 style="--focus: 62% 50%"
+                 alt="Ranzalı bir yatakhane odası, yerde valizler, pencereden deniz görünüyor" width="900" height="600" loading="lazy" decoding="async">
+            <h3 class="lane-title">Yaz okulu</h3>
+            <p class="lane-desc">Tatilde dil kursu ve kampüs hayatı. Konaklama, gözetim ve günlük programı okul okul karşılaştırırız.</p>
+            <p class="lane-meta">İngiltere, Malta, İrlanda, Kanada</p>
+          </a>
+        </li>
+        <li class="lane" data-for="self">
+          <a href="#" class="lane-link">
+            <img src="https://images.unsplash.com/photo-1737712913555-1c3653b175d2?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.66&amp;w=900&amp;h=600&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1737712913555-1c3653b175d2?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.66&amp;w=600&amp;h=400&amp;q=75 600w, https://images.unsplash.com/photo-1737712913555-1c3653b175d2?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.66&amp;w=900&amp;h=600&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 400px, (min-width: 640px) 45vw, 96px"
+                 style="--focus: 40% 50%"
+                 alt="Bir kafede tezgâhın arkasında çalışan önlüklü bir genç, arkadan" width="900" height="600" loading="lazy" decoding="async">
+            <h3 class="lane-title">Work &amp; Travel</h3>
+            <p class="lane-desc">Üniversite öğrencileri için Amerika’da yaz dönemi çalışma ve seyahat programı.</p>
+            <p class="lane-meta">Amerika</p>
+          </a>
+        </li>
+      </ul>
+
+      <p class="lanes-more">Ayrıca: <a href="#">Diploma ve sertifika programları</a>, <a href="#">Work &amp; Study</a>, <a href="#">Teach in USA</a> ve <a href="#">sınav hazırlığı</a> (IELTS, TOEFL iBT, SAT, GRE/GMAT).</p>
+    </div>
+  </section>
+
+  <section class="sec-route" id="rota" aria-labelledby="route-title">
+    <div class="shell">
+      <div class="route-head">
+        <h2 class="h2" id="route-title">Nasıl çalışıyoruz</h2>
+        <p class="lead">Her adımda ne yaptığımız, elinize ne geçtiği ve kime ne ödediğiniz aşağıda.</p>
+      </div>
+      <p class="calc-example"><strong>Hesap örneği:</strong> Malta, 12&nbsp;hafta genel İngilizce, aile yanı konaklama.</p>
+
+      <div class="ledger">
+        <div class="ledger-labels" aria-hidden="true">
+          <span class="lab lab-head"></span>
+          <span class="lab">Ne yapıyoruz</span>
+          <span class="lab">Elinize geçen</span>
+          <span class="lab lab-pay">Ne ödersiniz</span>
+        </div>
+        <ol class="ledger-steps">
+          <li class="step">
+            <div class="step-head">
+              <span class="stop" aria-hidden="true"></span>
+              <h3 class="step-title">1. Ön görüşme</h3>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Ne yapıyoruz</span>
+              <p>Hedefinizi, bütçenizi, sınav durumunuzu ve takviminizi konuşuruz. Ofiste ya&nbsp;da&nbsp;online.</p>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Elinize geçen</span>
+              <p>Yazılı ön plan: bütçe aralığı, sınav ve takvim notları</p>
+            </div>
+            <div class="cell cell-pay">
+              <span class="cell-label">Ne ödersiniz</span>
+              <p class="pay-amount">0&nbsp;TL</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-head">
+              <span class="stop" aria-hidden="true"></span>
+              <h3 class="step-title">2. Ülke ve okul seçimi</h3>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Ne yapıyoruz</span>
+              <p>3-5 okulluk kısa liste hazırlarız. Her okul için toplam maliyet ve kabul şansı yan yana.</p>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Elinize geçen</span>
+              <p>Okul karşılaştırması, kalem kalem bütçe tablosu, sözleşme ve iptal koşulları</p>
+            </div>
+            <div class="cell cell-pay">
+              <span class="cell-label">Ne ödersiniz</span>
+              <p class="pay-amount">0&nbsp;TL</p>
+              <p class="pay-note">Dil okulu, yaz okulu ve anlaşmalı okullarda ücretimizi okul öder. Devlet üniversitesi başvurusunda bize 9.500&nbsp;TL dosya ücreti, sözleşme imzasında.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-head">
+              <span class="stop" aria-hidden="true"></span>
+              <h3 class="step-title">3. Başvuru ve kabul</h3>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Ne yapıyoruz</span>
+              <p>Motivasyon mektubu, referans ve transkript için kontrol listesi hazırlar, başvuruyu kabul gelene kadar takip ederiz.</p>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Elinize geçen</span>
+              <p>Kabul mektubu ve okulun faturası</p>
+            </div>
+            <div class="cell cell-pay">
+              <span class="cell-label">Ne ödersiniz</span>
+              <p class="pay-amount">1.150&nbsp;€</p>
+              <p class="pay-note">Kayıt ücreti ve depozito, okulun hesabına, kabulden sonraki 14&nbsp;gün içinde. Kalan kurs ve konaklama ücreti de okula, faturadaki tarihte.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-head">
+              <span class="stop" aria-hidden="true"></span>
+              <h3 class="step-title">4. Vize</h3>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Ne yapıyoruz</span>
+              <p>Evrakı ülkeye göre hazırlarız. Randevudan 7 ve 2&nbsp;gün önce <span class="nowrap">e-posta</span> ve WhatsApp’tan hatırlatırız.</p>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Elinize geçen</span>
+              <p>Ülkeye özel evrak listesi ve randevu takvimi</p>
+            </div>
+            <div class="cell cell-pay">
+              <span class="cell-label">Ne ödersiniz</span>
+              <p class="pay-amount">Ülkeye göre değişir</p>
+              <p class="pay-note">Harç vize merkezine, randevu günü. Sağlık sigortası sigortacıya, randevudan önce. Almanya için bloke hesap ayrıca planlanır. Güncel tutarları görüşmede yazılı veririz.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-head">
+              <span class="stop stop-end" aria-hidden="true"><img src="https://campusglobal.com.tr/Campus%20Global%20Logo%20Tek.png" alt="" width="34" height="34"></span>
+              <h3 class="step-title">5. Varış ve sonrası</h3>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Ne yapıyoruz</span>
+              <p>Havalimanı, konaklama teslimi, banka ve SIM kart için ilk hafta listesi hazırlarız. Dönem boyunca danışmanınıza WhatsApp’tan yazarsınız.</p>
+            </div>
+            <div class="cell">
+              <span class="cell-label">Elinize geçen</span>
+              <p>İlk hafta listesi ve dönem içi iletişim bilgileri</p>
+            </div>
+            <div class="cell cell-pay">
+              <span class="cell-label">Ne ödersiniz</span>
+              <p class="pay-amount">Uçak bileti</p>
+              <p class="pay-note">Havayoluna, vize çıktıktan sonra. Konaklamayı okul ayarladıysa 3. adımda ödendi.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <p class="ledger-foot">Okuldan gelen her faturanın aslını size iletiriz.</p>
+    </div>
+  </section>
+
+  <section class="sec-proof" id="yorumlar" aria-labelledby="proof-title">
+    <div class="shell">
+      <div class="proof-head">
+        <h2 class="h2" id="proof-title">2025’te 340&nbsp;öğrenciyi yurtdışına uğurladık</h2>
+        <p class="lead">210’u dil okuluna, 85’i lisansa, 45’i yüksek lisansa gitti. <a class="link-quiet" href="#">Google yorumlarını okuyun</a></p>
+      </div>
+      <div class="proof-grid">
+        <figure class="quote quote-lead">
+          <blockquote><p>“IELTS’ten ilk denemede 6,0 aldım, bölüm 6,5 istiyordu. Danışmanım sınav tarihini son başvuru gününe göre yeniden planladı, ikinci denemede 7,0 geldi. Beş okula başvurduk, üçünden kabul aldım. Birinden 2.000&nbsp;£ burs gelince Leeds’i seçtik.”</p></blockquote>
+          <figcaption><strong>Mert A., 24</strong>Yüksek lisans, Leeds</figcaption>
+        </figure>
+        <div class="quote-list">
+          <figure class="quote">
+            <blockquote><p>“Bir akşam Deniz’in telefonu kapalıydı. Danışmanımız 20&nbsp;dakika içinde okuldan haber aldı. Haftalık programı her pazar <span class="nowrap">e-postayla</span> aldım.”</p></blockquote>
+            <figcaption><strong>Ayşe Y., Bursa</strong>Kızı Deniz 15 yaşında, yaz okulunda</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>“Konaklama değişikliğini ikinci haftada istedim, üç gün içinde taşındım.”</p></blockquote>
+            <figcaption><strong>Elif S.</strong>Dil okulu, İrlanda, Şubat 2026</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>“TOLC tarihini kaçırmak üzereydim, danışmanım iki hafta önceden aradı.”</p></blockquote>
+            <figcaption><strong>Can Ö.</strong>Lisans, İtalya, Eylül 2026</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-dest" id="ulkeler" aria-labelledby="dest-title">
+    <div class="shell">
+      <h2 class="h2" id="dest-title">Başvuru yaptığımız 15&nbsp;ülke</h2>
+      <ul class="dest-list">
+        <li><a href="#"><span class="fi fi-gb dest-flag" aria-hidden="true"></span><span><span class="dest-name">İngiltere</span><span class="dest-note">Dil okulu, lisans ve yüksek lisans. Lisansta UCAS.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-us dest-flag" aria-hidden="true"></span><span><span class="dest-name">Amerika</span><span class="dest-note">Dil okulu, yüksek lisans, Work &amp; Travel ve Teach in USA.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-de dest-flag" aria-hidden="true"></span><span><span class="dest-name">Almanya</span><span class="dest-note">Dil okulu ve lisans. Studienkolleg ya da doğrudan giriş.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-mt dest-flag" aria-hidden="true"></span><span><span class="dest-name">Malta</span><span class="dest-note">Dil okulu. Sliema ve St Julian’s çevresi.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-ie dest-flag" aria-hidden="true"></span><span><span class="dest-name">İrlanda</span><span class="dest-note">Dil okulu ve yüksek lisans.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-ca dest-flag" aria-hidden="true"></span><span><span class="dest-name">Kanada</span><span class="dest-note">Dil okulu ve yüksek lisans.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-nl dest-flag" aria-hidden="true"></span><span><span class="dest-name">Hollanda</span><span class="dest-note">Lisans ve yüksek lisans. Studielink ile başvuru.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-it dest-flag" aria-hidden="true"></span><span><span class="dest-name">İtalya</span><span class="dest-note">Dil okulu ve lisans. IMAT ve TOLC sınavları.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-pl dest-flag" aria-hidden="true"></span><span><span class="dest-name">Polonya</span><span class="dest-note">İngilizce lisans. Varşova, Krakow ve Gdansk.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-hu dest-flag" aria-hidden="true"></span><span><span class="dest-name">Macaristan</span><span class="dest-note">Lisans. Tıp ve mühendislik ağırlıklı.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-au dest-flag" aria-hidden="true"></span><span><span class="dest-name">Avustralya</span><span class="dest-note">Dil okulu ve yüksek lisans.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-ae dest-flag" aria-hidden="true"></span><span><span class="dest-name">Dubai (BAE)</span><span class="dest-note">Dil okulu. Kontenjanlar erken dolabiliyor.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-fr dest-flag" aria-hidden="true"></span><span><span class="dest-name">Fransa</span><span class="dest-note">Dil okulu.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-es dest-flag" aria-hidden="true"></span><span><span class="dest-name">İspanya</span><span class="dest-note">Dil okulu.</span></span></a></li>
+        <li><a href="#"><span class="fi fi-za dest-flag" aria-hidden="true"></span><span><span class="dest-name">Güney Afrika</span><span class="dest-note">Dil okulu.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec-lead" id="danismanlik" aria-labelledby="lead-title">
+    <div class="shell lead-grid">
+      <div class="lead-copy">
+        <h2 class="h2" id="lead-title">Ücretsiz danışmanlık alın</h2>
+        <p class="lead">Hafta içi 18:30’a kadar gelen talepleri aynı gün, daha geç ya da hafta sonu gelenleri ertesi iş günü öğlene kadar arıyoruz. Ön görüşme yaklaşık 45&nbsp;dakika sürer, 6&nbsp;ofisimizden birinde ya da online.</p>
+        <div class="alt-contact">
+          <p>Hemen konuşmak isterseniz</p>
+          <a href="tel:+902129092034"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>0212 909 20 34</a>
+          <a href="#"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>WhatsApp’tan yazın</a>
+        </div>
+      </div>
+
+      <form class="lead-form" id="lead-form" novalidate aria-labelledby="lead-title">
+        <div class="form-body" id="form-body">
+          <div class="field">
+            <label for="f-name">Ad soyad</label>
+            <input class="input" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error">
+            <p class="field-error" id="f-name-error" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Adınızı ve soyadınızı yazın.</span></p>
+          </div>
+
+          <div class="field">
+            <label for="f-phone">Telefon</label>
+            <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XX XXX XX XX" required aria-describedby="f-phone-error">
+            <p class="field-error" id="f-phone-error" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Telefon numarası 11 hane olmalı (05XX&nbsp;XXX&nbsp;XX&nbsp;XX).</span></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-program">İlgilendiğiniz program</label>
+              <div class="select-wrap">
+                <select class="input" id="f-program" name="program">
+                  <option value="">Seçin</option>
+                  <option>Dil okulu</option>
+                  <option>Yurtdışında lise</option>
+                  <option>Yaz okulu</option>
+                  <option>Üniversite (lisans)</option>
+                  <option>Yüksek lisans (MSc, MBA, doktora)</option>
+                  <option>Diploma ve sertifika</option>
+                  <option>Work &amp; Study</option>
+                  <option>Work &amp; Travel</option>
+                  <option>Teach in USA</option>
+                  <option>Sınav hazırlığı (IELTS, TOEFL, SAT, GRE/GMAT)</option>
+                  <option>Henüz karar vermedim</option>
+                </select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-country">Hedef ülke</label>
+              <div class="select-wrap">
+                <select class="input" id="f-country" name="country">
+                  <option value="">Seçin</option>
+                  <option>İngiltere</option>
+                  <option>Amerika</option>
+                  <option>Almanya</option>
+                  <option>Malta</option>
+                  <option>İrlanda</option>
+                  <option>Kanada</option>
+                  <option>Hollanda</option>
+                  <option>İtalya</option>
+                  <option>Polonya</option>
+                  <option>Macaristan</option>
+                  <option>Avustralya</option>
+                  <option>Dubai (BAE)</option>
+                  <option>Fransa</option>
+                  <option>İspanya</option>
+                  <option>Güney Afrika</option>
+                  <option>Henüz karar vermedim</option>
+                </select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="check">
+            <input type="checkbox" id="f-kvkk" name="kvkk" required aria-describedby="f-kvkk-error">
+            <label for="f-kvkk"><a href="#">KVKK Aydınlatma Metni</a>’ni okudum. Benimle telefon ve WhatsApp’tan iletişime geçilmesini kabul ediyorum.</label>
+          </div>
+          <p class="field-error check-error" id="f-kvkk-error" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Devam etmek için KVKK onayını işaretleyin.</span></p>
+
+          <button type="submit" class="btn btn-primary btn-lg">Ücretsiz danışmanlık al</button>
+          <p class="form-note">Verileriniz 6698 sayılı KVKK kapsamında işlenir.</p>
+        </div>
+
+        <div class="form-success" id="form-success" tabindex="-1" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+          <h3>Talebiniz bize ulaştı</h3>
+          <p>Danışmanınız bugün 18:30’a kadar arar. Daha geç ya da hafta sonu gelen talepleri ertesi iş günü öğlene kadar arıyoruz.</p>
+          <p class="form-note">Bu taslakta form gönderilmez, arama yapılmaz.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div class="footer-brand">
+      <img src="https://campusglobal.com.tr/campus-global-logo.png" alt="Campus Global" width="500" height="166" loading="lazy">
+      <p>Dil okulu, lise, yaz okulu, lisans ve yüksek lisans için yurtdışı eğitim danışmanlığı.</p>
+      <div class="icef">
+        <img src="https://campusglobal.com.tr/icef-agency-badge-7081.jpeg" alt="ICEF Agency Status rozeti, kayıt numarası 7081" width="650" height="762" loading="lazy">
+        <div>
+          <p>ICEF akrediteli acente, IAS #7081</p>
+          <a href="https://www.icef.com/ias-directory/" target="_blank" rel="noopener">Kaydımızı ICEF dizininde doğrulayın</a>
+        </div>
+      </div>
+    </div>
+    <nav class="footer-col footer-programs" aria-labelledby="footer-programs">
+      <h2 id="footer-programs">Programlar</h2>
+      <ul>
+        <li><a href="#">Dil okulları</a></li>
+        <li><a href="#">Üniversite (lisans)</a></li>
+        <li><a href="#">Yüksek lisans</a></li>
+        <li><a href="#">Yurtdışında lise</a></li>
+        <li><a href="#">Yaz okulu</a></li>
+        <li><a href="#">Diploma ve sertifika</a></li>
+        <li><a href="#">Work &amp; Study</a></li>
+        <li><a href="#">Work &amp; Travel</a></li>
+        <li><a href="#">Teach in USA</a></li>
+        <li><a href="#">Sınav hazırlığı</a></li>
+      </ul>
+    </nav>
+    <div class="footer-col">
+      <h2>Ofisler</h2>
+      <ul class="offices">
+        <li><strong>İstanbul</strong><span>Merkez</span></li>
+        <li><strong>Ankara</strong><span>Çankaya</span></li>
+        <li><strong>İzmir</strong><span>Alsancak</span></li>
+        <li><strong>Bursa</strong><span>Nilüfer</span></li>
+        <li><strong>Antalya</strong><span>Konyaaltı</span></li>
+        <li><strong>Adana</strong><span>Seyhan</span></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2>İletişim</h2>
+      <ul class="contact-list">
+        <li><a href="tel:+902129092034">0212 909 20 34</a></li>
+        <li><a href="mailto:info@campusglobal.com.tr">info@campusglobal.com.tr</a></li>
+        <li><a href="#">WhatsApp’tan yazın</a></li>
+        <li>Hafta içi 09:00-18:30</li>
+        <li>Ankara ofisi: Barbaros, Tunalı Hilmi Cad. No:81, Yavuz İş Merkezi 5. Kat D:9, 06660 Çankaya/Ankara</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shell">
+    <div class="footer-bottom">
+    <p>© 2026 Campus Global. Tüm hakları saklıdır. Bu sayfa bir tasarım taslağıdır. Öğrenci hikâyeleri, fotoğraflar, puanlar, ücretler ve rakamlar örnek içeriktir.</p>
+    <ul>
+      <li><a href="#">KVKK Aydınlatma Metni</a></li>
+      <li><a href="#">Çerez politikası</a></li>
+    </ul>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" id="mobile-bar" aria-label="Hızlı iletişim" data-hidden="true">
+  <a href="tel:+902129092034" class="bar-link"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Ara</span></a>
+  <a href="#" class="bar-link"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg><span>WhatsApp</span></a>
+  <a href="#danismanlik" class="btn btn-primary bar-cta">Ücretsiz danışmanlık al</a>
+</nav>
+
+<script>
+(function () {
+  'use strict';
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  // Links without a destination yet (href="#") do nothing.
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href="#"]');
+    if (link) e.preventDefault();
+  });
+
+  // "Diğer programlar" dropdown.
+  var moreBtn = $('#more-btn');
+  var moreMenu = $('#more-menu');
+  function setMore(open) {
+    moreMenu.hidden = !open;
+    moreBtn.setAttribute('aria-expanded', String(open));
+  }
+  moreBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setMore(moreMenu.hidden);
+  });
+  document.addEventListener('click', function (e) {
+    if (!moreMenu.hidden && !moreMenu.contains(e.target)) setMore(false);
+  });
+
+  // Mobile menu.
+  var menuBtn = $('#menu-btn');
+  var mobileMenu = $('#mobile-menu');
+  function setMobile(open) {
+    mobileMenu.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+  }
+  menuBtn.addEventListener('click', function () { setMobile(mobileMenu.hidden); });
+  $$('#mobile-menu a').forEach(function (a) {
+    a.addEventListener('click', function () { setMobile(false); });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!moreMenu.hidden) { setMore(false); moreBtn.focus(); }
+    if (!mobileMenu.hidden) { setMobile(false); menuBtn.focus(); }
+  });
+
+  // Program filter: lanes that do not match dim, they never disappear.
+  var filterBtns = $$('[data-filter]');
+  var lanes = $$('.lane');
+  var laneStatus = $('#lane-status');
+  var statusText = {
+    all: '',
+    child: 'Çocuğunuz için uygun {n} program öne çıktı.',
+    self: 'Sizin için uygun {n} program öne çıktı.'
+  };
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      var count = 0;
+      filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      lanes.forEach(function (lane) {
+        var match = filter === 'all' || lane.getAttribute('data-for').split(' ').indexOf(filter) !== -1;
+        lane.setAttribute('data-dim', String(!match));
+        if (match) count += 1;
+      });
+      laneStatus.textContent = statusText[filter].replace('{n}', String(count));
+    });
+  });
+
+  // Mobile action bar: hidden while the hero action, the form or the footer is on screen,
+  // so only one red button is visible at a time and the bar never covers the hero action.
+  var heroCta = $('#hero-cta');
+  var bar = $('#mobile-bar');
+  var leadForm = $('#lead-form');
+  var footer = $('.site-footer');
+  var seen = { hero: true, form: false, footer: false };
+  function syncBar() {
+    bar.setAttribute('data-hidden', String(seen.hero || seen.form || seen.footer));
+  }
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.target === heroCta) seen.hero = entry.isIntersecting;
+        else if (entry.target === leadForm) seen.form = entry.isIntersecting;
+        else if (entry.target === footer) seen.footer = entry.isIntersecting;
+      });
+      syncBar();
+    }, { threshold: 0 });
+    [heroCta, leadForm, footer].forEach(function (el) { observer.observe(el); });
+  } else {
+    bar.setAttribute('data-hidden', 'false');
+  }
+
+  // Lead form validation. Errors appear on blur or submit, never on load.
+  var nameInput = $('#f-name');
+  var phone = $('#f-phone');
+  var kvkk = $('#f-kvkk');
+  var kvkkError = $('#f-kvkk-error');
+
+  function isValidPhone(value) {
+    var digits = value.replace(/\D/g, '');
+    return (digits.length === 11 && digits.charAt(0) === '0') ||
+           (digits.length === 10 && digits.charAt(0) === '5') ||
+           (digits.length === 12 && digits.slice(0, 2) === '90');
+  }
+  function isValidName(value) { return value.trim().length >= 2; }
+  function setFieldState(input, valid) {
+    var field = input.closest('.field');
+    var error = $('#' + input.id + '-error');
+    field.classList.toggle('is-invalid', !valid);
+    input.setAttribute('aria-invalid', String(!valid));
+    error.hidden = valid;
+  }
+  nameInput.addEventListener('blur', function () {
+    if (nameInput.value.trim()) setFieldState(nameInput, isValidName(nameInput.value));
+  });
+  nameInput.addEventListener('input', function () {
+    if (isValidName(nameInput.value)) setFieldState(nameInput, true);
+  });
+  phone.addEventListener('blur', function () {
+    if (phone.value.trim()) setFieldState(phone, isValidPhone(phone.value));
+  });
+  phone.addEventListener('input', function () {
+    if (isValidPhone(phone.value)) setFieldState(phone, true);
+  });
+  kvkk.addEventListener('change', function () {
+    if (kvkk.checked) kvkkError.hidden = true;
+  });
+  leadForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nameOk = isValidName(nameInput.value);
+    var phoneOk = isValidPhone(phone.value);
+    setFieldState(nameInput, nameOk);
+    setFieldState(phone, phoneOk);
+    kvkkError.hidden = kvkk.checked;
+    if (!nameOk) { nameInput.focus(); return; }
+    if (!phoneOk) { phone.focus(); return; }
+    if (!kvkk.checked) { kvkk.focus(); return; }
+    $('#form-body').hidden = true;
+    var done = $('#form-success');
+    done.hidden = false;
+    done.focus();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "q": "Debrecen’de özel kira kaç forint?",
+  "a": "Üniversite özel kira için aylık 120.000 ile 140.000 forint aralığını veriyor; konuma ve daire boyutuna göre değişiyor. Yurt benzeri öğrenci konaklaması da var. Güncel fiyatı konaklama tesislerinin sitelerinden kontrol et.",
+  "scope": [
+    "/universite/macaristan/debrecen/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

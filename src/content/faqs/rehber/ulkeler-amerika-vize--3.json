@@ -1,0 +1,10 @@
+{
+  "q": "SEVIS ücreti ne kadar, ne zaman ödenir?",
+  "a": "ICE’in yayımladığı SEVIS I-901 ücreti F ya da M vizesi başvurusu için 350 dolardır. Ücret vize görüşmesinden önce ödenir ve makbuzu görüşmeye götürülür. Ücret, vize ücretinden ve okulun kendi ücretlerinden ayrıdır.",
+  "scope": [
+    "/ulkeler/amerika/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

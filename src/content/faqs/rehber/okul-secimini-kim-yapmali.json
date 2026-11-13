@@ -1,0 +1,10 @@
+{
+  "q": "Okul seçimini kim yapmalı?",
+  "a": "Karar aile, öğrenci ve danışmanın birlikte değerlendirmesiyle verilmelidir. Öğrencinin fikri alınmadan yapılan seçimler uyum sorunlarına yol açabilir; sadece öğrencinin isteğine göre yapılan seçimlerde ise akademik ve bütçe tarafı eksik kalabilir.",
+  "scope": [
+    "/rehber/yurtdisi-lise-secimi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,45 @@
+---
+// C08 story rail (mock index.html lines 597-640, lib.py rail_item). Rings open the viewer at
+// `data-story` = index in the page's story array (#cg-page). The first 4 thumbnails are eager,
+// the rest lazy. Arrows + seen/playing states: src/scripts/rail.ts (data-cg="rail" on #rail).
+// One sample label per block (UX pass A4): the rail caption "Görseller örnektir" renders when any
+// story is isSample (marked data-sample so a leak into production is caught); rings carry no badge.
+import Icon from '@/components/ui/Icon.astro';
+import type { StoryRef } from './stories';
+
+interface Props {
+  title: string;
+  stories: StoryRef[];
+  /** Static href of the "Sıra sende" ring (works without JS). */
+  addHref: string;
+  /** In-page target that boot.ts swaps in when it exists (#soru on home, #ucretsiz-danismanlik inside). */
+  addAnchor: string;
+  /** "Görseller örnektir" caption when a story is a sample (default true; off on the home hero). */
+  note?: boolean;
+}
+
+const { title, stories, addHref, addAnchor, note = true } = Astro.props;
+const anySample = stories.some((s) => s.isSample);
+---
+<div class="rail-block order-first -mx-4 mb-6 sm:-mx-6 md:mx-0 lg:order-none lg:mb-0 lg:mt-9">
+  <div class="rail-cap">
+    <span class="rail-title">{title}</span>
+    {note && anySample && <span class="rail-note" data-sample><Icon name="camera" />Görseller örnektir</span>}
+  </div>
+  <div class="rail-wrap">
+    <button type="button" class="rail-arrow rail-arrow-prev" id="rail-prev" aria-label="Önceki hikâyeler" hidden><Icon name="chevron-left" /></button>
+    <ul class="rail" id="rail" aria-label="Öğrenci hikâyeleri" data-cg="rail">
+      {stories.map((s, i) => (
+        <li><button type="button" class="story-btn" data-story={i} aria-label={`${s.sub}: hikâyeyi izle${s.isSample ? ' (örnek görsel)' : ''}`}>
+          <span class="ring"><span class="ring-inner"><img src={s.thumb} alt="" width="200" height="200" loading={i >= 4 ? 'lazy' : undefined} decoding="async" /></span></span>
+          <span class="ring-label">{s.railLabel}<span class="ring-sub">{s.railSub}</span></span>
+        </button></li>
+      ))}
+      <li><a class="story-btn ring-add" href={addHref} data-local-anchor={addAnchor} id="ring-add">
+        <span class="ring"><span class="ring-inner"><Icon name="plus" /></span></span>
+        <span class="ring-label">Sıra sende<span class="ring-sub">Planını başlat</span></span>
+      </a></li>
+    </ul>
+    <button type="button" class="rail-arrow rail-arrow-next" id="rail-next" aria-label="Diğer hikâyeler"><Icon name="chevron-right" /></button>
+  </div>
+</div>

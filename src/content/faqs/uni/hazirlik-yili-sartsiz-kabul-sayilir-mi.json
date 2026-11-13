@@ -1,0 +1,10 @@
+{
+  "q": "Hazırlık yılı şartsız kabul sayılır mı?",
+  "a": "Hayır. Hazırlık kabulü ile ana programa geçiş şartları ayrı olabilir. Teklif mektubunda hangi not, sınav veya devam koşuluyla geçiş yapılacağı açık yazmalıdır.",
+  "scope": [
+    "/universite/macaristan/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Okul tanıma sorgulamak için randevu gerekir mi?",
+  "a": "Hayır. YÖK’ün SSS sayfasına göre Okul Tanıma Belgesi için randevu almak gerekmiyor; sorgu e-Devlet’ten yapılıyor, dilekçe de randevusuz verilebiliyor. Denklik başvurusunun belge kontrolü ise randevuyla yapılıyor.",
+  "scope": [
+    "/rehber/yurtdisi-universite-denklik-sorgulama/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

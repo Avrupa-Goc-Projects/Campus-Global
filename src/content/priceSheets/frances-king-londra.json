@@ -1,0 +1,67 @@
+{
+  "campus": "frances-king-londra",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Frances King School of English, Course Prices 2027 sayfası (General English ve IELTS Examination Preparation tabloları, Registration Fees); konaklama için Accommodation Prices 2027 sayfası (Homestay)",
+  "extraFees": [{ "name": "Kayıt ücreti (kişi başı)", "amount": 95 }],
+  "notIncluded": ["Konaklama rezervasyon ücreti (konaklama seçersen): kişi başı 50 GBP"],
+  "accommodation": [
+    { "type": "Standard ev sahibi aile, tek kişilik oda, kahvaltı dahil, 2. ve 3. bölge", "perWeek": 219 },
+    { "type": "Standard ev sahibi aile, çift kişilik oda, kahvaltı dahil, 2. ve 3. bölge", "perWeek": 195 },
+    { "type": "Standard ev sahibi aile, tek kişilik oda, yarım pansiyon, 2. ve 3. bölge", "perWeek": 303 },
+    { "type": "Standard ev sahibi aile, çift kişilik oda, yarım pansiyon, 2. ve 3. bölge", "perWeek": 256 },
+    { "type": "Premium ev sahibi aile, tek kişilik oda, kahvaltı dahil, 1., 2. ya da 3. bölge", "perWeek": 270 },
+    { "type": "Premium ev sahibi aile, çift kişilik oda, kahvaltı dahil, 1., 2. ya da 3. bölge", "perWeek": 227 },
+    { "type": "Premium ev sahibi aile, tek kişilik oda, yarım pansiyon, 1., 2. ya da 3. bölge", "perWeek": 352 },
+    { "type": "Premium ev sahibi aile, çift kişilik oda, yarım pansiyon, 1., 2. ya da 3. bölge", "perWeek": 311 }
+  ],
+  "courses": [
+    {
+      "course": "Standard General English Morning, E20 (haftada 20 ders, Pzt-Cum 09.00-12.50)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 460 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 414 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 390 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 345 }
+      ]
+    },
+    {
+      "course": "Intensive General English, E30 (haftada 30 ders, sabah ve öğleden sonra)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 572 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 515 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 486 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 428 }
+      ]
+    },
+    {
+      "course": "Intensive with IELTS, EI30 (haftada 30 ders, sabah genel İngilizce, öğleden sonra IELTS)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 572 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 515 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 486 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 428 }
+      ]
+    },
+    {
+      "course": "Part-Time General English Afternoon, E10 (haftada 10 ders, Pzt-Cum 13.40-15.30)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 230 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 207 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 196 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 173 }
+      ]
+    },
+    {
+      "course": "Part-Time IELTS, I10 (haftada 10 ders, Pzt-Cum 13.40-15.30)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 230 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 207 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 196 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 173 }
+      ]
+    }
+  ]
+}

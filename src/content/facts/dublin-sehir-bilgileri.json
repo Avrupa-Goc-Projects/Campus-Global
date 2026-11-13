@@ -1,0 +1,67 @@
+{
+  "topic": "dublin-sehir-bilgileri",
+  "title": "Dublin şehir bilgileri: 2022 sayımına göre nüfus ve yoğunluk",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "city-council-2022",
+      "label": "Dublin City Council bölgesi nüfusu (şehrin belediye sınırı)",
+      "value": "592.713 kişi",
+      "amount": 592713,
+      "unit": "persons",
+      "validFrom": "2022 nüfus sayımı (3 Nisan 2022)",
+      "sourceName": "CSO, Census 2022 tablo F1010 (Population by administrative county and aggregate town size)",
+      "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/F1010/CSV/1.0/en",
+      "quote": "\"F1010C01\",\"Population\",\"2022\",\"2022\",\"2ae19629-1433-13a3-e055-000000000001\",\"Dublin City Council\",\"100100\",\"Dublin City and suburbs\",\"Number\",\"592713\"",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "city-suburbs-2022",
+      "label": "Dublin şehri ve banliyöleri nüfusu (Dublin City and suburbs)",
+      "value": "1.263.219 kişi",
+      "amount": 1263219,
+      "unit": "persons",
+      "validFrom": "2022 nüfus sayımı (3 Nisan 2022)",
+      "sourceName": "CSO, Census 2022 tablo F1010 (Population by administrative county and aggregate town size)",
+      "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/F1010/CSV/1.0/en",
+      "quote": "\"F1010C01\",\"Population\",\"2022\",\"2022\",\"IE0\",\"Ireland\",\"100100\",\"Dublin City and suburbs\",\"Number\",\"1263219\"",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "county-2022",
+      "label": "Dublin kontluğu nüfusu",
+      "value": "1.458.154 kişi",
+      "amount": 1458154,
+      "unit": "persons",
+      "validFrom": "2022 nüfus sayımı",
+      "sourceName": "CSO, Press Statement Census of Population 2022, Summary Results Dublin",
+      "sourceUrl": "https://www.cso.ie/en/csolatestnews/pressreleases/2023pressreleases/pressstatementcensusofpopulation2022-summaryresultsdublin/",
+      "quote": "Census 2022 Summary Results show Dublin’s population grew to 1,458,154",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "non-irish-share-2022",
+      "label": "Dublin kontluğunda İrlanda vatandaşı olmayanların payı",
+      "value": "yüzde 17",
+      "amount": 17,
+      "unit": "percent",
+      "validFrom": "2022 nüfus sayımı",
+      "sourceName": "CSO, Press Statement Census of Population 2022, Summary Results Dublin",
+      "sourceUrl": "https://www.cso.ie/en/csolatestnews/pressreleases/2023pressreleases/pressstatementcensusofpopulation2022-summaryresultsdublin/",
+      "quote": "non-Irish citizens accounted for 17% of the county’s population",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "density-2022",
+      "label": "Dublin şehri ve banliyölerinde nüfus yoğunluğu",
+      "value": "kilometrekarede 3.659 kişi",
+      "amount": 3659,
+      "unit": "persons per square kilometre",
+      "validFrom": "2022 nüfus sayımı",
+      "sourceName": "CSO, Census of Population 2022 Profile 1, Population Distribution",
+      "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-cpp1/censusofpopulation2022profile1-populationdistributionandmovements/populationdistribution/",
+      "quote": "In Census 2022, Dublin City and suburbs had 3,659 people for every square kilometre.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

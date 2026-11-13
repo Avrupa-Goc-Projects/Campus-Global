@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da şartlı kabul veren üniversiteler hangileri?",
+  "a": "Tam ve güncel bir liste vermiyoruz, çünkü uygulama üniversiteye ve programa göre değişir. Örneğin Marburg ve Erfurt bu yolu kendi sayfalarında tarif ediyor. Hedef programın kabul sayfasına ve uluslararası ofise bakmadan şartlı kabul bekleme.",
+  "scope": [
+    "/universite/almanya/sartli-kabul/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

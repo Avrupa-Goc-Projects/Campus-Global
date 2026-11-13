@@ -1,0 +1,10 @@
+{
+  "q": "Hedef ülkede IELTS sınav merkezi bulunamazsa ne yapılır?",
+  "a": "Bazı öğrenciler kursu yurtdışında alıp sınavı Türkiye’de veya üçüncü bir ülkede yapmayı planlayabilir. Bu durumda sınav kontenjanı, seyahat maliyeti, vize bitiş tarihi ve başvuru son tarihleri birlikte kontrol edilmelidir.",
+  "scope": [
+    "/sinavlar/ielts/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

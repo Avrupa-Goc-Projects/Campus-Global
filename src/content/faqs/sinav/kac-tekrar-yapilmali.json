@@ -1,0 +1,10 @@
+{
+  "q": "Kaç tekrar yapılmalı?",
+  "a": "Tekrar sayısı öğrencinin hedef skoru, deneme performansı ve başvuru takvimine göre planlanmalıdır. Okulun en yüksek skoru mu yoksa tüm skor geçmişini mi gördüğü kontrol edilmelidir.",
+  "scope": [
+    "/sinavlar/gmat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

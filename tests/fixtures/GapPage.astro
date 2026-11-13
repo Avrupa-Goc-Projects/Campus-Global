@@ -1,0 +1,16 @@
+---
+// Test fixture: a page that renders BaseLayout with a section that records a gap.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import GapChild from './GapChild.astro';
+import type { PageSeo } from '@/lib/seo';
+
+interface Props {
+  seo: PageSeo;
+}
+const { seo } = Astro.props;
+---
+
+<BaseLayout seo={seo} page={{ program: 'dil', who: 'parent' }}>
+  <h1>Dil okulları</h1>
+  <GapChild />
+</BaseLayout>

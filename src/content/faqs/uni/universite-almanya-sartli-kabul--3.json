@@ -1,0 +1,10 @@
+{
+  "q": "Şartlı kabul ile öğrenci vizesi alınabilir mi?",
+  "a": "Vizeye hangi kabul belgesinin yeteceğine konsolosluk karar verir. Belgedeki koşulun ne olduğunu ve vize başvurusuna uygun olup olmadığını üniversite ve başvuracağın temsilcilikle önceden netleştir. Turist vizesiyle girip eğitim vizesine geçmeye güvenme.",
+  "scope": [
+    "/universite/almanya/sartli-kabul/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

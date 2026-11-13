@@ -1,0 +1,10 @@
+{
+  "q": "Türk lirası karşılığını araç hesaplıyor mu?",
+  "a": "Yalnızca sen bir kur yazarsan. Araç güncel kur bilgisi sunmaz; kendi bankanın ya da Merkez Bankası’nın kurunu yazarsın ve toplamın yaklaşık TL karşılığını görürsün. Kur boşsa TL satırı hiç görünmez.",
+  "scope": [
+    "/araclar/butce-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

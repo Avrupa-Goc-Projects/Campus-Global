@@ -1,0 +1,32 @@
+{
+  "topic": "almanya-asgari-ucret",
+  "title": "Almanya yasal asgari ücret (brüt, saatlik)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "hourly-2026",
+      "label": "Yasal asgari ücret, saatlik brüt",
+      "value": "13,90 euro",
+      "amount": 13.9,
+      "unit": "EUR/hour gross",
+      "validFrom": "1 Ocak 2026’dan itibaren",
+      "validUntil": "2026-12-31",
+      "sourceName": "BMAS, Allgemeiner gesetzlicher Mindestlohn",
+      "sourceUrl": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/mindestlohn.html",
+      "quote": "Seit 1. Januar 2026 gilt ein Mindestlohn von 13,90 Euro.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "hourly-2027",
+      "label": "Yasal asgari ücret, saatlik brüt (2027 basamağı)",
+      "value": "14,60 euro",
+      "amount": 14.6,
+      "unit": "EUR/hour gross",
+      "validFrom": "1 Ocak 2027’den itibaren",
+      "sourceName": "BMAS, Fünfte Verordnung zur Anpassung der Höhe des Mindestlohns (MiLoV5)",
+      "sourceUrl": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/fuenfte-mindestlohnanpassungsverordnung-milov5.html",
+      "quote": "ab 1. Januar 2027 14,60 Euro brutto je Zeitstunde.",
+      "checked": "2026-11-10"
+    }
+  ]
+}

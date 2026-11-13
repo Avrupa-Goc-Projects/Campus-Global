@@ -1,0 +1,52 @@
+{
+  "key": "veli",
+  "sub": "Veli gözüyle",
+  "place": "Veli gözüyle",
+  "flag": "",
+  "railLabel": "Veli gözüyle",
+  "railSub": "Aileler",
+  "homeOrder": 8,
+  "formProgram": null,
+  "formCountry": null,
+  "parent": true,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-pa1.jpg",
+      "alt": "Örnek görsel: Sarılan, gülümseyen bir kadın ve çocuk",
+      "kicker": "Başlarken",
+      "title": "İlk sorusu neydi?",
+      "text": "[veri: velinin ilk sorusu]",
+      "sampleText": "Kızım tek başına nasıl idare edecek diye düşündüm.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-pa2.jpg",
+      "alt": "Örnek görsel: Havalimanında yan yana yürüyen iki kişi",
+      "kicker": "Süreçte",
+      "title": "Neyi bilmek istedi?",
+      "text": "[veri: velinin süreçte sorduğu konular]",
+      "sampleText": "Her aşamada kimin neyi yapacağını açıkça yazdılar.",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-pa1.jpg",
+      "alt": "Örnek görsel: Sarılan, gülümseyen bir kadın ve çocuk",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: veli yorumu]",
+      "sampleText": "Sorularımı çekinmeden sorabildim, hep cevap aldım.",
+      "end": true
+    }
+  ],
+  "card": {
+    "quote": "[veri: veli yorumu]",
+    "byline": "[veri: veli adı, şehri]"
+  },
+  "sampleMention": "Ayşe H., Bursa",
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

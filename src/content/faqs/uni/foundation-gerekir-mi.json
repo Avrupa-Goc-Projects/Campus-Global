@@ -1,0 +1,10 @@
+{
+  "q": "Foundation gerekir mi?",
+  "a": "Öğrencinin lise müfredatı, notu ve hedef bölüm şartlarına göre değişir.",
+  "scope": [
+    "/universite/irlanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

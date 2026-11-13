@@ -1,0 +1,10 @@
+{
+  "q": "Depozito iade edilir mi?",
+  "a": "Genellikle sözleşme şartlarına bağlıdır. Hasar, temizlik, erken çıkış veya fatura kesintileri yazılı olarak kontrol edilmelidir.",
+  "scope": [
+    "/universite/polonya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

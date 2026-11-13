@@ -1,0 +1,76 @@
+{
+  "campus": "gls-berlin",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "GLS Sprachenzentrum, Deutschkurse für Erwachsene in Berlin, Termine & Preise 2026/27 (General German ve Accommodation in Berlin tabloları); ders saatleri: Intensive Deutschkurse sayfası",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 35 }],
+  "notIncluded": ["Ders materyali (zorunlu): her 4 haftada bir 20 EUR"],
+  "accommodation": [
+    { "type": "Kampüs apartmanı, tek kişilik, özel banyo ve mutfak", "perWeek": 750, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Kampüs apartmanı, tek kişilik, özel banyo ve mutfak", "perWeek": 780, "weeksMin": 2, "weeksMax": 2 },
+    { "type": "Kampüs apartmanı, tek kişilik, özel banyo ve mutfak", "perWeek": 800, "weeksMin": 3, "weeksMax": 3 },
+    { "type": "Kampüs apartmanı, tek kişilik, özel banyo ve mutfak", "perWeek": 810, "weeksMin": 4, "weeksMax": 4 },
+    { "type": "Kampüs apartmanı, tek kişilik, özel banyo ve mutfak", "perWeek": 770, "weeksMin": 6 },
+    { "type": "Kampüs apartmanı, başka bir GLS öğrencisiyle ortak (okulun tablosunda “shared”)", "perWeek": 480, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Kampüs apartmanı, başka bir GLS öğrencisiyle ortak (okulun tablosunda “shared”)", "perWeek": 422.5, "weeksMin": 2, "weeksMax": 2 },
+    { "type": "Kampüs apartmanı, başka bir GLS öğrencisiyle ortak (okulun tablosunda “shared”)", "perWeek": 438.75, "weeksMin": 4, "weeksMax": 4 },
+    { "type": "Kampüs apartmanı, başka bir GLS öğrencisiyle ortak (okulun tablosunda “shared”)", "perWeek": 420, "weeksMin": 6 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yemeksiz", "perWeek": 300, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yemeksiz", "perWeek": 292.5, "weeksMin": 2, "weeksMax": 2 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yemeksiz", "perWeek": 300, "weeksMin": 3, "weeksMax": 3 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yemeksiz", "perWeek": 303.75, "weeksMin": 4, "weeksMax": 4 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yemeksiz", "perWeek": 280, "weeksMin": 6 },
+    { "type": "Berlinli aile yanı ya da ortak daire, kahvaltı dahil", "perWeek": 330, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Berlinli aile yanı ya da ortak daire, kahvaltı dahil", "perWeek": 325, "weeksMin": 2, "weeksMax": 2 },
+    { "type": "Berlinli aile yanı ya da ortak daire, kahvaltı dahil", "perWeek": 337.5, "weeksMin": 4, "weeksMax": 4 },
+    { "type": "Berlinli aile yanı ya da ortak daire, kahvaltı dahil", "perWeek": 315, "weeksMin": 6 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yarım pansiyon", "perWeek": 400, "weeksMin": 1, "weeksMax": 1 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yarım pansiyon", "perWeek": 390, "weeksMin": 2, "weeksMax": 2 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yarım pansiyon", "perWeek": 400, "weeksMin": 3, "weeksMax": 3 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yarım pansiyon", "perWeek": 405, "weeksMin": 4, "weeksMax": 4 },
+    { "type": "Berlinli aile yanı ya da ortak daire, yarım pansiyon", "perWeek": 385, "weeksMin": 6 }
+  ],
+  "courses": [
+    {
+      "course": "Intensive (haftada 20 ders, Pzt-Cum 09.00-12.30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 9, "pricePerWeek": 200 },
+        { "weeksMin": 10, "weeksMax": 19, "pricePerWeek": 170 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 140 }
+      ]
+    },
+    {
+      "course": "Intensive+ (haftada 24 ders, Pzt-Sal 09.00-14.45, Çar-Cum 09.00-12.30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 9, "pricePerWeek": 260 },
+        { "weeksMin": 10, "weeksMax": 19, "pricePerWeek": 220 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 180 }
+      ]
+    },
+    {
+      "course": "Super Intensive (haftada 30 ders, Pzt-Cum 09.00-14.45)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 9, "pricePerWeek": 350 },
+        { "weeksMin": 10, "weeksMax": 19, "pricePerWeek": 300 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 250 }
+      ]
+    },
+    {
+      "course": "Crash (haftada 30 ders: sabah 20 grup dersi ve öğleden sonra 10 birebir ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 9, "pricePerWeek": 750 },
+        { "weeksMin": 10, "weeksMax": 19, "pricePerWeek": 700 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 650 }
+      ]
+    },
+    {
+      "course": "Afternoon (haftada 10 ders, Pzt-Cum 13.15-14.45)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 9, "pricePerWeek": 150 },
+        { "weeksMin": 10, "weeksMax": 19, "pricePerWeek": 130 },
+        { "weeksMin": 20, "weeksMax": 52, "pricePerWeek": 110 }
+      ]
+    }
+  ]
+}

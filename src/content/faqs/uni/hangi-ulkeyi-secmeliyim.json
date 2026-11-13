@@ -1,0 +1,10 @@
+{
+  "q": "Hangi ülkeyi seçmeliyim?",
+  "a": "Takvim, dil şartı ve finansal ispat ülkeden ülkeye değişiyor. Bölümünü, bütçeni ve dil seviyeni birlikte tartıp ülke sayfalarına göre eşleştiriyoruz.",
+  "scope": [
+    "/universite/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

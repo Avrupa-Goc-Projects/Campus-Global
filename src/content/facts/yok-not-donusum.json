@@ -1,0 +1,73 @@
+{
+  "topic": "yok-not-donusum",
+  "title": "YÖK: 4’lük sistemdeki notların 100’lük sistemdeki karşılıkları (seçilmiş satırlar)",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "gpa-4-00",
+      "label": "4,00 not ortalamasının 100’lük karşılığı",
+      "value": "4,00 = 100",
+      "amount": 100,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "4 100 3.54 89.26 3.08 78.53 2.62 67.80",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "gpa-3-50",
+      "label": "3,50 not ortalamasının 100’lük karşılığı",
+      "value": "3,50 = 88,33",
+      "amount": 88.33,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "3.96 99.06 3.5 88.33 3.04 77.60 2.58 66.86",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "gpa-3-00",
+      "label": "3,00 not ortalamasının 100’lük karşılığı",
+      "value": "3,00 = 76,66",
+      "amount": 76.66,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "3.92 98.13 3.46 87.40 3 76.66 2.54 65.93",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "gpa-2-50",
+      "label": "2,50 not ortalamasının 100’lük karşılığı",
+      "value": "2,50 = 65",
+      "amount": 65,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "3.88 97.20 3.42 86.46 2.96 75.73 2.5 65",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "gpa-2-00",
+      "label": "2,00 not ortalamasının 100’lük karşılığı",
+      "value": "2,00 = 53,33",
+      "amount": 53.33,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "2 53.33 1.52 42.13 1.04 30.93",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "gpa-1-00",
+      "label": "Tablonun en alt satırı: 1,00 not ortalamasının 100’lük karşılığı",
+      "value": "1,00 = 30",
+      "amount": 30,
+      "unit": "points/100",
+      "sourceName": "YÖK, 4’lük Sistemdeki Notların 100’lük Sistemdeki Karşılıkları",
+      "sourceUrl": "https://personel.yok.gov.tr/documentFiles/17532690942.4luk%20sistemin%20100%20luk%20sistemde%20ki%20karsiligi.pdf",
+      "quote": "1.96 52.40 1.48 41.20 1 30.00",
+      "checked": "2026-11-11"
+    }
+  ]
+}

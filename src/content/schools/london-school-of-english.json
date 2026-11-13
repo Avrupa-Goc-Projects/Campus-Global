@@ -1,0 +1,8 @@
+{
+  "id": "london-school-of-english",
+  "name": "The London School of English",
+  "site": "https://www.londonschool.com/",
+  "accreditations": ["British Council akreditasyonu", "English UK kurucu üyeliği", "Quality English üyeliği", "IALC üyeliği"],
+  "partner": false,
+  "summary": "The London School of English, 1912’de kurulduğunu belirten, Londra’nın batısındaki Holland Park Gardens binasında yetişkinlere genel İngilizce, iş İngilizcesi ve sınav hazırlık kursları veren bir dil okulu."
+}

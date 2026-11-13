@@ -1,0 +1,10 @@
+{
+  "q": "Pécs’te özel kira kaç forint?",
+  "a": "Üniversite iki odalı dairelerde aylık 80.000 ile 200.000 forint aralığını veriyor; fatura ve yönetim ücreti hariç. Ev sahipleri genellikle 1 ya da 2 aylık depozito istiyor. Gerçek fiyat semte ve daireye göre değişir.",
+  "scope": [
+    "/universite/macaristan/pecs/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,126 @@
+{
+  "topic": "udsp-sinavi",
+  "title": "MEB UDSP Yabancı Dil Yeterlilik Sınavı: ücret, soru sayısı, süre, başarı puanı ve 2026 takvimi",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-2026",
+      "label": "UDSP Yabancı Dil Yeterlilik Sınavı giriş ücreti (2026, KDV dahil)",
+      "value": "2.000 TL",
+      "amount": 2000,
+      "unit": "TRY",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB ÖDSGM, UDSP Yabancı Dil Yeterlilik Sınavı Başvuru ve Uygulama Kılavuzu 2026",
+      "sourceUrl": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_05/14163028_UDSP__BaYvuru_ve_Uygulama_KYlavuzu__2026_.pdf",
+      "quote": "5.3. Sınav giriş ücreti KDV dâhil 2.000 (ikibin) TL’dir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pass-score",
+      "label": "UDSP’ye kabul için yabancı dil seviye tespit sınavında gereken en düşük puan",
+      "value": "100 üzerinden 70",
+      "amount": 70,
+      "unit": "points/100",
+      "sourceName": "MEB, Uluslararası Diploma ve Sertifika Programları Uygulama Yönergesi (7/8/2025 tarihli ve 137181115 sayılı Makam Onayıyla değişik metin)",
+      "sourceUrl": "https://mevzuat.meb.gov.tr/dosyalar/2257.pdf",
+      "quote": "yabancı dil seviye tespit sınavı sonucunda en az 70 puan almak,",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "questions",
+      "label": "Soru sayısı (2026 sınavı)",
+      "value": "5 seçenekli 50 soru",
+      "amount": 50,
+      "unit": "questions",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB ÖDSGM, UDSP Yabancı Dil Yeterlilik Sınavı Başvuru ve Uygulama Kılavuzu 2026",
+      "sourceUrl": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_05/14163028_UDSP__BaYvuru_ve_Uygulama_KYlavuzu__2026_.pdf",
+      "quote": "5.1.1. Sınavda 5 (beş) seçenekli 50 soru sorulacak, sınav süresi 110 dakika olarak uygulanacaktır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "duration",
+      "label": "Sınav süresi (2026 sınavı)",
+      "value": "110 dakika",
+      "amount": 110,
+      "unit": "minutes",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB ÖDSGM, UDSP Yabancı Dil Yeterlilik Sınavı Başvuru ve Uygulama Kılavuzu 2026",
+      "sourceUrl": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_05/14163028_UDSP__BaYvuru_ve_Uygulama_KYlavuzu__2026_.pdf",
+      "quote": "5.1.1. Sınavda 5 (beş) seçenekli 50 soru sorulacak, sınav süresi 110 dakika olarak uygulanacaktır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "validity",
+      "label": "Sınav puanının geçerlilik süresi",
+      "value": "sınav tarihinden itibaren 2 (iki) yıl",
+      "sourceName": "MEB ÖDSGM, UDSP Yabancı Dil Yeterlilik Sınavı Başvuru ve Uygulama Kılavuzu 2026",
+      "sourceUrl": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_05/14163028_UDSP__BaYvuru_ve_Uygulama_KYlavuzu__2026_.pdf",
+      "quote": "3.4. Sınav puanı, sınav tarihinden itibaren 2 (iki) yıl geçerli olacaktır.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "exam-date-2027",
+      "label": "2027 UDSP Yabancı Dil Yeterlilik Yazılı Sınavı tarihi (MEB 2027 sınav uygulama takvimi; başvuru tarihleri takvimde yok)",
+      "value": "24 Nisan 2027",
+      "validFrom": "2027 sınavı",
+      "sourceName": "MEB ÖDSGM, 2027 Yılı Sınav Uygulama Takvimi (sıra 6, 2027/UDSP, basılı sınav)",
+      "sourceUrl": "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2026_10/6ae1f9bdee789687307821_2027_YILI_SINAV_UYGULAMA_TAKVIMI.pdf",
+      "quote": "Programları Yabancı Dil Yeterlilik Basılı Sınav 24 Nisan 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "exam-date-2026",
+      "label": "2026 sınav tarihi",
+      "value": "27 Haziran 2026 Cumartesi, saat 10.00",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB, “2026 UDSP Yabancı Dil Yeterlilik Sınavı” 27 Haziran’da yapılacak (14 Mayıs 2026)",
+      "sourceUrl": "https://www.meb.gov.tr/2026-udsp-yabanci-dil-yeterlilik-sinavi-27-haziranda-yapilacak/haber/40755/tr",
+      "quote": "Yabancı Dil Yeterlilik Sınavı'nın tarihi, 27 Haziran 2026 Cumartesi günü olarak güncellendi.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-2026",
+      "label": "2026 başvuru ve ücret yatırma dönemi",
+      "value": "11-22 Mayıs 2026",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB, “2026 UDSP Yabancı Dil Yeterlilik Sınavı” 27 Haziran’da yapılacak (14 Mayıs 2026)",
+      "sourceUrl": "https://www.meb.gov.tr/2026-udsp-yabanci-dil-yeterlilik-sinavi-27-haziranda-yapilacak/haber/40755/tr",
+      "quote": "Öğrencilerin sınav başvurularının kabul edilmesi ve sınav ücretlerinin yatırılması işlemleri, 11-22 Mayıs 2026 tarihleri arasında",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "results-2026",
+      "label": "2026 sınav sonuçlarının ilan tarihi",
+      "value": "20 Temmuz 2026",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB ÖDSGM, UDSP Yabancı Dil Yeterlilik Sınavı Başvuru ve Uygulama Kılavuzu 2026",
+      "sourceUrl": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_05/14163028_UDSP__BaYvuru_ve_Uygulama_KYlavuzu__2026_.pdf",
+      "quote": "13.1. Sınav sonuçları 20 Temmuz 2026 tarihinden itibaren elektronik ortamdan ilan edilecektir.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "appeal-fee-2026",
+      "label": "Soru, cevap anahtarı ve sonuçlara itiraz ücreti (2026, KDV dahil)",
+      "value": "75 TL",
+      "amount": 75,
+      "unit": "TRY",
+      "validFrom": "2026 sınavı",
+      "sourceName": "MEB ÖDSGM, UDSP Yabancı Dil Yeterlilik Sınavı Başvuru ve Uygulama Kılavuzu 2026",
+      "sourceUrl": "https://www.meb.gov.tr/meb_iys_dosyalar/2026_05/14163028_UDSP__BaYvuru_ve_Uygulama_KYlavuzu__2026_.pdf",
+      "quote": "adresinden tüm bankaların kredi kartları aracılığıyla KDV dâhil 75 (yetmişbeş) TL yatırılması",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "teacher-language-score",
+      "label": "UDSP’de yabancı dilde ders verecek öğretmen için ÖSYM yabancı dil sınavında son beş yılda gereken en düşük puan (uygulama dilinde lisans mezunu değilse)",
+      "value": "65 puan (ÖSYM yabancı dil sınavı)",
+      "amount": 65,
+      "unit": "points/100",
+      "sourceName": "MEB, Uluslararası Diploma ve Sertifika Programları Uygulama Yönergesi (7/8/2025 tarihli ve 137181115 sayılı Makam Onayıyla değişik metin)",
+      "sourceUrl": "https://mevzuat.meb.gov.tr/dosyalar/2257.pdf",
+      "quote": "ÖSYM tarafından yapılan yabancı dil sınavlarından son beş yılda en az 65 puan alan öğretmenler veya",
+      "checked": "2026-11-12"
+    }
+  ]
+}

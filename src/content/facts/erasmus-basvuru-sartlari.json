@@ -1,0 +1,151 @@
+{
+  "topic": "erasmus-basvuru-sartlari",
+  "title": "Erasmus+ öğrenci hareketliliği: başvuru ve seçim kuralları (2026 sözleşme dönemi)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "duration-min",
+      "label": "Öğrenim hareketliliği: asgari süre",
+      "value": "2 tam ay",
+      "amount": 2,
+      "unit": "months",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Öğrenim hareketliliğinde asgari süre 2 tam ay veya 1 trimester, azami süre ise 12 tam aydır.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "duration-max",
+      "label": "Öğrenim hareketliliği: azami süre",
+      "value": "12 tam ay",
+      "amount": 12,
+      "unit": "months",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Öğrenim hareketliliğinde asgari süre 2 tam ay veya 1 trimester, azami süre ise 12 tam aydır.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "physical-total-max",
+      "label": "Üç öğrenim kademesi toplamı: azami fiziki hareketlilik",
+      "value": "36 ay",
+      "amount": 36,
+      "unit": "months",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Böylelikle her bir öğrenim kademesinde en fazla 12 aya kadar olmak üzere, aynı kişinin en fazla 36 aya kadar fiziki hareketlilik gerçekleştirmesi mümkündür.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "gpa-first-cycle",
+      "label": "Ön lisans ve lisans öğrencileri: asgari kümülatif not ortalaması",
+      "value": "en az 2,20/4,00",
+      "amount": 2.2,
+      "unit": "GPA",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Birinci kademe öğrencilerinin kümülatif akademik not ortalamasının en az 2.20/4.00 olması",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "gpa-graduate",
+      "label": "Yüksek lisans ve doktora öğrencileri: asgari kümülatif not ortalaması",
+      "value": "en az 2,50/4,00",
+      "amount": 2.5,
+      "unit": "GPA",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "İkinci ve üçüncü kademe öğrencilerinin kümülatif akademik not ortalamasının en az 2.50/4.00 olması",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "selection-weight-each",
+      "label": "Seçim puanında akademik başarının ve dil seviyesinin ağırlığı (her biri)",
+      "value": "yüzde 50",
+      "amount": 50,
+      "unit": "percent",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Akademik başarı düzeyi %50 (toplam 100 puan üzerinden) Dil seviyesi %50 (toplam 100 puan üzerinden)",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "announcement-lead",
+      "label": "Başvuru ilanı: başvuruların alınmaya başlanmasından önce asgari yayın süresi",
+      "value": "en az 20 gün",
+      "amount": 20,
+      "unit": "days",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Öğrencilerin başvuru evrakını tamamlayabilmeleri için ilan, başvuruların alınmaya başlanmasından en az 20 gün önce yayımlanmalı, öğrencilere başvuruda bulunmaları için en az 15 gün süre tanınmalıdır.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "application-window",
+      "label": "Başvuru süresi: öğrencilere tanınacak asgari süre",
+      "value": "en az 15 gün",
+      "amount": 15,
+      "unit": "days",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "quote": "Öğrencilerin başvuru evrakını tamamlayabilmeleri için ilan, başvuruların alınmaya başlanmasından en az 20 gün önce yayımlanmalı, öğrencilere başvuruda bulunmaları için en az 15 gün süre tanınmalıdır.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "hs-grade-min",
+      "label": "Hazırlık ve birinci sınıf öğrencileri (henüz transkripti yok): asgari lise mezuniyet notu",
+      "value": "en az 75/100",
+      "amount": 75,
+      "unit": "grade",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "checked": "2026-11-10",
+      "quote": "2 – Hazırlık sınıfı ve birinci sınıf öğrencileri için lise mezuniyet notunun en az 75/100 olması"
+    },
+    {
+      "key": "payment-days",
+      "label": "Hibe ödemesi: sözleşme imzasından sonraki azami süre (hareketlilik başlangıcı ya da varış teyidi daha önce gelirse o tarih esas)",
+      "value": "30 takvim günü",
+      "amount": 30,
+      "unit": "days",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "checked": "2026-11-10",
+      "quote": "Katılımcıya ödemesi aşağıdakilerden (hangisi önce gerçekleşiyorsa) geç olmayacak şekilde yapılır: - Sözleşmenin her iki tarafça da imzalanmasından sonraki 30 takvim günü"
+    },
+    {
+      "key": "first-payment-share",
+      "label": "İlk ödeme oranı (üniversite belirler, tüm öğrenciler için aynıdır)",
+      "value": "yüzde 70 ile yüzde 100 arası",
+      "amount": 70,
+      "unit": "percent",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "checked": "2026-11-10",
+      "quote": "Öğrencilerin ilk ödemeleri, standart öğrenci hibe sözleşmesinde yer alan %70 ile %100 arasında olmak üzere, hangi oranda olacağı Yükseköğretim Kurumu tarafından belirlenen ve tüm öğrenciler için aynı oranda uygulanacak ilk ödeme oranına göre tek defada veya 2 taksitte yapılır."
+    },
+    {
+      "key": "balance-payment-days",
+      "label": "Bakiye ödemesi: çevrim içi katılımcı raporundan sonra azami süre",
+      "value": "45 gün",
+      "amount": 45,
+      "unit": "days",
+      "validFrom": "2026 sözleşme dönemi El Kitabı (17.03.2026 tarihli)",
+      "sourceName": "Türkiye Ulusal Ajansı, Erasmus+ KA131 Yükseköğretim Kurumları için El Kitabı, 2026 Sözleşme Dönemi (17.03.2026)",
+      "sourceUrl": "https://www.ua.gov.tr/media/zpvfmrzk/2026-uygulama-el-kitab%C4%B1-de%C4%9Fi%C5%9Fikliklerden-ar%C4%B1nd%C4%B1r%C4%B1lm%C4%B1%C5%9F-metin.pdf",
+      "checked": "2026-11-10",
+      "quote": "Bakiye ödeme varsa, raporun doldurulmasını müteakip en geç 45 gün içinde kalan ödeme yapılır."
+    }
+  ]
+}

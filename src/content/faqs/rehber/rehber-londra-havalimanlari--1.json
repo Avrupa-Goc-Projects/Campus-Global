@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da kaç havalimanı var?",
+  "a": "Transport for London’a göre Londra’nın 6 ana havalimanı var: Heathrow, Gatwick, Stansted, Luton, London City ve Southend. Hepsi toplu taşımayla şehre bağlı.",
+  "scope": [
+    "/rehber/londra-havalimanlari/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,59 @@
+{
+  "campus": "ilsc-melbourne",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ILSC, Melbourne fiyat listesi sayfası (2027 sekmesi: Full-time Program, Part-time Program, Homestay, Other Program Fees)",
+  "extraFees": [
+    { "name": "Kayıt ücreti (iade edilmez)", "amount": 250 }
+  ],
+  "notIncluded": [
+    "Materyal ücreti (zorunlu): 1-4 hafta için 60 AUD, 5 hafta ve üzeri için haftada 15 AUD (en fazla 450 AUD)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, 18 yaş ve üstü, yarım pansiyon (günde 2 öğün, öğle yemeği yok)", "perWeek": 430 }
+  ],
+  "courses": [
+    {
+      "course": "Morning (haftada 24 ders / 20 saat, Pzt-Cum 08.30-13.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 470 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 450 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 430 }
+      ]
+    },
+    {
+      "course": "Afternoon (haftada 24 ders / 20 saat, Pzt-Cum 13.15-17.15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 390 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 390 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 390 }
+      ]
+    },
+    {
+      "course": "Evening (haftada 24 ders / 20 saat, Pzt-Cum 17.30-21.30)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 390 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 390 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 390 }
+      ]
+    },
+    {
+      "course": "Part-Time Morning (haftada 14,5 ders / 12 saat, Pzt-Çar 08.30-13.00)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 410 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 410 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 410 }
+      ]
+    },
+    {
+      "course": "Part-Time Evening (haftada 14,5 ders / 12 saat, Pzt-Çar 17.30-21.30)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 380 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 380 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 380 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Almanya başvurusunda çeviriyi kim yapmalı?",
+  "a": "uni-assist Türkiye’den gelen çevirilerde yalnızca yeminli tercümanın yaptığı ve kaşesinde Türkçe “yeminli tercüman” ibaresi bulunan çevirileri kabul ediyor. Kaşesinde yalnızca İngilizce ya da Almanca ibare olan çeviriler kabul edilmiyor. Çeviriyi yaptırmadan önce kaşeyi kontrol etmek gerekir.",
+  "scope": [
+    "/universite/almanya/basvuru-belgeleri/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

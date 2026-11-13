@@ -1,0 +1,111 @@
+{
+  "topic": "vancouver-sehir-bilgileri",
+  "title": "Vancouver şehir bilgileri: nüfus, alan ve toplu taşıma ücreti",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2021",
+      "label": "Vancouver şehri nüfusu (2021 sayımı)",
+      "value": "662.248 kişi",
+      "amount": 662248,
+      "unit": "persons",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Vancouver, City (CY)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915022&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Population, 2021 662,248",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "growth-2016-2021",
+      "label": "Nüfus değişimi, 2016-2021",
+      "value": "yüzde 4,9",
+      "amount": 4.9,
+      "unit": "percent",
+      "validFrom": "2016-2021 arası",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Vancouver, City (CY)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915022&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Population percentage change, 2016 to 2021 4.9",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "land-area",
+      "label": "Vancouver şehri kara alanı",
+      "value": "115,18 km²",
+      "amount": 115.18,
+      "unit": "square kilometres",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Vancouver, City (CY)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915022&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Land area in square kilometres 115.18",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "density-2021",
+      "label": "Nüfus yoğunluğu",
+      "value": "kilometrekarede 5.749,9 kişi",
+      "amount": 5749.9,
+      "unit": "persons per square kilometre",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Vancouver, City (CY)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915022&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Population density per square kilometre 5,749.9",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "immigrants-2021",
+      "label": "Göçmen olarak gelmiş kişi sayısı (özel hanelerde, yüzde 25 örneklem)",
+      "value": "274.360 kişi",
+      "amount": 274360,
+      "unit": "persons",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "Statistics Canada, Census Profile, 2021 Census of Population: Vancouver, City (CY)",
+      "sourceUrl": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915022&GENDERlist=1&STATISTIClist=1&HEADERlist=0",
+      "quote": "Immigrants 274,360",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "translink-1zone-stored",
+      "label": "TransLink yetişkin 1 bölge ücreti (Compass Card, stored value)",
+      "value": "2,85 Kanada doları",
+      "amount": 2.85,
+      "unit": "CAD/ride",
+      "sourceName": "TransLink, Pricing and Fare Zones",
+      "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+      "quote": "Stored Value Adult Fares 1-Zone: $2.85",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "translink-1zone-cash",
+      "label": "TransLink yetişkin 1 bölge nakit ücreti (Compass Ticket)",
+      "value": "3,50 Kanada doları",
+      "amount": 3.5,
+      "unit": "CAD/ride",
+      "sourceName": "TransLink, Pricing and Fare Zones",
+      "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+      "quote": "Adult Cash Fares 1-Zone: $3.50",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "translink-monthly-1zone",
+      "label": "TransLink yetişkin aylık kart, 1 bölge",
+      "value": "117,20 Kanada doları",
+      "amount": 117.2,
+      "unit": "CAD/month",
+      "sourceName": "TransLink, Pricing and Fare Zones",
+      "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+      "quote": "Adult Monthly Pass 1-Zone: $117.20",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "yvr-addfare",
+      "label": "Havalimanı istasyonlarından binişte ek ücret (YVR AddFare)",
+      "value": "6,50 Kanada doları",
+      "amount": 6.5,
+      "unit": "CAD/ride",
+      "sourceName": "TransLink, Pricing and Fare Zones",
+      "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+      "quote": "Journeys starting at YVR–Airport, Sea Island Centre, or Templeton stations include a $6.50 YVR Airport AddFare at all times.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

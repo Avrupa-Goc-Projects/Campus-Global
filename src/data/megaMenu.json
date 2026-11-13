@@ -1,0 +1,1073 @@
+{
+  "_source": "Generated 2026-11-05 from the live campusglobal.com.tr mega menu (site-nav bundle). Paths mapped through src/data/redirects.json. Regenerate, do not hand-edit.",
+  "menus": [
+    {
+      "line": "dil",
+      "liveTitle": "DİL OKULLARI",
+      "tabs": [
+        {
+          "title": "Ülkeler",
+          "links": [
+            {
+              "label": "İngiltere dil okulu",
+              "path": "/dil-okullari/ingiltere/",
+              "live": "/dil-okullari/ingiltere/"
+            },
+            {
+              "label": "İskoçya dil okulu",
+              "path": "/dil-okullari/ingiltere/",
+              "live": "/dil-okullari/iskocya/"
+            },
+            {
+              "label": "İrlanda dil okulu",
+              "path": "/dil-okullari/irlanda/",
+              "live": "/dil-okullari/irlanda/"
+            },
+            {
+              "label": "Malta dil okulu",
+              "path": "/dil-okullari/malta/",
+              "live": "/dil-okullari/malta/"
+            },
+            {
+              "label": "Kanada dil okulu",
+              "path": "/dil-okullari/kanada/",
+              "live": "/dil-okullari/kanada/"
+            },
+            {
+              "label": "Amerika dil okulu",
+              "path": "/dil-okullari/amerika/",
+              "live": "/dil-okullari/amerika/"
+            },
+            {
+              "label": "Avustralya dil okulu",
+              "path": "/dil-okullari/avustralya/",
+              "live": "/dil-okullari/avustralya/"
+            },
+            {
+              "label": "Yeni Zelanda dil okulu",
+              "path": "/dil-okullari/yeni-zelanda/",
+              "live": "/dil-okullari/yeni-zelanda/"
+            },
+            {
+              "label": "Almanya dil okulu",
+              "path": "/dil-okullari/almanya/",
+              "live": "/dil-okullari/almanya/"
+            },
+            {
+              "label": "Hollanda dil okulu",
+              "path": "/dil-okullari/hollanda/",
+              "live": "/dil-okullari/hollanda/"
+            },
+            {
+              "label": "Fransa dil okulu",
+              "path": "/dil-okullari/fransa/",
+              "live": "/dil-okullari/fransa/"
+            },
+            {
+              "label": "İspanya dil okulu",
+              "path": "/dil-okullari/ispanya/",
+              "live": "/dil-okullari/ispanya/"
+            },
+            {
+              "label": "İtalya dil okulu",
+              "path": "/dil-okullari/italya/",
+              "live": "/dil-okullari/italya/"
+            },
+            {
+              "label": "İsviçre dil okulu",
+              "path": "/dil-okullari/isvicre/",
+              "live": "/dil-okullari/isvicre/"
+            },
+            {
+              "label": "Polonya dil okulu",
+              "path": "/dil-okullari/polonya/",
+              "live": "/dil-okullari/polonya/"
+            },
+            {
+              "label": "Çekya dil okulu",
+              "path": "/dil-okullari/cekya/",
+              "live": "/dil-okullari/cekya/"
+            },
+            {
+              "label": "Avusturya dil okulu",
+              "path": "/dil-okullari/avusturya/",
+              "live": "/dil-okullari/avusturya/"
+            },
+            {
+              "label": "Belçika dil okulu",
+              "path": "/dil-okullari/belcika/",
+              "live": "/dil-okullari/belcika/"
+            },
+            {
+              "label": "Macaristan dil okulu",
+              "path": "/dil-okullari/macaristan/",
+              "live": "/dil-okullari/macaristan/"
+            },
+            {
+              "label": "Dubai dil okulu",
+              "path": "/dil-okullari/dubai/",
+              "live": "/dil-okullari/dubai/"
+            },
+            {
+              "label": "Güney Afrika dil okulu",
+              "path": "/dil-okullari/guney-afrika/",
+              "live": "/dil-okullari/guney-afrika/"
+            },
+            {
+              "label": "Güney Kore dil okulu",
+              "path": "/dil-okullari/guney-kore/",
+              "live": "/dil-okullari/guney-kore/"
+            }
+          ]
+        },
+        {
+          "title": "Eğitim programları",
+          "links": [
+            {
+              "label": "Genel İngilizce kursları",
+              "path": "/dil-okullari/kurslar/genel-ingilizce/",
+              "live": "/dil-okullari/genel-ingilizce/"
+            },
+            {
+              "label": "Akademik hazırlık",
+              "path": "/dil-okullari/akademik-yil/",
+              "live": "/dil-okullari/akademik-yil/"
+            },
+            {
+              "label": "İş ve meslek İngilizcesi",
+              "path": "/dil-okullari/kurslar/is-ingilizcesi/",
+              "live": "/dil-okullari/is-ingilizcesi/"
+            },
+            {
+              "label": "Öğretmen gelişimi (CELTA benzeri)",
+              "path": "/dil-okullari/ogretmen-egitimi/",
+              "live": "/dil-okullari/ogretmen-egitimi/"
+            },
+            {
+              "label": "IELTS hazırlık programı",
+              "path": "/sinavlar/ielts/",
+              "live": "/dil-okullari/ielts-kurs/"
+            },
+            {
+              "label": "TOEFL iBT hazırlık",
+              "path": "/sinavlar/toefl/",
+              "live": "/dil-okullari/toefl-kurs/"
+            },
+            {
+              "label": "Almanca üniversite dil sınavları (DSH/TestDaF)",
+              "path": "/sinavlar/testdaf-dsh/",
+              "live": "/dil-okullari/dsh-testdaf/"
+            },
+            {
+              "label": "Telc sınavına hazırlık özeti",
+              "path": "/dil-okullari/telc-hazirlik/",
+              "live": "/dil-okullari/telc-hazirlik/"
+            },
+            {
+              "label": "Yoğun kısa süre paketleri",
+              "path": "/dil-okullari/kurslar/genel-ingilizce/",
+              "live": "/dil-okullari/yogun-genel/"
+            },
+            {
+              "label": "Birebir ve mini grup",
+              "path": "/dil-okullari/kurslar/birebir/",
+              "live": "/dil-okullari/bire-bir/"
+            }
+          ]
+        },
+        {
+          "title": "Rehber & bilgi bankası",
+          "links": [
+            {
+              "label": "Neden danışmanlık desteği?",
+              "path": "/dil-okullari/danismanlik-destegi/",
+              "live": "/dil-okullari/danismanlik-destegi/"
+            },
+            {
+              "label": "Konaklama seçenekleri",
+              "path": "/rehber/dil-okulu-konaklama/",
+              "live": "/dil-okullari/konaklama-rehberi/"
+            },
+            {
+              "label": "Yurtdışı üniversite hazırlık",
+              "path": "/dil-okullari/universiteye-hazirlik/",
+              "live": "/dil-okullari/universiteye-hazirlik/"
+            },
+            {
+              "label": "Dil okulu süresini planlamak",
+              "path": "/rehber/dil-okulu-suresi/",
+              "live": "/dil-okullari/sure-planlama/"
+            },
+            {
+              "label": "Doğru okul seçimi için kontrol listesi",
+              "path": "/rehber/dil-okulu-secimi/",
+              "live": "/dil-okullari/okul-secimi/"
+            },
+            {
+              "label": "İngiltere şehir notları",
+              "path": "/dil-okullari/ingiltere/",
+              "live": "/dil-okullari/ingiltere-sehir/"
+            },
+            {
+              "label": "Malta dil eğitimi avantajları",
+              "path": "/dil-okullari/malta-avantaj/",
+              "live": "/dil-okullari/malta-avantaj/"
+            },
+            {
+              "label": "Giden öğrenciler: dil okulu",
+              "path": "/topluluk/referanslar-dil/",
+              "live": "/topluluk/referanslar-dil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "uni",
+      "liveTitle": "ÜNİVERSİTE",
+      "tabs": [
+        {
+          "title": "Ülkeler",
+          "links": [
+            {
+              "label": "Almanya'da üniversite",
+              "path": "/universite/almanya/",
+              "live": "/universite/almanya/"
+            },
+            {
+              "label": "İngiltere'da üniversite",
+              "path": "/universite/ingiltere/",
+              "live": "/universite/ingiltere/"
+            },
+            {
+              "label": "İtalya'da üniversite",
+              "path": "/universite/italya/",
+              "live": "/universite/italya/"
+            },
+            {
+              "label": "Polonya'da üniversite",
+              "path": "/universite/polonya/",
+              "live": "/universite/polonya/"
+            },
+            {
+              "label": "Hollanda'da üniversite",
+              "path": "/universite/hollanda/",
+              "live": "/universite/hollanda/"
+            },
+            {
+              "label": "Macaristan'da üniversite",
+              "path": "/universite/macaristan/",
+              "live": "/universite/macaristan/"
+            },
+            {
+              "label": "Amerika'da üniversite",
+              "path": "/universite/amerika/",
+              "live": "/universite/amerika/"
+            },
+            {
+              "label": "Avustralya'da üniversite",
+              "path": "/universite/avustralya/",
+              "live": "/universite/avustralya-uni/"
+            },
+            {
+              "label": "Kanada'da üniversite",
+              "path": "/universite/kanada/",
+              "live": "/universite/kanada-uni/"
+            },
+            {
+              "label": "Çekya'da üniversite",
+              "path": "/universite/cekya/",
+              "live": "/universite/cekya-uni/"
+            },
+            {
+              "label": "Fransa'da üniversite",
+              "path": "/universite/fransa/",
+              "live": "/universite/fransa-uni/"
+            },
+            {
+              "label": "Güney Kore'da üniversite",
+              "path": "/universite/guney-kore/",
+              "live": "/universite/guney-kore-uni/"
+            },
+            {
+              "label": "İrlanda'da üniversite",
+              "path": "/universite/irlanda/",
+              "live": "/universite/irlanda-uni/"
+            },
+            {
+              "label": "İspanya'da üniversite",
+              "path": "/universite/ispanya/",
+              "live": "/universite/ispanya-uni/"
+            },
+            {
+              "label": "Letonya'da üniversite",
+              "path": "/universite/letonya/",
+              "live": "/universite/letonya-uni/"
+            },
+            {
+              "label": "Litvanya'da üniversite",
+              "path": "/universite/litvanya/",
+              "live": "/universite/litvanya-uni/"
+            },
+            {
+              "label": "Rusya'da üniversite",
+              "path": "/universite/rusya/",
+              "live": "/universite/rusya-uni/"
+            },
+            {
+              "label": "Ukrayna'da üniversite",
+              "path": "/universite/ukrayna/",
+              "live": "/universite/ukrayna-uni/"
+            }
+          ]
+        },
+        {
+          "title": "Bilgi bankası",
+          "links": [
+            {
+              "label": "Hangi üniversite bana uygun?",
+              "path": "/araclar/uygunluk-kontrolu/",
+              "live": "/universite/hangi-universite/"
+            },
+            {
+              "label": "İtalya TOLC & IMAT notları",
+              "path": "/universite/italya/",
+              "live": "/universite/italya-sinavlar-genel/"
+            },
+            {
+              "label": "İtalyada DSU bursu özeti",
+              "path": "/universite/italya/dsu-bursu/",
+              "live": "/universite/italya-dsu-ozet/"
+            },
+            {
+              "label": "SAT sınav özeti",
+              "path": "/sinavlar/sat/",
+              "live": "/universite/sat-ozet/"
+            },
+            {
+              "label": "ACT sınav özeti",
+              "path": "/sinavlar/sat/",
+              "live": "/universite/act-ozet/"
+            },
+            {
+              "label": "AP kurs seçimi özeti",
+              "path": "/rehber/ib-a-level-ap-karsilastirma/",
+              "live": "/universite/ap-ozet/"
+            },
+            {
+              "label": "Almanya NC puan ve hazırlık",
+              "path": "/universite/almanya/nc-puani/",
+              "live": "/universite/almanya-nc-puan/"
+            },
+            {
+              "label": "IB diploması ve denklik",
+              "path": "/universite/ib-diploma-notu/",
+              "live": "/universite/ib-diploma-notu/"
+            },
+            {
+              "label": "Mavi diploma (IB) sık sorulanlar",
+              "path": "/universite/mavi-diploma-faq/",
+              "live": "/universite/mavi-diploma-faq/"
+            },
+            {
+              "label": "Giden öğrenciler: üniversite",
+              "path": "/topluluk/referanslar-uni/",
+              "live": "/topluluk/referanslar-uni/"
+            }
+          ]
+        },
+        {
+          "title": "Öne çıkan içerikler",
+          "links": [
+            {
+              "label": "İngiltere foundation seçimi",
+              "path": "/universite/ingiltere/foundation/",
+              "live": "/universite/foundation-ingiltere/"
+            },
+            {
+              "label": "YÖK denkliği ve tanınmış kurumlar",
+              "path": "/rehber/yok-denkligi/",
+              "live": "/universite/yok-denklik/"
+            },
+            {
+              "label": "Hollanda araştırma vs UAS",
+              "path": "/universite/hollanda/",
+              "live": "/universite/hollanda-uni-turleri/"
+            },
+            {
+              "label": "Macaristan’da İngilizce hazırlık",
+              "path": "/universite/macaristan/",
+              "live": "/universite/macaristan-ingilizce-hazirlik/"
+            },
+            {
+              "label": "Varşova ve Polonyada konaklama bandı",
+              "path": "/universite/polonya/",
+              "live": "/universite/polonya-konaklama/"
+            },
+            {
+              "label": "Prag’da okumaya başlangıç",
+              "path": "/universite/cekya/",
+              "live": "/universite/prag-baslangic/"
+            },
+            {
+              "label": "Lisans tamamlama (Avrupa transfer)",
+              "path": "/universite/lisans-tamamlama-avrupa/",
+              "live": "/universite/lisans-tamamlama-avrupa/"
+            },
+            {
+              "label": "Tıp odaklı lisans araştırması",
+              "path": "/universite/avrupada-tip-lisans/",
+              "live": "/universite/avrupada-tip-lisans/"
+            }
+          ]
+        },
+        {
+          "title": "Duyurular & başvuru notları",
+          "links": [
+            {
+              "label": "Yeni akademik yıl için erken başvuru",
+              "path": "/universite/akis-yeni-yil/",
+              "live": "/universite/akis-yeni-yil/"
+            },
+            {
+              "label": "Türkiye’den Almanya kamu üniversitesine geçiş",
+              "path": "/universite/almanya/studienkolleg/",
+              "live": "/universite/tr-lise-alman-uni/"
+            },
+            {
+              "label": "Türkiye’de sınav yerine yurtdışı alternatifleri",
+              "path": "/universite/turkiye-uni-yurtdisi/",
+              "live": "/universite/turkiye-uni-yurtdisi/"
+            },
+            {
+              "label": "Profesyonel danışmanlık kapsamı",
+              "path": "/universite/danismanlik-kapsam/",
+              "live": "/universite/danismanlik-kapsam/"
+            },
+            {
+              "label": "Lisans başvuru yol haritası",
+              "path": "/rehber/yurtdisi-universite-basvurusu/",
+              "live": "/universite/basvuru/"
+            },
+            {
+              "label": "Belgeler ve zaman çizelgesi",
+              "path": "/rehber/universite-basvuru-belgeleri/",
+              "live": "/universite/belgeler/"
+            },
+            {
+              "label": "Burs ve yaşam bandı planı",
+              "path": "/rehber/yurtdisi-universite-burslari/",
+              "live": "/universite/burs/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "yl",
+      "liveTitle": "YÜKSEK LİSANS",
+      "tabs": [
+        {
+          "title": "Ülkeler",
+          "links": [
+            {
+              "label": "Almanya'da yüksek lisans",
+              "path": "/yuksek-lisans/almanya/",
+              "live": "/yuksek-lisans/almanya/"
+            },
+            {
+              "label": "ABD’de yüksek lisans",
+              "path": "/yuksek-lisans/amerika/",
+              "live": "/yuksek-lisans/abd/"
+            },
+            {
+              "label": "İngiltere'da yüksek lisans",
+              "path": "/yuksek-lisans/ingiltere/",
+              "live": "/yuksek-lisans/ingiltere/"
+            },
+            {
+              "label": "Kanada'da yüksek lisans",
+              "path": "/yuksek-lisans/kanada/",
+              "live": "/yuksek-lisans/kanada/"
+            },
+            {
+              "label": "Hollanda'da yüksek lisans",
+              "path": "/yuksek-lisans/hollanda/",
+              "live": "/yuksek-lisans/hollanda/"
+            },
+            {
+              "label": "İrlanda'da yüksek lisans",
+              "path": "/yuksek-lisans/irlanda/",
+              "live": "/yuksek-lisans/irlanda/"
+            },
+            {
+              "label": "Avustralya'da yüksek lisans",
+              "path": "/yuksek-lisans/avustralya/",
+              "live": "/yuksek-lisans/avustralya/"
+            },
+            {
+              "label": "Fransa'da yüksek lisans",
+              "path": "/yuksek-lisans/fransa/",
+              "live": "/yuksek-lisans/fransa/"
+            },
+            {
+              "label": "İtalya'da yüksek lisans",
+              "path": "/yuksek-lisans/italya/",
+              "live": "/yuksek-lisans/italya/"
+            },
+            {
+              "label": "İspanya'da yüksek lisans",
+              "path": "/yuksek-lisans/ispanya/",
+              "live": "/yuksek-lisans/ispanya/"
+            },
+            {
+              "label": "Polonya'da yüksek lisans",
+              "path": "/yuksek-lisans/polonya/",
+              "live": "/yuksek-lisans/polonya/"
+            },
+            {
+              "label": "Çekya'da yüksek lisans",
+              "path": "/yuksek-lisans/cekya/",
+              "live": "/yuksek-lisans/cekya/"
+            },
+            {
+              "label": "Macaristan'da yüksek lisans",
+              "path": "/yuksek-lisans/macaristan/",
+              "live": "/yuksek-lisans/macaristan/"
+            },
+            {
+              "label": "Güney Kore'da yüksek lisans",
+              "path": "/yuksek-lisans/guney-kore/",
+              "live": "/yuksek-lisans/guney-kore/"
+            },
+            {
+              "label": "Letonya'da yüksek lisans",
+              "path": "/yuksek-lisans/letonya/",
+              "live": "/yuksek-lisans/letonya/"
+            },
+            {
+              "label": "Litvanya'da yüksek lisans",
+              "path": "/yuksek-lisans/litvanya/",
+              "live": "/yuksek-lisans/litvanya/"
+            },
+            {
+              "label": "Rusya'da yüksek lisans",
+              "path": "/yuksek-lisans/rusya/",
+              "live": "/yuksek-lisans/rusya/"
+            },
+            {
+              "label": "Ukrayna'da yüksek lisans",
+              "path": "/yuksek-lisans/ukrayna/",
+              "live": "/yuksek-lisans/ukrayna/"
+            }
+          ]
+        },
+        {
+          "title": "Program & sınav özeti",
+          "links": [
+            {
+              "label": "GRE sınav rehberi",
+              "path": "/sinavlar/gre/",
+              "live": "/yuksek-lisans/gre-rehber/"
+            },
+            {
+              "label": "GMAT sınav rehberi",
+              "path": "/sinavlar/gmat/",
+              "live": "/yuksek-lisans/gmat-rehber/"
+            },
+            {
+              "label": "MSc ve teknik alanlar",
+              "path": "/yuksek-lisans/",
+              "live": "/yuksek-lisans/msc/"
+            },
+            {
+              "label": "MBA başvuru vitrini",
+              "path": "/yuksek-lisans/mba/",
+              "live": "/yuksek-lisans/mba/"
+            },
+            {
+              "label": "Kabul gereksinimleri özeti",
+              "path": "/rehber/yuksek-lisans-kabul-sartlari/",
+              "live": "/yuksek-lisans/kabul-genel/"
+            },
+            {
+              "label": "Dil hazırlık programları",
+              "path": "/yuksek-lisans/dil-hazirlik/",
+              "live": "/yuksek-lisans/dil-hazirlik/"
+            },
+            {
+              "label": "ABD başvuru adımları",
+              "path": "/yuksek-lisans/amerika/basvuru/",
+              "live": "/yuksek-lisans/abd-basvuru-adimlari/"
+            },
+            {
+              "label": "Giden öğrenciler: yüksek lisans",
+              "path": "/topluluk/referanslar-yl/",
+              "live": "/topluluk/referanslar-yl/"
+            }
+          ]
+        },
+        {
+          "title": "Ücret & süreç notları",
+          "links": [
+            {
+              "label": "Yüksek lisans için bütçe kalemleri",
+              "path": "/yuksek-lisans/maliyetler/",
+              "live": "/yuksek-lisans/butce-kalemleri/"
+            },
+            {
+              "label": "Mezuniyet sonrası çalışma izni özeti",
+              "path": "/rehber/mezuniyet-sonrasi-calisma-izni/",
+              "live": "/yuksek-lisans/post-study-calisma/"
+            },
+            {
+              "label": "Neden Campus Global?",
+              "path": "/yuksek-lisans/",
+              "live": "/yuksek-lisans/danismanlik-avantaji/"
+            }
+          ]
+        },
+        {
+          "title": "Gündem yazıları",
+          "links": [
+            {
+              "label": "Yurtdışında master’a başlarken",
+              "path": "/yuksek-lisans/master-karar-notu/",
+              "live": "/yuksek-lisans/master-karar-notu/"
+            },
+            {
+              "label": "Almanya’da hazırlık okulu hatırlatması",
+              "path": "/yuksek-lisans/dil-hazirlik/",
+              "live": "/yuksek-lisans/hazirlik-okulu-almanya/"
+            },
+            {
+              "label": "Profesyonel danışmanlık kapsamı",
+              "path": "/yuksek-lisans/",
+              "live": "/yuksek-lisans/destek-ne-iceriyor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "ws",
+      "liveTitle": "WORK & STUDY",
+      "tabs": [
+        {
+          "title": "Ülkeler ve modeller",
+          "links": [
+            {
+              "label": "Avustralya",
+              "path": "/work-and-study/avustralya/",
+              "live": "/work-study/avustralya/"
+            },
+            {
+              "label": "İrlanda",
+              "path": "/work-and-study/irlanda/",
+              "live": "/work-study/irlanda/"
+            },
+            {
+              "label": "Kanada",
+              "path": "/work-and-study/kanada/",
+              "live": "/work-study/kanada/"
+            },
+            {
+              "label": "Malta",
+              "path": "/work-and-study/malta/",
+              "live": "/work-study/malta/"
+            },
+            {
+              "label": "Dubai",
+              "path": "/work-and-study/dubai/",
+              "live": "/work-study/dubai/"
+            },
+            {
+              "label": "Kurum bazlı programa giriş",
+              "path": "/work-and-study/",
+              "live": "/work-study/kurum/"
+            },
+            {
+              "label": "Mesleki İngilizce + iş deneyimi",
+              "path": "/work-and-study/",
+              "live": "/work-study/mesleki/"
+            }
+          ]
+        },
+        {
+          "title": "Rehber",
+          "links": [
+            {
+              "label": "Work & Study nedir, nerelerde uygundur?",
+              "path": "/work-and-study/",
+              "live": "/work-study/overview/"
+            },
+            {
+              "label": "Avustralya mı İrlanda mı, kısa karşılaştırma",
+              "path": "/work-and-study/",
+              "live": "/work-study/avustralya-irlanda-karsilastirma/"
+            },
+            {
+              "label": "Tipik başvuru şartları",
+              "path": "/work-and-study/sartlar/",
+              "live": "/work-study/basvuru-sartlari/"
+            },
+            {
+              "label": "Neden Avustralya vitrini?",
+              "path": "/work-and-study/avustralya/",
+              "live": "/work-study/neden-avustralya-panel/"
+            },
+            {
+              "label": "Çalışma sonrası vize özeti",
+              "path": "/rehber/mezuniyet-sonrasi-calisma-izni/",
+              "live": "/work-study/post-study/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "lise",
+      "liveTitle": "YURTDIŞINDA LİSE",
+      "tabs": [
+        {
+          "title": "Ülkeler",
+          "links": [
+            {
+              "label": "Almanya’da lise",
+              "path": "/lise/almanya/",
+              "live": "/lise/almanya/"
+            },
+            {
+              "label": "Amerika’da lise",
+              "path": "/lise/amerika/",
+              "live": "/lise/abd/"
+            },
+            {
+              "label": "İngiltere’de lise",
+              "path": "/lise/ingiltere/",
+              "live": "/lise/ingiltere/"
+            },
+            {
+              "label": "İrlanda’da lise",
+              "path": "/lise/irlanda/",
+              "live": "/lise/irlanda/"
+            },
+            {
+              "label": "İsviçre’de lise",
+              "path": "/lise/isvicre/",
+              "live": "/lise/isvicre/"
+            },
+            {
+              "label": "Kanada’da lise",
+              "path": "/lise/kanada/",
+              "live": "/lise/kanada/"
+            }
+          ]
+        },
+        {
+          "title": "Program türü",
+          "links": [
+            {
+              "label": "IB & A-Level vitrini",
+              "path": "/rehber/ib-a-level-ap-karsilastirma/",
+              "live": "/lise/ib-a-level/"
+            },
+            {
+              "label": "AP ve Kuzey Amerika lise",
+              "path": "/rehber/ib-a-level-ap-karsilastirma/",
+              "live": "/lise/ap/"
+            },
+            {
+              "label": "Yatılı kurum seçimi",
+              "path": "/lise/yatili-okullar/",
+              "live": "/lise/yatili/"
+            }
+          ]
+        },
+        {
+          "title": "Rehber",
+          "links": [
+            {
+              "label": "Yurtdışında lise nasıl seçilir?",
+              "path": "/rehber/yurtdisi-lise-secimi/",
+              "live": "/lise/kurum-secimi/"
+            },
+            {
+              "label": "Danışman seçerken dikkat edilecekler",
+              "path": "/lise/danisman-secimi/",
+              "live": "/lise/danisman-secimi/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "yaz",
+      "liveTitle": "YAZ OKULU",
+      "tabs": [
+        {
+          "title": "Ülkeler",
+          "links": [
+            {
+              "label": "Almanya yaz okulu",
+              "path": "/yaz-okulu/almanya/",
+              "live": "/yaz-okulu/almanya/"
+            },
+            {
+              "label": "Amerika yaz kampı",
+              "path": "/yaz-okulu/amerika/",
+              "live": "/yaz-okulu/abd/"
+            },
+            {
+              "label": "İngiltere yaz okulu",
+              "path": "/yaz-okulu/ingiltere/",
+              "live": "/yaz-okulu/ingiltere/"
+            },
+            {
+              "label": "İrlanda yaz okulu",
+              "path": "/yaz-okulu/irlanda/",
+              "live": "/yaz-okulu/irlanda/"
+            },
+            {
+              "label": "Malta yaz programı",
+              "path": "/yaz-okulu/malta/",
+              "live": "/yaz-okulu/malta/"
+            },
+            {
+              "label": "Kanada yaz seçenekleri",
+              "path": "/yaz-okulu/kanada/",
+              "live": "/yaz-okulu/kanada/"
+            },
+            {
+              "label": "Fransa yaz kampı",
+              "path": "/yaz-okulu/fransa/",
+              "live": "/yaz-okulu/fransa/"
+            },
+            {
+              "label": "İspanya yaz programı",
+              "path": "/yaz-okulu/ispanya/",
+              "live": "/yaz-okulu/ispanya/"
+            }
+          ]
+        },
+        {
+          "title": "Program odakları",
+          "links": [
+            {
+              "label": "Genel dil yazı",
+              "path": "/yaz-okulu/",
+              "live": "/yaz-okulu/dil-genel/"
+            },
+            {
+              "label": "Sınava özel yaz bloğu",
+              "path": "/yaz-okulu/",
+              "live": "/yaz-okulu/sinav/"
+            },
+            {
+              "label": "Üniversite kampüsü yaz akademisi",
+              "path": "/yaz-okulu/",
+              "live": "/yaz-okulu/kampus/"
+            }
+          ]
+        },
+        {
+          "title": "Operasyon bilgisi",
+          "links": [
+            {
+              "label": "Grup çıkışlı yaz kampıları",
+              "path": "/yaz-okulu/veli-rehberi/",
+              "live": "/yaz-okulu/grup-akisi/"
+            },
+            {
+              "label": "Konaklama ve kampüs yakınlığı",
+              "path": "/yaz-okulu/veli-rehberi/",
+              "live": "/yaz-okulu/konaklama/"
+            },
+            {
+              "label": "Günlük aktiviteler ve geziler",
+              "path": "/yaz-okulu/",
+              "live": "/yaz-okulu/etkinlikler/"
+            },
+            {
+              "label": "Havalimanı transfer planı",
+              "path": "/yaz-okulu/veli-rehberi/",
+              "live": "/yaz-okulu/transfer/"
+            },
+            {
+              "label": "Güvenlik ve sigorta notları",
+              "path": "/yaz-okulu/veli-rehberi/",
+              "live": "/yaz-okulu/guvenlik/"
+            },
+            {
+              "label": "Kalite ve seçilen kurumlar",
+              "path": "/yaz-okulu/veli-rehberi/",
+              "live": "/yaz-okulu/kalite-standarti/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "sertifika",
+      "liveTitle": "SERTİFİKA",
+      "tabs": [
+        {
+          "title": "Destinasyon vitrinleri",
+          "links": [
+            {
+              "label": "Avustralya sertifika",
+              "path": "/sertifika/avustralya/",
+              "live": "/sertifika/avustralya/"
+            },
+            {
+              "label": "Amerika sertifika",
+              "path": "/sertifika/amerika/",
+              "live": "/sertifika/amerika/"
+            },
+            {
+              "label": "İngiltere sertifika",
+              "path": "/sertifika/ingiltere/",
+              "live": "/sertifika/ingiltere/"
+            },
+            {
+              "label": "İrlanda sertifika",
+              "path": "/sertifika/irlanda/",
+              "live": "/sertifika/irlanda/"
+            },
+            {
+              "label": "İtalya sertifika",
+              "path": "/sertifika/italya/",
+              "live": "/sertifika/italya/"
+            },
+            {
+              "label": "Kanada sertifika",
+              "path": "/sertifika/kanada/",
+              "live": "/sertifika/kanada/"
+            }
+          ]
+        },
+        {
+          "title": "Program rehberi",
+          "links": [
+            {
+              "label": "Sertifika programı nedir?",
+              "path": "/sertifika/",
+              "live": "/sertifika/nedir/"
+            },
+            {
+              "label": "Kimler katılmalı?",
+              "path": "/sertifika/",
+              "live": "/sertifika/katilim-profili/"
+            },
+            {
+              "label": "Dil + meslek bileşik parçalar",
+              "path": "/sertifika/",
+              "live": "/sertifika/dil-meslek/"
+            },
+            {
+              "label": "Hızlı dönüş kariyer seçenekleri",
+              "path": "/sertifika/",
+              "live": "/sertifika/kisa-program/"
+            },
+            {
+              "label": "Giden öğrencilerden notlar",
+              "path": "/sertifika/topluluk-sertifika/",
+              "live": "/sertifika/topluluk-sertifika/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "line": "wt",
+      "liveTitle": "WORK & TRAVEL",
+      "tabs": [
+        {
+          "title": "Genel başlıklar",
+          "links": [
+            {
+              "label": "Work & Travel nedir?",
+              "path": "/work-and-travel/",
+              "live": "/work-travel/overview/"
+            },
+            {
+              "label": "Program şartları ve yaş aralığı",
+              "path": "/work-and-travel/sartlar/",
+              "live": "/work-travel/sartlar/"
+            },
+            {
+              "label": "Tipik tarih çizelgesi",
+              "path": "/work-and-travel/basvuru-takvimi/",
+              "live": "/work-travel/takvim/"
+            },
+            {
+              "label": "Erken başvuru neden kritik?",
+              "path": "/work-and-travel/basvuru-takvimi/",
+              "live": "/work-travel/erken-basvuru/"
+            },
+            {
+              "label": "Örnek iş alanları",
+              "path": "/work-and-travel/is-alanlari/",
+              "live": "/work-travel/is-alanlari/"
+            },
+            {
+              "label": "Ücret paketi ve dahil olanlar özeti",
+              "path": "/work-and-travel/fiyatlar/",
+              "live": "/work-travel/butce-genel/"
+            },
+            {
+              "label": "Pasaport ve SEVIS notları",
+              "path": "/work-and-travel/j1-vizesi/",
+              "live": "/work-travel/pasaport-sevis/"
+            }
+          ]
+        },
+        {
+          "title": "Sık sorulanlar",
+          "links": [
+            {
+              "label": "Gelir beklentisi ve saat çizelgesi",
+              "path": "/work-and-travel/is-alanlari/",
+              "live": "/work-travel/sss-gelir/"
+            },
+            {
+              "label": "İkinci iş imkânı",
+              "path": "/work-and-travel/is-alanlari/",
+              "live": "/work-travel/sss-ikinci-is/"
+            },
+            {
+              "label": "İngilizce gelişimi",
+              "path": "/work-and-travel/sartlar/",
+              "live": "/work-travel/sss-ingilizce/"
+            },
+            {
+              "label": "Yer seçimi nasıl yapılır?",
+              "path": "/work-and-travel/is-alanlari/",
+              "live": "/work-travel/sss-self-placement/"
+            },
+            {
+              "label": "J-1 vizesi özeti",
+              "path": "/work-and-travel/j1-vizesi/",
+              "live": "/work-travel/j1-vize/"
+            }
+          ]
+        },
+        {
+          "title": "Program rotaları",
+          "links": [
+            {
+              "label": "ABD klasik yaz rotası",
+              "path": "/work-and-travel/",
+              "live": "/work-travel/abd/"
+            },
+            {
+              "label": "Güney yarı küre seçenekleri",
+              "path": "/work-and-travel/",
+              "live": "/work-travel/guney/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

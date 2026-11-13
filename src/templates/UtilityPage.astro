@@ -1,0 +1,62 @@
+---
+// Utility and trust template, T12 / T13 except /iletisim/ (plan 9.1). Not designed in the mock, so
+// it is assembled from existing blocks only: Breadcrumbs > Hero(inner, no rail) > [slot "before"]
+// > prose body (the Markdown of the core/*.md entry in `.prose-cg`) > [default slot] > LeadForm.
+// - Legal pages (dataGaps contains "legal-text"): the approved text is a client deliverable
+//   (Q7). Preview shows the amber banner and a core chip; a production build FAILS on purpose
+//   (needCore via <Ph core>), because forms must not ship without the KVKK notice.
+// - `leadForm={false}` for /kvkk/, /cerez-politikasi/ and /tesekkurler/ (plan 9.1).
+import { render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import Ph from '@/components/ui/Ph.astro';
+import type { JsonLdNode } from '@/lib/jsonld';
+import { resolveSeo } from '@/lib/seo';
+import type { CoreEntry } from './core-data';
+import { tocOf } from './page-data';
+
+interface Props {
+  entry: CoreEntry;
+  /** Full lead form at the end (default true). */
+  leadForm?: boolean;
+  /** Hero CTA override (default: the lead form). */
+  cta?: { label: string; href?: string };
+  micro?: string;
+  /** Extra JSON-LD nodes (FAQPage, ...), built from the same items the page renders. */
+  jsonld?: Array<JsonLdNode | null>;
+  /** Lead form preset (e.g. parents on /nasil-calisiyoruz/ stay students by default). */
+  who?: 'student' | 'parent';
+}
+
+const { entry, leadForm = true, cta, micro, jsonld = [], who } = Astro.props;
+const { data } = entry;
+const seo = resolveSeo(entry, { jsonld });
+const legal = data.dataGaps.includes('legal-text');
+const slug = data.path.slice(1, -1).replace(/\//g, '.');
+const hasBody = (entry.body ?? '').trim().length > 0;
+const { Content, headings } = await render(entry);
+const crumbs = data.breadcrumb;
+const label = crumbs[crumbs.length - 1][0];
+---
+<BaseLayout seo={seo}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={crumbs} />
+  <Hero variant="inner" pill={data.pill} h1={data.h1} lead={data.lead} cta={cta} micro={micro} toc={hasBody ? tocOf(headings) : []} />
+  <slot name="before" />
+  {(hasBody || legal) && (
+    <section class="section" aria-label={label}>
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="prose-cg" id="icerik">
+          {legal && <p><Ph key={`legal-text.${slug}`} label="hukuk onaylı metin" core /></p>}
+          {hasBody && <Content />}
+          <slot name="prose-end" />
+        </div>
+      </div>
+    </section>
+  )}
+  <slot />
+  {leadForm && <LeadForm template={data.template} who={who} />}
+</BaseLayout>

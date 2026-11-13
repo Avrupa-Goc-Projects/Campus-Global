@@ -1,0 +1,124 @@
+{
+  "topic": "bocconi-universitesi",
+  "title": "Bocconi Üniversitesi: öğrenim ücreti, başvuru tarihleri, Türk diploması şartı ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-bsc-2027-28",
+      "label": "Lisans (BSc) ve hukuk programları, birinci sınıf yıllık öğrenim ücreti, 2027-28",
+      "value": "17.700 euro",
+      "amount": 17700,
+      "unit": "EUR/year",
+      "validFrom": "2027-28 akademik yılı, birinci sınıf",
+      "sourceName": "Università Bocconi, Fees (BSc and Law programs)",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
+      "quote": "For 2027-28 a.y., for students enrolled to their first year in a Bachelor of Science or Law programme, tuition and fees at Bocconi are set at € 17,700 per year.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-bsc-2026-27",
+      "label": "Lisans (BSc) ve hukuk programları, yıllık öğrenim ücreti, 2026-27",
+      "value": "17.000 euro",
+      "amount": 17000,
+      "unit": "EUR/year",
+      "validFrom": "2026-27 akademik yılı",
+      "sourceName": "Università Bocconi, BSc and Law Programs: fees (current students)",
+      "sourceUrl": "https://www.unibocconi.it/en/current-students/fees/bsc-and-law-programs",
+      "quote": "For a.y. 2026-27 for Bachelor of Science programs and for the Law program, Bocconi University foresees yearly tuition and fees amounting to € 17,000,00.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-msc-2027-28",
+      "label": "Master of Science programları, birinci sınıf yıllık öğrenim ücreti, 2027-28",
+      "value": "19.300 euro",
+      "amount": 19300,
+      "unit": "EUR/year",
+      "validFrom": "2027-28 akademik yılı, birinci sınıf",
+      "sourceName": "Università Bocconi, Master of Science and MA programs: fees",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees",
+      "quote": "For 2027-28 a.y., for students enrolled to their first year in a Master of Science programme, tuition and fees at Bocconi are set at € 19,300 per year.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "places-2027-28",
+      "label": "Lisans ve hukuk programlarında (Law ve Global Law dahil) toplam birinci sınıf kontenjanı, 2027-28",
+      "value": "yaklaşık 3.000 kontenjan",
+      "amount": 3000,
+      "validFrom": "2027-28 akademik yılı",
+      "sourceName": "Università Bocconi, Bachelor and Law programs: Admissions",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+      "quote": "For the 2027–2028 academic year, approximately 3000 places are available overall.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "international-share",
+      "label": "İngilizce programlarda uluslararası adaylara ayrılabilecek kontenjan payı",
+      "value": "yerlerin yüzde 50-55'ine kadar",
+      "validFrom": "2027-28 akademik yılı",
+      "sourceName": "Università Bocconi, Bachelor and Law programs: Admissions",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+      "quote": "For programs taught in English, up to 50–55% of places may be reserved for international applicants.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-winter",
+      "label": "Lisans, Winter Session çevrimiçi başvuru aralığı (uluslararası adaylar), 2027-28",
+      "value": "25 Kasım 2026 - 26 Ocak 2027 (İtalya saatiyle 15:00)",
+      "validFrom": "2027-28 girişi için",
+      "validUntil": "2027-01-26",
+      "sourceName": "Università Bocconi, Bachelor and Law programs: Admissions",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+      "quote": "25 November 2026 - 26 January 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "results-winter",
+      "label": "Winter Session sonuçlarının açıklanması",
+      "value": "Mart 2027 ortası",
+      "validFrom": "2027-28 girişi için",
+      "sourceName": "Università Bocconi, Bachelor and Law programs: Admissions",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+      "quote": "mid March 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "test-last-date",
+      "label": "Winter Session için son Bocconi online test tarihi (kontenjan olması ve en az 48 saat önceden rezervasyon şartıyla)",
+      "value": "21 Ocak 2027",
+      "validFrom": "2027-28 girişi için",
+      "validUntil": "2027-01-21",
+      "sourceName": "Università Bocconi, Bachelor and Law programs: Admissions",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+      "quote": "For the Winter Session, the last available test date is 21 January 2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-yks",
+      "label": "Türk lise diploması için Bocconi'nin kayıt şartı",
+      "value": "mezuniyet yılında YKS (TYT ve AYT) geçilmiş olması",
+      "sourceName": "Università Bocconi, Secondary School Diplomas",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/secondary-school-diplomas",
+      "quote": "YKS (TYT and AYT) passed in the school year of graduation",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "turkey-visa-yks",
+      "label": "Mezun olup öğrenci vizesine başvuranlar için Bocconi'nin uyarısı",
+      "value": "konsolosluk, kabul yılına ait YKS sonucu isteyebilir",
+      "sourceName": "Università Bocconi, Secondary School Diplomas",
+      "sourceUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/secondary-school-diplomas",
+      "quote": "for graduated students applying for a study visa, consular authorities may request a YKS exam for the current year of admission",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "qs-2026-social-sciences",
+      "label": "QS konu sıralaması 2026, Social Sciences & Management (Bocconi'nin sıralama sayfası)",
+      "value": "dünyada 12. sırada (Avrupa'da 4.)",
+      "validFrom": "QS 2026 konu sıralaması",
+      "sourceName": "Università Bocconi, Ranking",
+      "sourceUrl": "https://www.unibocconi.it/en/about-us/education-quality-rankings-world",
+      "quote": "2026, Social Sciences & Management, 12th rank (4th in Europe)",
+      "checked": "2026-11-12"
+    }
+  ]
+}

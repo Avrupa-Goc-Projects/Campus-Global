@@ -1,0 +1,91 @@
+{
+  "topic": "pte-academic",
+  "title": "PTE Academic: Türkiye sınav ücreti, puan, sonuç süresi, geçerlilik ve iptal kuralları (Pearson)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "fee-turkiye",
+      "label": "PTE Academic sınav ücreti, Türkiye (Pearson fiyat bulucusunun Türkiye verisi)",
+      "value": "10.000 TL",
+      "amount": 10000,
+      "unit": "TRY",
+      "validFrom": "12 Kasım 2026 itibarıyla",
+      "sourceName": "Pearson PTE, test merkezleri ve ücretler sayfasının fiyat verisi (Türkiye, TR)",
+      "sourceUrl": "https://prod.ess.ift.pearson-intl.com/products/products/application/ignite-api/country/TR",
+      "quote": "\"price\":10000.0,\"salePrice\":null,\"basePrice\":null,\"currency\":{\"isoCode\":\"TRY\",\"currencyCode\":\"TRY\",\"symbol\":\"₺\",\"symbolPosition\":\"LEFT\",\"decimalToken\":\".\",\"thousandsToken\":\",\",\"decimalPlaces\":2},\"minPurchaseQuantity\":1,\"maxPurchaseQuantity\":1,\"bulkPriceDiscounts\":[],\"type\":\"Physical\",\"relatedProducts\":null,\"variants\":null,\"productType\":\"Exam\",\"bundledComponents\":null,\"translations\":{},\"id\":120,\"sku\":\"A103000356125\",\"name\":\"PTE Academic\"",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "score-range",
+      "label": "PTE Academic genel puan aralığı",
+      "value": "10-90",
+      "sourceName": "Pearson PTE, PTE Academic scoring",
+      "sourceUrl": "https://www.pearsonpte.com/pte-academic/scoring",
+      "quote": "You will receive an overall score of between 10 and 90, with 90 being the highest possible score.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "results-time",
+      "label": "PTE Academic sonuç süresi",
+      "value": "çoğu adayda iki iş günü içinde, bazen beş iş gününe kadar",
+      "sourceName": "Pearson PTE, PTE Academic (sık sorulan sorular)",
+      "sourceUrl": "https://www.pearsonpte.com/pte-academic",
+      "quote": "Most test takers get their PTE Academic results within two business days after taking the test. In some cases, results may take up to five business days, depending on processing times.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "score-validity",
+      "label": "PTE Academic puanının geçerlilik süresi",
+      "value": "sınav tarihinden itibaren iki yıl",
+      "sourceName": "Pearson PTE, PTE Academic (sık sorulan sorular)",
+      "sourceUrl": "https://www.pearsonpte.com/pte-academic",
+      "quote": "A PTE Academic score is valid for two years from the test date .",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "min-foundation",
+      "label": "Pearson'ın foundation programları için verdiği tipik en düşük puan aralığı",
+      "value": "36-50",
+      "sourceName": "Pearson PTE, PTE Academic scoring",
+      "sourceUrl": "https://www.pearsonpte.com/pte-academic/scoring",
+      "quote": "Foundation courses Minimum score of between 36-50",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "min-undergraduate",
+      "label": "Pearson'ın lisans programları için verdiği tipik en düşük puan aralığı",
+      "value": "51-60",
+      "sourceName": "Pearson PTE, PTE Academic scoring",
+      "sourceUrl": "https://www.pearsonpte.com/pte-academic/scoring",
+      "quote": "Undergraduate degrees Minimum score of between 51-60",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "min-postgraduate",
+      "label": "Pearson'ın yüksek lisans programları için verdiği tipik en düşük puan aralığı",
+      "value": "57-67",
+      "sourceName": "Pearson PTE, PTE Academic scoring",
+      "sourceUrl": "https://www.pearsonpte.com/pte-academic/scoring",
+      "quote": "Postgraduate degrees Minimum score of between 57-67",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "reschedule-free",
+      "label": "Ücretsiz tarih değiştirme için sınava kalması gereken süre",
+      "value": "14 tam takvim gününden fazla",
+      "sourceName": "Pearson PTE, Cancellation and rescheduling",
+      "sourceUrl": "https://www.pearsonpte.com/policy-center/cancellations-rescheduling",
+      "quote": "You can reschedule your test for free if there are more than 14 full calendar days left before your test.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cancel-half-refund",
+      "label": "Yüzde 50 iade alınan iptal aralığı",
+      "value": "sınavdan 14 ile 7 tam takvim günü önce",
+      "sourceName": "Pearson PTE, Cancellation and rescheduling",
+      "sourceUrl": "https://www.pearsonpte.com/policy-center/cancellations-rescheduling",
+      "quote": "If you cancel between 14 and 7 full calendar days before your test, you will receive a 50% refund.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

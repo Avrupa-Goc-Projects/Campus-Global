@@ -1,0 +1,40 @@
+{
+  "topic": "ielts-kayit-kurallari-idp",
+  "title": "IDP IELTS Türkiye kayıt kuralları (kapanış süreleri ve özel gereksinim bildirimi)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "idp-close-paper",
+      "label": "IDP: kâğıt üzerinden IELTS için kayıt kapanışı",
+      "value": "sınavdan 24 saat önce",
+      "amount": 24,
+      "unit": "hours",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "Sınav kayıtları: Kâğıt üzerinden IELTS için 24 saat önce, Bilgisayarlı IELTS için 3 gün önce kapanmaktadır.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-close-computer",
+      "label": "IDP: bilgisayarlı IELTS için kayıt kapanışı",
+      "value": "sınavdan 3 gün önce",
+      "amount": 3,
+      "unit": "days",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "Sınav kayıtları: Kâğıt üzerinden IELTS için 24 saat önce, Bilgisayarlı IELTS için 3 gün önce kapanmaktadır.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "idp-special-needs-notice",
+      "label": "IDP: özel gereksinimli adaylar için sınav merkezine bildirim süresi",
+      "value": "sınav tarihinden en az 6 hafta önce",
+      "amount": 6,
+      "unit": "weeks",
+      "sourceName": "IDP IELTS Türkiye, IELTS sınav ücretleri (kayıt sayfası)",
+      "sourceUrl": "https://ielts.idp.com/turkey/about/book-ielts-test",
+      "quote": "Özel gereksinimli adaylarımızın ihtiyaçlarına göre özelleştirilmiş IELTS sınavına girebilmesi için sınav tarihlerinden en az 6 hafta önce sınav merkezini bilgilendirmesi gerekmektedir.",
+      "checked": "2026-11-10"
+    }
+  ]
+}

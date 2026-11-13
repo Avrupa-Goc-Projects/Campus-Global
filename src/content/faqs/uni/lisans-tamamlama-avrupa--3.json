@@ -1,0 +1,10 @@
+{
+  "q": "Kaçıncı sınıftan devam ederim?",
+  "a": "Bu hedef üniversitenin kararına bağlıdır. Bazı öğrenciler yıl kaybı yaşamadan ilerleyebilir; bazıları bir alt sınıftan başlamak zorunda kalabilir.",
+  "scope": [
+    "/universite/lisans-tamamlama-avrupa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

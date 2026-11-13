@@ -1,0 +1,10 @@
+{
+  "q": "AP sınavı kaç puan üzerinden?",
+  "a": "5 üzerinden. Her AP sınavı 1 ile 5 arasında puanlanıyor; ABD’deki birçok üniversite 3 ve üzerine kredi ya da muafiyet veriyor, ama hangi puana ne verileceğine her üniversite kendisi karar veriyor.",
+  "scope": [
+    "/sinavlar/ap/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

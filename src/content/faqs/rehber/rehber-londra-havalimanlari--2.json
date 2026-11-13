@@ -1,0 +1,10 @@
+{
+  "q": "LHR hangi havalimanı?",
+  "a": "LHR, Heathrow’un IATA kodu. Birleşik Krallık Sivil Havacılık Otoritesi’nin (CAA) 2025 tablosuna göre 84.462.273 yolcuyla Londra’nın en kalabalık havalimanı.",
+  "scope": [
+    "/rehber/londra-havalimanlari/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

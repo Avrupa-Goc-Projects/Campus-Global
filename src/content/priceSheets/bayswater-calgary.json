@@ -1,0 +1,97 @@
+{
+  "campus": "bayswater-calgary",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Bayswater, Global Price List 2027, Calgary sayfaları 18 ve 19 (PDF sayfa numarası): Course fees, Accommodation, Other charges",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti",
+      "amount": 190
+    }
+  ],
+  "weeklyFees": [
+    {
+      "label": "Materyal ücreti (tüm dil kurslarında)",
+      "amount": 11
+    }
+  ],
+  "notIncluded": [
+    "Konaklama rezervasyon ücreti (konaklama alırsan): 250 CAD"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon",
+      "perWeek": 305
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, ortak banyo, tam pansiyon",
+      "perWeek": 330
+    },
+    {
+      "type": "Yurt, Standard Single oda, ortak banyo, self-catering (okula 20 dk)",
+      "perWeek": 350
+    }
+  ],
+  "courses": [
+    {
+      "course": "Standard (haftada 20 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 420
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 395
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 355
+        }
+      ]
+    },
+    {
+      "course": "Intensive (haftada 25 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 475
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 450
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 420
+        }
+      ]
+    },
+    {
+      "course": "Super Intensive (haftada 30 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 520
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 505
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 460
+        }
+      ]
+    }
+  ]
+}

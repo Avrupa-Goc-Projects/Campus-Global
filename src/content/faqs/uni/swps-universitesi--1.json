@@ -1,0 +1,10 @@
+{
+  "q": "SWPS Üniversitesi devlet üniversitesi mi?",
+  "a": "Hayır. SWPS kendini “non-public” yani devlet dışı bir üniversite olarak tanımlıyor. Varşova, Wrocław, Poznań, Katowice, Sopot ve Kraków’da kampüsü var.",
+  "scope": [
+    "/universite/polonya/swps-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,60 @@
+{
+  "campus": "gateway-school-of-english-st-julians",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Gateway School of English, Adult, Family Programmes, 50 plus Courses and Accommodation Pricelist 2027: sayfa 3 (Courses Price List: short stays ve long stays), sayfa 4 ve 5 (Accommodation Price List)",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 50 },
+    { "name": "Ders kitabı", "amount": 35 }
+  ],
+  "accommodation": [
+    { "type": "Okul rezidansı, iki kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 199, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Okul rezidansı, iki kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 190, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Okul rezidansı, iki kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 190, "weeksMin": 24 },
+    { "type": "Okul rezidansı, iki kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 289, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Okul rezidansı, iki kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 280, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Okul rezidansı, iki kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 230, "weeksMin": 24 },
+    { "type": "Okul rezidansı, üç veya dört kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 179, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Okul rezidansı, üç veya dört kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 170, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Okul rezidansı, üç veya dört kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 170, "weeksMin": 24 },
+    { "type": "Okul rezidansı, üç veya dört kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 239, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Okul rezidansı, üç veya dört kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 230, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Okul rezidansı, üç veya dört kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 180, "weeksMin": 24 },
+    { "type": "Okul rezidansı, tek kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 380, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Okul rezidansı, tek kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 360, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Okul rezidansı, tek kişilik oda, ortak banyo, kahvaltı dahil, düşük sezon", "perWeek": 360, "weeksMin": 24 },
+    { "type": "Okul rezidansı, tek kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 450, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Okul rezidansı, tek kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 430, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Okul rezidansı, tek kişilik oda, ortak banyo, kahvaltı dahil, yüksek sezon", "perWeek": 430, "weeksMin": 24 },
+    { "type": "Aile yanı, ortak oda, ortak banyo, yarım pansiyon, düşük sezon", "perWeek": 215, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı, ortak oda, ortak banyo, yarım pansiyon, düşük sezon", "perWeek": 206, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Aile yanı, ortak oda, ortak banyo, yarım pansiyon, düşük sezon", "perWeek": 206, "weeksMin": 24 },
+    { "type": "Aile yanı, ortak oda, ortak banyo, yarım pansiyon, yüksek sezon", "perWeek": 254, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı, ortak oda, ortak banyo, yarım pansiyon, yüksek sezon", "perWeek": 224, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Aile yanı, ortak oda, ortak banyo, yarım pansiyon, yüksek sezon", "perWeek": 216, "weeksMin": 24 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, düşük sezon", "perWeek": 300, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, düşük sezon", "perWeek": 265, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, düşük sezon", "perWeek": 265, "weeksMin": 24 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, yüksek sezon", "perWeek": 415, "weeksMin": 1, "weeksMax": 7 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, yüksek sezon", "perWeek": 380, "weeksMin": 8, "weeksMax": 23 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, yüksek sezon", "perWeek": 360, "weeksMin": 24 }
+  ],
+  "courses": [
+    {
+      "course": "General English grup kursu (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 155 },
+        { "weeksMin": 8, "weeksMax": 23, "pricePerWeek": 110 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 100 }
+      ]
+    },
+    {
+      "course": "Intensive General English grup kursu (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 7, "pricePerWeek": 190 },
+        { "weeksMin": 8, "weeksMax": 23, "pricePerWeek": 160 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 145 }
+      ]
+    }
+  ]
+}

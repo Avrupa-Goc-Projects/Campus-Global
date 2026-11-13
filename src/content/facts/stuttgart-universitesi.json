@@ -1,0 +1,141 @@
+{
+  "topic": "stuttgart-universitesi",
+  "title": "Stuttgart Üniversitesi: harç, dönem ücreti, başvuru dönemleri ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "semester-fee",
+      "label": "Genel dönem ücreti (idari ücret, Studierendenwerk ve öğrenci birliği), harç hariç",
+      "value": "184 euro",
+      "amount": 184,
+      "unit": "EUR/semester",
+      "validFrom": "Üniversitenin sayfasına göre şu anki tutar",
+      "sourceName": "Universität Stuttgart, Tuition fees for international students and for a second degree",
+      "sourceUrl": "https://www.student.uni-stuttgart.de/en/organizing-studies/formalities/tuition-and-fees/tuition-fee/",
+      "quote": "Additionally the regular semester fee of currently EUR 184.00 has to be payed.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "second-degree-fee",
+      "label": "İkinci derece (Zweitstudium) harcı, dönem başına (Almanya’da alınmış ilk dereceden sonra; yalnızca AB dışı öğrenci harcından muaf olanlar için)",
+      "value": "650 euro",
+      "amount": 650,
+      "unit": "EUR/semester",
+      "sourceName": "Universität Stuttgart, Fees and Charges",
+      "sourceUrl": "https://www.student.uni-stuttgart.de/en/organizing-studies/formalities/tuition-and-fees/",
+      "quote": "Tuition fee for a second degree EUR 650.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (C@MPUS)",
+      "value": "Başvuru ücreti yok",
+      "sourceName": "Universität Stuttgart, Applying for admission (international prospective students)",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/international-degree/application/",
+      "quote": "You will not be charged an application fee. However, please be aware that in Baden-Württemberg international students who are not citizens of an EU/EEA country must pay tuition fees of EUR 1,500.00 per semester.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-ws2526",
+      "label": "Kayıtlı öğrenci sayısı, 2025/26 kış dönemi",
+      "value": "20.536 öğrenci",
+      "amount": 20536,
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Universität Stuttgart, Facts and figures",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/university/profile/figures/",
+      "quote": "In the winter semester 2025/26 a total of 20.536 students were enrolled in more than 60 bachelor's study programs and around 100 master's study programs at the University of Stuttgart.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-selective",
+      "label": "Lisans, seçmeli kabul ya da giriş sınavı olan programlar, kış dönemi başvuru aralığı",
+      "value": "15 Mayıs - 15 Temmuz",
+      "sourceName": "Universität Stuttgart, Application deadlines",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/dates/",
+      "quote": "Winter semester: The application period is May 15 - July 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-open",
+      "label": "Lisans, seçmeli kabul ve giriş sınavı olmayan programlar, kış dönemi başvuru aralığı",
+      "value": "15 Mayıs - 15 Eylül",
+      "sourceName": "Universität Stuttgart, Application deadlines",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/dates/",
+      "quote": "Winter semester: The application period is May 15 - September 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-german-winter",
+      "label": "Almanca master programları, kış dönemi başvuru aralığı (genellikle)",
+      "value": "15 Mayıs - 15 Temmuz",
+      "sourceName": "Universität Stuttgart, Application deadlines",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/dates/",
+      "quote": "Most Master’s programs start with the fall semester. The application period is usually May 15 - July 15.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-sk-winter",
+      "label": "Studienkolleg başvurusu (C@MPUS), kış dönemi",
+      "value": "15 Mayıs - 15 Temmuz",
+      "sourceName": "Universität Stuttgart, Preparatory college (Studienkolleg)",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/international-degree/preparatory-college/",
+      "quote": "for winter semester: May 15 - July 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-sk-summer",
+      "label": "Studienkolleg başvurusu (C@MPUS), yaz dönemi",
+      "value": "15 Kasım - 15 Ocak",
+      "sourceName": "Universität Stuttgart, Preparatory college (Studienkolleg)",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/international-degree/preparatory-college/",
+      "quote": "for summer semester: November 15 - January 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sk-german-hours",
+      "label": "Studienkolleg için gereken Almanca ders saati",
+      "value": "en az 500 ile 800 saat",
+      "sourceName": "Universität Stuttgart, Preparatory college (Studienkolleg)",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/application/international-degree/preparatory-college/",
+      "quote": "The prerequisite for preparatory studies college is having at least 500 to 800 hours of German language learning",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-places",
+      "label": "Studierendenwerk Stuttgart yurt kapasitesi",
+      "value": "5.800’den fazla yer, 31 yurt",
+      "amount": 5800,
+      "sourceName": "Universität Stuttgart, Apartments and rooms for students",
+      "sourceUrl": "https://www.uni-stuttgart.de/en/study/new-in-stuttgart/housing/",
+      "quote": "In total, Student Services Stuttgart maintains more than 5800 places in 31 dormitories located downtown, on the Vaihingen campus, in Ludwigsburg, Esslingen, and Göppingen.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "301-325 aralığında",
+      "sourceName": "Times Higher Education, University of Stuttgart profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-stuttgart",
+      "quote": "World University Rankings 2027 301-325th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-engineering-2026",
+      "label": "THE konu sıralaması 2026, mühendislik",
+      "value": "101-125 aralığında",
+      "sourceName": "Times Higher Education, University of Stuttgart profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-stuttgart",
+      "quote": "Engineering 2026 101-125th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-computer-science-2026",
+      "label": "THE konu sıralaması 2026, bilgisayar bilimleri",
+      "value": "126-150 aralığında",
+      "sourceName": "Times Higher Education, University of Stuttgart profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-stuttgart",
+      "quote": "Computer Science 2026 126-150th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Yurt dışında üniversite okumanın maliyeti nasıl hesaplanır?",
+  "a": "Maliyet dört bölümden oluşur: öğrenim ücreti, yaşam gideri, vize ile sigorta ve yolculuk. Araç, yazdığın tutarları yıllık, aylık ve bir kez ödenen olarak ayırır; aylık kalemleri yurt dışında kalacağın ay sayısıyla çarpar ve programın tamamı için toplar. Yazmadığın kalem hesaba girmez.",
+  "scope": [
+    "/araclar/butce-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

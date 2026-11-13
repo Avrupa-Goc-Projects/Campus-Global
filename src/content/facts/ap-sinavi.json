@@ -1,0 +1,84 @@
+{
+  "topic": "ap-sinavi",
+  "title": "AP (Advanced Placement): ders sayısı, 2027 sınav takvimi, ücretler ve puan gönderimi (College Board)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "subjects",
+      "label": "College Board'un ders ve sınav bilgisi verdiği AP ders sayısı",
+      "value": "42 AP dersi",
+      "amount": 42,
+      "unit": "subjects",
+      "sourceName": "College Board AP Students, AP Courses and Exams",
+      "sourceUrl": "https://apstudents.collegeboard.org/courses",
+      "quote": "Find course and exam information for 42 AP subjects.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "exam-window-2027",
+      "label": "2027 AP sınav haftaları",
+      "value": "3-7 Mayıs ve 10-14 Mayıs 2027",
+      "validFrom": "2027 sınav dönemi",
+      "sourceName": "College Board AP Students, 2027 AP Exam Dates",
+      "sourceUrl": "https://apstudents.collegeboard.org/exam-dates",
+      "quote": "The 2027 AP Exams will be administered in schools over two weeks in May: May 3–7 and May 10–14.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-outside-us",
+      "label": "ABD, ABD toprakları, Kanada ve DoWEA okulları dışında okulda alınan AP sınavı ücreti (sınav başına)",
+      "value": "129 USD",
+      "amount": 129,
+      "unit": "USD",
+      "validFrom": "2026-27 öğretim yılı",
+      "sourceName": "College Board AP Students, 2027 AP Exam Fees",
+      "sourceUrl": "https://apstudents.collegeboard.org/exam-policies-guidelines/exam-fees",
+      "quote": "AP Exam (including AP Seminar and AP Research) taken outside the U.S.* $129",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fee-us",
+      "label": "ABD, ABD toprakları, Kanada ve DoWEA okullarında AP sınavı ücreti (sınav başına)",
+      "value": "99 USD",
+      "amount": 99,
+      "unit": "USD",
+      "validFrom": "2026-27 öğretim yılı",
+      "sourceName": "College Board AP Students, 2027 AP Exam Fees",
+      "sourceUrl": "https://apstudents.collegeboard.org/exam-policies-guidelines/exam-fees",
+      "quote": "AP Exam (including AP Seminar and AP Research) taken in the U.S., U.S. territories, Canada, and DoWEA schools* $99",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "late-order-fee",
+      "label": "Geç sipariş ücreti (14 Kasım ile 12 Mart arasında sipariş edilen sınavlar için, sınav ücretine ek)",
+      "value": "sınav başına 40 USD",
+      "amount": 40,
+      "unit": "USD",
+      "validFrom": "2026-27 öğretim yılı",
+      "sourceName": "College Board AP Students, 2027 AP Exam Fees",
+      "sourceUrl": "https://apstudents.collegeboard.org/exam-policies-guidelines/exam-fees",
+      "quote": "$40 per exam in addition to the exam fee",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "free-score-send-deadline",
+      "label": "Ücretsiz puan gönderimi (her sınav yılı bir kurum) için son gün",
+      "value": "her yıl 20 Haziran",
+      "sourceName": "College Board AP Students, Sending Scores",
+      "sourceUrl": "https://apstudents.collegeboard.org/sending-scores",
+      "quote": "You can send your scores for free to one recipient every year that you take AP Exams. Make sure to take advantage of your free score send before the June 20 deadline.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "score-send-fee",
+      "label": "20 Haziran'dan sonra çevrim içi puan gönderim ücreti (kurum başına)",
+      "value": "kurum başına 15 USD",
+      "amount": 15,
+      "unit": "USD",
+      "sourceName": "College Board AP Students, Sending Scores",
+      "sourceUrl": "https://apstudents.collegeboard.org/sending-scores",
+      "quote": "If you decide to wait, you can send your scores online after June 20 for a $15 fee.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

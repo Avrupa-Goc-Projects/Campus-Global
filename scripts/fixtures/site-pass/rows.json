@@ -1,0 +1,26 @@
+[
+  {
+    "from": "/",
+    "to": "/",
+    "kind": "ayni",
+    "status": 301,
+    "condition": null,
+    "fallback": "/"
+  },
+  {
+    "from": "/dil-okullari/",
+    "to": "/dil-okullari/",
+    "kind": "ayni",
+    "status": 301,
+    "condition": null,
+    "fallback": "/"
+  },
+  {
+    "from": "/dil-okullari/malta-eski/",
+    "to": "/dil-okullari/malta/",
+    "kind": "birlestir",
+    "status": 301,
+    "condition": null,
+    "fallback": "/dil-okullari/"
+  }
+]

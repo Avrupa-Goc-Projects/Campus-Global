@@ -1,0 +1,16 @@
+{
+  "q": "Ofise ailemle birlikte gelebilir miyim?",
+  "a": "Evet. Velinin soruları da cevaplansın diye ailenle birlikte gelmeni öneririz.",
+  "scope": [
+    "/ofisler/",
+    "/ofisler/istanbul/",
+    "/ofisler/ankara/",
+    "/ofisler/izmir/",
+    "/ofisler/bursa/",
+    "/ofisler/antalya/",
+    "/ofisler/adana/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

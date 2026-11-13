@@ -1,0 +1,79 @@
+{
+  "topic": "belcika-asgari-ucret",
+  "title": "Belçika asgari ücret (GGMMI): Eurostat aylık brüt tutarları ve öğrenci çalışma kuralları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "monthly-2026-07",
+      "label": "Belçika ulusal asgari ücreti, aylık brüt (1 Temmuz 2026)",
+      "value": "2.234 euro",
+      "amount": 2234,
+      "unit": "EUR/month",
+      "validFrom": "1 Temmuz 2026 (Eurostat yarıyıllık verisi, 31 Temmuz 2026’da güncellendi)",
+      "sourceName": "Eurostat, Monthly minimum wages - bi-annual data (earn_mw_cur), Belçika satırı",
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/earn_mw_cur/S.EUR.BE?format=TSV&startPeriod=2024-S1",
+      "quote": "freq,currency,geo\\TIME_PERIOD 2024-S1 2024-S2 2025-S1 2025-S2 2026-S1 2026-S2 S,EUR,BE 1994 2070 2070 2112 2112 2234",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "monthly-2026-01",
+      "label": "Belçika ulusal asgari ücreti, aylık brüt (1 Ocak 2026)",
+      "value": "2.112 euro",
+      "amount": 2112,
+      "unit": "EUR/month",
+      "validFrom": "1 Ocak 2026 (Eurostat yarıyıllık verisi)",
+      "sourceName": "Eurostat, Monthly minimum wages - bi-annual data (earn_mw_cur), Belçika satırı",
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/earn_mw_cur/S.EUR.BE?format=TSV&startPeriod=2024-S1",
+      "quote": "freq,currency,geo\\TIME_PERIOD 2024-S1 2024-S2 2025-S1 2025-S2 2026-S1 2026-S2 S,EUR,BE 1994 2070 2070 2112 2112 2234",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "monthly-2025-07",
+      "label": "Belçika ulusal asgari ücreti, aylık brüt (1 Temmuz 2025)",
+      "value": "2.112 euro",
+      "amount": 2112,
+      "unit": "EUR/month",
+      "validFrom": "1 Temmuz 2025 (Eurostat yarıyıllık verisi)",
+      "sourceName": "Eurostat, Monthly minimum wages - bi-annual data (earn_mw_cur), Belçika satırı",
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/earn_mw_cur/S.EUR.BE?format=TSV&startPeriod=2024-S1",
+      "quote": "freq,currency,geo\\TIME_PERIOD 2024-S1 2024-S2 2025-S1 2025-S2 2026-S1 2026-S2 S,EUR,BE 1994 2070 2070 2112 2112 2234",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "monthly-2024-01",
+      "label": "Belçika ulusal asgari ücreti, aylık brüt (1 Ocak 2024)",
+      "value": "1.994 euro",
+      "amount": 1994,
+      "unit": "EUR/month",
+      "validFrom": "1 Ocak 2024 (Eurostat yarıyıllık verisi)",
+      "sourceName": "Eurostat, Monthly minimum wages - bi-annual data (earn_mw_cur), Belçika satırı",
+      "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/earn_mw_cur/S.EUR.BE?format=TSV&startPeriod=2024-S1",
+      "quote": "freq,currency,geo\\TIME_PERIOD 2024-S1 2024-S2 2025-S1 2025-S2 2026-S1 2026-S2 S,EUR,BE 1994 2070 2070 2112 2112 2234",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-hours-package",
+      "label": "Öğrenci işinde indirimli sosyal güvenlik primiyle çalışılabilen yıllık saat",
+      "value": "yılda 650 saat",
+      "amount": 650,
+      "unit": "hours/year",
+      "validFrom": "1 Ocak 2025’ten beri",
+      "sourceName": "Student@work (Ulusal Sosyal Güvenlik Kurumu RSZ/ONSS), Can I work as a job student?",
+      "sourceUrl": "https://www.studentatwork.be/en",
+      "quote": "Since January 1, 2025 this package contains 650 hours.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "non-eu-student-weekly-hours",
+      "label": "Öğrenci oturum izniyle çalışma izni almadan çalışma sınırı (dönem içinde)",
+      "value": "dönem içinde haftada 20 saate kadar",
+      "amount": 20,
+      "unit": "hours/week",
+      "validFrom": "kontrol günü (okul tatillerinde sınır yok)",
+      "sourceName": "Vlaanderen.be (Flaman Hükümeti), Foreigners for whom you do not need to apply for a work permit",
+      "sourceUrl": "https://www.vlaanderen.be/en/working-enterprise-and-investment/working/employing-a-foreigner-in-flanders/for-who",
+      "quote": "Foreigners who have a student residence may perform work in Belgium for up to 20 hours a week without a work-permit, provided that the work is compatible with their studies and as long as their electronic A-card is valid.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

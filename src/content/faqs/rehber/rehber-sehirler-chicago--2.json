@@ -1,0 +1,10 @@
+{
+  "q": "Chicago ile Türkiye arasında saat farkı kaç saat?",
+  "a": "Kış saatinde Türkiye Chicago’dan 9 saat ileride, ABD yaz saatindeyken 8 saat. Chicago ABD’nin merkez saat diliminde (UTC-6, yazın UTC-5), Türkiye ise yıl boyu UTC+3’te.",
+  "scope": [
+    "/rehber/sehirler/chicago/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

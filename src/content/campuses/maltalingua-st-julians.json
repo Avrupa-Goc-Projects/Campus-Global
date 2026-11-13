@@ -1,0 +1,21 @@
+{
+  "id": "maltalingua-st-julians",
+  "school": "maltalingua",
+  "country": "malta",
+  "city": "st-julians",
+  "cityName": "St Julian’s",
+  "address": "2 Birkirkara Hill, St Julian’s, Malta",
+  "pricesUrl": "https://www.maltalingua.com/prices/",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "EUR",
+  "notes": [
+    "Okul bu listede her hafta sayısı için toplam tutar yazıyor (1 ile 12 hafta arası her hafta ayrı, ardından 24+ hafta). Haftalık fiyat, yazılan toplamın hafta sayısına bölünmesiyle bulundu; aynı haftalık tutarı veren sütunlar tek aralıkta birleştirildi. 24+ sütunu 24 haftaya bölündü; okul bu sütunun tam 24 haftalık toplam olduğunu yazmıyor, bu bizim kabulümüzdür. 13 ile 23 hafta arası için okul tutar yazmıyor, bu yüzden tabloda yok. Okul iş İngilizcesi satırlarında fiyat sayfasında 8 haftanın ötesi için de toplam yazıyor ama kurs sayfası bu kursların süresini 1-8 hafta ve asgari yaşını 18 olarak veriyor; tabloda iş İngilizcesi için yalnızca 8 haftaya kadar olan fiyatlar var.",
+    "22 Haziran - 28 Ağustos 2026 arasında okul her hafta için €50 yüksek sezon ek ücreti uyguluyor; bu tutar tabloya eklenmedi.",
+    "Okul kayıt ücreti ve ders materyali ücreti almadığını yazıyor. Konaklama yapanlardan gecelik €1,50 çevre vergisi (eco tax) alınır, kişi başı en fazla €22,50.",
+    "Konaklama tutarları düşük sezon haftalık fiyatlarıdır (1 Ocak - 22 Mart ve 1 Kasım - 31 Aralık 2026). 21 Haziran - 30 Ağustos arasında fiyatlar belirgin biçimde yükselir (örneğin standart tek kişilik apartman odası €441, aile yanında standart tek kişilik oda €511).",
+    "Okul apartmanında ve aile yanında kalacaksan havalimanı transferi zorunlu: gelişte €25, gidiş-dönüş €45.",
+    "Club 30+/50+ kursları standart ve yoğun genel İngilizce ile aynı tutarlarda listelenmiş. Özel ders ve ek özel ders paketleri tabloya alınmadı.",
+    "Okulun fiyat sayfasında yalnızca 2026 tutarları var. Sayfa 2027 için %20 depozito kampanyası duyuruyor ama 2027 fiyat tablosu yok."
+  ]
+}

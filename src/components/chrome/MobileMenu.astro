@@ -1,0 +1,66 @@
+---
+// C05 mobile and tablet menu (mock index.html lines 552-572), ported as is: a hidden
+// role=dialog div (not <dialog>), opened by #menu-btn. Focus trap, Esc, scroll lock and
+// close-on-link are in src/scripts/menu.ts. `current` adds aria-current="page" to the current
+// line's row (no visual rule targets it, so the mock look is unchanged).
+import Icon from '@/components/ui/Icon.astro';
+import { site } from '@/data/site';
+import {
+  localHref,
+  localTargets,
+  megaTabs,
+  mobileMenu,
+  resolveEntries,
+  teachInUsaBuilt,
+  type LineId,
+} from '@/data/nav';
+import { applyPageGates } from '@/lib/gates';
+
+interface Props {
+  current?: LineId;
+}
+
+const { current } = Astro.props;
+await applyPageGates();
+const teach = teachInUsaBuilt();
+const items = resolveEntries(mobileMenu).map((l) =>
+  // Mock label "Diploma & sertifika, Teach in USA" only while that route exists (Q12).
+  l.line === 'sertifika' && teach ? { ...l, label: `${l.label}, Teach in USA` } : l,
+);
+const parentsHref = localHref('parents');
+const leadHref = localHref('lead');
+---
+<div class="mnav" id="mnav" hidden role="dialog" aria-modal="true" aria-label="Menü">
+  <div class="flex items-center justify-between">
+    <img src="/brand/campus-global-logo.png" alt={site.name} width="500" height="166" class="h-9 w-auto" loading="lazy" decoding="async" />
+    <button type="button" class="icon-btn" id="mnav-close" aria-label="Menüyü kapat"><Icon name="x" /></button>
+  </div>
+  <ul class="mnav-list mt-4">
+{items.map((l) => {
+      const tabs = l.line ? megaTabs(l.line) : [];
+      const cur = l.line !== undefined && l.line === current ? 'page' : undefined;
+      if (tabs.length === 0) return <li><a href={l.href} data-program={l.program} aria-current={cur} data-astro-prefetch>{l.icon && <Icon name={l.icon} />}{l.label}</a></li>;
+      return (
+        <li class="mnav-mega">
+          <details>
+            <summary aria-current={cur}>{l.icon && <Icon name={l.icon} />}<span>{l.label}</span><Icon name="chevron-down" class="mnav-chev" /></summary>
+            <div class="mnav-mega-in">
+              <a class="mnav-hub" href={l.href} data-program={l.program} data-astro-prefetch>{l.label} ana sayfası<Icon name="arrow-right" /></a>
+              {tabs.map((t) => (
+                <div class="mnav-group">
+                  <p class="mnav-group-t">{t.title}</p>
+                  <ul>{t.links.map((x) => <li><a href={x.href} data-astro-prefetch>{x.label}</a></li>)}</ul>
+                </div>
+              ))}
+            </div>
+          </details>
+        </li>
+      );
+    })}
+    <li><a href={parentsHref} data-parent-link data-local-anchor={localTargets.parents.anchor}><Icon name="users" />Veliler için</a></li>
+  </ul>
+  <div class="mt-6 grid gap-3">
+    <a href={leadHref} data-local-anchor={localTargets.lead.anchor} class="btn btn-primary btn-lg">Ücretsiz danışmanlık al</a>
+    <a href={`tel:${site.phone.tel}`} class="btn btn-soft btn-lg"><Icon name="phone" />{site.phone.display}</a>
+  </div>
+</div>

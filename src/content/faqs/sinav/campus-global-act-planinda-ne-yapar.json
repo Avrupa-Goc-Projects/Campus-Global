@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global ACT planında ne yapar?",
+  "a": "Campus Global hedef okul listesi, SAT/ACT karşılaştırması, tekrar takvimi ve başvuru son tarihlerini birlikte planlamaya destek olur.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

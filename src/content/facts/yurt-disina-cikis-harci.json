@@ -1,0 +1,19 @@
+{
+  "topic": "yurt-disina-cikis-harci",
+  "title": "Yurt dışına çıkış harcı (GİB)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "harc-2026",
+      "label": "Yurt dışına çıkış harcı (çıkış başına)",
+      "value": "1.250 TL",
+      "amount": 1250,
+      "unit": "TRY",
+      "validFrom": "2026 yılı için",
+      "sourceName": "GİB Mükellef Hizmetleri Daire Başkanlığı, Yurt Dışına Çıkış Harcı broşürü (Mayıs/2026, Yayın No: 608)",
+      "sourceUrl": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2026_Yurt_Disina_Cikis_Harci.pdf",
+      "quote": "Yurt dışına çıkış yapan Türkiye Cumhuriyeti vatandaşlarından alınacak harç tutarı 2026 yılı için 1.250 TL’dir.",
+      "checked": "2026-11-10"
+    }
+  ]
+}

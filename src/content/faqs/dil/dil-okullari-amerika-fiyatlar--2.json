@@ -1,0 +1,10 @@
+{
+  "q": "Amerika dil okulu fiyatlarına konaklama dahil mi?",
+  "a": "Üniversite programlarının yayımladığı ders ücretlerinde konaklama genellikle yer almaz. Okulun kendi tahminine göre yaşam gideri ayrıca hesaplanır. Teklifte konaklama ve havalimanı transferinin fiyata dahil olup olmadığını yazılı sor.",
+  "scope": [
+    "/dil-okullari/amerika/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

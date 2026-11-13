@@ -1,0 +1,10 @@
+{
+  "q": "İzmir ya da Ankara’dan İtalya için görüşme yapabilir miyim?",
+  "a": "İzmir ve Ankara dahil altı şehirde ofisimiz var; ofiste ya da online görüşebilirsin. Hangi ofisle görüşürsen görüş, plan aynı resmî kaynaklara dayanır.",
+  "scope": [
+    "/ulkeler/italya/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

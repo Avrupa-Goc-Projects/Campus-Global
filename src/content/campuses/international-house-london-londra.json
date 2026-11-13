@@ -1,0 +1,21 @@
+{
+  "id": "international-house-london-londra",
+  "school": "international-house-london",
+  "country": "ingiltere",
+  "city": "londra",
+  "cityName": "Londra",
+  "address": "16 Stukeley Street, Londra WC2B 5LQ, İngiltere",
+  "pricesUrl": "https://www.ihlondon.com/new-price-list/learn-english/",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Okul fiyat sayfasında 2026 ve 2027 listelerini ayrı sekmelerde yayımlıyor. Bu sayfa 2027 listesini gösteriyor: okul, 2027 ücretlerinin 2027’de başlayan ve 1 Kasım 2026’da ya da sonrasında rezerve edilen kurslar için geçerli olduğunu yazıyor. 2026’da başlayacak bir kurs için okulun 2026 sekmesindeki fiyatlar geçerli (örneğin Learn English 20 için haftada 445, 427, 402 ve 378 GBP).",
+    "Fiyatlar kişi başı ve haftalıktır; okul bir dersin 55 dakika sürdüğünü yazıyor. Sütunlar 1-5, 6-11, 12-19 ve 20 hafta ve üzeri içindir (40+ English Experience kursunda 1-2, 3-5 ve 6 hafta ve üzeri). Okul 2027’de Learn English 25 kursunun yerine Learn English 24 kursunu sunuyor; 24 dersli kursa haftada iki öğleden sonra 14.00-16.00 arası ek ders ekleniyor. 40+ English Experience yalnızca okulun yazdığı tarihlerde başlıyor: 4 Ocak - 8 Şubat 2027 ve 17 Mayıs - 20 Eylül 2027 arasındaki pazartesiler.",
+    "Kayıt ücreti 100 GBP’dir (grup kurslarında geçerli, iade edilmez) ve hesaplayıcının toplamına eklenir. Okul ayrıca 14 Haziran - 27 Ağustos 2027 arasında grup kurslarında okunan her hafta için 15 GBP yaz ek ücreti yazıyor; bu tarihe bağlı olduğu için toplamda yok. “Diğer ücretler” tablosunda 7 GBP sigorta ve 10 GBP materyal ücreti de sıralanıyor, ama okul bunların kimler için zorunlu olduğunu yazmıyor; bu tutarlar toplamda yok. Kurs değişikliği için 25 GBP ücret var.",
+    "Konaklama listesi okulun “Accommodation” sayfasından alındı ve 23 Ağustos 2026 - 22 Ağustos 2027 arasındaki giriş tarihlerini kapsıyor; okul 22 Ağustos 2027’den sonraki kalışlar için 2028 ücretlerini yazacağını belirtiyor. Aile yanı seçenekleri Standard, Superior ve Executive olarak üç seviyede veriliyor; hesaplayıcıda yalnızca Standard seviyesi var, diğer seviyelerin fiyatları okulun sayfasında. Aile yanı 16 yaş ve üzeri, yurtlar 18 yaş ve üzeri içindir; giriş ve çıkış pazar günüdür. İki kişilik oda fiyatları kişi başıdır ve aynı tarihlerde kayıt olan iki öğrenci içindir.",
+    "Her konaklama türünde iade edilmeyen 59 GBP rezervasyon ücreti alınıyor. Yaz ek ücreti (okulun dipnotuna göre 13 Haziran - 29 Ağustos 2027 arasında kalan haftalar için: aile yanında haftada 37 GBP, yurtlarda haftada 51 GBP) ve 18 yaş altı aile yanı ek ücreti (haftada 22 GBP) ayrıca eklenir; bunlar toplamda yok. Yurtlarda Chapter Kings Cross ve Chapter Highbury II için 1 haftalık kalışın fiyatı 2 hafta ve üzerinden farklıdır; Chapter Islington için en kısa rezervasyon 2 haftadır.",
+    "Akşam kursları, birebir dersler, sınav hazırlık kursları (IELTS, Cambridge), profesyonel İngilizce, öğretmen eğitimi ve genç öğrenci programları bu tabloya alınmadı."
+  ],
+  "validityNote": "Okul 2027 ücretlerinin 2027’de başlayan ve 1 Kasım 2026’da ya da sonrasında rezerve edilen kurslar için geçerli olduğunu yazıyor. Konaklama fiyatları 23 Ağustos 2026 - 22 Ağustos 2027 arasındaki giriş tarihleri için verilmiş."
+}

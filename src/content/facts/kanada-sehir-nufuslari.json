@@ -1,0 +1,163 @@
+{
+  "topic": "kanada-sehir-nufuslari",
+  "title": "Kanada: ülke ve metropol alanı nüfusları (1 Temmuz 2025 tahmini)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "canada",
+      "label": "Kanada nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "41.651.653 kişi",
+      "amount": 41651653,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589858367,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":4.1651653E7",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-toronto",
+      "label": "Toronto metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "7.108.874 kişi",
+      "amount": 7108874,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589887692,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":7108874.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-montreal",
+      "label": "Montreal metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "4.597.837 kişi",
+      "amount": 4597837,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589878032,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":4597837.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-vancouver",
+      "label": "Vancouver metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "3.088.036 kişi",
+      "amount": 3088036,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589917707,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":3088036.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-calgary",
+      "label": "Calgary metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "1.836.012 kişi",
+      "amount": 1836012,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589908737,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":1836012.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-ottawa-gatineau",
+      "label": "Ottawa-Gatineau metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "1.700.014 kişi",
+      "amount": 1700014,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589930472,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":1700014.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-edmonton",
+      "label": "Edmonton metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "1.692.385 kişi",
+      "amount": 1692385,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589911152,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":1692385.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-winnipeg",
+      "label": "Winnipeg metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "951.758 kişi",
+      "amount": 951758,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589898732,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":951758.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-quebec",
+      "label": "Quebec City metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "903.607 kişi",
+      "amount": 903607,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589873202,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":903607.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-hamilton",
+      "label": "Hamilton metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "871.143 kişi",
+      "amount": 871143,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589888037,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":871143.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-kitchener",
+      "label": "Kitchener-Cambridge-Waterloo metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "701.568 kişi",
+      "amount": 701568,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589888727,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":701568.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-halifax",
+      "label": "Halifax metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "544.834 kişi",
+      "amount": 544834,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589863197,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":544834.0",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "cma-victoria",
+      "label": "Victoria metropol alanı (CMA) nüfusu (1 Temmuz 2025 tahmini)",
+      "value": "445.090 kişi",
+      "amount": 445090,
+      "unit": "persons",
+      "validFrom": "1 Temmuz 2025 tahmini (ön tahmin, 2021 sınırları)",
+      "sourceName": "Statistics Canada, Table 17-10-0148-01, Population estimates, July 1, by census metropolitan area and census agglomeration, 2021 boundaries",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "quote": "\"vectorId\":1589918397,\"vectorDataPoint\":[{\"refPer\":\"2025-01-01\",\"refPer2\":\"\",\"refPerRaw\":\"2025-07-01\",\"refPerRaw2\":\"\",\"value\":445090.0",
+      "checked": "2026-11-13"
+    }
+  ]
+}

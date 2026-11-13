@@ -1,0 +1,56 @@
+{
+  "campus": "st-giles-cambridge",
+  "validFrom": "2026-12-29",
+  "validUntil": "2027-12-24",
+  "source": "St Giles International, Course Dates and Prices 2027, Cambridge bölümü (basılı sayfa 12-14)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 88 }],
+  "accommodation": [
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon, 18 yaş ve üstü", "perWeek": 269 },
+    { "type": "Aile yanı, çift kişilik oda, ortak banyo, yarım pansiyon, 18 yaş ve üstü", "perWeek": 226 },
+    { "type": "Aile yanı, tek kişilik oda, ortak banyo, yalnızca kahvaltı, 18 yaş ve üstü", "perWeek": 214 },
+    { "type": "Aile yanı, tek kişilik oda, özel banyo, yarım pansiyon, 18 yaş ve üstü", "perWeek": 322 },
+    { "type": "Cherry Hinton apartmanı, 1 kişi, özel banyo ve mutfak, kendi yemeğini yapma, 18 yaş ve üstü", "perWeek": 341 }
+  ],
+  "courses": [
+    {
+      "course": "Intensive Course (haftada 28 ders, 09.00-15.40)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 502 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 453 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 426 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 400 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 342 }
+      ]
+    },
+    {
+      "course": "Peak Morning Course (haftada 20 ders, 09.00-13.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 397 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 360 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 338 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 318 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 280 }
+      ]
+    },
+    {
+      "course": "Peak Morning Course (haftada 15 ders, 09.00-12.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 328 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 297 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 279 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 262 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 231 }
+      ]
+    },
+    {
+      "course": "Off-Peak Afternoon Course (haftada 20 ders, 13.45-17.40)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 318 },
+        { "weeksMin": 4, "weeksMax": 7, "pricePerWeek": 288 },
+        { "weeksMin": 8, "weeksMax": 11, "pricePerWeek": 270 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 255 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 224 }
+      ]
+    }
+  ]
+}

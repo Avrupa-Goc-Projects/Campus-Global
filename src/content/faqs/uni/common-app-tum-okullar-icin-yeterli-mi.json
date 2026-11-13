@@ -1,0 +1,10 @@
+{
+  "q": "Common App tüm okullar için yeterli mi?",
+  "a": "Hayır. Birçok okul Common App kullanır; bazıları Coalition veya kendi portalını isteyebilir. Her okulun başvuru sistemi ayrı doğrulanmalıdır.",
+  "scope": [
+    "/universite/amerika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

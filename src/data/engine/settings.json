@@ -1,0 +1,11 @@
+{
+  "types": ["country-guide", "city-guide", "university-profile", "program", "exam", "fresh"],
+  "blockedTopics": [],
+  "models": {
+    "writer": "gemini-3.8-flash",
+    "outline": "gemini-3.5-flash-lite",
+    "research": "gemini-3.5-flash-lite",
+    "verifier": "gemini-3.5-flash-lite"
+  },
+  "companySentence": ""
+}

@@ -1,0 +1,24 @@
+{
+  "id": "els-melbourne-fl",
+  "school": "els",
+  "country": "amerika",
+  "city": "melbourne-fl",
+  "cityName": "Melbourne (Florida)",
+  "address": "150 West University Boulevard, Melbourne, Florida 32901, ABD",
+  "pricesUrl": "https://www.els.edu/how-to-apply/tuition-fees",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "USD",
+  "notes": [
+    "ELS bu fiyat listesinin ABD’deki tüm ELS kampüsleri için geçerli olduğunu yazıyor (\"Fees apply to all ELS Campus locations\"); Melbourne (Florida) merkezine özel ayrı bir ders ücreti listesi yok. Konaklama tutarları ise aynı sayfada her merkez için ayrı veriliyor.",
+    "Fiyatlar kişi başı ve haftalıktır, ABD doları cinsindendir; bir ders 50 dakikadır. Kalış uzadıkça haftalık ders ücreti düşüyor.",
+    "Kayıt ücreti dışında okul haftalık sabit ücretler de listeliyor: materyal ve teknoloji ücreti $27,50, öğrenci sağlık sigortası $50, tesis ücreti $20 (toplam $97,50 hafta başına). Bu tutarlar tablodaki ders ücretine dahil değil; hesaplayıcı her birini hafta sayısıyla çarpıp toplama ekler.",
+    "American Explorer programı en fazla 12 hafta sürüyor. Okul 2027 listesinde bu program için 1-12 hafta tek tutar ($420) veriyor; aynı kutuda “12 Weeks” ve “13 - 25 Weeks” satırlarına “N/A” yazıyor.",
+    "Super Intensive English (bire bir) ve English for Executives programları tabloya alınmadı; okul bunları haftalık sabit tutarla ($1.500 ile $3.000 arası ve $1.710) listeliyor.",
+    "FIT rezidansı için merkez sayfasında haftalık $450 ve haftada 19 öğün yazıyor; fiyat sayfasında $485 ve öğün bilgisi yok. Tabloya fiyat sayfasındaki tutar girildi, satırda öğün belirtilmedi; tutarı ve öğün planını okuldan teyit ettir.",
+    "Okul 2027 aile yanı ücretlerinin 1 Ocak - 31 Aralık 2027 arasında alınan başvurular ve 2027 varışları için geçerli olduğunu, kampüs içi ve dışı öğrenci rezidansı ücretlerinin ise 1 Ekim 2026 - 30 Eylül 2027 arasındaki başvurular ve 30 Eylül 2027’ye kadarki varışlar için geçerli olduğunu yazıyor; aile yanı ve rezidans ücretleri her an değişebilir. Okulun 2026 konaklama bloğunda Melbourne (Florida) için aynı tutarlar yer alıyor.",
+    "Bu merkez Avustralya’daki değil, ABD’nin Florida eyaletindeki Melbourne’de.",
+    "Okul aynı fiyat sayfasında 2026 listesini de gösteriyor (hafta aralıkları 1-11, 12-23 ve 24+); bu tablo yalnızca 2027 listesini içeriyor."
+  ],
+  "validityNote": "31 Aralık 2026’ya kadar yapılan başvurularda, kurs hangi tarihte başlarsa başlasın okulun 2026 ders ve genel ücretleri uygulanıyor. Bu tablodaki 2027 ücretleri 1 Ocak 2027’den sonra alınan yeni başvurular için geçerli; okul bunlara bir bitiş tarihi vermiyor."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da öğrenci vizesiyle haftada kaç saat çalışılır?",
+  "a": "Sınır saatle değil günle tanımlanıyor: yılda 140 tam gün ya da 280 yarım gün. Ders döneminde haftada 20 saati aşmayan çalışma, hafta hesabıyla takvim haftası başına 2,5 gün sayılabiliyor. Yasa her hafta için sana daha elverişli yöntemi uyguluyor.",
+  "scope": [
+    "/ulkeler/almanya/ogrenciyken-calismak/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

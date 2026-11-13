@@ -1,0 +1,38 @@
+{
+  "topic": "cv-ne-demek",
+  "title": "CV (curriculum vitae): yurtdışı başvuru kurallarından sayısal veriler",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "tum-gap",
+      "label": "TUM: CV’de bildirilmesi gereken boşluk süresi",
+      "value": "3 aydan uzun boşluk",
+      "amount": 3,
+      "unit": "months",
+      "sourceName": "TUM, Style guide for application documents",
+      "sourceUrl": "https://www.tum.de/en/studies/application/application-info-portal/document-requirements/tum-style-guide",
+      "quote": "The CV must not contain any gaps longer than 3 months for the period after you left school.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "europass-languages",
+      "label": "Europass CV: CV’nin hazırlanabildiği dil sayısı",
+      "value": "31 dil",
+      "amount": 31,
+      "unit": "languages",
+      "sourceName": "Europass, Create your Europass CV",
+      "sourceUrl": "https://europass.europa.eu/en/create-europass-cv",
+      "quote": "You can create, store and share CVs in 31 languages",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "resume-length",
+      "label": "Harvard SEAS: resume ve CV uzunluğu farkı",
+      "value": "resume bir ya da iki sayfayla sınırlı, CV birkaç sayfa",
+      "sourceName": "Harvard SEAS Office of Student Career Development, Resumes, CV’s, Portfolios",
+      "sourceUrl": "https://seas.harvard.edu/office-student-career-development/resources-graduate-students-postdocs/resumes-cvs-portfolios",
+      "quote": "One huge difference is the length, CV's being several pages and resumes being limited to one or two.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

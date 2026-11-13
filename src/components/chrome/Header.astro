@@ -1,0 +1,94 @@
+---
+// C04 header + desktop nav (mock index.html lines 520-549). Markup, classes and ids follow the
+// mock; `cg-logo-link` is the hook class that replaces cg-extra's `a.shrink-0` selector.
+// `current` marks the current line with aria-current="page" (generator shell(): a main link, or
+// the "Diğer" summary for lines in that menu). Behaviour: menu.ts (#menu-btn) and
+// details-close.ts (details.nav-more), loaded by boot.ts through data-cg.
+import Icon from '@/components/ui/Icon.astro';
+import { site } from '@/data/site';
+import {
+  headerMain,
+  headerMore,
+  localHref,
+  localTargets,
+  megaTabs,
+  moreMenuLines,
+  resolveEntries,
+  resolveLink,
+  type LineId,
+} from '@/data/nav';
+import { applyPageGates, getBuiltPages } from '@/lib/gates';
+import { countryFlag } from '@/templates/page-data';
+import type { MegaInfo } from '@/data/nav';
+
+interface Props {
+  current?: LineId;
+}
+
+const { current } = Astro.props;
+await applyPageGates();
+const homeHref = resolveLink('/') ?? '/';
+const main = resolveEntries(headerMain);
+const more = resolveEntries(headerMore);
+const moreIsCurrent = current !== undefined && moreMenuLines.includes(current) && more.some((l) => l.line === current);
+const leadHref = localHref('lead');
+// Mega menu panels (live-site tab structure) for the main lines; a line without data keeps a plain link.
+const info: MegaInfo = new Map((await getBuiltPages()).map((p) => [p.data.path, { text: p.data.cardText, flag: countryFlag(p.data.country) }]));
+const mega = new Map(main.filter((l) => l.line).map((l) => [l.label, megaTabs(l.line!, info)]));
+---
+<header class="site-header" id="top">
+  <div class="mx-auto flex h-16 max-w-[1200px] items-center gap-4 px-5 md:h-[72px] md:px-8">
+    <a href={homeHref} class="shrink-0 cg-logo-link" aria-label={`${site.name} ana sayfa`}>
+      <img src="/brand/campus-global-logo.png" alt={site.name} width="500" height="166" class="h-9 w-auto md:h-10" />
+    </a>
+    <nav class="ml-auto hidden xl:block" aria-label="Programlar">
+      <ul class="flex items-center gap-0.5">
+        {main.map((l, i) => {
+          const tabs = mega.get(l.label) ?? [];
+          const cur = l.line !== undefined && l.line === current ? 'page' : undefined;
+          if (tabs.length === 0) return <li><a class="nav-link" href={l.href} data-program={l.program} aria-current={cur} data-astro-prefetch>{l.label}</a></li>;
+          return (
+            <li class="mega-li" data-cg="mega">
+              <a class="nav-link" href={l.href} data-program={l.program} aria-current={cur} aria-haspopup="true" data-astro-prefetch>{l.label}<Icon name="chevron-down" class="mega-chev" /></a>
+              <div class="mega-panel" role="region" aria-label={`${l.label} menüsü`}>
+                <div class="mega-in">
+                  <div class="mega-side">
+                    <div class="mega-tabs" role="tablist" aria-orientation="vertical" aria-label={`${l.label} başlıkları`}>
+                      {tabs.map((t, k) => <button type="button" class="mega-tab" role="tab" id={`mega-${i}-t${k}`} aria-controls={`mega-${i}-p${k}`} aria-selected={k === 0 ? 'true' : 'false'} tabindex={k === 0 ? 0 : -1}>{t.title}</button>)}
+                    </div>
+                    <a class="mega-hub" href={l.href} data-astro-prefetch>{l.label} ana sayfası<Icon name="arrow-right" /></a>
+                  </div>
+                  {tabs.map((t, k) => (
+                    <div class="mega-pane" role="tabpanel" id={`mega-${i}-p${k}`} aria-labelledby={`mega-${i}-t${k}`}>
+                      <p class="mega-pane-t">{t.title}</p>
+                      <ul class="mega-links">{t.links.map((x) => (
+                        <li><a class="mega-item" href={x.href} data-astro-prefetch>
+                          <span class="mega-ic">{x.flag ? <img src={`/flags/${x.flag}.svg`} alt="" width="22" height="22" loading="lazy" decoding="async" /> : <Icon name={t.icon} />}</span>
+                          <span class="mega-tx"><b>{x.label}</b>{x.text && <small>{x.text}</small>}</span>
+                        </a></li>
+                      ))}</ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </li>
+          );
+        })}
+        {more.length > 0 && (
+          <li>
+            <details class="nav-more" data-cg="details-close">
+              <summary class="nav-link" aria-current={moreIsCurrent ? 'page' : undefined}>Diğer <Icon name="chevron-down" /></summary>
+              <div class="nav-menu">
+                {more.map((l) => (
+                  <a href={l.href} data-program={l.program} data-astro-prefetch>{l.label}</a>
+                ))}
+              </div>
+            </details>
+          </li>
+        )}
+      </ul>
+    </nav>
+    <a href={leadHref} data-local-anchor={localTargets.lead.anchor} id="header-cta" class="btn btn-primary btn-sm header-cta ml-auto hidden md:inline-flex xl:ml-3">Ücretsiz danışmanlık al</a>
+    <button type="button" class="menu-btn ml-auto md:ml-0 xl:hidden" id="menu-btn" aria-expanded="false" aria-controls="mnav" data-cg="menu"><Icon name="menu" />Menü</button>
+  </div>
+</header>

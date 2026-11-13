@@ -1,0 +1,107 @@
+/* @@MOBILE-START */
+/* Mobile pass (2026-11-03, imports/mobile-spec.md, direction A). Everything below sits in max-width queries,
+   so layouts at 640px and up render exactly as before. The :root lock is the only rule outside a query. */
+:root { color-scheme: only light; }
+.mm-cta { display: none; }
+
+@media (max-width: 639px) {
+  /* 1. Section rhythm: 80px to 48px */
+  .section, .section--tight { padding-block: 48px; }
+  .section.section--flush-top { padding-top: 0; }
+  .section.section--flush-bottom { padding-bottom: 0; }
+  .section--after-hero { padding-top: 32px; }
+  .section-head + * { margin-top: 22px; }
+  .section-head .lead { margin-top: 11px; font-size: 0.96875rem; line-height: 1.6; }
+  .proof-grid { gap: 28px; }
+  .figures { margin-top: 36px; }
+  .icef { margin-top: 32px; }
+
+  /* 2. Route ledger as a horizontal snap rail (route line now runs sideways, card to card) */
+  .ledger { padding: 0; background: transparent; border: 0; border-radius: 0; }
+  .ledger-steps { display: flex; gap: 12px; overflow-x: auto; margin-inline: -20px; padding: 4px 20px 14px; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .ledger-steps::-webkit-scrollbar { display: none; }
+  .ledger-steps > .step { flex: 0 0 min(84vw, 340px); min-width: 0; padding: 18px 18px 20px; background: #FFFFFF; border: 1px solid var(--color-ink-100); border-radius: var(--radius-panel); scroll-snap-align: start; scroll-margin-inline: 20px; }
+  .ledger-steps > .step::before { display: block; left: 52px; right: -13px; top: 25px; bottom: auto; width: auto; height: 2px; }
+  .ledger-steps > .step:last-child::before { display: none; }
+  .ledger-steps > .step .route-marker { left: 18px; top: 18px; }
+  .ledger-steps > .step .step-head { padding-top: 28px; }
+  .ledger-steps > .step .step-title { font-size: 1.3125rem; }
+  .ledger-steps > .step .step-cell { margin-top: 12px; }
+  .assurance { margin-top: 20px; }
+
+  /* 3. Hero fits the first screen */
+  .hero-grid { gap: 28px; padding-top: 28px; }
+  .hero-title { font-size: clamp(2rem, 8.6vw, 2.25rem); line-height: 1.06; }
+  .hero-dek { margin-top: 12px; font-size: 0.96875rem; line-height: 1.55; }
+  .hero-actions { margin-top: 20px; gap: 4px; }
+  .hero-actions .btn-lg { min-height: 52px; width: 100%; }
+  .hero-actions .link-quiet { display: flex; justify-content: center; align-items: center; width: 100%; min-height: 44px; text-align: center; }
+  .trust-line { margin-top: 16px; gap: 4px 14px; font-size: 0.78125rem; }
+  .trust-line svg.lucide { width: 16px; height: 16px; }
+  .hero-figure img { aspect-ratio: 16 / 10; max-height: 210px; }
+  .hero-figure figcaption { padding-top: 8px; font-size: 0.75rem; }
+
+  /* 4. Destinations: two columns stay, tighter rows */
+  .dest-grid a, .dest-grid li > div { padding: 14px 0; }
+  .dest-name { font-size: 1.125rem; }
+  .dest-tags { font-size: 0.75rem; line-height: 1.4; }
+  .dest-flag { font-size: 1.3125rem; margin-bottom: 2px; }
+
+  /* 5. Proof: video slots as a rail, tighter figures */
+  .story-videos { display: flex; gap: 12px; overflow-x: auto; margin-inline: -20px; padding: 0 20px 8px; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .story-videos::-webkit-scrollbar { display: none; }
+  .story-videos > .video-slot { flex: 0 0 84vw; min-width: 0; scroll-snap-align: center; }
+  .story-videos .ph-video { aspect-ratio: 16 / 9; }
+  .figures > div { padding: 14px 14px 14px 0; gap: 4px; }
+  .figures dd { min-height: 0; font-size: 1.75rem; }
+
+  /* 7. Footer */
+  .site-footer { padding: 40px 0 24px; }
+  .footer-grid { gap: 22px 16px; }
+  .footer-col h2 { margin-bottom: 6px; }
+  nav.footer-col ul { columns: 2; column-gap: 16px; }
+  nav.footer-col li { break-inside: avoid; }
+  .footer-col li + li { margin-top: 0; }
+  .footer-col a { display: flex; align-items: center; min-height: 44px; }
+  .contact-list li { align-items: center; min-height: 44px; }
+  .contact-list svg.lucide { margin-top: 0; }
+  .contact-list li:last-child { align-items: flex-start; padding-block: 10px; }
+  .contact-list li:last-child svg.lucide { margin-top: 3px; }
+  .footer-brand p { margin-top: 12px; }
+  .footer-bottom { margin-top: 28px; padding-top: 16px; }
+  .footer-bottom a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* 8. Touch targets (block-level links only; links inside running text stay inline) */
+  .icef .link-quiet, .alt-contact a { min-height: 44px; }
+}
+
+@media (max-width: 767px) {
+  /* 6. Menu drawer: primary action on top, call and WhatsApp as tiles, bottom bar steps aside while it is open */
+  .mm-cta { display: flex; width: 100%; min-height: 52px; margin-top: 14px; }
+  .mobile-menu ul { padding-block: 2px; }
+  .mobile-menu li a { display: flex; align-items: center; min-height: 48px; padding-block: 10px; }
+  .mm-contact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-block: 16px 22px; }
+  .mm-contact a { flex-direction: column; justify-content: center; gap: 4px; min-height: 64px; padding: 8px 6px; border: 1.5px solid var(--color-ink-200); border-radius: var(--radius-control); font-size: 0.875rem; line-height: 1.25; text-align: center; }
+  body:has(#mobile-menu:not([hidden])) .mobile-bar { transform: translateY(115%); opacity: 0; pointer-events: none; }
+}
+/* Mobile usability pass 2 (2026-11-03, Sally critique K1, K2, K5, A2). Mobile-only; desktop untouched. */
+.rail-count { display: none; }
+@media (max-width: 639px) {
+  /* K2: review ribbon from ~93px to one 44px row (text clamps to 2 lines, opens fully with Notlar); buttons reach 44px */
+  .ribbon-row { align-items: center; gap: 4px; padding-block: 0; }
+  .ribbon-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 0.75rem; line-height: 1.35; }
+  .ribbon:has(#ribbon-notes-btn[aria-expanded="true"]) .ribbon-text { display: block; -webkit-line-clamp: unset; }
+  .ribbon:has(#ribbon-notes-btn[aria-expanded="true"]) .ribbon-row { padding-block: 8px; }
+  .ribbon-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 8px; }
+  /* K5: logo link and KVKK checkbox reach a usable touch size (running-text links stay inline) */
+  .brand { display: flex; align-items: center; min-height: 44px; }
+  .check input { width: 24px; height: 24px; margin-top: 0; }
+  .check { gap: 10px; min-height: 44px; }
+  /* K5 (inner pages): breadcrumb links and in-page contents links reach 44px */
+  .crumbs ol { padding-block: 0; }
+  .crumbs a { display: flex; align-items: center; min-height: 44px; }
+  .toc a { display: flex; align-items: center; min-height: 44px; padding-block: 0; }
+  /* A2: rail position counter */
+  .rail-count { display: block; margin-top: 2px; text-align: center; font-size: 0.8125rem; font-weight: 600; line-height: 1.4; color: var(--color-ink-700); font-variant-numeric: tabular-nums; }
+}
+/* @@MOBILE-END */

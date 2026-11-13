@@ -1,0 +1,109 @@
+---
+// C11 inner sub-chooser `.poll[data-choices]` next to the short form (lib.py chooser_section,
+// e.g. universite/hub lines 691-760). A toggle: one option open at a time, a second click closes
+// it (chooser.ts). It never touches the shared program state (no data-program).
+// 2026-11-05 (user: icon circles and radio dots looked AI made): plain numbered rows with hairlines
+// and a plus that turns into a minus, the FAQ's language. `icon` stays in the content but is not drawn.
+// `detail` is plain text, or trusted inline HTML from repo content when it starts with "<"
+// (the lib.py detail_html shape). Prefer `places` + `link` (a route path resolved like any
+// internal link) over raw hrefs inside `detail`.
+import Icon from '@/components/ui/Icon.astro';
+import QuestionForm from './QuestionForm.astro';
+import { resolveLink } from '@/data/nav';
+import type { IconName } from '@/data/icons';
+import { iconNames } from '@/data/icons';
+
+export interface SubOption {
+  icon: IconName | string;
+  name: string;
+  hint: string;
+  detail: string;
+  places?: string;
+  link?: { label: string; path: string };
+}
+
+interface Props {
+  options: SubOption[];
+  question: string;
+  title: string;
+  lead?: string;
+  /** `p.poll-more` under the poll list (lib.py chooser more=); trusted inline HTML from repo content. */
+  more?: string;
+  /** Id prefix of the heading, the question and the detail panels (mock: "unich", "dilch", ...). */
+  qid?: string;
+  /** Section id; the mock uses `yolunu-sec` on every page. */
+  id?: string;
+  /** Short form beside the chooser (lib.py with_qbox). */
+  form?: boolean;
+  program?: string;
+  country?: string;
+  storiesButton?: boolean;
+  template?: string;
+}
+
+const {
+  options,
+  question,
+  title,
+  lead,
+  more,
+  qid = 'sub',
+  id = 'yolunu-sec',
+  form = true,
+  program,
+  country,
+  storiesButton,
+  template,
+} = Astro.props;
+
+const known = new Set<string>(iconNames);
+const rows = options.map((o, i) => {
+  if (!known.has(o.icon)) throw new Error(`SubChooser: unknown icon "${o.icon}"`);
+  // Strict: a link to a page that is not built is left out, so a poll detail never links to a 404.
+  const link = o.link ? resolveLink(o.link.path, true) : null;
+  return { ...o, icon: o.icon as IconName, did: `${qid}-d${i}`, html: o.detail.trimStart().startsWith('<'), href: link };
+});
+---
+<section id={id} class="section" aria-labelledby={`${qid}-title`} data-cg="reveal">
+  <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+    {/* With the form, the heading moves into the left column and the two columns are equal and
+        centred on each other (user 2026-11-05: the short list next to the tall form "çok asimetrik"). */}
+    {!form && (
+      <div class="sec-head">
+        <h2 id={`${qid}-title`} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+    )}
+    <div class:list={form ? 'grid items-center gap-8 lg:grid-cols-2 lg:gap-14' : 'mt-8 max-w-[46rem]'}>
+      <div class:list={[form && 'min-w-0']}>
+      {form && (
+        <div class="sec-head">
+          <h2 id={`${qid}-title`} class="h2">{title}</h2>
+          {lead && <p class="lead mt-3">{lead}</p>}
+        </div>
+      )}
+      <div class:list={['poll poll-plain', form && 'mt-8']} role="group" aria-labelledby={`${qid}-q`} data-choices data-cg="chooser">
+        <p class="poll-q" id={`${qid}-q`}>{question}</p>
+        <ul class="poll-list">
+          {rows.map((o, i) => (
+            <li>
+              <button type="button" class="poll-opt" data-choice aria-pressed="false" aria-controls={o.did}>
+                <b class="poll-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</b>
+                <span class="min-w-0"><span class="poll-name">{o.name}</span><span class="poll-hint">{o.hint}</span></span>
+                <i class="poll-pm" aria-hidden="true"></i>
+              </button>
+              <div class="poll-detail" id={o.did} hidden>
+                {o.html ? <Fragment set:html={o.detail} /> : <p>{o.detail}</p>}
+                {o.places && <p class="pd-places"><Icon name="map-pin" /><span>{o.places}</span></p>}
+                {o.link && o.href && <a href={o.href} class="link mt-3 inline-block">{o.link.label}</a>}
+              </div>
+            </li>
+          ))}
+        </ul>
+        {more && <p class="poll-more" set:html={more} />}
+      </div>
+      </div>
+      {form && <QuestionForm program={program} country={country} storiesButton={storiesButton} template={template} />}
+    </div>
+  </div>
+</section>

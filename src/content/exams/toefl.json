@@ -1,0 +1,12 @@
+{
+  "slug": "toefl",
+  "name": "TOEFL iBT",
+  "officialUrl": "https://www.ets.org/toefl/test-takers/ibt/about.html",
+  "cgOffersCourse": null,
+  "cgOffersMock": null,
+  "relatedLines": [
+    "dil",
+    "uni",
+    "yl"
+  ]
+}

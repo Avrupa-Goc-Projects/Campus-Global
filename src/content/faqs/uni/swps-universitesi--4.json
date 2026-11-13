@@ -1,0 +1,10 @@
+{
+  "q": "SWPS’in yurdu var mı?",
+  "a": "Hayır. SWPS kendi yurdunu işletmiyor; özel öğrenci konaklama sağlayıcılarıyla ve kiralık konut bulmaya yardım eden bir ajansla çalışıyor.",
+  "scope": [
+    "/universite/polonya/swps-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

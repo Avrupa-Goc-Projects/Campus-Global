@@ -1,0 +1,10 @@
+{
+  "q": "Konaklama seçenekleri nelerdir?",
+  "a": "Öğrenci yurdu, rezidans, paylaşımlı daire ve bazı programlarda aile yanı seçenekleri değerlendirilebilir. Depozito, giriş-çıkış tarihleri, yemek planı ve okul mesafesi yazılı olarak kontrol edilmelidir.",
+  "scope": [
+    "/dil-okullari/guney-kore/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

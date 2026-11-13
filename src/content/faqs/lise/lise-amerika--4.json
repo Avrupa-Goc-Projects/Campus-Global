@@ -1,0 +1,10 @@
+{
+  "q": "Amerika’da lise öğrencisinin konaklaması için okuldan ne sormalıyım?",
+  "a": "Konaklamayı kimin gözettiğini, acil durumda kimin aranacağını ve aile yanı seçeneğinde ev halkının arka plan kontrolünden geçip geçmediğini sor. Öğrencinin ABD adresinin SEVIS’te güncel tutulması beklenir; bunu da okulun uluslararası öğrenci görevlisiyle netleştir.",
+  "scope": [
+    "/lise/amerika/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

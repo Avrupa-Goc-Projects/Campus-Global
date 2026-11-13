@@ -1,0 +1,10 @@
+{
+  "q": "TOLC sınavı çıkmış sorular nereden bulunur?",
+  "a": "Soru yapısı ve konu programı CISIA’nın her tür için yayımladığı resmî yapı ve sillabus sayfalarında yer alır. Sınav rastgele havuzdan üretildiği için sabit bir soru kitapçığı yoktur; çalışma materyalinin güncel yapıyla uyumlu olduğunu kontrol et.",
+  "scope": [
+    "/sinavlar/tolc-cent-s/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Uni assist başvurusu kaç euro?",
+  "a": "Uni-assist’in sayfasına göre ilk seçtiğin program için 75 euro, her ek program için 30 euro ödenir. Tutar standart başvuru ve VPD yönteminde aynıdır. Yeni bir yarıyıl için yeniden başvurursan aynı ücretler tekrar uygulanır.",
+  "scope": [
+    "/universite/almanya/uni-assist/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

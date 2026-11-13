@@ -1,0 +1,151 @@
+{
+  "topic": "berlin-sehir-bilgileri",
+  "title": "Berlin şehir bilgileri: nüfus, öğrenci sayıları ve Freie Universität dönem katkı payı",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2026-07",
+      "label": "Berlin nüfusu (Zensus 2022 tabanlı nüfus güncellemesi, 31 Temmuz 2026)",
+      "value": "3.697.008 kişi",
+      "amount": 3697008,
+      "unit": "persons",
+      "validFrom": "31 Temmuz 2026 (Amt für Statistik Berlin-Brandenburg, aylık nüfus güncellemesi, taban: Zensus 2022)",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht A I 7 - m 07/26: Bevölkerung in Berlin am 31. Juli 2026",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/97bf8041c8bf1af7/22e74768068a/SB_A01-07_00_2026m07_BE.pdf",
+      "quote": "Berlin 3 697 008 1 817 019 1 879 989",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "foreign-population-2026-07",
+      "label": "Berlin'de yaşayan yabancı uyruklular (Zensus 2022 tabanlı nüfus güncellemesi, 31 Temmuz 2026)",
+      "value": "824.521 kişi",
+      "amount": 824521,
+      "unit": "persons",
+      "validFrom": "31 Temmuz 2026 (aynı rapor, tablo 'Bevölkerung in Berlin am 31. Juli 2026 nach Bezirken, Geschlecht und Staatsangehörigkeit', ausländisch)",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht A I 7 - m 07/26: Bevölkerung in Berlin am 31. Juli 2026",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/97bf8041c8bf1af7/22e74768068a/SB_A01-07_00_2026m07_BE.pdf",
+      "quote": "Berlin 824 521 425 691 398 830",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "population-registered-2026-06",
+      "label": "Berlin'de ana konutu kayıtlı kişi sayısı (Einwohnerregisterstatistik, 30 Haziran 2026)",
+      "value": "3.917.196 kişi",
+      "amount": 3917196,
+      "unit": "persons",
+      "validFrom": "30 Haziran 2026 (melderechtlich registrierte Einwohner am Ort der Hauptwohnung; nüfus kaydı, sayım temelli güncellemeden farklı bir ölçüm)",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht A I 5 - hj 1 / 26: Einwohnerregisterstatistik Berlin 30. Juni 2026",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/e6710fc4098ecab8/7087df199efb/SB_A01-05-00_2026h01_BE.pdf",
+      "quote": "30.06.2026 3 917 196 1 943 032 1 974 164",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "foreign-registered-2026-06",
+      "label": "Berlin nüfus kaydında yabancı uyruklular (Einwohnerregisterstatistik, 30 Haziran 2026)",
+      "value": "972.941 kişi",
+      "amount": 972941,
+      "unit": "persons",
+      "validFrom": "30 Haziran 2026 (nüfus kaydı)",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht A I 5 - hj 1 / 26: Einwohnerregisterstatistik Berlin 30. Juni 2026",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/e6710fc4098ecab8/7087df199efb/SB_A01-05-00_2026h01_BE.pdf",
+      "quote": "30.06.2026 3 917 196 1 943 032 1 974 164 2 944 255 1 439 136 1 505 119 972 941",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-ws-2025-26",
+      "label": "Berlin'deki yükseköğretim kurumlarında öğrenci sayısı (kış dönemi 2025/26)",
+      "value": "202.558 öğrenci",
+      "amount": 202558,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi (kesinleşmiş veri)",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht B III 1 - j / 25: Studierende an Hochschulen im Land Berlin, Wintersemester 2025/26",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/1fef16ac50b5e0ef/f3734ac5997c/SB_B03-01-00_2025j01_BE.pdf",
+      "quote": "Studierende insgesamt i 202 558 123 989 6 138 71 251 1 180",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "foreign-students-ws-2025-26",
+      "label": "Berlin'deki yükseköğretim kurumlarında yabancı uyruklu öğrenci sayısı (kış dönemi 2025/26)",
+      "value": "52.484 öğrenci",
+      "amount": 52484,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht B III 1 - j / 25: Studierende an Hochschulen im Land Berlin, Wintersemester 2025/26",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/1fef16ac50b5e0ef/f3734ac5997c/SB_B03-01-00_2025j01_BE.pdf",
+      "quote": "Ausländische Studierende i 52 484 30 585 2 179 19 704 16",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-fu",
+      "label": "Freie Universität Berlin öğrenci sayısı (kış dönemi 2025/26)",
+      "value": "38.748 öğrenci",
+      "amount": 38748,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht B III 1 - j / 25, tablo 9",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/1fef16ac50b5e0ef/f3734ac5997c/SB_B03-01-00_2025j01_BE.pdf",
+      "quote": "3 Freie Universität i 38 748 1 466 1 290 16 970",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-hu",
+      "label": "Humboldt-Universität zu Berlin öğrenci sayısı (kış dönemi 2025/26)",
+      "value": "35.526 öğrenci",
+      "amount": 35526,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht B III 1 - j / 25, tablo 9",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/1fef16ac50b5e0ef/f3734ac5997c/SB_B03-01-00_2025j01_BE.pdf",
+      "quote": "5 Humboldt-Universität i 35 526 1 498 1 426 14 646",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-tu",
+      "label": "Technische Universität Berlin öğrenci sayısı (kış dönemi 2025/26)",
+      "value": "34.475 öğrenci",
+      "amount": 34475,
+      "unit": "students",
+      "validFrom": "2025/26 kış dönemi",
+      "sourceName": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht B III 1 - j / 25, tablo 9",
+      "sourceUrl": "https://download.statistik-berlin-brandenburg.de/1fef16ac50b5e0ef/f3734ac5997c/SB_B03-01-00_2025j01_BE.pdf",
+      "quote": "4 Technische Universität i 34 475 1 189 1 139 14 502",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fu-semester-fee",
+      "label": "Freie Universität Berlin dönem katkı payı, toplam (yeni kayıt)",
+      "value": "376,80 euro",
+      "amount": 376.8,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi (yeni kayıt ve yeniden kayıt için aynı tutar; öğrenim harcı değil)",
+      "sourceName": "Freie Universität Berlin, Fees and dues",
+      "sourceUrl": "https://www.fu-berlin.de/en/studium/studieren/studienorganisation/gebuehren",
+      "quote": "A total of €376,80 is payable for registration for the winter semester 2026/27:",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "fu-semester-ticket",
+      "label": "Dönem katkı payının içindeki toplu taşıma bileti (Semesterticket) payı, hak sahibi öğrenciler için",
+      "value": "226,80 euro",
+      "amount": 226.8,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi",
+      "sourceName": "Freie Universität Berlin, Fees and dues",
+      "sourceUrl": "https://www.fu-berlin.de/en/studium/studieren/studienorganisation/gebuehren",
+      "quote": "contribution for the semesterticket for public transportation for eligible students: €226,80",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "density-berlin",
+      "label": "Berlin (eyalet) nüfus yoğunluğu, km² başına",
+      "value": "km² başına 4.136 kişi",
+      "amount": 4136,
+      "unit": "persons/km2",
+      "validFrom": "31 Aralık 2024 itibarıyla (Destatis eyalet tablosu, Zensus 2022 temelli)",
+      "sourceName": "Statistisches Bundesamt (Destatis), Bundesländer mit Hauptstädten nach Fläche, Bevölkerung und Bevölkerungsdichte (Gebietsstand 31.12.2024, Zensus-2022-Grundlage)",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/02-bundeslaender.html",
+      "quote": "11 Berlin | 891.12 | 3685265 | 1810259 | 1875006 | 4136",
+      "checked": "2026-11-12"
+    }
+  ]
+}

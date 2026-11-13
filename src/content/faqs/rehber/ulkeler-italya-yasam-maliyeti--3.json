@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da yıllık üniversite maliyeti hangi kalemlerden oluşur?",
+  "a": "Harç, kira, yemek, ulaşım, sağlık sistemi katkısı, oturum izni masrafı ve ilk yıl vize giderleri. Kalemlerin çoğu tabloda resmî kaynağıyla yer alıyor; tüm yılı birlikte görmek için bütçe hesaplama aracını kullanabilirsin.",
+  "scope": [
+    "/ulkeler/italya/yasam-maliyeti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

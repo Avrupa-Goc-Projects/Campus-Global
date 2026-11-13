@@ -1,0 +1,119 @@
+{
+  "topic": "master-sure-ve-kredi",
+  "title": "Master (ikinci kademe) süre ve kredi aralıkları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "bologna-second-cycle",
+      "label": "Bologna (EHEA) ikinci kademe, master: tipik kredi aralığı",
+      "value": "90 ile 120 AKTS",
+      "unit": "ECTS credits",
+      "sourceName": "EHEA, Qualification Frameworks (QF-EHEA)",
+      "sourceUrl": "https://ehea.info/page-qualification-frameworks",
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits at the level of the second cycle)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bologna-second-cycle-floor",
+      "label": "Bologna (EHEA) ikinci kademe: ikinci kademe düzeyinde tamamlanması gereken en az kredi",
+      "value": "en az 60 AKTS",
+      "amount": 60,
+      "unit": "ECTS credits",
+      "sourceName": "EHEA, Qualification Frameworks (QF-EHEA)",
+      "sourceUrl": "https://ehea.info/page-qualification-frameworks",
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits at the level of the second cycle)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ehea-common-length",
+      "label": "Avrupa’da en yaygın süre: bachelor ve master",
+      "value": "üç yıllık bachelor ve iki yıllık master",
+      "sourceName": "EHEA, Qualification Frameworks (QF-EHEA)",
+      "sourceUrl": "https://ehea.info/page-qualification-frameworks",
+      "quote": "with Bachelor programmes of three years and Masters programmes of two years, which is the most common length of delivery across Europe",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tr-master",
+      "label": "Türkiye (TYYÇ): yüksek lisans süresi ve kredisi",
+      "value": "1,5 ile 2 yıl, 90 ile 120 AKTS",
+      "unit": "years, ECTS credits",
+      "sourceName": "YÖK Uluslararası İlişkiler Daire Başkanlığı, NQF-HETR (Türkiye Yükseköğretim Yeterlilikler Çerçevesi)",
+      "sourceUrl": "https://uluslararasi.yok.gov.tr/en/page/517",
+      "quote": "7.LEVEL ( MASTER'S) 1,5 - 2 90 - 120",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "de-master-semesters",
+      "label": "Almanya (KMK model yönetmeliği): master için tam zamanlı standart süre",
+      "value": "iki, üç ya da dört yarıyıl",
+      "unit": "semesters",
+      "validFrom": "KMK’nin 21.11.2024 tarihli kararından itibaren",
+      "sourceName": "KMK, Musterrechtsverordnung gemäß Artikel 4 Absätze 1 – 4 Studienakkreditierungsstaatsvertrag (Beschluss vom 21.11.2024), § 3 Absatz 2",
+      "sourceUrl": "https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2024/2024_11_21-Musterrechtsverordnung.pdf",
+      "quote": "Die Regelstudienzeiten für ein Vollzeitstudium betragen sechs, sieben oder acht Semester bei den Bachelorstudiengängen und vier, drei oder zwei Semester bei den Masterstudiengängen.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tum-msc-informatics",
+      "label": "TU Münih, Informatics M.Sc.: standart süre ve kredi",
+      "value": "4 yarıyıl ve 120 AKTS",
+      "unit": "semesters, ECTS credits",
+      "sourceName": "TUM, Informatics - Master of Science (M.Sc.)",
+      "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+      "quote": "Standard Duration of Studies 4 semesters (fulltime) Credits 120 ECTS",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "it-laurea-magistrale",
+      "label": "İtalya, Laurea Magistrale (ikinci kademe ana derecesi): süre ve kredi",
+      "value": "2 yıl ve 120 AKTS",
+      "unit": "years, ECTS credits",
+      "sourceName": "CIMEA, Qualifications of the university system",
+      "sourceUrl": "https://www.cimea.it/EN/pagina-qualifiche-del-sistema-universitario",
+      "quote": "Laurea Magistrale Classification : Bologna process second cycle qualification/EQF level 7 Access : by a Laurea, or a comparable foreign degree Workload : 120 ECTS Duration : 2 years",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "it-master-universitario",
+      "label": "İtalya, Master universitario di primo livello: en düşük süre ve kredi",
+      "value": "en az 1 yıl ve en az 60 AKTS",
+      "unit": "years, ECTS credits",
+      "sourceName": "CIMEA, Qualifications of the university system",
+      "sourceUrl": "https://www.cimea.it/EN/pagina-qualifiche-del-sistema-universitario",
+      "quote": "Master universitario di primo livello Classification : Bologna process second cycle qualification/EQF level 7 Access : by a Laurea, or a comparable foreign degree Workload : minimum 60 ECTS Duration : minimum 1 year",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "edinburgh-msc-psychology-of-language",
+      "label": "Edinburgh Üniversitesi, Psychology of Language MSc: tam zamanlı süre",
+      "value": "1 yıl (tam zamanlı)",
+      "unit": "years",
+      "validFrom": "Eylül 2027 girişi için",
+      "sourceName": "University of Edinburgh, Psychology of Language MSc (Postgraduate taught programmes)",
+      "sourceUrl": "https://www.ed.ac.uk/studying/postgraduate/degrees/index.php?r=site/view&edition=2026&id=1056",
+      "quote": "Full-time MSc | 1 year | Start date: September 2027",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "us-master",
+      "label": "ABD (NCES): master için lisanstan sonra gereken tam zamanlı çalışma",
+      "value": "1 ya da 2 yıl",
+      "unit": "years",
+      "sourceName": "NCES, Condition of Education Glossary (Master’s degree)",
+      "sourceUrl": "https://nces.ed.gov/programs/coe/glossary/",
+      "quote": "A degree awarded for successful completion of a program generally requiring 1 or 2 years of full-time college-level study beyond the bachelor’s degree.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "uk-integrated-master",
+      "label": "Birleşik Krallık: entegre master (lisans ve master tek programda) süresi",
+      "value": "dört yıllık (İskoçya’da beş yıllık)",
+      "unit": "years",
+      "sourceName": "QAA, Characteristics Statement: Master’s Degree (February 2020), bölüm 2.2",
+      "sourceUrl": "https://www.qaa.ac.uk/docs/qaa/quality-code/master's-degree-characteristics-statement.pdf",
+      "quote": "a student usually graduates with a master's degree after a continuous four-year (or five-year in Scotland) course of study",
+      "checked": "2026-11-11"
+    }
+  ]
+}

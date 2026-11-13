@@ -1,0 +1,10 @@
+{
+  "q": "Stuttgart Üniversitesi’ne başvuru uni-assist ile mi yapılıyor?",
+  "a": "Hayır. Tüm aday grupları üniversitenin kendi sistemi C@MPUS üzerinden çevrimiçi başvuruyor ve başvuru ücreti alınmıyor.",
+  "scope": [
+    "/universite/almanya/stuttgart-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

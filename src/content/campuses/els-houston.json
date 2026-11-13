@@ -1,0 +1,22 @@
+{
+  "id": "els-houston",
+  "school": "els",
+  "country": "amerika",
+  "city": "houston",
+  "cityName": "Houston",
+  "address": "2990 Richmond Avenue, Suite 600, Houston, Texas 77098, ABD",
+  "pricesUrl": "https://www.els.edu/how-to-apply/tuition-fees",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "USD",
+  "notes": [
+    "ELS bu fiyat listesinin ABD’deki tüm ELS kampüsleri için geçerli olduğunu yazıyor (\"Fees apply to all ELS Campus locations\"); Houston’a özel ayrı bir liste yok. Okulun güncel merkez listesinde New York yer almadığı için bu sayfa Houston merkezi için hazırlandı.",
+    "Fiyatlar kişi başı ve haftalıktır, ABD doları cinsindendir; bir ders 50 dakikadır. Okul 2027 ders ve genel ücretlerinin 1 Ocak 2027’den sonra alınan başvurular için, her başlangıç tarihinde geçerli olduğunu yazıyor.",
+    "Kayıt ücreti dışında okul haftalık sabit ücretler de listeliyor: materyal ve teknoloji ücreti $27,50, öğrenci sağlık sigortası $50, tesis ücreti $20 (toplam $97,50 hafta başına). Bu tutarlar tablodaki ders ücretine dahil değil; hesaplayıcı her birini hafta sayısıyla çarpıp toplama ekler.",
+    "American Explorer programı en fazla 12 hafta sürüyor. Okul 2027 listesinde bu program için 1-12 hafta tek tutar ($420) veriyor; aynı kutuda “12 Weeks” ve “13 - 25 Weeks” satırlarına “N/A” yazıyor.",
+    "Super Intensive English (bire bir) ve English for Executives programları tabloya alınmadı; okul bunları haftalık sabit tutarla ($1.500 ile $3.000 arası ve $1.710) listeliyor.",
+    "Houston konaklama tutarları fiyat sayfasındaki 2027 bloğundandır. Okulun Houston sayfasında öğrenci rezidansı haftalık $315 olarak görünüyor, fiyat listesinde $325; kesin tutarı teklif aşamasında okuldan teyit ettir.",
+    "Okul aynı fiyat sayfasında 2026 listesini de gösteriyor (hafta aralıkları 1-11, 12-23 ve 24+); bu tablo yalnızca 2027 listesini içeriyor."
+  ],
+  "validityNote": "31 Aralık 2026’ya kadar yapılan başvurularda, kurs hangi tarihte başlarsa başlasın okulun 2026 ders ve genel ücretleri uygulanıyor. Bu tablodaki 2027 ücretleri 1 Ocak 2027’den sonra alınan yeni başvurular için geçerli; okul bunlara bir bitiş tarihi vermiyor."
+}

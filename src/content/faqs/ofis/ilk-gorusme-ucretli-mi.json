@@ -1,0 +1,16 @@
+{
+  "q": "İlk görüşme ücretli mi?",
+  "a": "Hayır. İlk görüşme ücretsizdir; ofiste de online da aynı şekilde yapılır.",
+  "scope": [
+    "/ofisler/",
+    "/ofisler/istanbul/",
+    "/ofisler/ankara/",
+    "/ofisler/izmir/",
+    "/ofisler/bursa/",
+    "/ofisler/antalya/",
+    "/ofisler/adana/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

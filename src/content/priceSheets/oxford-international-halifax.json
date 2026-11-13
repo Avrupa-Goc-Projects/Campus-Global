@@ -1,0 +1,119 @@
+{
+  "campus": "oxford-international-halifax",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Oxford International English Schools, Global Adult English Gross Price List 2027, Halifax sayfası (sayfa 10-11): English Language Courses, Accommodation, Ancillary Fees",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti (Enrolment Fee, rezervasyon başına)",
+      "amount": 185
+    }
+  ],
+  "weeklyFees": [
+    {
+      "label": "Tıbbi sigorta (okulun listesi tüm öğrenciler için zorunlu yazıyor; kendi sigortanla muafiyet olup olmadığını okula sor)",
+      "amount": 22.75
+    }
+  ],
+  "notIncluded": [
+    "Ders materyali ücreti (iade edilmez): 1-6 hafta için toplam 70 CAD, 7 hafta ve üzeri için haftada 10 CAD (kurs başına en az 70, en fazla 400 CAD)",
+    "Konaklama yerleştirme ücreti (konaklama alırsan, iade edilmez): 280 CAD",
+    "Yüksek sezon aile yanı ek ücreti (1 Haziran - 31 Ağustos): haftada 45 CAD"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, tam pansiyon (okula 45-60 dk)",
+      "perWeek": 325
+    },
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, yarım pansiyon (okula 45-60 dk)",
+      "perWeek": 300
+    },
+    {
+      "type": "Roomstay (19+), tek kişilik oda, ortak olanaklar (okula 45-60 dk)",
+      "perWeek": 290
+    }
+  ],
+  "courses": [
+    {
+      "course": "Morning 20 (haftada 20 ders, 08:45-12:00)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 360
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 340
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 330
+        }
+      ]
+    },
+    {
+      "course": "Semi-Intensive 26 (haftada 26 ders: 20 sabah dersi ve 6 öğleden sonra seçmeli ders, 12:45-15:10)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 430
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 400
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 390
+        }
+      ]
+    },
+    {
+      "course": "Intensive 30 (haftada 30 ders: 20 sabah dersi ve 10 öğleden sonra seçmeli ders, 12:45-15:10)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 450
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 440
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 425
+        }
+      ]
+    },
+    {
+      "course": "Super-Intensive 40 (haftada 40 ders: 20 sabah dersi ve 20 öğleden sonra seçmeli ders, 12:45-15:55)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 510
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 490
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 485
+        }
+      ]
+    }
+  ]
+}

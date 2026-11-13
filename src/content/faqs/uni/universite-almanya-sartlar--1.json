@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da üniversite okumak için Almanca şart mı?",
+  "a": "Almanca programların çoğunda şart. DAAD, programların çoğunda en az B2 düzeyinde Almanca ister ve belgenin başvuru sırasında sunulmasını bekler. İngilizce yürütülen programlarda ise üniversitenin kabul ettiği İngilizce belgesi istenir; hangi belgenin geçerli olduğu programa göre değişir.",
+  "scope": [
+    "/universite/almanya/sartlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,111 @@
+---
+// C21 facts() `dl.stats`, 4 cells (gen-c/lib.py facts(), e.g. universite/hub "Üniversite yolu kısaca").
+// A cell with `gap` has no confirmed value yet (mock `[veri: ...]`): preview shows the amber chip
+// in the number slot; production drops the cell and records the gap (decision U1). Without any
+// cell left the section is not rendered. Plain number cells ("12") count up through counters.ts.
+// When every cell links to a section of the page (uni hub, user 2026-11-05: "make it sensible"), the
+// row is the page's short map instead: tiles in page order, each one jumps to its section, no count-up.
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { isProd, need } from '@/lib/placeholder';
+
+export interface FactItem {
+  value: string;
+  label: string;
+  /** Label of the missing value, e.g. "blokaj tutarı". The value is ignored while a gap is set. */
+  gap?: string;
+  /** In-page anchor of the section this fact summarises ("#ulkeler"). */
+  href?: string;
+}
+
+interface Props {
+  items: FactItem[];
+  title: string;
+  lead?: string;
+  /** Gap key prefix, e.g. "facts.universite.almanya" (cell n gets ".n"). */
+  gapKey?: string;
+  /** Heading id; the mock uses facts-title on every page. */
+  headingId?: string;
+  /** Detail pages (user 2026-11-05): preview builds offer three looks to compare (current numbers,
+   *  readable rows, a country card); production keeps the current numbers until one is picked. */
+  versions?: boolean;
+  /** Page flag (ISO alpha-2) and Turkish country name for the country card. */
+  flag?: string;
+  country?: string;
+}
+
+const { items, title, lead, gapKey = 'facts', headingId = 'facts-title', versions = false, flag, country } = Astro.props;
+const cells = items
+  .map((item, i) => ({ ...item, key: `${gapKey}.${i + 1}` }))
+  .filter((c) => {
+    if (c.gap && isProd) {
+      need(null, c.key);
+      return false;
+    }
+    return true;
+  });
+// "üniversite türü: Universität ve UAS" -> title "Üniversite türü", detail "Universität ve UAS".
+const cap = (t: string) => t.charAt(0).toLocaleUpperCase('tr') + t.slice(1);
+const split = (label: string) => {
+  const i = label.indexOf(':');
+  return i > 0 && i < 48 ? { t: cap(label.slice(0, i).trim()), d: label.slice(i + 1).trim() } : { t: cap(label), d: '' };
+};
+const parts = cells.map((c) => ({ ...c, ...split(c.label) }));
+const compare = versions && !isProd;
+---
+{cells.length > 0 && cells.every((c) => c.href) ? (
+  <section class="section" aria-labelledby={headingId} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={headingId} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      <nav class="mt-8" aria-labelledby={headingId}><ol class="stats stats-nav">{cells.map((c) => (
+        <li class="stat"><a class="stat-go" href={c.href}>
+          <span class="stat-num">{c.gap ? <Ph key={c.key} label={c.gap} /> : c.value}</span>
+          <span class="stat-label">{c.label}</span>
+          <span class="stat-more">Bölüme git<Icon name="arrow-down" /></span>
+        </a></li>
+      ))}</ol></nav>
+    </div>
+  </section>
+) : cells.length > 0 && (
+  <section class="section" aria-labelledby={headingId} data-cg="counters reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={headingId} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      <div class="mt-8" data-cg={compare ? 'line-art' : undefined} data-art={compare ? 'alts' : undefined}>
+        <div data-alt="stats" hidden={compare}><dl class="stats">{cells.map((c) => (
+          <div class="stat"><dt class="stat-label">{c.label}</dt><dd class="stat-num">{c.gap ? <Ph key={c.key} label={c.gap} /> : c.value}</dd></div>
+        ))}</dl></div>
+        {compare && (
+          <>
+            {/* Readable rows: what it is first, then the value (same language as the offer sheet). */}
+            <div data-alt="rows">
+              <dl class="fx-rows">{parts.map((c) => (
+                <div class="fx-row"><dt><b>{c.t}</b>{c.d && <span>{c.d}</span>}</dt><dd>{c.gap ? <Ph key={c.key} label={c.gap} /> : c.value}</dd></div>
+              ))}</dl>
+            </div>
+            {/* Country card: flag and name, the four facts in a 2x2 grid. */}
+            <div data-alt="card" hidden>
+              <div class="fx-card">
+                <p class="fx-card-h">{flag ? <img src={`/flags/${flag}.svg`} alt="" width="34" height="34" loading="lazy" decoding="async" /> : <img src="/brand/logo-mark-112.png" alt="" width="34" height="34" loading="lazy" decoding="async" />}<b>{country ? `${country}, kısaca` : title}</b></p>
+                <dl class="fx-grid">{parts.map((c) => (
+                  <div class="fx-cell"><dt>{c.t}</dt><dd><b>{c.gap ? <Ph key={c.key} label={c.gap} /> : c.value}</b>{c.d && <span>{c.d}</span>}</dd></div>
+                ))}</dl>
+              </div>
+            </div>
+            <div class="la-switch" role="group" aria-label="Önizleme: kısaca bölümü" data-sample>
+              <span>Önizleme:</span>
+              <button type="button" data-show="stats" aria-pressed="false">Şu anki</button>
+              <button type="button" data-show="rows" aria-pressed="true">Satırlar</button>
+              <button type="button" data-show="card" aria-pressed="false">Kimlik kartı</button>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  </section>
+)}

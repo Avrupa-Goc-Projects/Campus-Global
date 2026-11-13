@@ -1,0 +1,78 @@
+{
+  "topic": "ingiltere-ulke-bilgileri",
+  "title": "İngiltere ve Birleşik Krallık: nüfus ve UNESCO alanları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "uk-population-2025",
+      "label": "Birleşik Krallık nüfusu (2025 ortası tahmini)",
+      "value": "yaklaşık 69,5 milyon kişi",
+      "amount": 69.5,
+      "unit": "million persons",
+      "validFrom": "Haziran 2025 ortası tahmini (ONS, 1 Ekim 2026)",
+      "sourceName": "ONS, Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "quote": "The population of the UK continued to grow in the year to mid-2025, reaching an estimated 69.5 million people.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "england-population-2025",
+      "label": "İngiltere (England) nüfusu (2025 ortası tahmini)",
+      "value": "58.834.800 kişi",
+      "amount": 58834800,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini (ONS, 29 Temmuz 2026)",
+      "sourceName": "ONS, Population estimates for England and Wales: mid-2025",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/mid2025",
+      "quote": "The population of England was 58,834,800 in mid-2025, and the population of Wales was 3,175,200.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "wales-population-2025",
+      "label": "Galler nüfusu (2025 ortası tahmini)",
+      "value": "3.175.200 kişi",
+      "amount": 3175200,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini (ONS, 29 Temmuz 2026)",
+      "sourceName": "ONS, Population estimates for England and Wales: mid-2025",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/mid2025",
+      "quote": "The population of England was 58,834,800 in mid-2025, and the population of Wales was 3,175,200.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "scotland-population-2025",
+      "label": "İskoçya nüfusu (2025 ortası tahmini)",
+      "value": "5.545.500 kişi",
+      "amount": 5545500,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based by single year of age (mid-2025)",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE480&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Scotland\",\"S92000003\",5545500",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ni-population-2025",
+      "label": "Kuzey İrlanda nüfusu (2025 ortası tahmini)",
+      "value": "1.928.446 kişi",
+      "amount": 1928446,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based by single year of age (mid-2025)",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE480&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Northern Ireland\",\"N92000002\",1928446",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "unesco-uk-sites",
+      "label": "Birleşik Krallık’ın UNESCO Dünya Mirası Listesi’ndeki alan sayısı (denizaşırı topraklar dahil)",
+      "value": "35 alan",
+      "amount": 35,
+      "unit": "properties",
+      "sourceName": "UNESCO World Heritage Convention, United Kingdom of Great Britain and Northern Ireland",
+      "sourceUrl": "https://whc.unesco.org/en/statesparties/gb",
+      "quote": "Properties inscribed on the World Heritage List 35",
+      "checked": "2026-11-11"
+    }
+  ]
+}

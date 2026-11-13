@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da üniversite giriş sınavı var mı?",
+  "a": "Tek bir ulusal giriş sınavı yoktur; kabul adımını her üniversite ve program belirler. Bazı programlar diploma notuna bakar, bazıları kendi testini veya mülakatını uygular. Tıp programlarında genellikle ek bir sınav ya da test sonucu istenir.",
+  "scope": [
+    "/universite/polonya/giris-sinavi/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

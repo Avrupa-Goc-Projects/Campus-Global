@@ -1,0 +1,10 @@
+{
+  "q": "AP sınav ücreti kime ödenir?",
+  "a": "Okul yoluyla giriyorsan okuluna ya da seni kabul eden okulun AP koordinatörüne; İstanbul’daki Prometric test merkezinde giriyorsan doğrudan Prometric’e. College Board’un sitesinden ödeme alınmıyor ve okul gözetim masrafı için tablodakinden yüksek bir tutar isteyebiliyor.",
+  "scope": [
+    "/sinavlar/ap/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

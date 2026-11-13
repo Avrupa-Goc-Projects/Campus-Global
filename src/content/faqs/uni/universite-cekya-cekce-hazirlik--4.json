@@ -1,0 +1,10 @@
+{
+  "q": "Hazırlık programını bitirince kabul garanti mi?",
+  "a": "Hayır. Hazırlık programı dil düzeyini ve hazırlığı güçlendirir, ama hedef programa kabul kararını ilgili üniversite verir. Charles Üniversitesi hazırlık programını zorunlu tutmaz ve tamamladıktan sonra herhangi bir Çek üniversitesine başvurulabileceğini söyler.",
+  "scope": [
+    "/universite/cekya/cekce-hazirlik/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

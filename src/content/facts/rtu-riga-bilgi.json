@@ -1,0 +1,112 @@
+{
+  "topic": "rtu-riga-bilgi",
+  "title": "RTU: başvuru tarihleri, İngilizce şartı, program sayısı ve sıralama",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "spring-2027-other",
+      "label": "Bahar 2027 dönemi son başvuru, “diğer ülkeler”",
+      "value": "15 Kasım 2026’ya kadar",
+      "validUntil": "2026-11-15",
+      "sourceName": "RTU, Admission/How to Apply",
+      "sourceUrl": "https://www.rtu.lv/en/studies/admission-1",
+      "quote": "15 November, 2026 Application deadline for applicants from other countries",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "spring-2027-candidate",
+      "label": "Bahar 2027 dönemi son başvuru, “AB, AEA + AB aday ülkeleri”",
+      "value": "1 Aralık 2026’ya kadar",
+      "validUntil": "2026-12-01",
+      "sourceName": "RTU, Admission/How to Apply",
+      "sourceUrl": "https://www.rtu.lv/en/studies/admission-1",
+      "quote": "1 December, 2026 Application deadline for applicants from the EU, EEA + EU candidate countries",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "autumn-2026-other",
+      "label": "Güz 2026 dönemi son başvuru, “diğer ülkeler” (geçen dönem)",
+      "value": "15 Temmuz 2026’ya kadar",
+      "sourceName": "RTU, Admission/How to Apply",
+      "sourceUrl": "https://www.rtu.lv/en/studies/admission-1",
+      "quote": "15 July, 2026 Application deadline for applicants from other countries",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "autumn-2026-candidate",
+      "label": "Güz 2026 dönemi son başvuru, “AB, AEA + AB aday ülkeleri” (geçen dönem)",
+      "value": "1 Ağustos 2026’ya kadar",
+      "sourceName": "RTU, Admission/How to Apply",
+      "sourceUrl": "https://www.rtu.lv/en/studies/admission-1",
+      "quote": "1 August, 2026 Application deadline for applicants from the EU, EEA + EU candidate countries",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-ielts",
+      "label": "Önceki eğitimi İngilizce olmayanlar için kabul edilen IELTS (en düşük)",
+      "value": "IELTS 5,5",
+      "amount": 5.5,
+      "sourceName": "RTU başvuru portalı, English language certificates accepted at RTU",
+      "sourceUrl": "https://apply.rtu.lv/news/new/10-english-language-certificates-accepted-rtu",
+      "quote": "IELTS (5.5 or above)",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-toefl",
+      "label": "Önceki eğitimi İngilizce olmayanlar için kabul edilen TOEFL iBT (en düşük)",
+      "value": "TOEFL iBT 72",
+      "amount": 72,
+      "sourceName": "RTU başvuru portalı, English language certificates accepted at RTU",
+      "sourceUrl": "https://apply.rtu.lv/news/new/10-english-language-certificates-accepted-rtu",
+      "quote": "TOEFL iBT (72 or above)*",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "english-programmes",
+      "label": "RTU’nun İngilizce yürüttüğünü yazdığı program sayısı",
+      "value": "30’dan fazla program",
+      "amount": 30,
+      "sourceName": "RTU, Tuition fees",
+      "sourceUrl": "https://www.rtu.lv/en/studies/tuition-fees",
+      "quote": "RTU offers over 30 study programmes in English at three different campuses across the country",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "nationalities",
+      "label": "RTU kataloğunda kampüsteki uyruk sayısı",
+      "value": "106 uyruk",
+      "amount": 106,
+      "sourceName": "RTU, Study Programme Catalogue 2027 (PDF)",
+      "sourceUrl": "https://www.rtu.lv/writable/editor_files/files/study_programme_catalogue_2027_(full)_v3.pdf",
+      "quote": "106 nationalities on campus",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "foundation-length",
+      "label": "RTU kataloğunda dereceden önce yoğun matematik ya da İngilizce hazırlık süresi",
+      "value": "16 ya da 32 hafta",
+      "sourceName": "RTU, Study Programme Catalogue 2027 (PDF)",
+      "sourceUrl": "https://www.rtu.lv/writable/editor_files/files/study_programme_catalogue_2027_(full)_v3.pdf",
+      "quote": "16 or 32 week intensive math or English studies before you begin your degree",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "801-1000. sıra aralığında",
+      "sourceName": "Times Higher Education, RTU profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/riga-technical-university",
+      "quote": "801–1000th in World University Rankings 2027",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "qs-2027",
+      "label": "QS Dünya Üniversiteleri Sıralaması 2027",
+      "value": "751-760. sıra aralığında",
+      "sourceName": "QS TopUniversities, RTU profili",
+      "sourceUrl": "https://www.topuniversities.com/universities/riga-technical-university",
+      "quote": "It is ranked #751-760 in QS World University Rankings 2027.",
+      "checked": "2026-11-11"
+    }
+  ]
+}

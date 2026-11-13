@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da üniversite okumak için YKS gerekli mi?",
+  "a": "Genel lise mezunları için doğrudan lisans yolu, Alman Büyükelçiliği’nin bilgi notuna göre YKS’de bir programa yerleşmeyi belgelemeye bağlıdır. YKS’ye girmeyen ya da yerleşemeyen adaylar için genellikle Studienkolleg gündeme gelir. Kesin durum hedef üniversiteden teyit edilmelidir.",
+  "scope": [
+    "/universite/almanya/yks-sarti/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

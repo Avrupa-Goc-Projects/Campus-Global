@@ -1,0 +1,10 @@
+{
+  "q": "Homestay yaş sınırı?",
+  "a": "Homestay yaş sınırı okul ve aile yerleştirme politikasına göre değişir. Küçük öğrencilerde ev kuralları, yemek, ulaşım, refakat ve acil iletişim protokolü ayrıca sorulmalıdır.",
+  "scope": [
+    "/yaz-okulu/kanada/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

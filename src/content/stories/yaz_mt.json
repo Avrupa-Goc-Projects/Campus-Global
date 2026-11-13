@@ -1,0 +1,44 @@
+{
+  "key": "yaz_mt",
+  "sub": "Malta, yaz okulu",
+  "place": "Malta",
+  "flag": "mt",
+  "railLabel": "Malta",
+  "railSub": "Yaz okulu",
+  "homeOrder": null,
+  "formProgram": "yaz",
+  "formCountry": "Malta",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-mt2.jpg",
+      "alt": "Örnek görsel: Deniz kenarındaki masalarda oturan insanlar, karşıda Valletta",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-su2.jpg",
+      "alt": "Örnek görsel: Sınıfta kitaplarını taşıyan gülümseyen bir öğrenci",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: okul, konaklama ve günlük program]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-su3.jpg",
+      "alt": "Örnek görsel: Kamp ateşi başında gitar çalıp gülen gençler",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

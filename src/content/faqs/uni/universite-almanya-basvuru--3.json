@@ -1,0 +1,10 @@
+{
+  "q": "Aynı anda birden fazla Alman üniversitesine başvurabilir miyim?",
+  "a": "Evet, yöntem buna izin verir. uni-assist’te ilk seçilen program için 75 euro, her ek program için 30 euro değerlendirme ücreti alınır. Her üniversitenin kendi kuralı ve son tarihi olduğu için bu bilgiyi program başına ayrı takip etmek gerekir.",
+  "scope": [
+    "/universite/almanya/basvuru/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

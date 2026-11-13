@@ -1,0 +1,10 @@
+{
+  "q": "Kanada’nın başkenti neresi?",
+  "a": "Kanada’nın başkenti Ottawa. Toronto ise ülkenin değil, Ontario eyaletinin başkenti.",
+  "scope": [
+    "/rehber/sehirler/ottawa/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

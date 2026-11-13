@@ -1,0 +1,10 @@
+{
+  "q": "Japonya’da asgari ücret kaç yen?",
+  "a": "Tek bir ulusal tutar yok; saatlik ve bölgeye göre değişiyor. MHLW’nin 2026 mali yılı listesinde (tablo kurulların önerdiği tutarları gösteriyor) bölgesel tutarların ulusal ağırlıklı ortalaması saatlik 1.177 yen, Tokyo’da 1.280 yen, listedeki en düşük tutar ise Miyazaki’de 1.085 yen.",
+  "scope": [
+    "/ulkeler/japonya/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

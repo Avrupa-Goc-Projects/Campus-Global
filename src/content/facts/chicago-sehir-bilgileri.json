@@ -1,0 +1,31 @@
+{
+  "topic": "chicago-sehir-bilgileri",
+  "title": "Chicago şehir bilgileri: CTA toplu taşıma ücretleri",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "cta-l-fare",
+      "label": "CTA “L” tren tek biniş ücreti (tam ücret, Ventra hesabı veya temassız ödeme)",
+      "value": "2,50 dolar",
+      "amount": 2.5,
+      "unit": "USD/ride",
+      "validFrom": "Tablo 20 Şubat 2023 tarihli olarak yayımlanmış; O’Hare istasyonu hariç (tablodaki dipnot)",
+      "sourceName": "Chicago Transit Authority (CTA), Fare chart (regular fares; sayfada “effective February 20, 2023” yazıyor)",
+      "sourceUrl": "https://www.transitchicago.com/fares/",
+      "quote": "'L' train fare $2.50 *",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cta-bus-fare",
+      "label": "CTA otobüs tek biniş ücreti (tam ücret, Ventra hesabı veya temassız ödeme)",
+      "value": "2,25 dolar",
+      "amount": 2.25,
+      "unit": "USD/ride",
+      "validFrom": "Tablo 20 Şubat 2023 tarihli olarak yayımlanmış",
+      "sourceName": "Chicago Transit Authority (CTA), Fare chart (regular fares; sayfada “effective February 20, 2023” yazıyor)",
+      "sourceUrl": "https://www.transitchicago.com/fares/",
+      "quote": "Bus fare 2.25 1.10 .75",
+      "checked": "2026-11-12"
+    }
+  ]
+}

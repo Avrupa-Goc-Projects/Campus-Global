@@ -1,0 +1,10 @@
+{
+  "q": "Hangi ofise gitmeliyim?",
+  "a": "Sana en yakın ofise gelebilirsin. İstanbul, Ankara, İzmir, Bursa, Antalya ve Adana’da ofisimiz var; randevu ve yol tarifi için önce bizi ara, istersen görüşmeyi online da yaparız.",
+  "scope": [
+    "/iletisim/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Türk lise diploması Almanya’da denk sayılır mı?",
+  "a": "Bunu DAAD’ın bağlayıcı olmayan kabul veritabanından ön kontrol edebilirsin; veritabanı Kültür Bakanları Konferansı’nın anabin verisine dayanıyor ve yalnızca lisans içindir. Diploma yeterli sayılmazsa genellikle Studienkolleg ve Feststellungsprüfung gerekir. Kesin değerlendirmeyi üniversite yapar.",
+  "scope": [
+    "/universite/almanya/lise-mezunu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

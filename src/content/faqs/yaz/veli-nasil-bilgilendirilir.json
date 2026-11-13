@@ -1,0 +1,10 @@
+{
+  "q": "Veli nasıl bilgilendirilir?",
+  "a": "Veli bilgilendirmesi günlük kısa özet, grup mesajı veya belirli saatlerde paylaşılan duyuru ritmiyle yapılabilir. Önemli olan tek kanaldan, düzenli ve panik yaratmadan iletişim kurulmasıdır.",
+  "scope": [
+    "/yaz-okulu/veli-rehberi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

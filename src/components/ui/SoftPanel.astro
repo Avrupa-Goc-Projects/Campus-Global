@@ -1,0 +1,13 @@
+---
+// Shorthand for <Section soft>: `section.soft-panel` with aria-labelledby.
+import type { HTMLAttributes } from 'astro/types';
+import Section from './Section.astro';
+
+interface Props extends HTMLAttributes<'section'> {
+  id?: string;
+  labelledby: string;
+  class?: string;
+}
+const props = Astro.props;
+---
+<Section {...props} soft><slot /></Section>

@@ -1,0 +1,10 @@
+{
+  "q": "Sertifika programına giden herkes aynı sonucu alır mı?",
+  "a": "Hayır. Sonuç; öğrencinin başlangıç dil seviyesi, program alanı, şehir seçimi, önceki deneyimi, bütçesi, sosyal uyumu ve aktif çabasına göre değişir. Bu nedenle deneyimler ilham verir ama birebir garanti oluşturmaz.",
+  "scope": [
+    "/sertifika/topluluk-sertifika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Minimum yaş?",
+  "a": "Minimum yaş kampa, konaklama türüne ve refakat sistemine göre değişir. Yanlış yaş bandına yazılmamak için öğrencinin doğum tarihi, bağımsız hareket seviyesi ve veli beklentisi birlikte kontrol edilmelidir.",
+  "scope": [
+    "/yaz-okulu/fransa/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

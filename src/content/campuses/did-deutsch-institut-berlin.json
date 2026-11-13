@@ -1,0 +1,22 @@
+{
+  "id": "did-deutsch-institut-berlin",
+  "school": "did-deutsch-institut",
+  "country": "almanya",
+  "city": "berlin",
+  "cityName": "Berlin",
+  "address": "Novalisstr. 12, 10115 Berlin, Almanya",
+  "pricesUrl": "https://www.did.de/fileadmin/downloads/pdf/pricelists/2027/did_deutsch-institut_Prices_2027_Adults_EN.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve euro cinsindendir; bir ders 45 dakikadır. Okul ders ücretini toplam olarak yazıyor: Standard kursta 1, 2, 3 ve 4 hafta için 200, 400, 600 ve 800 EUR; 5 ile 8. haftalar için haftada 200 EUR ek; 9. haftadan sonrası için haftada 100 EUR ek (Intensive: 250 EUR ve 150 EUR, Premium: 300 EUR ve 200 EUR). Okulun kendi örneği: 12 haftalık Standard kurs = 8 x 200 + 4 x 100 = 2.000 EUR.",
+    "Tablonun ilk sütunu 1-8 hafta için haftalık tutardır (okulun toplamları hafta sayısına tam bölünüyor). “9. haftadan itibaren her ek hafta” sütunu yalnızca dokuzuncu haftadan sonraki her hafta için ilk sekiz haftanın toplamına eklenir; hesaplayıcı okulun bu kuralıyla hesaplar. Örnek: Standard, 12 hafta = 8 x 200 + 4 x 100 = 2.000 EUR (haftalık ortalama yaklaşık 166,67 EUR); 52 hafta = 6.000 EUR. Okul 9. haftadan sonrası için üst sınır yazmıyor; hesaplayıcı 52 haftaya kadar hesaplar, daha uzun kalışı bize sor.",
+    "Kayıt ücreti iade edilmez ve 50 EUR’dur; hesaplayıcının toplamına eklenir. Okul ders materyalini fiyata dahil saymıyor (yaklaşık ayda 30 EUR, düzeye göre). Yüksek sezonda (5 Temmuz - 13 Ağustos 2027) 9 haftadan kısa rezervasyonlarda ders ücretine haftada 35 EUR eklenir. İkisi de toplamda yok.",
+    "Konaklama fiyatları kişi başı, pazardan cumartesiye haftalıktır. Berlin’de yıldızla (*) işaretli her konaklama fiyatına belediye turizm katkısı olarak yüzde 7,5 eklenir; kalış 25 haftadan uzunsa uygulanmaz (öğrenci yurdu sayfasında 26 hafta yazıyor). Tutarlar bu ek olmadan girildi. Aile yanı ve özel odada yaz (4 Temmuz - 14 Ağustos 2027) için haftada 35 EUR, kış (19 Aralık 2027 - 1 Ocak 2028) için 100 EUR ek ücret yazıyor; öğrenci yurdunda yaz ek ücreti haftada 35 EUR.",
+    "Çift kişilik odalar (okulda “Come2gether”) birlikte seyahat eden iki kişi içindir. Öğrenci yurdu 18 yaş ve üzeri içindir; yurt için tek seferlik 150 EUR hizmet bedeli ve rezervasyonda ödenen, hasar yoksa iade edilen 300 EUR depozito ayrıca alınır, ikisi de toplamda yok.",
+    "Okulun listesinde şu ek kalemler de var ve toplamda yok: etkinlik programı (yaklaşık haftada 25 EUR), sorumluluk, kaza ve sağlık sigortası (haftada 12 EUR), havalimanı transferi (BER, tek yön 150 EUR) ve ana tren istasyonu transferi (tek yön 125 EUR).",
+    "Birebir ders (45 dakikalık ders 65 EUR, yalnızca grup dersiyle birlikte), iş Almancası, telc ve Goethe sınav hazırlığı, TestDaF hazırlığı, öğretmen eğitimi, staj ve üniversite yerleştirme paketleri bu tabloya alınmadı.",
+    "Okul aynı adreste 2026 listesini de yayımlıyor: ders ücretleri 2027 listesiyle aynı; ders materyali yaklaşık ayda 25 EUR, gençlik oteli tek kişilik oda 350 EUR ve çift kişilik oda 255 EUR yazıyor. 2026 içinde başlayacaksan güncel tutarı bize sor."
+  ]
+}

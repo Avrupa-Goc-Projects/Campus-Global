@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da NC nedir?",
+  "a": "NC (Numerus Clausus), başvuran sayısı kontenjandan fazla olduğunda kabulün sınırlanmasıdır. Tıp gibi bazı programlar ülke çapında, bazıları yalnızca belirli üniversitelerde kontenjanlıdır. NC’siz (NC frei) bir program kabul sınırlaması içermez ama diploma, dil ve başvuru koşulları yine aranır.",
+  "scope": [
+    "/universite/almanya/nc-puani/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

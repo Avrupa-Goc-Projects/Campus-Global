@@ -1,0 +1,23 @@
+{
+  "id": "kings-education-new-york",
+  "school": "kings-education",
+  "country": "amerika",
+  "city": "new-york",
+  "cityName": "New York",
+  "address": "Kings New York, University of Mount Saint Vincent, 6301 Riverdale Avenue, The Bronx, NY 10471, ABD",
+  "pricesUrl": "https://www.kingseducation.com/learn-english/fees",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "USD",
+  "validityNote": "Okul fiyat sayfası 2026 ve 2027 sütunlarını yan yana yayımlıyor ve 2027 sütununun hangi başlangıç ya da rezervasyon tarihinden itibaren geçerli olduğunu yazmıyor. Tabloda 2027 sütununu kullandık (bu bizim seçimimiz). 2026 başlangıçlı bir kayıt düşünüyorsan 2026 tutarları notlarda duruyor; hangisinin geçerli olduğunu okuldan yazılı teyit et.",
+  "notes": [
+    "Tutarlar okulun fiyat sayfasındaki Kings New York tablosunun 2027 sütunundan alındı; kişi başı, haftalık ve ABD doları cinsindendir. Okul en az 2 hafta kayıt istiyor. General English haftada 20 ders (15 saat), Intensive English haftada 28 ders (21 saat); okul ABD’deki General English ve Diploma of General English kurslarına haftada 3 saatlik ek rehberli çalışma dahil olduğunu yazıyor. Diploma kursları 24-48 hafta sürüyor; tabloda “40+ hafta” satırıyla bitiyorlar.",
+    "Okulun 2026 sütunu: General English 2-11 hafta $425, 12-23 hafta $410; Vacation Course 2-12 hafta $405; Intensive English 2-11 hafta $535, 12-23 hafta $495; Diploma of General English 24-31 hafta $385, 32-39 hafta $380; Diploma of Intensive English 24-31 hafta $445, 32-39 hafta $440, 40+ hafta $435; TOEFL Preparation 2-11 hafta $535, 12-23 hafta $495, 24+ hafta $445; kayıt ücreti $175. Okulun 2026 sütununda Diploma of General English 40+ hafta satırı $435 yazıyor ve 32-39 hafta satırından yüksek; bu bir yazım hatası olabilir. Tabloda kullandığımız 2027 sütununda bu sorun yok (24-31 hafta $420, 32-39 hafta $415, 40+ hafta $410).",
+    "Kayıt ücreti $175’tir ve hesaplayıcının toplamına eklenir. Okul, Vacation Course için öğrenci vizesi gerekmediğini ve 12 haftaya kadar ziyaretçi vizesiyle okunabildiğini yazıyor; hangi vizenin sana uyduğunu okuldan ve konsolosluktan teyit et.",
+    "TOEFL Preparation New York’ta haftada 31 ders (23,25 saat, 3 saati rehberli çalışma), en az Kings Level 5 (orta) seviye istiyor ve belirli tarihlerde başlıyor (2027’de 4 Ocak, 1 Şubat, 1 Mart, 29 Mart, 3 Mayıs, 1 Haziran, 28 Haziran, 26 Temmuz, 30 Ağustos, 4 Ekim ve 1 Kasım). Vacation TOEFL tabloya alınmadı: okulun fiyat sayfası 2-12 hafta, TOEFL sayfası 2-6 hafta yazıyor. TOEFL sınav ücreti okulun listesinde “TBC”.",
+    "Konaklama tutarları haftalıktır. Aile yanında en az 4 hafta kalmak gerekiyor; 2-3 haftalık kayıtlar istek üzerine ve haftada $75 ek ücretle yapılıyor, bu yüzden 4 haftadan kısa süre için aile yanı satırı yok. Aile yanı yüksek sezonu 20 Haziran - 14 Ağustos 2027’dir (haftada $615). Aile yanı yarım pansiyonu kahvaltı ve akşam yemeği, kampüs rezidansı yarım pansiyonu kahvaltı ve öğle yemeğidir. Aile yanı Noel ek ücreti haftada $95’tir.",
+    "Kampüs rezidansı yaş sınırı 17-30’dur (17 Mayıs - 15 Ağustos arasında 16-30). Okul, öğrencilerin yaz aylarında kampüste farklı binalara taşınmasının gerekebileceğini ve rezidans odasını tutmak için tam ücret alındığını yazıyor. Rezidansta internet fiyata dahil; çamaşırhane ek ücretli.",
+    "Okulun listesindeki diğer kalemler toplamda yok: aile yanı yerleştirme ücreti $150 (tabloda ayrıca belirtildi), birebir ders 45 dakikalık seansta $100 (14 Haziran - 6 Ağustos 2027 yaz yüksek sezonunda verilmiyor), öğrenci sigortası haftada $65, kurye hizmeti $125, transferler (Newark $285, JFK $225, tek yön).",
+    "Discover New York yaz programı (haftada $1.270, çift kişilik oda konaklaması ve yarım pansiyon dahil) ile GO: Prepared üniversite hazırlık programı (dönem başına $7.788) bu sayfaya alınmadı."
+  ]
+}

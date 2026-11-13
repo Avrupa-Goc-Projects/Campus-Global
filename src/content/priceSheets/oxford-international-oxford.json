@@ -1,0 +1,106 @@
+{
+  "campus": "oxford-international-oxford",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Oxford International English Schools, Global Adult English Gross Price List 2027, Oxford sayfası (sayfa 7): English Language Courses, Accommodation, Ancillary Fees",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti (Enrolment Fee, rezervasyon başına)",
+      "amount": 80
+    }
+  ],
+  "notIncluded": [
+    "Ders materyali ücreti (iade edilmez): 1-6 hafta için toplam 60 GBP, 7 hafta ve üzeri için haftada 10 GBP",
+    "Konaklama yerleştirme ücreti (Student Castle için, iade edilmez): 70 GBP",
+    "Konaklama depozitosu (Student Castle için, çıkışta oda kontrolünden sonra iade edilir): 100 GBP",
+    "Yüksek sezon konaklama ek ücreti (Temmuz-Ağustos ve 21 Aralık - 1 Ocak): haftada 35 GBP"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, kendi yemeğini hazırlama (okula 45-60 dk)",
+      "perWeek": 245
+    },
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, kahvaltı dahil (okula 45-60 dk)",
+      "perWeek": 260
+    },
+    {
+      "type": "Aile yanı (16+), iki kişilik oda, ortak olanaklar, kahvaltı dahil (yalnızca birlikte seyahat eden iki öğrenci, okula 45-60 dk)",
+      "perWeek": 245
+    },
+    {
+      "type": "Aile yanı (16+), tek kişilik oda, ortak olanaklar, yarım pansiyon (okula 45-60 dk)",
+      "perWeek": 280
+    },
+    {
+      "type": "Aile yanı (16+), iki kişilik oda, ortak olanaklar, yarım pansiyon (yalnızca birlikte seyahat eden iki öğrenci, okula 45-60 dk)",
+      "perWeek": 265
+    },
+    {
+      "type": "Student Castle yurdu (18+), tek kişilik en suite oda (okula 18 dk yürüyüş)",
+      "perWeek": 355
+    }
+  ],
+  "courses": [
+    {
+      "course": "Morning 20 (haftada 20 ders, 09:00-12:15)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 305
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 280
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 270
+        }
+      ]
+    },
+    {
+      "course": "Intensive 30 (haftada 30 ders: 20 sabah dersi ve 10 öğleden sonra seçmeli ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 385
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 345
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 330
+        }
+      ]
+    },
+    {
+      "course": "General English + IELTS (haftada 30 ders: 20 sabah dersi ve 10 öğleden sonra IELTS dersi)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 385
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 345
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 330
+        }
+      ]
+    }
+  ]
+}

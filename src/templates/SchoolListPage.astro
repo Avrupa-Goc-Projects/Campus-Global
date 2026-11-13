@@ -1,0 +1,80 @@
+---
+// School list template (T15, plan 1): the index /dil-okullari/okullar/ (every campus, grouped by country and
+// city) and the brand pages /dil-okullari/okullar/{brand}/ (the campuses of one school; a brand page exists
+// only for a brand with two or more campuses, see tests/schools-data.test.ts). A page with `school` in its
+// frontmatter is a brand page, a page without it is the index.
+// Order: Breadcrumbs > Hero > [brand card] > Markdown body > SchoolList > calculator link > LeadForm.
+// JSON-LD: ItemList of the listed campus pages (every item is a built route, href() throws otherwise).
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import ProseBody from '@/components/blocks/ProseBody.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import SchoolList from '@/components/blocks/SchoolList.astro';
+import countries from '@/data/countries.json';
+import { resolveLink } from '@/data/nav';
+import { itemList } from '@/lib/jsonld';
+import { loadSchoolData, schoolItemsFor } from '@/lib/schools/load';
+import { campusesWhere, groupCampuses } from '@/lib/schools/model';
+import { buildPageModel, type PageEntry } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+const entry = Astro.props.entry;
+const data = entry.data;
+const where = `page ${data.path}`;
+const { schools, campuses } = await loadSchoolData();
+const school = data.school ? schools.find((s) => s.id === data.school) : undefined;
+if (data.school && !school) throw new Error(`${where}: "school: ${data.school}" is not an existing school`);
+
+const shown = campusesWhere(campuses, school ? { school: school.id } : {});
+const items = new Map((await schoolItemsFor(school ? { school: school.id } : {})).map((item) => [item.id, item]));
+const names = Object.fromEntries((countries as Array<{ id: string; nameTr: string }>).map((c) => [c.id, c.nameTr]));
+const flags = Object.fromEntries((countries as Array<{ id: string; flag?: string }>).map((c) => [c.id, c.flag]));
+// The index folds per country on phones (SchoolList `country`); a brand page stays a flat list.
+const groups = groupCampuses(shown, names).flatMap((country) =>
+  country.cities.map((city) => ({
+    title: `${country.countryName}, ${city.cityName}`,
+    items: city.campuses.map((c) => items.get(c.id)!),
+    ...(school ? {} : { country: { id: country.country, name: country.countryName, flag: flags[country.country] }, cityName: city.cityName }),
+  })),
+);
+const m = await buildPageModel(
+  entry,
+  [itemList(data.path, groups.flatMap((g) => g.items).map((item) => ({ name: `${item.name}, ${item.cityName}`, path: item.path })))],
+);
+const toolHref = resolveLink('/araclar/dil-okulu-fiyat-hesaplama/', true);
+---
+<BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" line={data.line} flag={m.flag} countryName={m.country} pill={data.pill} h1={data.h1} lead={data.lead} trust={m.trust} stories={m.stories} />
+  {school && (
+    <section class="section" aria-label={`${school.name} hakkında`}>
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="note-card">
+          <p class="text-[0.98rem] text-ink-700">{school.summary}</p>
+          {school.accreditations.length > 0 && <p class="micro mt-2">Okulun sitesinde görünen akreditasyon ve üyelikler: {school.accreditations.join(', ')}.</p>}
+          <p class="micro mt-2">Resmî site: <a class="link" href={school.site} rel="noopener">{school.name}</a></p>
+        </div>
+      </div>
+    </section>
+  )}
+  <ProseBody entry={m.entry} />
+  <SchoolList
+    title={school ? `${school.name} şubeleri ve haftalık fiyatlar` : 'Okullar ve haftalık fiyatlar'}
+    lead="Her kayıt okulun kendi fiyat listesinden alındı; okul sayfasında tablo, kaynak bağlantısı ve son kontrol tarihi var."
+    groups={groups}
+  />
+  {toolHref && (
+    <section class="section" aria-label="Fiyat hesaplama">
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <p class="micro">Süreni ve konaklamanı seçip toplamı görmek için <a class="link" href={toolHref}>dil okulu fiyat hesaplama aracını</a> kullanabilirsin.</p>
+      </div>
+    </section>
+  )}
+  <LeadForm program={data.line} country={m.country} template={data.template} />
+</BaseLayout>

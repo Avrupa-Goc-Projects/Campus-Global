@@ -1,0 +1,95 @@
+---
+// C14 "Gidenler anlatıyor" photo story cards + facts, home only (mock index.html lines 982-1045).
+// The quote and byline sit on the card's own light surface under the picture, never on it (2026-11-12:
+// video posters carry burned-in captions; round 2: light card, quote in plain ink, quiet text action).
+// Cards are the page stories that carry a `card`; `data-story` is the index in the same array the
+// page passes to BaseLayout, so a card opens the viewer at that story. The section is absent when
+// no visible story has a card (production at launch, D5).
+// Facts row: office cities are real; the student count and the Google rating are gaps (chip on
+// preview, cell omitted in production, U1). ICEF is not repeated here (user 2026-11-10): the home
+// proof panel and the top bar carry it.
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { isFlagCode } from '@/components/ui/flag-codes';
+import { site } from '@/data/site';
+import { isProd, need } from '@/lib/placeholder';
+import { PLACEHOLDER, type StoryRef } from './stories';
+
+interface Props {
+  stories: StoryRef[];
+  title?: string;
+  lead?: string;
+}
+
+const {
+  stories,
+  title = 'Gidenler anlatıyor',
+  lead = 'Kendine benzeyen birinin yaptığını görmek, en iyi ilk adım. Bir hikâyeye dokun, baştan sona izle.',
+} = Astro.props;
+
+const cards = stories.map((s, i) => ({ s, i })).filter(({ s }) => s.card !== null);
+const anySample = cards.some(({ s }) => s.isSample);
+const googleUrl = site.social.googleBusiness;
+if (!googleUrl) need(null, 'site.social.googleBusiness');
+
+const pinOrder = ['istanbul', 'ankara', 'izmir', 'bursa', 'antalya', 'adana'];
+const cities = (await getCollection('offices'))
+  .sort((a, b) => pinOrder.indexOf(a.data.slug) - pinOrder.indexOf(b.data.slug))
+  .map((o) => o.data.cityName)
+  .join(', ');
+// Production omits the two gap cells; record them for the gap report (Ph does it on preview).
+if (isProd && cards.length > 0) ['site.studentCount', 'site.googleRating', 'site.googleReviewCount'].forEach((k) => need(null, k));
+// Placeholder copy from the data renders as the amber chip and is recorded as a gap.
+const slot = (text: string, key: string) => (PLACEHOLDER.test(text) ? (need(null, key), null) : text);
+// With gap chips off (preview default), a sample card shows the sample sentence and name the player
+// shows (UX pass A6) instead of an empty quote: the card's text surface is never blank.
+const altQuote = (s: StoryRef) => s.slides[0]?.sampleText ?? null;
+---
+{cards.length > 0 && (
+  <section id="gidenler" class="section" aria-labelledby="proof-title" data-cg="counters reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-[44rem]">
+          <h2 id="proof-title" class="h2">{title}</h2>
+          <p class="lead mt-3">{lead}</p>
+        </div>
+        {googleUrl ? (
+          <p class="shrink-0 text-[0.9375rem]"><a class="link" href={googleUrl} rel="noopener">Google yorumlarını oku</a></p>
+        ) : !isProd && (
+          <p class="shrink-0 text-[0.9375rem]" data-gap-host><a class="link" href="#gidenler">Google yorumlarını oku</a> <Ph key="site.social.googleBusiness" label="Google işletme bağlantısı" /></p>
+        )}
+      </div>
+
+      {anySample && <p class="cg-block-note">Hikâye görselleri ve alıntılar örnektir.</p>}
+
+      <ul class="proof-grid mt-8">
+        {cards.map(({ s, i }) => {
+          const card = s.card as { quote: string; byline: string };
+          const quote = slot(card.quote, `story.${s.key}.quote`);
+          const byline = slot(card.byline, `story.${s.key}.byline`);
+          return (
+            <li><button type="button" class="pcard" data-story={i} aria-label={`${s.sub}: hikâyeyi izle${s.isSample ? ' (örnek görsel)' : ''}`}>
+              <span class="pcard-media">
+                <img src={s.slides[0].img} alt={s.slides[0].alt} width="720" height="1280" loading="lazy" decoding="async" />
+                <span class="pcard-top"><span class="pcard-who">{s.parent
+                  ? <span class="ico-dot" aria-hidden="true"><Icon name="users" /></span>
+                  : isFlagCode(s.flag) && <span class:list={['fi', 'fis', 'flag-sm', `fi-${s.flag}`]} aria-hidden="true"></span>}{s.sub}</span>{s.isSample && <span class="chip-sample" data-sample>örnek</span>}</span>
+              </span>
+              <span class="pcard-body">
+                <span class="pcard-quote" data-gap-host={quote || altQuote(s) ? undefined : ''}>{quote ? `“${quote}”` : (!isProd && <><span class="ph" data-gap={`story.${s.key}.quote`}>{card.quote}</span>{altQuote(s) && <span data-gap-alt>“{altQuote(s)}”</span>}</>)}</span>
+                {byline ? <span class="pcard-by">{byline}</span> : !isProd && <span class="pcard-by"><span class="ph" data-gap={`story.${s.key}.byline`}>{card.byline}</span>{s.sampleMention && <span data-gap-alt>{s.sampleMention}</span>}</span>}
+                <span class="pcard-play"><Icon name="play" />Hikâyeyi izle</span>
+              </span>
+            </button></li>
+          );
+        })}
+      </ul>
+      <dl class="stats mt-8 cg-stats-pad">
+        {!isProd && <div class="stat" data-gap-host><dt class="stat-label">öğrenci bizimle yola çıktı</dt><dd class="stat-num"><Ph key="site.studentCount" label="öğrenci sayısı" /></dd></div>}
+        {!isProd && <div class="stat" data-gap-host><dt class="stat-label">Google puanı, <Ph key="site.googleReviewCount" label="yorum sayısı" /> yorum</dt><dd class="stat-num"><Ph key="site.googleRating" label="Google puanı" /></dd></div>}
+        <div class="stat"><dt class="stat-label">{cities}</dt><dd class="stat-num">{site.officeCount} şehir</dd></div>
+      </dl>
+    </div>
+  </section>
+)}

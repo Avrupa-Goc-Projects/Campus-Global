@@ -1,0 +1,36 @@
+---
+// One-line parent shortcut on detail pages (user 2026-11-05, "Sally" pass). In Turkey the family
+// decides together and parents read these pages too, so a parent finds their own way in at once:
+// the line's parent guide where one exists, otherwise how we work with parents. Pages a gate hides
+// fall back to the general parents section; parent guides themselves do not show it.
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import { localHref, resolveLink, type LineId } from '@/data/nav';
+import { normalizePath } from '@/lib/urls';
+
+interface Props {
+  line?: LineId;
+  /** countries.json id of the page, e.g. "almanya". */
+  country?: string;
+  path: string;
+}
+
+const { line, country, path } = Astro.props;
+const guidePath =
+  (line === 'uni' || line === 'yl') && country === 'almanya' ? '/rehber/almanya-veli-rehberi/'
+  : line === 'yaz' ? '/yaz-okulu/veli-rehberi/'
+  : line === 'lise' ? '/rehber/cocugumu-yurtdisinda-okutmak/'
+  : null;
+const pages = guidePath ? await getCollection('pages') : [];
+const page = guidePath ? pages.find((e) => normalizePath(e.data.path) === guidePath) : undefined;
+const guideHref = guidePath ? resolveLink(guidePath, true) : null;
+const target = guideHref && page
+  ? { href: guideHref, label: page.data.cardTitle ?? page.data.h1 }
+  : { href: localHref('parents'), label: 'Velilerle nasıl çalışıyoruz' };
+const skip = /veli|cocugumu/.test(path) || normalizePath(path) === guidePath;
+---
+{!skip && (
+  <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+    <p class="pp"><Icon name="users" /><span>Veli misiniz? Bu yolu aile gözünden anlattık:</span> <a href={target.href} data-astro-prefetch>{target.label}</a></p>
+  </div>
+)}

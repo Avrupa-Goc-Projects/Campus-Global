@@ -1,0 +1,10 @@
+{
+  "q": "Belçika’da öğrenciler kaç saat çalışabilir?",
+  "a": "Öğrenci oturum izni olanlar dönem içinde haftada en fazla 20 saat, çalışma izni almadan çalışabiliyor; okul tatillerinde bu sınır yok. Ayrıca her öğrencinin yılda 650 saatlik indirimli sosyal güvenlik primi hakkı var, bunu aşan saatlere normal prim uygulanıyor.",
+  "scope": [
+    "/ulkeler/belcika/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

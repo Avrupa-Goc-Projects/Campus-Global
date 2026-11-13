@@ -1,0 +1,10 @@
+{
+  "q": "Başvuru portalı ve e-posta kimin kontrolünde olmalı?",
+  "a": "Başvuru hesabı, e-posta ve okul portalı mümkün olduğunca veli veya öğrenci kontrolünde olmalıdır. Danışman süreçte destek verebilir; fakat başvuru sahipliği, belge erişimi ve resmi iletişim aile tarafından takip edilebilir yapıda kalmalıdır.",
+  "scope": [
+    "/lise/danisman-secimi/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

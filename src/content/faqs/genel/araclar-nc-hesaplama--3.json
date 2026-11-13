@@ -1,0 +1,10 @@
+{
+  "q": "Alman notu neden yuvarlanmıyor?",
+  "a": "KMK kararına göre not virgülden sonra bir basamak olarak belirlenir ve yuvarlanmaz. Yani 1,96 sonucu 2,0 değil 1,9 olur. Araç hem ham sonucu hem kesilmiş sonucu gösterir.",
+  "scope": [
+    "/araclar/nc-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

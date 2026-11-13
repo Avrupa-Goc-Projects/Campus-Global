@@ -1,0 +1,10 @@
+{
+  "q": "Studielink yeterli mi?",
+  "a": "Studielink bazı başvuruların ilk adımı olabilir; çoğu durumda okul portalı, belge yükleme ve ek form süreçleri ayrıca takip edilir.",
+  "scope": [
+    "/yuksek-lisans/hollanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

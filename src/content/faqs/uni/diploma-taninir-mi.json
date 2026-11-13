@@ -1,0 +1,10 @@
+{
+  "q": "Diploma tanınır mı?",
+  "a": "Tanınma ve denklik hedef ülke, kurum ve bölüm bazında ayrıca değerlendirilmelidir.",
+  "scope": [
+    "/universite/letonya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

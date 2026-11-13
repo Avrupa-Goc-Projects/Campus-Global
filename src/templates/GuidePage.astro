@@ -1,0 +1,112 @@
+---
+// Guide template (T09), plan 9.1: Breadcrumbs > Hero(inner, no rail) > prose body (prose.css, mock
+// tokens only) > byline "Hazırlayan / Kontrol eden / Son güncelleme" > Sources > Faq > RelatedCards >
+// LeadForm. The body is the Markdown of the `pages` entry, rendered once and wrapped in
+// `.prose-cg`.
+// JSON-LD: WebPage + BreadcrumbList (BaseLayout), Article and FAQPage (this file). The Article author
+// is a consultant only when `author` is set (they wrote the text); until then the Organization is
+// referenced. A reviewer appears in the visible byline only, never in the schema (AG byline rule).
+// Reviewer gap: preview shows a chip, production omits the line and need() records the gap (U1).
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import HeroCalm from '@/components/sections/HeroCalm.astro';
+import TopicArt from '@/components/sections/TopicArt.astro';
+import VideoWall from '@/components/sections/VideoWall.astro';
+import { videoGapsFor, videosFor, videoStories } from '@/data/videoStories';
+import { inlineVideoIds } from '@/lib/remark-inline-video.mjs';
+import Faq from '@/components/blocks/Faq.astro';
+import Checklist from '@/components/blocks/Checklist.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import Ph from '@/components/ui/Ph.astro';
+import BodyAside from '@/components/blocks/BodyAside.astro';
+import { site } from '@/data/site';
+import { article, faqPage, videoObject, type ArticleAuthor } from '@/lib/jsonld';
+import { formatDate, formatIsoDate } from '@/lib/format';
+import { isProd, need } from '@/lib/placeholder';
+import { resolveSeo } from '@/lib/seo';
+import { buildPageModel, gapPrefix, tocOf, type PageEntry, type RelatedInput } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+const m = await buildPageModel(Astro.props.entry);
+const { data, sections: s, heads } = m;
+// Calm hero meta (2026-11-05): reading time from the body (200 words a minute) and the update date.
+const words = (m.entry.body ?? '').split(/\s+/).filter(Boolean).length;
+const meta = `${Math.max(1, Math.round(words / 200))} dk okuma · Güncelleme: ${formatDate(data.updatedDate)}`;
+// Student videos right under the hero (2026-11-05): explicit list, else the line's own on its hub
+// and on pages about the videos' country.
+const videos = videosFor({ ids: s.videos, line: data.line, country: data.country, isHub: data.template === 'T02', path: data.path });
+const gk = gapPrefix(data.path);
+const { Content, headings } = await render(m.entry);
+
+// People: `author` wrote the text (named in the byline and the Article), `reviewer` only checked it.
+const author = data.author ? await getEntry(data.author) : undefined;
+const reviewer = data.reviewer ? await getEntry(data.reviewer) : undefined;
+const articleAuthor: ArticleAuthor | null = author
+  ? { name: author.data.name, jobTitle: author.data.title, url: author.data.sameAs[0] ?? null }
+  : null;
+if (!reviewer) need(null, `guide.${gk}.reviewer`);
+const showReviewerGap = !reviewer && !isProd;
+
+// The template adds Article to the nodes buildPageModel() already wired (FAQPage from the visible FAQ).
+const graphPage = {
+  title: data.title,
+  description: data.description,
+  path: data.path,
+  breadcrumb: data.breadcrumb,
+  publishedAt: data.publishedDate,
+  modifiedAt: data.updatedDate,
+};
+// VideoObject for the videos placed in the text and the ones in the wall under the hero.
+const inlineIds = inlineVideoIds(m.entry.body ?? '');
+const pageVideos = [...new Set([...inlineIds, ...videos.map((v) => v.id)])]
+  .map((id) => videoStories.find((v) => v.id === id))
+  .filter((v): v is NonNullable<typeof v> => !!v);
+const seo = resolveSeo(m.entry, {
+  ogImage: data.ogImage?.src,
+  jsonld: [article(graphPage, { headline: data.h1, author: articleAuthor }), faqPage(data.path, m.faqs), ...pageVideos.map((v) => videoObject(graphPage, v))],
+});
+const sources = data.sources;
+---
+<BaseLayout seo={seo} page={m.page} stories={[]}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <HeroCalm pill={data.pill} h1={data.h1} lead={data.lead} wa meta={meta}><TopicArt slot="side" line={data.line} path={data.path} /></HeroCalm>
+  <VideoWall videos={videos} gaps={videoGapsFor(data.path)} />
+  <section class="section" aria-label="Rehber içeriği" data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8 lg:grid lg:grid-cols-[minmax(0,46rem)_280px] lg:gap-16">
+      <article class="max-w-[46rem]" id="icerik" data-guide data-cg="mfold" data-mfold-h="1300">
+        <div class="prose-cg"><Content /></div>
+        <div class="mt-10 grid gap-1.5 border-t border-dashed border-teal-200 pt-5 micro" data-byline>
+          <p><b>Hazırlayan:</b> {author ? author.data.name : site.name}</p>
+          {reviewer ? (
+            <p><b>Kontrol eden:</b> {reviewer.data.name}, {reviewer.data.title}</p>
+          ) : (
+            showReviewerGap && <p><b>Kontrol eden:</b> <Ph key={`guide.${gk}.reviewer`} label="kontrol eden danışmanın adı" /></p>
+          )}
+          <p><b>Son güncelleme:</b> <time datetime={formatIsoDate(data.updatedDate)}>{formatDate(data.updatedDate)}</time></p>
+        </div>
+        {sources.length > 0 && (
+          <div class="mt-6 micro" data-sources>
+            <p><b>Kaynaklar</b></p>
+            <ul class="mt-1.5 grid gap-1">{sources.map((src) => (
+              <li><a class="link" href={src.url} rel="noopener">{src.name}</a></li>
+            ))}</ul>
+          </div>
+        )}
+      </article>
+      <BodyAside toc={tocOf(headings)} />
+    </div>
+  </section>
+  {data.checklist.map((c) => (
+    <Checklist country={c.country} level={c.level} title={c.title} lead={c.lead} id={`belgeler-${c.country}${c.level ? `-${c.level}` : ''}`} />
+  ))}
+  <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} art={false} />
+  <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
+  <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />
+</BaseLayout>

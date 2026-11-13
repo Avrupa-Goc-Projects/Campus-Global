@@ -1,0 +1,11 @@
+{
+  "q": "Okul fiyatı dışında hangi kalemleri bütçeye eklemeliyim?",
+  "a": "Kayıt ücreti, materyal/teknoloji ücreti, sınav ve sertifika ücretleri, konaklama depozitosu, uçuş, seyahat sigortası, vize başvuru harçları ve günlük yaşam (ulaşım, yemek) kalemlerini modellemek gerekir. Şehir ve ülkeye göre yaşam maliyeti haftalık dil ders ücretinden daha yüksek olabilir.",
+  "scope": [
+    "/dil-okullari/kurslar/genel-ingilizce/",
+    "/dil-okullari/kurslar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

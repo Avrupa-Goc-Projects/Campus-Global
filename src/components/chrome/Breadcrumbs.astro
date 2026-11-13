@@ -1,0 +1,34 @@
+---
+// C06 breadcrumbs (generator lib.py crumbs(), inner pages only). Takes the same array as
+// PageSeo.breadcrumb, so the visible trail and the BreadcrumbList JSON-LD are one source:
+// first ['Ana sayfa', '/'], last item = the current page (rendered as aria-current text).
+// A middle item whose route is not built in this build renders as plain text, as the mock does
+// for crumbs without a link.
+import Icon from '@/components/ui/Icon.astro';
+import { resolveLink } from '@/data/nav';
+import { applyPageGates } from '@/lib/gates';
+
+interface Props {
+  items: ReadonlyArray<readonly [name: string, path: string]>;
+}
+
+const { items } = Astro.props;
+if (items.length < 2) throw new Error('Breadcrumbs: need at least the home item and the current page');
+if (items[0][1] !== '/') throw new Error(`Breadcrumbs: the first item must be "/", got "${items[0][1]}"`);
+await applyPageGates();
+const crumbs = items.map(([name, path], i) => ({
+  name,
+  last: i === items.length - 1,
+  href: i === items.length - 1 ? null : resolveLink(path),
+}));
+---
+<nav class="crumbs mx-auto max-w-[1200px] px-5 pt-4 md:px-8" aria-label="Sayfa yolu">
+  <ol>
+    {crumbs.map((c, i) => (
+      <li>
+        {i > 0 && <Icon name="chevron-right" />}
+        {c.last ? <span aria-current="page">{c.name}</span> : c.href ? <a href={c.href}>{c.name}</a> : <span>{c.name}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>

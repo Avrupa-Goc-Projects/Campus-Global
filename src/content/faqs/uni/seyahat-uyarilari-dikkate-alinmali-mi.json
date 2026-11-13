@@ -1,0 +1,10 @@
+{
+  "q": "Seyahat uyarıları dikkate alınmalı mı?",
+  "a": "Evet. Resmî seyahat ve güvenlik duyuruları başvuru kararının önemli parçasıdır.",
+  "scope": [
+    "/universite/rusya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

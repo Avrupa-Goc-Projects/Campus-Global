@@ -1,0 +1,10 @@
+{
+  "q": "Codice fiscale nasıl alınır?",
+  "a": "Öğrenci için üç yol var: Universitaly ön kaydı sırasında talep, Türkiye’deki İtalyan konsolosluğu ya da İtalya’ya vardıktan sonra oturum izni başvurusunda Questura. Hangi yolun geçerli olduğunu üniversitenin uluslararası öğrenci ofisine doğrulat.",
+  "scope": [
+    "/ulkeler/italya/codice-fiscale/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

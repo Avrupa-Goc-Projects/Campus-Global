@@ -1,0 +1,95 @@
+---
+// "Buradan nereye?" related pages block, `section#ilgili`. Items are route paths, or objects with an
+// own icon/title/text. resolveRelated() throws for a path that is not a known route (the build
+// fails); a known page that a production gate drops is left out. Title and text fall back to the
+// target page (cardTitle, cardText or description).
+// 2026-11-05 (user: the card grid "looked like AI"): the default is V1, an editorial numbered list
+// with the page type and reading time; the whole row is the link, no icon tile and no "Sayfaya
+// git". Preview builds also render V2 (one next read + a quiet list) and V3 (illustrated row) with
+// a small switcher so the user can compare them on any page (script: related-switch.ts). Preview opens
+// on V2 (user 2026-11-06); production ships V1 only.
+import { getCollection } from 'astro:content';
+import Icon from '@/components/ui/Icon.astro';
+import { isProd } from '@/lib/placeholder';
+import { normalizePath } from '@/lib/urls';
+import { illuSrc, topicArtFor } from '@/components/sections/topic-art';
+import { resolveRelated, type RelatedInput } from '@/templates/page-data';
+
+interface Props {
+  items: ReadonlyArray<string | RelatedInput>;
+  title?: string;
+  lead?: string;
+  /** Used in build errors, e.g. the page path. */
+  where?: string;
+}
+
+const { items, title = 'Buradan nereye?', lead, where = Astro.url.pathname } = Astro.props;
+const cards = await resolveRelated(items, `RelatedCards on ${where}`);
+
+// Page type and reading time come from the target page itself (200 words a minute; no time for
+// short or data-only pages).
+const TYPE: Record<string, string> = {
+  T02: 'Genel bakış', T03: 'Ülke rehberi', T03H: 'Ülkeler', T04: 'Ülke sayfası', T05: 'Şehir sayfası', T06: 'Fiyatlar',
+  T07: 'Ülke rehberi', T08: 'Sınav', T09: 'Rehber', T10: 'Araç', T10H: 'Araçlar', T11: 'Ofis', T11H: 'Ofisler', T12: 'Kurumsal', T13: 'Sayfa', T14: 'Okul', T15: 'Okul listesi',
+};
+const entries = new Map((await getCollection('pages')).map((e) => [normalizePath(e.data.path), e]));
+const rows = cards.map((c) => {
+  const e = entries.get(normalizePath(c.href));
+  const words = (e?.body ?? '').split(/\s+/).filter(Boolean).length;
+  const type = e ? TYPE[e.data.template] : c.action ? 'Araç' : undefined;
+  const minutes = words >= 150 ? `${Math.max(1, Math.round(words / 200))} dk` : undefined;
+  return { ...c, meta: [type, minutes].filter(Boolean).join(' · '), art: topicArtFor(e?.data.line, c.href) };
+});
+const preview = !isProd;
+const [first, ...others] = rows;
+---
+{rows.length > 0 && (
+  <section id="ilgili" class="section rel-sec" aria-labelledby="rel-title" data-cg={preview ? 'reveal related-switch' : 'reveal'}>
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div data-rel-v="v1" class="rel1" hidden={preview}>
+        <div class="rel1-head">
+          <h2 id="rel-title" class="h2">{title}</h2>
+          {lead && <p class="lead mt-3">{lead}</p>}
+        </div>
+        <ol class="rel1-list">{rows.map((c, i) => (
+          <li><a class="rel" href={c.href}>
+            <span class="rel-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <span class="min-w-0"><span class="rel-title">{c.title}</span>{c.text && <span class="rel-text">{c.text}</span>}</span>
+            <span class="rel-side">{c.meta && <span class="rel-meta">{c.meta}</span>}<span class="rel-go">{c.action && <span>{c.action}</span>}<Icon name="arrow-right" /></span></span>
+          </a></li>
+        ))}</ol>
+      </div>
+
+      {preview && (
+        <div data-rel-v="v2" class="rel2">
+          <p class="h2 rel-alt-t" aria-hidden="true">{title}</p>
+          <div class="rel2-grid">
+            <a class="rel2-feat" href={first.href}>
+              <span class="illu-bg rel2-art"><img src={illuSrc(first.art)} data-illu={first.art} alt="" width="640" height="480" loading="lazy" decoding="async" /></span>
+              <span class="rel2-k">Sıradaki okuma</span><b>{first.title}</b>{first.text && <span class="rel2-x">{first.text}</span>}{first.meta && <span class="rel2-m">{first.meta}</span>}
+            </a>
+            {others.length > 0 && <div><p class="rel2-k">Aynı konuda</p><ul class="rel2-list">{others.map((c) => <li><a href={c.href}><b>{c.title}</b>{c.meta && <span>{c.meta}</span>}</a></li>)}</ul></div>}
+          </div>
+        </div>
+      )}
+
+      {preview && (
+        <div data-rel-v="v3" class="rel3" hidden>
+          <p class="h2 rel-alt-t" aria-hidden="true">{title}</p>
+          <ul class="rel3-row">{rows.map((c) => (
+            <li><a href={c.href}><span class="illu-bg"><img src={illuSrc(c.art)} data-illu={c.art} alt="" width="400" height="300" loading="lazy" decoding="async" /></span>{c.meta && <span class="rel3-m">{c.meta}</span>}<b>{c.title}</b></a></li>
+          ))}</ul>
+        </div>
+      )}
+
+      {preview && (
+        <div class="rel-switch" role="group" aria-label="Önizleme: blok versiyonu" data-sample>
+          <span>Önizleme:</span>
+          <button type="button" data-rel-show="v1" aria-pressed="false">V1 Liste</button>
+          <button type="button" data-rel-show="v2" aria-pressed="true">V2 Sıradaki okuma</button>
+          <button type="button" data-rel-show="v3" aria-pressed="false">V3 Görselli</button>
+        </div>
+      )}
+    </div>
+  </section>
+)}

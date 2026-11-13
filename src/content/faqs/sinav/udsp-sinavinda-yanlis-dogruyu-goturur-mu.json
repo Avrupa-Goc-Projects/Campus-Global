@@ -1,0 +1,10 @@
+{
+  "q": "UDSP sınavında yanlış doğruyu götürür mü?",
+  "a": "Hayır. Kılavuza göre değerlendirmede yalnızca doğru cevaplar sayılıyor; puan doğru sayısının soru sayısına bölünüp 100 ile çarpılmasıyla bulunuyor ve küsurat yukarı yuvarlanmıyor.",
+  "scope": [
+    "/sinavlar/udsp/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

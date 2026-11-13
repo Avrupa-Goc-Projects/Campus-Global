@@ -1,0 +1,10 @@
+{
+  "q": "Sertifika diploma mıdır?",
+  "a": "Her sertifika diploma değildir. Sertifika programları çoğunlukla belirli bir beceri, mesleki alan veya uygulamalı yetkinlik üzerine kurulur. Diploma programları ise genellikle daha uzun, daha geniş kapsamlı ve ülkeye göre farklı akademik seviyelere bağlanan yapılardır.",
+  "scope": [
+    "/sertifika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

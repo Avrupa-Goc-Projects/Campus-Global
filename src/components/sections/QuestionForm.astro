@@ -1,0 +1,82 @@
+---
+// C11 "question sticker", the short lead form `form#soru.qbox` (mock index.html lines 746-780,
+// lib.py qbox()). WP-06 owns the markup; WP-13 owns validation and submit (src/scripts/forms.ts).
+//
+// DOM contract agreed with WP-13: #soru, #q-name, #q-phone, #q-kvkk, #q-done, plus the mock ids
+// #q-name-err, #q-phone-err, #q-kvkk-err, #q-program, #q-program-text, #q-program-change.
+// It is a real POST form (plan 11.2): without JS the Worker answers /api/lead with a 303.
+// Hidden fields: form, placement, page_path, template, lead_id (filled by JS), the honeypot hp,
+// and program/country/who carrying data-store="..." so src/lib/store.ts keeps them current.
+// The form opens empty and neutral; errors only appear after blur or submit (Sally K1).
+import Icon from '@/components/ui/Icon.astro';
+import { resolveLink } from '@/data/nav';
+import { programName } from '@/lib/store';
+import { ILLU_FOOT, illuSrc } from './topic-art';
+import { pageArt } from './page-art';
+
+interface Props {
+  /** Preselected program (LineId) from the page; shown in the chip, sent as `program`. */
+  program?: string;
+  /** Preselected country (display name or id), sent as `country`. */
+  country?: string;
+  who?: 'student' | 'parent';
+  /** Home only: the "Değiştir" link back to the lane chooser. */
+  changeHref?: string;
+  /** The success panel offers "Hikâyeleri izle" only when the page has stories. */
+  storiesButton?: boolean;
+  /** Payload placement, default "<pageKey>#soru" (LeadHidden's format: path without slashes, home for /). */
+  placement?: string;
+  /** Page template code, sent as `template`. */
+  template?: string;
+}
+
+const { program = '', country = '', who = 'student', changeHref, storiesButton = true, template = '' } = Astro.props;
+const path = Astro.url.pathname;
+const placement = Astro.props.placement ?? `${path === '/' ? 'home' : path.replace(/^\/|\/$/g, '')}#soru`;
+const kvkkHref = resolveLink('/kvkk/') ?? '/kvkk/';
+// The head shows the page's topic doodle (user 2026-11-05: the logo medallion looked templated).
+const art = await pageArt(path);
+// No chip until a path is chosen (user 2026-11-05: drop the "Henüz bir yol seçmedin" line); store.ts shows it on choice.
+const chip = program ? `Seçtiğin yol: ${programName(program)}` : '';
+// TODO(client) Q9: the mock promised a same-day callback; the copy states no response time until the client confirms one.
+---
+<form id="soru" class="qbox" method="post" action="/api/lead" novalidate data-hide-cta data-cg="ripple forms qfold" aria-labelledby="qbox-title">
+  <input type="hidden" name="form" value="soru" />
+  <input type="hidden" name="placement" value={placement} />
+  <input type="hidden" name="page_path" value={path} />
+  <input type="hidden" name="template" value={template} />
+  <input type="hidden" name="lead_id" value="" />
+  <input type="hidden" name="program" value={program} data-store="program" />
+  <input type="hidden" name="country" value={country} data-store="country" />
+  <input type="hidden" name="who" value={who} data-store="who" />
+  <input type="text" name="hp" value="" tabindex="-1" autocomplete="off" aria-hidden="true" hidden />
+  <div class="qbox-head">
+    <span class="illu-bg qbox-art" aria-hidden="true"><img src={illuSrc(art)} data-illu={art} alt="" width="160" height="120" loading="lazy" decoding="async" style={`margin-bottom:-${ILLU_FOOT[art]}%`} /></span>
+    <p id="qbox-title" class="qbox-title">Seni arayalım, aklındakini konuşalım</p>
+  </div>
+  <div class="qbox-body">
+    <p class="qbox-program" id="q-program" hidden={!program}><Icon name="signpost" /><span id="q-program-text">{chip}</span>{changeHref && <a href={changeHref} class="link" id="q-program-change" hidden={!program}>Değiştir</a>}</p>
+    <div>
+      <label class="field-label" for="q-name">Adın</label>
+      <input id="q-name" name="name" class="input" autocomplete="name" placeholder="Adın ve soyadın" aria-describedby="q-name-err" />
+      <p class="err" id="q-name-err" hidden><Icon name="circle-alert" /><span>Ad alanı boş, adını yaz.</span></p>
+    </div>
+    <div>
+      <label class="field-label" for="q-phone">Telefonun</label>
+      <input id="q-phone" name="phone" class="input" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XX XXX XX XX" aria-describedby="q-phone-err" />
+      <p class="err" id="q-phone-err" hidden><Icon name="circle-alert" /><span>Telefon numarası eksik: başında 0 ile 11 hane yaz.</span></p>
+    </div>
+    <div>
+      <label class="check"><input type="checkbox" id="q-kvkk" name="kvkk" value="1" aria-describedby="q-kvkk-err" /><span><a href={kvkkHref}>KVKK aydınlatma metnini</a> okudum, aranmayı kabul ediyorum.</span></label>
+      <p class="err" id="q-kvkk-err" hidden><Icon name="circle-alert" /><span>Devam etmek için KVKK onayını işaretle.</span></p>
+    </div>
+    <button type="submit" class="btn btn-primary btn-lg w-full">Beni arayın</button>
+    <p class="qbox-foot">Danışmanın seni arar. Yazmayı mı seversin? <button type="button" class="link" data-wa>WhatsApp’tan yaz</button></p>
+  </div>
+  <div class="done-panel" id="q-done" hidden role="status" tabindex="-1">
+    <span class="done-icon"><Icon name="check" /></span>
+    <p class="h3">Aranma talebin alındı</p>
+    <p class="micro">Danışmanın seni arayacak.{storiesButton && ' Bu arada başka bir hikâye izleyebilirsin.'}</p>
+    {storiesButton && <button type="button" class="btn btn-soft btn-sm" data-open-stories><Icon name="play" />Hikâyeleri izle</button>}
+  </div>
+</form>

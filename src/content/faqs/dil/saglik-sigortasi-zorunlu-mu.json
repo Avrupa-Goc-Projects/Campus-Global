@@ -1,0 +1,10 @@
+{
+  "q": "Sağlık sigortası zorunlu mu?",
+  "a": "Çoğu okul sağlık sigortası şartı koyar ya da kendi sigorta paketini sunar; kural okula göre değişir. Poliçenin neyi kapsadığını ve fiyatını kayıttan önce yazılı iste.",
+  "scope": [
+    "/dil-okullari/amerika/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

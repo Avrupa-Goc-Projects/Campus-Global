@@ -1,0 +1,143 @@
+{
+  "topic": "mainz-universitesi",
+  "title": "Mainz Üniversitesi (JGU): dönem katkı payı, başvuru dönemleri ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "students",
+      "label": "Öğrenci sayısı (JGU'nun tanıtım sayfası, yaklaşık)",
+      "value": "yaklaşık 30.000 öğrenci",
+      "amount": 30000,
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Studying (ana sayfa)",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/",
+      "quote": "With around 30,000 students from 120 countries, JGU is one of the largest and most diverse universities in Germany.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "international-students",
+      "label": "Uluslararası öğrenci sayısı (JGU'nun uluslararası öğrenci sayfası, yaklaşık)",
+      "value": "yaklaşık 4.500 uluslararası öğrenci",
+      "amount": 4500,
+      "sourceName": "Johannes Gutenberg-Universität Mainz, International students | degree-seeking",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/",
+      "quote": "Roughly 4,500 international students from more than 130 countries are currently enrolled at JGU.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition",
+      "label": "Öğrenim harcı (JGU maliyet sayfası)",
+      "value": "Öğrenim harcı yok (60 yaşından sonra başlayanlar hariç)",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Financial matters",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/during-your-studies/organizing-your-studies/financial-matters/",
+      "quote": "You only have to pay tuition fees if you begin your studies after turning 60 or if you turn 60 during the course of your studies.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-over-60",
+      "label": "60 yaşından sonra başlayanlar için öğrenim harcı, dönem ve program başına",
+      "value": "700 euro",
+      "amount": 700,
+      "unit": "EUR/semester",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Financial matters",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/during-your-studies/organizing-your-studies/financial-matters/",
+      "quote": "The tuition fee is €700 per semester and degree program.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-fee-ws2627",
+      "label": "Dönem katkı payı (semester bileti dahil), Mainz kampüsü, 2026/27 kış dönemi",
+      "value": "366,90 euro",
+      "amount": 366.9,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi",
+      "validUntil": "2027-03-31",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Financial matters",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/during-your-studies/organizing-your-studies/financial-matters/",
+      "quote": "For the winter semester 2026/27 Mainz campus: €366.90",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "rent-range",
+      "label": "Aylık kira aralığı (JGU'nun tahmini)",
+      "value": "300-450 euro",
+      "unit": "EUR/month",
+      "validFrom": "üniversitenin tahmini",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Financial matters",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/during-your-studies/organizing-your-studies/financial-matters/",
+      "quote": "you can expect your monthly rent to be between €300 and €450",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-winter",
+      "label": "Seçmeli tek dersli lisans programları (uluslararası adaylar), kış dönemi başvuru aralığı",
+      "value": "Mayıs ortası - 15 Temmuz",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Selective single-subject degree programs for international applicants",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/bewerbung-internationale-studierende/selective-single-subject-international/",
+      "quote": "Winter semester: Mid-May until July 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ba-summer",
+      "label": "Seçmeli tek dersli lisans programları (uluslararası adaylar), yaz dönemi başvuru aralığı",
+      "value": "Kasım ortası - 15 Ocak",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Selective single-subject degree programs for international applicants",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/bewerbung-internationale-studierende/selective-single-subject-international/",
+      "quote": "Summer semester: Mid-November until January 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-winter-selective",
+      "label": "Master, seçmeli (kontenjanlı) programlar, kış dönemi başvuru aralığı",
+      "value": "Nisan başı - 15 Mayıs",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Master's degrees",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/your-application/master/",
+      "quote": "From the beginning of April to May 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-ma-winter-open",
+      "label": "Master, kontenjansız programlar, kış dönemi başvuru aralığı",
+      "value": "Nisan başı - 1 Eylül",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Master's degrees",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/your-application/master/",
+      "quote": "From early April until September 1",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-sk-winter",
+      "label": "Studienkolleg başvurusu (ISSK), kış dönemi",
+      "value": "Mart ortası - 15 Mayıs",
+      "sourceName": "Johannes Gutenberg-Universität Mainz, Studienkolleg",
+      "sourceUrl": "https://www.studium.uni-mainz.de/en/your-application/applying-with-international-certificates/studienkolleg/",
+      "quote": "Winter semester: Mid-March to May 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "296. sırada (eşit sıra)",
+      "sourceName": "Times Higher Education, Johannes Gutenberg University of Mainz profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/johannes-gutenberg-university-mainz",
+      "quote": "World University Rankings 2027 =296th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-physical-sciences-2026",
+      "label": "THE konu sıralaması 2026, fiziksel bilimler",
+      "value": "176-200 aralığında",
+      "sourceName": "Times Higher Education, Johannes Gutenberg University of Mainz profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/johannes-gutenberg-university-mainz",
+      "quote": "Physical Sciences 2026 176-200th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-medical-2026",
+      "label": "THE konu sıralaması 2026, tıp ve sağlık",
+      "value": "251-300 aralığında",
+      "sourceName": "Times Higher Education, Johannes Gutenberg University of Mainz profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/johannes-gutenberg-university-mainz",
+      "quote": "Medical and Health 2026 251-300th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

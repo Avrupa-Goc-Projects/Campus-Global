@@ -1,0 +1,61 @@
+{
+  "campus": "kings-education-new-york",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Kings Education, Kings English Prices sayfası, Kings New York bölümü (Tuition, Accommodation, Supplements and other charges tabloları, 2027 sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 175 }],
+  "notIncluded": [
+    "Aile yanı yerleştirme ücreti (host family placement fee): 150 USD (okulun listesinde ayrı kalem, aile yanı seçersen)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon, düşük sezon (yaz yüksek sezonunda haftada 615 USD), en az 4 hafta", "perWeek": 565, "weeksMin": 4 },
+    { "type": "Kampüs rezidansı (Mount Saint Vincent), ikili oda, ortak banyo, yarım pansiyon (kahvaltı ve öğle yemeği), 17-30 yaş", "perWeek": 690 },
+    { "type": "Kampüs rezidansı (Mount Saint Vincent), ikili oda, ortak banyo, kendi yemeğini yapma, 17-30 yaş", "perWeek": 520 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 465 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 445 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 28 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 585 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 540 }
+      ]
+    },
+    {
+      "course": "Vacation Course (haftada 20 ders, 2-12 hafta)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 12, "pricePerWeek": 440 }
+      ]
+    },
+    {
+      "course": "TOEFL Preparation (haftada 31 ders, belirli başlangıç tarihleri)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 590 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 545 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 490 }
+      ]
+    },
+    {
+      "course": "Diploma of General English (haftada 20 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 420 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 415 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 410 }
+      ]
+    },
+    {
+      "course": "Diploma of Intensive English (haftada 28 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 480 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 475 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 470 }
+      ]
+    }
+  ]
+}

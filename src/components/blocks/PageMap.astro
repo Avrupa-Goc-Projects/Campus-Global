@@ -1,0 +1,62 @@
+---
+// Short map of a line hub (uni hub, user 2026-11-05: the facts row "should make more sense"). Each
+// card is one section of the page, in page order, and previews what is there with the section's own
+// data: the entry routes by name, the country flags, the steps with the home's logo mark, the cost
+// items. A tap jumps to the section. Built in LineHubPage from the same data the sections render.
+import Icon from '@/components/ui/Icon.astro';
+import StepMark from '@/components/sections/StepMark.astro';
+
+export type PageMapItem =
+  | { href: string; title: string; count: number; kind: 'list'; values: string[] }
+  | { href: string; title: string; count: number; kind: 'flags'; values: Array<{ flag: string | null; name: string }> }
+  | { href: string; title: string; count: number; kind: 'steps'; values: string[] };
+
+interface Props {
+  items: PageMapItem[];
+  title: string;
+  lead?: string;
+}
+
+const { items, title, lead } = Astro.props;
+const FLAGS_SHOWN = 7;
+const CHIPS_SHOWN = 5;
+---
+{items.length > 0 && (
+  <section class="section" aria-labelledby="facts-title" data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id="facts-title" class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      <nav class="mt-8" aria-labelledby="facts-title">
+        <ol class="pm-list">
+          {items.map((it) => (
+            <li><a class="pm-card" href={it.href}>
+              <span class="pm-top"><b class="pm-t">{it.title}</b><span class="pm-n">{it.count}</span></span>
+              {it.kind === 'flags' ? (
+                <span class="pm-body">
+                  <span class="pm-flags" aria-hidden="true">
+                    {it.values.filter((v) => v.flag).slice(0, FLAGS_SHOWN).map((v) => <img src={`/flags/${v.flag}.svg`} alt="" width="28" height="28" loading="lazy" decoding="async" />)}
+                    {it.values.length > FLAGS_SHOWN && <span class="pm-more">+{it.values.length - FLAGS_SHOWN}</span>}
+                  </span>
+                  <span class="pm-text">{it.values.slice(0, 3).map((v) => v.name).join(', ')}{it.values.length > 3 && ` ve ${it.values.length - 3} ülke daha`}</span>
+                </span>
+              ) : it.kind === 'steps' ? (
+                <span class="pm-body pm-body-steps">
+                  <StepMark step={5} />
+                  <ol class="pm-steps">{it.values.map((v) => <li>{v}</li>)}</ol>
+                </span>
+              ) : (
+                <ul class="pm-body pm-chips">
+                  {it.values.slice(0, CHIPS_SHOWN).map((v) => <li>{v}</li>)}
+                  {it.values.length > CHIPS_SHOWN && <li class="pm-chip-more">+{it.values.length - CHIPS_SHOWN} konu daha</li>}
+                </ul>
+              )}
+              <span class="pm-go">Bölüme git<Icon name="arrow-down" /></span>
+            </a></li>
+          ))}
+        </ol>
+      </nav>
+    </div>
+  </section>
+)}

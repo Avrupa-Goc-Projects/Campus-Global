@@ -1,0 +1,10 @@
+{
+  "q": "ISEE parificato nedir?",
+  "a": "ISEE parificato, geliri ve malvarlığı yurt dışında olan öğrenci ailelerinin İtalya’daki ISEE’nin yerine sunduğu eşdeğer ekonomik göstergedir. Üniversiteler harç bandını, bölgesel kurumlar ise burs ve yurt hakkını bu göstergeye göre belirler.",
+  "scope": [
+    "/universite/italya/isee-parificato/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

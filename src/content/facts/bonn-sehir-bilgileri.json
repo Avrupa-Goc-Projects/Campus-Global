@@ -1,0 +1,101 @@
+{
+  "topic": "bonn-sehir-bilgileri",
+  "title": "Bonn şehir bilgileri: nüfus, Bonn Üniversitesi, dönem katkı payı ve UN Campus",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Bonn nüfusu, 31 Aralık 2025 (IT.NRW, sayıma dayalı güncelleme)",
+      "value": "323.587 kişi",
+      "amount": 323587,
+      "unit": "persons",
+      "validFrom": "31 Aralık 2025 itibarıyla",
+      "sourceName": "IT.NRW (Statistik.NRW), Top Ten der größten Städte am 31.12. (31 Aralık 2025)",
+      "sourceUrl": "https://statistik.nrw/gesellschaft-und-staat/gebiet-und-bevoelkerung/bevoelkerung/top-ten-der-groessten-staedte-am-31-12",
+      "quote": "9 Bonn 323.587 141,1 2.293,9 +251",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "population-city-registry-2025",
+      "label": "Bonn nüfusu, belediye kayıtlarına göre (tek veya ana ikametgâhı Bonn olanlar), 31 Aralık 2025",
+      "value": "342.152 kişi",
+      "amount": 342152,
+      "unit": "persons",
+      "validFrom": "31 Aralık 2025 itibarıyla",
+      "sourceName": "Bundesstadt Bonn, Statistikstelle: Konfessionsstruktur in Bonn (Stichtag 31.12.2025)",
+      "sourceUrl": "https://www2.bonn.de/statistik/Strukturdatenatlas/10010001020251231.pdf",
+      "quote": "Bundesstadt Bonn 342.152 90.885 26,6",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "uni-students",
+      "label": "Bonn Üniversitesi öğrenci sayısı (üniversitenin kendi sayfası, ön veri)",
+      "value": "31.318 öğrenci",
+      "amount": 31318,
+      "unit": "persons",
+      "validFrom": "Aralık 2025 itibarıyla (ön veri)",
+      "sourceName": "Universität Bonn, Facts and Figures",
+      "sourceUrl": "https://www.uni-bonn.de/en/university/about-the-university/facts-and-figures",
+      "quote": "31,318 students (of which about 5,285 are from abroad)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "uni-international-students",
+      "label": "Bonn Üniversitesi’nde yurt dışından gelen öğrenci sayısı (yaklaşık)",
+      "value": "yaklaşık 5.285 öğrenci",
+      "amount": 5285,
+      "unit": "persons",
+      "validFrom": "Aralık 2025 itibarıyla (ön veri)",
+      "sourceName": "Universität Bonn, Facts and Figures",
+      "sourceUrl": "https://www.uni-bonn.de/en/university/about-the-university/facts-and-figures",
+      "quote": "31,318 students (of which about 5,285 are from abroad)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-fee-ws-2026",
+      "label": "Bonn Üniversitesi dönem katkı payı (sosyal katkı), 2026/2027 kış dönemi, toplam",
+      "value": "363,07 euro",
+      "amount": 363.07,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 kış dönemi",
+      "sourceName": "Universität Bonn, Costs (Semester fee, Fee breakdown)",
+      "sourceUrl": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/costs",
+      "quote": "Winter semester 2026/2027 TOTAL per semester (half-year) 363,07€",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-ticket-part",
+      "label": "Bonn dönem katkı payının içindeki Deutschlandsemesterticket payı, 2026/2027 kış dönemi",
+      "value": "226,80 euro",
+      "amount": 226.8,
+      "unit": "EUR/semester",
+      "validFrom": "2026/2027 kış dönemi",
+      "sourceName": "Universität Bonn, Costs (Semester fee, Fee breakdown)",
+      "sourceUrl": "https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/costs",
+      "quote": "Deutschlandsemesterticket 226,80€",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "uni-living-cost",
+      "label": "Bonn’da bir öğrencinin aylık yaşam gideri (üniversitenin tahmini)",
+      "value": "yaklaşık 1.000 euro",
+      "amount": 1000,
+      "unit": "EUR/month",
+      "sourceName": "Universität Bonn, Costs and Financing for International Students",
+      "sourceUrl": "https://www.uni-bonn.de/en/studying/international-students/costs-and-financing-for-international-students",
+      "quote": "Living expenses for a student in Bonn amount to roughly €1,000 a month and will mainly go on your rent.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "un-institutions",
+      "label": "Bonn’daki UN Campus’ta bulunan Birleşmiş Milletler kuruluşu sayısı",
+      "value": "27 kuruluş",
+      "amount": 27,
+      "unit": "institutions",
+      "sourceName": "Auswärtiges Amt (Federal Foreign Office), The United Nations in Bonn",
+      "sourceUrl": "https://www.auswaertiges-amt.de/en/aussenpolitik/internationale-organisationen/vereintenationen/231566-231566",
+      "quote": "In the Federal City of Bonn, there are currently 27 United Nations institutions based on the UN Campus.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

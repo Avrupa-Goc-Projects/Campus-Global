@@ -1,0 +1,26 @@
+---
+// Process note cards: "Ailen de sürece katılsın mı?" (student) and "Veliler için güvenceler"
+// (parent). The guarantees are mock copy, TODO(client) Q9.
+import Icon from '@/components/ui/Icon.astro';
+import { localHref, localTargets } from '@/data/nav';
+import { isProd } from '@/lib/placeholder';
+import { parentGuarantees } from '../defaults';
+
+const leadHref = localHref('lead');
+---
+<div class="how-notes">
+  <div class="note-card" data-for="student">
+    <p class="font-bold">Ailen de sürece katılsın mı?</p>
+    <p class="mt-1 text-[0.98rem] text-ink-700">İlk görüşmeye birlikte gelebilirsiniz. Velilerin sorularını da ayrıca cevapladık.</p>
+    <button type="button" class="link mt-3" data-switch-parent>Veli gözüyle oku</button>
+  </div>
+  <div class="note-card" data-for="parent" hidden>
+    <p class="h3">Veliler için güvenceler</p>
+    <ul class="mt-3">
+      {parentGuarantees.filter((g) => !g.pending || !isProd).map((g) => (
+        <li class="guarantee"><Icon name={g.icon} /><span>{g.text}</span></li>
+      ))}
+    </ul>
+    <a href={leadHref} data-local-anchor={localTargets.lead.anchor} class="btn btn-primary mt-4" data-who="parent">Veli olarak görüşme isteyin</a>
+  </div>
+</div>

@@ -1,0 +1,10 @@
+{
+  "q": "telc B1 kaç puanla geçilir?",
+  "a": "telc’in resmî deneme sınavı belgesine göre telc Deutsch A2·B1 sınavında B1’i geçmek için 240 puanın yüzde 70’i, yani 168 puan gerekir. Ayrıca dört bölümden üçünde en az yüzde 70, her bölümde en az yüzde 40 alınmalıdır. Kaydolduğun sürümün el kitabını kontrol et.",
+  "scope": [
+    "/sinavlar/telc/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

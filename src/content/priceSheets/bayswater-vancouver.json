@@ -1,0 +1,128 @@
+{
+  "campus": "bayswater-vancouver",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Bayswater, Global Price List 2027, Vancouver sayfaları 14 ve 15 (PDF sayfa numarası): Course fees, Accommodation, Other charges",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti",
+      "amount": 190
+    }
+  ],
+  "weeklyFees": [
+    {
+      "label": "Materyal ücreti (tüm dil kurslarında)",
+      "amount": 11
+    }
+  ],
+  "notIncluded": [
+    "Konaklama rezervasyon ücreti (konaklama alırsan): 250 CAD",
+    "Yurt olanaklar ücreti (iade edilmez, Standard ve Premium yurt odaları için): 180 CAD"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı, tek kişilik oda, ortak banyo, yarım pansiyon",
+      "perWeek": 310
+    },
+    {
+      "type": "Aile yanı, tek kişilik oda, ortak banyo, tam pansiyon",
+      "perWeek": 340
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, ortak banyo, yarım pansiyon",
+      "perWeek": 300
+    },
+    {
+      "type": "Aile yanı, iki kişilik oda, ortak banyo, tam pansiyon",
+      "perWeek": 325
+    },
+    {
+      "type": "Yurt, Standard Twin oda, ortak banyo, self-catering (en az 5 hafta)",
+      "perWeek": 380,
+      "weeksMin": 5
+    },
+    {
+      "type": "Yurt, Standard Single oda, ortak banyo, self-catering (en az 5 hafta)",
+      "perWeek": 515,
+      "weeksMin": 5
+    },
+    {
+      "type": "Yurt, Standard Single oda, özel banyo, self-catering",
+      "perWeek": 545
+    },
+    {
+      "type": "Yurt, Premium Twin oda, ortak banyo, self-catering",
+      "perWeek": 410
+    },
+    {
+      "type": "Yurt, Premium Single oda, ortak banyo, self-catering",
+      "perWeek": 555
+    },
+    {
+      "type": "Yurt, Premium Single oda, özel banyo, self-catering",
+      "perWeek": 630
+    }
+  ],
+  "courses": [
+    {
+      "course": "Standard (haftada 20 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 420
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 395
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 355
+        }
+      ]
+    },
+    {
+      "course": "Intensive (haftada 25 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 475
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 450
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 420
+        }
+      ]
+    },
+    {
+      "course": "Super Intensive (haftada 30 ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 520
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 505
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 460
+        }
+      ]
+    }
+  ]
+}

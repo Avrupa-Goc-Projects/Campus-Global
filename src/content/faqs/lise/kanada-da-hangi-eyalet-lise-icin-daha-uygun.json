@@ -1,0 +1,10 @@
+{
+  "q": "Kanada'da hangi eyalet lise için daha uygun?",
+  "a": "Uygun eyalet; bütçe, iklim, okul kontenjanı, ESL desteği, hedef üniversite bölgesi ve öğrencinin sosyal beklentisine göre değişir. Ontario, British Columbia veya farklı eyaletler aynı öğrenci için aynı sonucu vermez.",
+  "scope": [
+    "/lise/kanada/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışı üniversite ücreti yıllık mı, dönemlik mi yazılıyor?",
+  "a": "Okula göre değişiyor. Örneğin AGH Kraków ve Óbuda dönem başına, Bocconi ve Corvinus yıllık ücret yazıyor. Karşılaştırma yaparken önce birimi aynıya çevir, sonra akademik yılı kontrol et.",
+  "scope": [
+    "/universite/yurtdisi-universite-fiyatlari/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

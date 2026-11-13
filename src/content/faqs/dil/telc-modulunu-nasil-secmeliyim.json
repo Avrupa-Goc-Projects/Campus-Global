@@ -1,0 +1,10 @@
+{
+  "q": "Telc modülünü nasıl seçmeliyim?",
+  "a": "Sınavı başvuracağın kurumun istediğine göre seç: genel Almanca, meslek ve üniversite (ör. telc Deutsch C1 Hochschule) için ayrı sınavlar var. Yanlış sürüm ya da seviye seçersen aldığın belge o başvuruda kabul edilmeyebilir; bu yüzden kurumun istediği sınav adını, seviyeyi ve tarihi baştan yazılı netleştir.",
+  "scope": [
+    "/dil-okullari/telc-hazirlik/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

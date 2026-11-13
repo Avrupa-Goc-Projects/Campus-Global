@@ -1,0 +1,44 @@
+{
+  "key": "nl_yl",
+  "sub": "Hollanda, yüksek lisans",
+  "place": "Hollanda",
+  "flag": "nl",
+  "railLabel": "Hollanda",
+  "railSub": "Yüksek lisans",
+  "homeOrder": null,
+  "formProgram": "yl",
+  "formCountry": "Hollanda",
+  "parent": false,
+  "slides": [
+    {
+      "img": "../../assets/samples/sample-nl2.jpg",
+      "alt": "Örnek görsel: Amsterdam’da kanal üzerindeki köprüye park edilmiş bisikletler",
+      "kicker": "Başlarken",
+      "title": "İlk endişesi neydi?",
+      "text": "[veri: öğrencinin ilk endişesi]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-gb2.jpg",
+      "alt": "Örnek görsel: Kalabalık bir kütüphane okuma salonunda çalışan öğrenciler",
+      "kicker": "Süreçte",
+      "title": "Neyi birlikte çözdük?",
+      "text": "[veri: program seçimi, essay ve belgeler]",
+      "end": false
+    },
+    {
+      "img": "../../assets/samples/sample-nl3.jpg",
+      "alt": "Örnek görsel: Şehirde bisikletle giden insanlar",
+      "kicker": "Şimdi",
+      "title": "Bugün ne diyor?",
+      "text": "[veri: öğrenci yorumu]",
+      "end": true
+    }
+  ],
+  "consent": {
+    "written": false,
+    "date": null,
+    "ref": null
+  },
+  "isSample": true
+}

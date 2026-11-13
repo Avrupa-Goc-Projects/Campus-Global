@@ -1,0 +1,10 @@
+{
+  "q": "Bütçe seçimi sonuçları nasıl etkiler?",
+  "a": "Her ülkenin araçta yıllık bir bütçe tabanı vardır; seçtiğin bütçe bandı bu tabanın altında kalıyorsa o ülke listeden çıkar. Bu tabanlar kaba bir ön eleme içindir, resmî bir ücret değildir. Gerçek maliyet üniversiteye, şehre, kura ve burs durumuna göre değişir.",
+  "scope": [
+    "/araclar/uygunluk-kontrolu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

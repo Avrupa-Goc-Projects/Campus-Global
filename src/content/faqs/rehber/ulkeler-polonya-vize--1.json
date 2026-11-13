@@ -1,0 +1,10 @@
+{
+  "q": "Polonya bloke hesap istiyor mu?",
+  "a": "Polonya’nın Türkiye’deki temsilciliğinin D tipi vize sayfasında bloke hesap şartı geçmiyor; mali kaynak kanıtı olarak son üç aylık banka hesap dökümü, kredi kartı limit yazısı, maaşı gösteren işyeri yazısı ya da davetiye gibi seçenekler sayılıyor. Hangi belgenin yeterli sayılacağına konsolosluk karar verir, bu yüzden başvurudan önce güncel sayfayı kontrol et.",
+  "scope": [
+    "/ulkeler/polonya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

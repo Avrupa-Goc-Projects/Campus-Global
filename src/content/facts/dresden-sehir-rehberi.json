@@ -1,0 +1,175 @@
+{
+  "topic": "dresden-sehir-rehberi",
+  "title": "Dresden: nüfus, TU Dresden ve öğrenci masrafı rakamları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Dresden nüfusu, 31 Aralık 2025 (Saksonya İstatistik Ofisi, 2022 sayımına dayalı güncelleme)",
+      "value": "562.764 kişi",
+      "amount": 562764,
+      "unit": "persons",
+      "validFrom": "31 Aralık 2025 itibarıyla",
+      "sourceName": "Statistisches Landesamt des Freistaates Sachsen, Medieninformation 95/2026 (10 Temmuz 2026)",
+      "sourceUrl": "https://www.statistik.sachsen.de/download/presse-2026/mi_statistik-sachsen-095-2026_weltbevoelkerungstag_bevoelkerung_2025.pdf",
+      "quote": "Dresden, Stadt 564.904 562.764 -2.140 -0,4",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "population-2024",
+      "label": "Dresden nüfusu, 31 Aralık 2024",
+      "value": "564.904 kişi",
+      "amount": 564904,
+      "unit": "persons",
+      "validFrom": "31 Aralık 2024 itibarıyla",
+      "sourceName": "Statistisches Landesamt des Freistaates Sachsen, Medieninformation 95/2026 (10 Temmuz 2026)",
+      "sourceUrl": "https://www.statistik.sachsen.de/download/presse-2026/mi_statistik-sachsen-095-2026_weltbevoelkerungstag_bevoelkerung_2025.pdf",
+      "quote": "Dresden, Stadt 564.904 562.764 -2.140 -0,4",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "population-change-2025",
+      "label": "Dresden nüfus değişimi, 2024 sonundan 2025 sonuna",
+      "value": "2.140 kişi (yüzde 0,4) azalma",
+      "amount": 2140,
+      "unit": "persons",
+      "sourceName": "Statistisches Landesamt des Freistaates Sachsen, Medieninformation 95/2026 (10 Temmuz 2026)",
+      "sourceUrl": "https://www.statistik.sachsen.de/download/presse-2026/mi_statistik-sachsen-095-2026_weltbevoelkerungstag_bevoelkerung_2025.pdf",
+      "quote": "Dresden, Stadt 564.904 562.764 -2.140 -0,4",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tud-students",
+      "label": "TU Dresden öğrenci sayısı (üniversitenin kendi özet sayfası)",
+      "value": "29.000 öğrenci",
+      "amount": 29000,
+      "unit": "persons",
+      "sourceName": "TU Dresden, Zahlen und Fakten im Überblick",
+      "sourceUrl": "https://tu-dresden.de/tu-dresden/profil/zahlen-und-fakten",
+      "quote": "29,000 students, of whom around 21 % are international students from 128 countries",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "tud-international-share",
+      "label": "TU Dresden’de uluslararası öğrenci payı",
+      "value": "yaklaşık yüzde 21",
+      "amount": 21,
+      "unit": "percent",
+      "sourceName": "TU Dresden, Zahlen und Fakten im Überblick",
+      "sourceUrl": "https://tu-dresden.de/tu-dresden/profil/zahlen-und-fakten",
+      "quote": "29,000 students, of whom around 21 % are international students from 128 countries",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "tud-programs",
+      "label": "TU Dresden’deki program sayısı",
+      "value": "121 program",
+      "amount": 121,
+      "unit": "programmes",
+      "sourceName": "TU Dresden, Zahlen und Fakten im Überblick",
+      "sourceUrl": "https://tu-dresden.de/tu-dresden/profil/zahlen-und-fakten",
+      "quote": "121 degree programs, of which 28 are conducted in English and 26 are double degree programs",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "tud-programs-english",
+      "label": "TU Dresden’deki İngilizce program sayısı",
+      "value": "İngilizce 28 program",
+      "amount": 28,
+      "unit": "programmes",
+      "sourceName": "TU Dresden, Zahlen und Fakten im Überblick",
+      "sourceUrl": "https://tu-dresden.de/tu-dresden/profil/zahlen-und-fakten",
+      "quote": "121 degree programs, of which 28 are conducted in English and 26 are double degree programs",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "tud-new-students-2026",
+      "label": "2026/27’de birinci döneme yeni kaydolan öğrenci sayısı",
+      "value": "6.226 öğrenci",
+      "amount": 6226,
+      "unit": "persons",
+      "validFrom": "8 Ekim 2026 itibarıyla (geçici rakam)",
+      "sourceName": "TU Dresden, haber: TUD begrüßt mehr als 6.000 Erstsemester",
+      "sourceUrl": "https://tu-dresden.de/tu-dresden/newsportal/news/tud-begruesst-mehr-als-6-000-erstsemester-allzeithoch-bei-internationals-und-dreijahreshoch-bei-mint-faechern",
+      "quote": "A total of 6,226 students have enrolled in their first semester at TUD. Among them are 1,590 international first-year students from 104 countries.",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "tud-new-international-2026",
+      "label": "2026/27’de yeni başlayan uluslararası öğrenci sayısı",
+      "value": "1.590 uluslararası öğrenci",
+      "amount": 1590,
+      "unit": "persons",
+      "validFrom": "8 Ekim 2026 itibarıyla (geçici rakam)",
+      "sourceName": "TU Dresden, haber: TUD begrüßt mehr als 6.000 Erstsemester",
+      "sourceUrl": "https://tu-dresden.de/tu-dresden/newsportal/news/tud-begruesst-mehr-als-6-000-erstsemester-allzeithoch-bei-internationals-und-dreijahreshoch-bei-mint-faechern",
+      "quote": "A total of 6,226 students have enrolled in their first semester at TUD. Among them are 1,590 international first-year students from 104 countries.",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "semester-fee",
+      "label": "TU Dresden dönem katkı payı (Semesterbeitrag, uzaktan eğitim dışı)",
+      "value": "361 euro",
+      "amount": 361,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi (her dönem değişebilir)",
+      "sourceName": "TU Dresden, Einzureichende Unterlagen zur Immatrikulation (Semesterbeitrag)",
+      "sourceUrl": "https://tu-dresden.de/nc-bewerbungsunterlagen",
+      "quote": "Betrag für Studierende (außer im Fernstudium): 361,00 EURO",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-hochschulstrasse-wg",
+      "label": "Studentenwerk Dresden, Hochschulstraße 46: iki kişilik WG’de tek kişilik oda (eşyalı), aylık",
+      "value": "ayda 285 euro",
+      "amount": 285,
+      "unit": "EUR/month",
+      "sourceName": "Studentenwerk Dresden, Wohnheim Hochschulstraße 46",
+      "sourceUrl": "https://www.studentenwerk-dresden.de/wohnen/wohnheimkatalog/details-hochschulstrasse-46.html",
+      "quote": "Ein-Bett-Zimmer in 2er WG/vollmöbliert 64 14 - 17m² 285 EUR",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-hochschulstrasse-apartment",
+      "label": "Studentenwerk Dresden, Hochschulstraße 46: eşyalı tek kişilik apartman dairesi, aylık",
+      "value": "319 ile 359 euro arası",
+      "unit": "EUR/month",
+      "sourceName": "Studentenwerk Dresden, Wohnheim Hochschulstraße 46",
+      "sourceUrl": "https://www.studentenwerk-dresden.de/wohnen/wohnheimkatalog/details-hochschulstrasse-46.html",
+      "quote": "Einzelapartment/vollmöbliert 148 26 - 32m² 319 - 359 EUR",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-deposit",
+      "label": "Studentenwerk Dresden, Hochschulstraße 46: depozito (Kaution)",
+      "value": "300 euro depozito",
+      "amount": 300,
+      "unit": "EUR",
+      "sourceName": "Studentenwerk Dresden, Wohnheim Hochschulstraße 46",
+      "sourceUrl": "https://www.studentenwerk-dresden.de/wohnen/wohnheimkatalog/details-hochschulstrasse-46.html",
+      "quote": "Kaution 300 EUR",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "dorm-gutzkow-wg",
+      "label": "Studentenwerk Dresden, Gutzkowstraße 29-33: yedi kişilik WG’de tek kişilik oda (eşyalı), aylık",
+      "value": "221 ile 275 euro arası",
+      "unit": "EUR/month",
+      "sourceName": "Studentenwerk Dresden, Wohnheim Gutzkowstraße 29-33",
+      "sourceUrl": "https://www.studentenwerk-dresden.de/wohnen/wohnheimkatalog/details-gutzkowstrasse-29-33.html",
+      "quote": "Ein-Bett-Zimmer in 7er WG/vollmöbliert 56 8 - 25m² 221 - 275 EUR",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tud-the-2027",
+      "label": "TU Dresden, Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "168. sırada (paylaşılan sıra)",
+      "amount": 168,
+      "unit": "rank",
+      "sourceName": "Times Higher Education, TU Dresden",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/tu-dresden",
+      "quote": "TU Dresden Ranked Dresden, Germany =168 th in World University Rankings 2027",
+      "checked": "2026-11-11"
+    }
+  ]
+}

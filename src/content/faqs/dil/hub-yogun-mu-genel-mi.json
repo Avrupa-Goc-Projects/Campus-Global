@@ -1,0 +1,10 @@
+{
+  "q": "Yoğun kurs mu genel kurs mu seçmeliyim?",
+  "a": "Temel seviyedeysen yoğun kurs ders sayısını artırır. Seviyen iyiyse genel kursla ders dışı zamanı pratiğe ayırabilirsin. Kararı hedefin ve sürenle birlikte veririz.",
+  "scope": [
+    "/dil-okullari/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

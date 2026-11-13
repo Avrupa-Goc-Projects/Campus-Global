@@ -1,0 +1,34 @@
+{
+  "campus": "international-house-bristol-bristol",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "International House Bristol, Adult Pricelist 2027 (General English tablosu, Other Fees ve Accommodation 2027; PDF sayfa 1-5)",
+  "extraFees": [{ "name": "Kayıt ücreti (iade edilmez)", "amount": 65 }],
+  "notIncluded": ["Ders materyali (zorunlu, süreye göre): 11 hafta ve altı için 49 GBP, 12 hafta ve üzeri için 96 GBP"],
+  "accommodation": [
+    { "type": "Aile yanı, 18 yaş ve üzeri, yarım pansiyon, tek kişilik oda", "perWeek": 245 },
+    { "type": "Aile yanı, 16-17 yaş, yarım pansiyon, tek kişilik oda", "perWeek": 260 },
+    { "type": "Aile yanı, 18 yaş ve üzeri, mutfak kullanımlı (self-catering), tek kişilik oda", "perWeek": 204 },
+    { "type": "Öğrenci rezidansı, 18 yaş ve üzeri, mutfak kullanımlı, tek kişilik oda, özel banyo", "perWeek": 275 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders, 15 saat, sabah)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 317 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 302 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 289 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 262 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 30 ders, 22,5 saat)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 359 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 345 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 327 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 312 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+// "/ucretsiz-danismanlik/" (WP-07): what the free first meeting covers, then the full lead form.
+// Content: src/content/pages/core/ucretsiz-danismanlik.md.
+import UtilityPage from '@/templates/UtilityPage.astro';
+import { corePage } from '@/templates/core-data';
+
+const entry = await corePage('/ucretsiz-danismanlik/');
+---
+<UtilityPage entry={entry} />

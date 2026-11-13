@@ -1,0 +1,10 @@
+{
+  "q": "Hafta sonu izinlerinde öğrenciyi kim alır?",
+  "a": "Bu konu okulun exeat, guardian ve veli onay politikalarına göre değişir. 18 yaş altı öğrenciler için yerel vasi, aile üyesi veya okulun onayladığı refakat modeli gerekebilir.",
+  "scope": [
+    "/lise/yatili-okullar/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

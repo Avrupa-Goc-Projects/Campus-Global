@@ -1,0 +1,10 @@
+{
+  "q": "İrlanda’ya dil okulu için Schengen vizesiyle gidilebilir mi?",
+  "a": "Hayır. İrlanda Schengen bölgesinde değildir; Schengen vizesi İrlanda’ya girişi kapsamaz. Türkiye’den dil okulu için İrlanda’ya gideceksen İrlanda’nın kendi vizesine başvurman gerekir. Vize türünü, ücretini ve mali kanıt şartını İrlanda göç hizmetinin (Immigration Service Delivery) güncel sayfasından kontrol et ve bu kalemleri bütçene ayrıca ekle.",
+  "scope": [
+    "/dil-okullari/irlanda/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Prag’da öğrenci toplu taşıma indirimi var mı?",
+  "a": "Evet, ama yalnızca 18-26 yaş arası tam zamanlı öğrenciler için ve yalnızca dönemlik kartlarda; tek biletlerde indirim yoktur. Hak, her akademik yıl yenilenen okul belgesi ya da geçerli ISIC kartıyla kanıtlanır.",
+  "scope": [
+    "/universite/cekya/prag/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

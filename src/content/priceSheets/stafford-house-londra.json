@@ -1,0 +1,69 @@
+{
+  "campus": "stafford-house-londra",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "source": "Stafford House International, Price List 2026 (PDF), Londra sayfası, s. 6-7: Tuition Fees, Materials Fee, Other Charges ve Accommodation Fees tabloları",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 80 }],
+  "notIncluded": [
+    "Ders materyali ücreti (okulun listesinde ayrı kalem): 1-4 hafta için haftada 10 GBP, 5-12 hafta 50 GBP, 13-24 hafta 100 GBP, 25-36 hafta 150 GBP, 37 hafta ve üzeri 200 GBP",
+    "Konaklama rezervasyon ücreti: 70 GBP (konaklama seçersen)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (homestay, 3-4. bölge), tek kişilik oda, ortak banyo, yarım pansiyon, 16 yaş ve üzeri", "perWeek": 270 },
+    { "type": "Aile yanı (homestay, 3-4. bölge), ikili oda (yalnızca birlikte kalan iki arkadaş için), ortak banyo, yarım pansiyon, 16 yaş ve üzeri", "perWeek": 255 },
+    { "type": "Aile yanı (homestay, 3-4. bölge), tek kişilik oda, ortak banyo, yalnızca kahvaltı ya da kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 250 },
+    { "type": "Aile yanı (homestay, 3-4. bölge), ikili oda (yalnızca birlikte kalan iki arkadaş için), ortak banyo, yalnızca kahvaltı ya da kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 235 },
+    { "type": "Superior aile yanı (3-4. bölge), tek kişilik oda, özel banyo, yarım pansiyon, 16 yaş ve üzeri", "perWeek": 325 },
+    { "type": "Superior aile yanı (3-4. bölge), tek kişilik oda, özel banyo, yalnızca kahvaltı ya da kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 305 },
+    { "type": "Standard Residence, tek kişilik özel banyolu (en-suite) oda, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 380 },
+    { "type": "Premium Residence Studio Camden, özel banyolu (en-suite) stüdyo, tek kişilik kullanım, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 470 },
+    { "type": "Premium Residence Studio West London, özel banyolu (en-suite) stüdyo, tek kişilik kullanım, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 425 }
+  ],
+  "courses": [
+    {
+      "course": "General English, Standard (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 375 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 365 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 340 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 290 }
+      ]
+    },
+    {
+      "course": "General English, Intensive (haftada 25 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 445 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 430 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 385 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 325 }
+      ]
+    },
+    {
+      "course": "General English, Super Intensive (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 470 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 460 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 415 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 335 }
+      ]
+    },
+    {
+      "course": "IELTS, Cambridge FCE ve Business English (18 yaş ve üzeri), Intensive (haftada 25 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 445 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 430 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 385 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 325 }
+      ]
+    },
+    {
+      "course": "IELTS, Cambridge FCE ve Business English (18 yaş ve üzeri), Super Intensive (haftada 30 ders)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 3, "pricePerWeek": 470 },
+        { "weeksMin": 4, "weeksMax": 11, "pricePerWeek": 460 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 415 },
+        { "weeksMin": 24, "weeksMax": 52, "pricePerWeek": 335 }
+      ]
+    }
+  ]
+}

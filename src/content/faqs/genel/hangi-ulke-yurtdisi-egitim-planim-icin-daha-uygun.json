@@ -1,0 +1,11 @@
+{
+  "q": "Hangi ülke yurtdışı eğitim planım için daha uygun?",
+  "a": "Herkes için tek bir doğru ülke yok; seçimi sınav durumun, not ortalaman, bütçen, dil seviyen ve kariyer hedefin belirler. Hızlı bir ön eleme için uygunluk kontrolü aracını kullanabilirsin. Ücretsiz ön görüşmede bu bilgilerle kısa listeni birlikte çıkarabiliriz.",
+  "scope": [
+    "/araclar/",
+    "/araclar/uygunluk-kontrolu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

@@ -1,0 +1,144 @@
+{
+  "topic": "ogrenci-vizesi-ucretleri",
+  "title": "Öğrenci vizesi başvuru ücretleri (resmî kaynaklar)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "de-national-visa",
+      "label": "Almanya: ulusal vize (D tipi), yetişkin; öğrenim vizesi de bu gruptadır",
+      "value": "75 euro",
+      "amount": 75,
+      "unit": "EUR",
+      "sourceName": "Aufenthaltsverordnung (AufenthV) § 46, Vize ücretleri (gesetze-im-internet.de, Alman Federal Adalet Bakanlığı portalı); yetişkin tutarı için ayrıca germany.info ve Türkiye’deki temsilciliklerin bilgi notu 44F",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__46.html",
+      "quote": "Die Gebührenhöhe beträgt 1. für die Erteilung eines nationalen Visums (Kategorie „D“), auch für mehrmalige Einreisen 75 Euro,",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "uk-student-visa",
+      "label": "Birleşik Krallık: Student visa, yurt dışından başvuru",
+      "value": "£558",
+      "amount": 558,
+      "unit": "GBP",
+      "sourceName": "GOV.UK, Student visa",
+      "sourceUrl": "https://www.gov.uk/student-visa",
+      "quote": "£558 to apply for a Student visa from outside the UK",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "uk-ihs-student",
+      "label": "Birleşik Krallık: sağlık ek ücreti (IHS), öğrenci için yıl başına",
+      "value": "£776",
+      "amount": 776,
+      "unit": "GBP/year",
+      "sourceName": "GOV.UK, Pay for UK healthcare as part of your immigration application: How much you have to pay",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa, for example £1,552 for a 2-year visa",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "us-visa-application",
+      "label": "ABD: öğrenci vizesi (F, M) başvuru ücreti",
+      "value": "185 ABD doları",
+      "amount": 185,
+      "unit": "USD",
+      "sourceName": "U.S. Department of State, Fees for Visa Services",
+      "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+      "quote": "Non-petition-based nonimmigrant visa (except E): $185.00 Includes (but not limited to), the following visa categories: B Visitor Visa: Business, Tourism, Medical treatment C-1 Transiting the United States D Crewmembers - Airline, Ship F Student, Academic",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "us-sevis-fm",
+      "label": "ABD: I-901 SEVIS ücreti, F veya M vizesi",
+      "value": "350 ABD doları",
+      "amount": 350,
+      "unit": "USD",
+      "sourceName": "ICE (U.S. Immigration and Customs Enforcement), I-901 SEVIS Fee (sayfa altbilgisi: Updated 12/10/2024)",
+      "sourceUrl": "https://www.ice.gov/sevis/i901",
+      "quote": "I-901 SEVIS Fee F or M visa applicants (full payment) $350",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "it-study-visa-d",
+      "label": "İtalya: eğitim amaçlı ulusal vize (D tipi)",
+      "value": "50 euro",
+      "amount": 50,
+      "unit": "EUR",
+      "validFrom": "Konsolosluk döviz kuruna göre üç aylık dönemler halinde belirlenir; her üç ayın başında (1 Ocak, 1 Nisan, 1 Temmuz, 1 Ekim) güncellenir",
+      "validUntil": "2026-12-31",
+      "sourceName": "İtalya İstanbul Başkonsolosluğu, Vize ücreti nedir ve ne şekilde ödenir",
+      "sourceUrl": "https://consistanbul.esteri.it/tr/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/",
+      "quote": "Eğitim amaçlı Ulusal Vize (D tipi): 50 Euro",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "schengen-short-stay",
+      "label": "Schengen kısa süreli vize (C tipi), yetişkin; öğrenciye özgü değil, 90 günden kısa kurs ve programlar için",
+      "value": "90 euro",
+      "amount": 90,
+      "unit": "EUR",
+      "sourceName": "Avrupa Komisyonu, Applying for a Schengen visa",
+      "sourceUrl": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+      "quote": "€90 for adults €45 for children aged 6-12",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ca-study-permit",
+      "label": "Kanada: öğrenim izni (study permit), kişi başı",
+      "value": "150 Kanada doları",
+      "amount": 150,
+      "unit": "CAD",
+      "sourceName": "IRCC, Citizenship and immigration application fees: Fee list (Date modified: 2026-09-21)",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "quote": "Fees $CAN Study permit (including extensions) – per person 150.00",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ca-biometrics",
+      "label": "Kanada: biyometri ücreti, kişi başı (yalnızca biyometri vermesi gereken başvuru sahipleri için)",
+      "value": "85 Kanada doları",
+      "amount": 85,
+      "unit": "CAD",
+      "sourceName": "IRCC, Citizenship and immigration application fees: Fee list (Date modified: 2026-09-21)",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "quote": "Biometrics – per individual 85.00",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ie-short-stay-c-single",
+      "label": "İrlanda: kısa süreli (C tipi) öğrenim vizesi, tek giriş",
+      "value": "60 euro",
+      "amount": 60,
+      "unit": "EUR",
+      "sourceName": "Irish Immigration Service Delivery, How to apply for a short 'C' visit (study) visa",
+      "sourceUrl": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-a-short-c-visit-study-visa/",
+      "quote": "Current fees are: € 60: Single entry – Short stay ‘C’ visa € 100: Multiple entry – Short stay ‘C’ visa.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "nl-study-residence-permit",
+      "label": "Hollanda: öğrenim oturum izni başvurusu (IND), ilk başvuru",
+      "value": "254 euro",
+      "amount": 254,
+      "unit": "EUR",
+      "validFrom": "IND ücretleri her yıl 1 Ocak’ta değiştirir; tutar 1 Ocak ile 31 Aralık arasında geçerlidir (kaynak yıl yazmıyor; 10 Kasım 2026’da sayfada görünen tutar)",
+      "validUntil": "2026-12-31",
+      "sourceName": "IND (Hollanda Göçmenlik ve Vatandaşlık Dairesi), Fees: costs of an application",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "quote": "Study (all education levels) First application or change in purpose of stay € 254,00",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "pl-national-visa",
+      "label": "Polonya: ulusal vize başvurusu, genel tutar (amaca göre ayrım yok; öğrenim için konsolosluktan teyit et; Türkiye'deki temsilcilikler)",
+      "value": "235 ABD doları",
+      "amount": 235,
+      "unit": "USD",
+      "validFrom": "01.01.2026 tarihi itibariyle geçerli",
+      "sourceName": "Polonya Türkiye temsilcilikleri, Konsolosluk harçları (tablo başlığı: Harç bedeli (USD))",
+      "sourceUrl": "https://www.gov.pl/web/turkiye/consular-fees",
+      "quote": "3.01 Ulusal vize başvurusunun kabulü ve değerlendirilmesi 235",
+      "checked": "2026-11-10"
+    }
+  ]
+}

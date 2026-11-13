@@ -1,0 +1,55 @@
+{
+  "topic": "liverpool-sehir-bilgileri",
+  "title": "Liverpool şehir bilgileri: sayım ve güncel nüfus tahmini",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "population-2021",
+      "label": "Liverpool nüfusu (2021 sayımı)",
+      "value": "yaklaşık 486.100 kişi",
+      "amount": 486100,
+      "unit": "persons",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "ONS, How life has changed in Liverpool: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000012/",
+      "quote": "Between the last two censuses (held in 2011 and 2021), the population of Liverpool increased by 4.2%, from just over 466,400 in 2011 to around 486,100 in 2021.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "growth-2011-2021",
+      "label": "Nüfus değişimi, 2011-2021",
+      "value": "yüzde 4,2",
+      "amount": 4.2,
+      "unit": "percent",
+      "validFrom": "2011-2021 arası",
+      "sourceName": "ONS, How life has changed in Liverpool: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000012/",
+      "quote": "Between the last two censuses (held in 2011 and 2021), the population of Liverpool increased by 4.2%, from just over 466,400 in 2011 to around 486,100 in 2021.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "median-age-2021",
+      "label": "Medyan yaş",
+      "value": "35 yaş",
+      "amount": 35,
+      "unit": "years",
+      "validFrom": "2021 nüfus sayımı",
+      "sourceName": "ONS, How life has changed in Liverpool: Census 2021",
+      "sourceUrl": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000012/",
+      "quote": "The latest census data also show that the average (median) age remained 35 years in Liverpool between the last two censuses.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "population-mid-2025",
+      "label": "Liverpool nüfus tahmini (2025 ortası)",
+      "value": "507.915 kişi",
+      "amount": 507915,
+      "unit": "persons",
+      "validFrom": "2025 yılı ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates, local authority based by single year of age (Liverpool, E08000012)",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=E08000012&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Liverpool\",\"E08000012\",507915",
+      "checked": "2026-11-11"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Sağlık sistemi kaydı için codice fiscale gerekli mi?",
+  "a": "Evet. Agenzia delle Entrate ve Study in Italy, numaranın Ulusal Sağlık Sistemi (SSN) kaydı için gerekli olduğunu yazıyor. Sağlık kartı için hem kodun hem SSN kaydının olması gerekir ve kayıt yerel sağlık kurumunda (ASL) yapılır.",
+  "scope": [
+    "/ulkeler/italya/codice-fiscale/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

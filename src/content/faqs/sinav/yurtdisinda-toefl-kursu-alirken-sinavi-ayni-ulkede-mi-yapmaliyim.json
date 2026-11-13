@@ -1,0 +1,10 @@
+{
+  "q": "Yurtdışında TOEFL kursu alırken sınavı aynı ülkede mi yapmalıyım?",
+  "a": "Şart değil. Sınava kurs aldığın ülkede girmek lojistik açıdan kolay olabilir; ama kontenjanı, merkezin uzaklığını, vize süreni ve başvuru takvimini birlikte düşün. Bazı öğrenciler eğitimi yurtdışında alıp sınava Türkiye’de girmeyi tercih eder. En doğru rotayı kurumun son tarihi ve seyahat planın belirler.",
+  "scope": [
+    "/sinavlar/toefl/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

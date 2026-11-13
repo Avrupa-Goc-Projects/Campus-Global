@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da yüksek lisans için şartlı kabul alınır mı?",
+  "a": "Bazı programlar dil belgesi gibi bir belgenin sonradan teslimiyle koşullu kabul verebilir; ancak kural program bazında yazılır. Genel bir hak değildir, bu yüzden programın kendi kabul sayfasındaki ifadeyi esas al.",
+  "scope": [
+    "/universite/almanya/sartli-kabul/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

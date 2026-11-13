@@ -1,0 +1,79 @@
+{
+  "topic": "iskocya-bilgileri",
+  "title": "İskoçya bilgileri: dil becerileri (Scotland’s Census 2022), İskoç Parlamentosu ve havalimanı yolcu sayıları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "gaelic-skills-2022",
+      "label": "Gaelic dilinde en az bir beceriye sahip kişi oranı (3 yaş ve üzeri)",
+      "value": "yüzde 2,5",
+      "amount": 2.5,
+      "unit": "percent",
+      "validFrom": "2022 sayımı",
+      "sourceName": "Scotland’s Census 2022, Ethnic group, national identity, language and religion (National Records of Scotland; Open Government Licence v3.0)",
+      "sourceUrl": "https://www.scotlandscensus.gov.uk/2022-reports/scotland-s-census-2022-ethnic-group-national-identity-language-and-religion/",
+      "quote": "Scotland’s Census found that 2.5% of people aged 3 and over had some skills in Gaelic in 2022.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "scots-skills-2022",
+      "label": "Scots dilinde en az bir beceriye sahip kişi oranı (3 yaş ve üzeri)",
+      "value": "yüzde 46,2",
+      "amount": 46.2,
+      "unit": "percent",
+      "validFrom": "2022 sayımı",
+      "sourceName": "Scotland’s Census 2022, Ethnic group, national identity, language and religion (National Records of Scotland; Open Government Licence v3.0)",
+      "sourceUrl": "https://www.scotlandscensus.gov.uk/2022-reports/scotland-s-census-2022-ethnic-group-national-identity-language-and-religion/",
+      "quote": "The percentage of people aged 3 and over with some skills in Scots also increased, to 46.2% in 2022 from 37.7% in 2011.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "english-skills-2022",
+      "label": "İngilizceyi iyi ya da çok iyi konuşup okuyup yazdığını söyleyenlerin oranı",
+      "value": "yüzde 94,2",
+      "amount": 94.2,
+      "unit": "percent",
+      "validFrom": "2022 sayımı",
+      "sourceName": "Scotland’s Census 2022, Ethnic group, national identity, language and religion (National Records of Scotland; Open Government Licence v3.0)",
+      "sourceUrl": "https://www.scotlandscensus.gov.uk/2022-reports/scotland-s-census-2022-ethnic-group-national-identity-language-and-religion/",
+      "quote": "In 2022 94.2% of people said they speak, read and write English well or very well, compared to 93.8% in 2011.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "msps",
+      "label": "İskoç Parlamentosu üye sayısı",
+      "value": "129 üye",
+      "amount": 129,
+      "unit": "members",
+      "validFrom": "GOV.UK seçim rehberinin güncel hâli",
+      "sourceName": "GOV.UK, Vote in UK elections: Scottish Parliament (Open Government Licence v3.0)",
+      "sourceUrl": "https://www.gov.uk/elections-in-the-uk/scottish-parliament",
+      "quote": "There are 129 Members of the Scottish Parliament",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-edinburgh-2025",
+      "label": "Edinburgh Havalimanı yolcu sayısı, 2025",
+      "value": "16.969.731 yolcu",
+      "amount": 16969731,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,EDINBURGH,16969731",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pax-glasgow-2025",
+      "label": "Glasgow Havalimanı yolcu sayısı, 2025",
+      "value": "8.205.280 yolcu",
+      "amount": 8205280,
+      "unit": "passengers",
+      "validFrom": "2025 takvim yılı (CAA, UK airport data 2025, yıllık, tablo 01)",
+      "sourceName": "UK Civil Aviation Authority, UK airport data 2025, annual: Table 01 Size of UK Airports",
+      "sourceUrl": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17532",
+      "quote": "2025,GLASGOW,8205280",
+      "checked": "2026-11-12"
+    }
+  ]
+}

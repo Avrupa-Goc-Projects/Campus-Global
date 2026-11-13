@@ -1,0 +1,10 @@
+{
+  "q": "İngiltere öğrenci vizesi ile çalışılabilir mi?",
+  "a": "Sınırlı biçimde çalışılabilir; hak, programın düzeyine ve dönem içinde ya da tatilde olmana bağlıdır. UKCISA’nın özetine göre dönem içinde lisans ve üzeri için haftada en çok 20, lisans altı için 10 saat vardır. GOV.UK’a göre serbest çalışma, profesyonel sporculuk ve spor koçluğu yasaktır; kural değişebileceği için güncel durumu kontrol et.",
+  "scope": [
+    "/ulkeler/ingiltere/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

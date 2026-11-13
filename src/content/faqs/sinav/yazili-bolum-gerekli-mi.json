@@ -1,0 +1,10 @@
+{
+  "q": "Yazılı bölüm gerekli mi?",
+  "a": "SAT’te artık yazılı (essay) bölüm yok; dijital SAT yalnızca Reading and Writing ile Math bölümlerinden oluşuyor. ACT’de ise Writing bölümü isteğe bağlıdır ve Composite puanı etkilemez. Hedef okulun ACT Writing isteyip istemediğini başvuru sayfasından kontrol et.",
+  "scope": [
+    "/sinavlar/sat/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

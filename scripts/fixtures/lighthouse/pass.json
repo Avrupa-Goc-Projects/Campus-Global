@@ -1,0 +1,6 @@
+[
+  { "path": "/", "lcpMs": 1800, "cls": 0.01, "jsKbGz": 62.4, "lcpImageKb": 96.5 },
+  { "path": "/dil-okullari/malta/", "lcpMs": 2100, "cls": 0, "jsKbGz": 41, "lcpImageKb": 0 },
+  { "path": "/universite/", "lcpMs": 2499, "cls": 0.1, "jsKbGz": 80, "lcpImageKb": 120 },
+  { "path": "/iletisim/", "lcpMs": 1500, "cls": 0.02, "jsKbGz": 33.2, "lcpImageKb": 0 }
+]

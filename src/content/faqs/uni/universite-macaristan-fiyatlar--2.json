@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan'da aylık yaşam maliyeti ne kadar?",
+  "a": "Corvinus Üniversitesi Budapeşte için aylık toplamı yaklaşık 500 ile 1.100 euro olarak tahmin ediyor; yurt, özel kira ve yemek giderleri bu tahminin içinde. Gerçek tutar semte, daire türüne ve harcama alışkanlığına göre değişir.",
+  "scope": [
+    "/universite/macaristan/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

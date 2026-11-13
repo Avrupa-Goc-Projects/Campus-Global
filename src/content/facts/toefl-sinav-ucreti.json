@@ -1,0 +1,137 @@
+{
+  "topic": "toefl-sinav-ucreti",
+  "title": "TOEFL iBT sınav ve hizmet ücretleri (ETS)",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "ibt-turkey",
+      "label": "TOEFL iBT sınav ücreti: Türkiye",
+      "value": "185 ABD doları",
+      "amount": 185,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT ücret tablosunun veri dosyası (toefl_ibt_fees_new.json; sunucuda son değişiklik 1 Ekim 2026)",
+      "sourceUrl": "https://www.ets.org/content/dam/ets-org/s/toefl/toefl_ibt_fees_new.json",
+      "quote": "{ \"country\": \"Turkey\", \"fee\": \"$185\" }",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ibt-germany",
+      "label": "TOEFL iBT sınav ücreti: Almanya (test yeri Almanya ise)",
+      "value": "293 ABD doları",
+      "amount": 293,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT ücret tablosunun veri dosyası (toefl_ibt_fees_new.json; sunucuda son değişiklik 1 Ekim 2026)",
+      "sourceUrl": "https://www.ets.org/content/dam/ets-org/s/toefl/toefl_ibt_fees_new.json",
+      "quote": "{ \"country\": \"Germany\", \"fee\": \"$293\" }",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ibt-united-kingdom",
+      "label": "TOEFL iBT sınav ücreti: Birleşik Krallık (test yeri İngiltere ise)",
+      "value": "270 ABD doları",
+      "amount": 270,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT ücret tablosunun veri dosyası (toefl_ibt_fees_new.json; sunucuda son değişiklik 1 Ekim 2026)",
+      "sourceUrl": "https://www.ets.org/content/dam/ets-org/s/toefl/toefl_ibt_fees_new.json",
+      "quote": "{ \"country\": \"United Kingdom\", \"fee\": \"$270\" }",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ibt-united-states",
+      "label": "TOEFL iBT sınav ücreti: ABD (test yeri ABD ise)",
+      "value": "280 ABD doları",
+      "amount": 280,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT ücret tablosunun veri dosyası (toefl_ibt_fees_new.json; sunucuda son değişiklik 1 Ekim 2026)",
+      "sourceUrl": "https://www.ets.org/content/dam/ets-org/s/toefl/toefl_ibt_fees_new.json",
+      "quote": "{ \"country\": \"United States\", \"fee\": \"$280\" }",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "ibt-canada",
+      "label": "TOEFL iBT sınav ücreti: Kanada (test yeri Kanada ise)",
+      "value": "249 ABD doları",
+      "amount": 249,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT ücret tablosunun veri dosyası (toefl_ibt_fees_new.json; sunucuda son değişiklik 1 Ekim 2026)",
+      "sourceUrl": "https://www.ets.org/content/dam/ets-org/s/toefl/toefl_ibt_fees_new.json",
+      "quote": "{ \"country\": \"Canada\", \"fee\": \"$249\" }",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "tax-note",
+      "label": "KDV ve diğer vergiler (ETS ücret tablosu notu)",
+      "value": "KDV ve diğer vergiler dahil değil (AB ülkeleri hariç)",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "TOEFL iBT Prices exclude VAT or other applicable taxes, except for EU countries.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "fee-express-registration",
+      "label": "Ekspres kayıt (sınav tarihine 7 günden az kala)",
+      "value": "49 ABD doları",
+      "amount": 49,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "Express registration (within 7 days of the test date) US$49",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "fee-rescheduling",
+      "label": "Sınav tarihini değiştirme (yeniden programlama)",
+      "value": "69 ABD doları",
+      "amount": 69,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "Rescheduling US$69",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "fee-score-reinstatement",
+      "label": "İptal edilen skorları geri alma",
+      "value": "20 ABD doları",
+      "amount": 20,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "Reinstatement of canceled scores US$20",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "fee-additional-score-report",
+      "label": "Ek skor raporu (kurum başına)",
+      "value": "29 ABD doları",
+      "amount": 29,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "Additional score reports (per institution or agency) US$29 each",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "fee-score-review-one-section",
+      "label": "Skor incelemesi: Speaking ya da Writing (tek bölüm)",
+      "value": "80 ABD doları",
+      "amount": 80,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "Speaking or Writing Section score review US$80",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "fee-score-review-both-sections",
+      "label": "Skor incelemesi: Speaking ve Writing (iki bölüm)",
+      "value": "160 ABD doları",
+      "amount": 160,
+      "unit": "USD",
+      "sourceName": "ETS, TOEFL iBT kayıt ücretleri sayfası (Other fees tablosu)",
+      "sourceUrl": "https://www.ets.org/toefl/test-takers/ibt/register/fees.html",
+      "quote": "Speaking and Writing Section score review US$160",
+      "checked": "2026-11-10"
+    }
+  ]
+}

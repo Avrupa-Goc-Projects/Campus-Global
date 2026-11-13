@@ -1,0 +1,10 @@
+{
+  "q": "Nmax ve Nmin değerlerini nereden bulurum?",
+  "a": "Bu eşik değerleri diplomanın türüne göre ZAB’ın değerlendirme önerilerinde yazar; KMK kararı bu öneriler için anabin veri tabanını gösterir. Emin değilsen başvuracağın üniversiteye ya da uni-assist’e sor, çünkü yanlış eşik yanlış sonuç verir.",
+  "scope": [
+    "/araclar/nc-hesaplama/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

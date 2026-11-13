@@ -1,0 +1,20 @@
+{
+  "id": "gateway-school-of-english-st-julians",
+  "school": "gateway-school-of-english",
+  "country": "malta",
+  "city": "st-julians",
+  "cityName": "St Julian’s",
+  "address": "No 1, Bosfru Street (Jonju Street köşesi), San Gwann (St Julian’s), Malta",
+  "pricesUrl": "https://english-malta.com/wp-content/uploads/2016/11/Adults-Courses-and-Accommmodation-and-Family-Programmes-Pricelist-2027-Gateway-School-of-English-GSE.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "validityNote": "31 Aralık 2026’ya kadar yapılan rezervasyonlarda, kurs 2027’de başlasa bile okulun 2026 fiyat listesi uygulanıyor. Bu tablo okulun 2027 listesidir; okul bu listeye bir bitiş tarihi yazmıyor, onu 2027 için geçerli saymamız bizim çıkarımımız. 2026 listesinde kurs ücretleri aynı, konaklama ücretleri aynı ya da daha düşük (ayrıntı notlarda).",
+  "notes": [
+    "Tablodaki tutarlar okulun 2027 yetişkin listesinden. Okul aynı sayfada 2026 listesini de yayımlıyor ve onu “31 Aralık 2026’ya kadar alınan rezervasyonlar için, 2027 başlangıçları dahil” geçerli olarak yazıyor. İki listede burada gösterilen iki grup kursunun ücretleri aynı; konaklama fiyatları farklı (örneğin rezidansta iki kişilik oda, 1-7 hafta: 2026 listesinde düşük sezon haftada 191, yüksek sezon 251 EUR; 2027 listesinde 199 ve 289 EUR). Bu yüzden 2026 sonuna kadar yapacağın bir rezervasyon için hangi listenin uygulanacağını okuldan teyit et. Yüksek sezonu 2027 listesi kurslar için 28 Haziran - 27 Ağustos 2027, konaklama için 27 Haziran - 29 Ağustos 2027 olarak yazıyor (2026 listesinde 29 Haziran - 28 Ağustos 2026 ve 26 Haziran - 30 Ağustos 2026).",
+    "Fiyatlar kişi başı ve haftalıktır; bir hafta 5 gün ders ve 7 gece konaklamadır. Okul 1-7 hafta (short stays) için bir fiyat, “8 Weeks Plus” ve “24 Weeks Plus” için birer haftalık fiyat yazıyor; biz bu tutarları o hafta sayısı ve üzerindeki tüm haftalar için geçerli saydık (8-23 ve 24+ hafta). Okul bu iki grup kursu için düşük ve yüksek sezon sütununda aynı tutarı yazıyor, bu yüzden kurs satırlarında sezon yok; sezonu konaklama türünü seçerek belirlersin.",
+    "Kayıt ücreti 50 EUR’dur ve toplama eklenir. Ders kitabı ücreti 35 EUR okulun listesinde kayıt ücretiyle birlikte, isteğe bağlı ücretlerden ayrı yazıyor; okul “zorunlu” kelimesini kullanmasa da her öğrenciden alındığını varsayıp toplama ekledik, kayıttan önce okuldan teyit et. Okulun isteğe bağlı dediği kalemler: havalimanı transferi (gidiş ve dönüş 50 EUR, aynı uçuşta her ek kişi için 15 EUR), seyahat sağlık sigortası haftada 12 EUR, ek birebir ders 40 EUR. 22.00 ile 06.00 arasında gelenler için tek yön 30 EUR transfer zorunludur.",
+    "Konaklama tutarları kişi başı haftalıktır. Okul rezidansında kahvaltı pazartesiden cumaya verilir, mutfak imkânı vardır ve banyo ortaktır; aile yanında yarım pansiyon (kahvaltı ve akşam yemeği) ve ortak banyo vardır. Aile yanında özel banyo haftada 80 EUR, özel diyet ek ücreti haftada 70 EUR; rezidansta girişte nakit alınan, çıkışta iade edilen 50 EUR depozito vardır; fazladan geceler için ayrı fiyatlar okulun listesinde yazıyor. Bu ek tutarlar toplamda yok.",
+    "Kendi yemeğini yaptığın daireler ile 3, 4 ve 5 yıldızlı oteller için okul fiyatı “talep üzerine” yazıyor, tabloya alınmadı. Tabloya yalnızca iki grup genel İngilizce kursu alındı; iş İngilizcesi, birebir, kombinasyon, sınav hazırlığı, profesyonel İngilizce, öğretmen eğitimi ve aile programları tablo dışındadır."
+  ]
+}

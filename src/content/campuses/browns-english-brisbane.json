@@ -1,0 +1,22 @@
+{
+  "id": "browns-english-brisbane",
+  "school": "browns-english",
+  "country": "avustralya",
+  "city": "brisbane",
+  "cityName": "Brisbane",
+  "address": "Level 8, 102 Adelaide Street, Brisbane QLD 4000, Avustralya",
+  "pricesUrl": "https://brownsenglish.edu.au/files/pdf/agents/price-list-2027-adults.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "AUD",
+  "notes": [
+    "Okulun listelerinde “tüm ücretler Avustralya doları ($AU) cinsindendir” yazıyor; fiyatlar haftalık ve kişi başıdır. Okul tutarların haber verilmeden değişebileceğini de belirtiyor.",
+    "Tablodaki ders ücretleri okulun 2027 yetişkin listesindendir (Brisbane sütunu; liste “Ekim 2026” basımı olarak işaretli). Okul, 31 Aralık 2026 saat 17.00’ye (AEST) kadar gelen başvurulara kursun başlangıç ve bitiş tarihi ne olursa olsun 2026 ders ücretini, başvuru ücretini, kaynak ücretini ve konaklama yerleştirme ücretini uyguladığını yazıyor. Okulun 2026 listesinde Brisbane için Intensive General English 1-4 hafta fiyatı 550 AUD, 2027 listesinde 560 AUD’dir.",
+    "Konaklama haftalık tutarları okulun 2027 listesindendir: okul, 1 Kasım 2026’dan sonra gelen başvurularda ders ücreti dışındaki ücretlerin 2027 takvim yılına düşen kısmı için 2027 fiyatını uyguladığını yazıyor. 2026’ya düşen haftalar için okulun 2026 listesindeki rakamlar farklıdır (örneğin tek kişilik ev sahibi aile, tam pansiyon: 2026 listesinde 465 AUD).",
+    "Konaklamada Brisbane için ev sahibi aile (tek ve iki kişilik oda, tam ve yarım pansiyon) ile Student One 5 yatak odalı apartmanda tek kişilik oda girildi. Cartwright, Johnson, Peppers, Utopia ve Vue apartmanları zorunlu havalimanı karşılaması gerektirdiği için tabloya alınmadı; 18 yaşından küçükler öğrenci apartmanlarında kalamıyor. Hesaplayıcının toplamında olmayan konaklama kalemleri: yerleştirme ücreti 320 AUD (2026 listesinde 300 AUD), apartman ve öğrenci evi rezervasyonlarında iade edilebilir depozito 430 AUD ve Student One için çıkış temizlik ücreti 265 AUD (2027 listesi).",
+    "Başvuru ücreti 270 AUD’dir (2027 listesi; 2026 listesinde 260 AUD), tek seferliktir ve toplamdadır; birlikte başvuran arkadaşlar ya da aile aynı tarih ve konaklamayı seçerse tek başvuru ücreti alındığını okul yazıyor. Kaynak (resource) ücreti süreye göre değişir ve toplamda yoktur: 1-8 hafta 200 AUD, 9-17 hafta 290 AUD, 18-24 hafta 375 AUD, 25 hafta ve üzeri 450 AUD (2027 listesi).",
+    "IELTS Exam Preparation okulun listesinde 1-20 hafta, Advanced English Academic Practice 5-36 hafta olarak yazıyor ve Intensive General English ile aynı haftalık fiyat tablosunu paylaşıyor; tabloda her kurs kendi süre aralığıyla gösterildi. General English (Part-Time) okulun listesinde ayrı bir satır olarak “Part-Time” adıyla geçiyor; liste bu kursun haftalık ders sayısını yazmıyor ve fiyatı 1-17 hafta için veriyor. Barista@BROWNS (5 hafta, ayrıca Barista materyal ücreti), spor programları, özel dersler ve deneyim programları tabloya alınmadı.",
+    "OSHC sağlık sigortası ücretleri okulun ayrı bir listesindedir (1 Temmuz 2026’dan itibaren gelen başvurular için); toplamda yoktur."
+  ],
+  "validityNote": "31 Aralık 2026 saat 17.00’ye (AEST) kadar yapılan başvurularda, kurs hangi tarihte başlarsa başlasın okul 2026 ders, başvuru, kaynak ve konaklama yerleştirme ücretlerini uyguluyor. Bu tablo okulun 2027 listesidir. Diğer ücretlerde 1 Kasım 2026’dan sonra yapılan başvurularda kursun 2027’ye düşen kısmı için 2027 fiyatı geçerli. Okulun 2027 listesi bir bitiş tarihi yazmıyor; listeyi 2027 takvim yılı için geçerli saymamız bizim çıkarımımız."
+}

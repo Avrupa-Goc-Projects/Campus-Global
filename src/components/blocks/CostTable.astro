@@ -1,0 +1,99 @@
+---
+// C21 costs(), e.g. universite/hub "Bütçeyi baştan görmek". Since 2026-11-05 (user: the one-row
+// tinted card "looked like AI") it is the thing the visitor will actually receive: an offer sheet
+// ("Teklif örneği") with each cost item on its own line and dotted leaders to the amount column,
+// next to a short note and the lead button. A row with `value: null` has no confirmed amount yet:
+// its amount reads "Teklifte yazılı" (true: amounts come in the written offer), production records
+// the gap (need) and preview adds the amber chip for ?gaps=1. Text rows (the currency) sit under
+// the items as a note. "Son güncelleme" shows only when at least one real amount exists.
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { iconNames, type IconName } from '@/data/icons';
+import { formatDate, formatIsoDate } from '@/lib/format';
+import { isProd, need } from '@/lib/placeholder';
+import { localHref, localTargets } from '@/data/nav';
+
+export interface CostRow {
+  label: string;
+  note?: string;
+  value: string | null;
+  /** Chip label of a missing value, default "tutar". */
+  gap?: string;
+  /** 'text' marks an explanatory row (e.g. currency): it never counts as a real price. */
+  kind?: 'price' | 'text';
+}
+
+interface Props {
+  /** Section H2, e.g. "Bütçeyi baştan görmek". */
+  title: string;
+  lead?: string;
+  /** Card head line, e.g. "Üniversite bütçesinde göreceğin kalemler". */
+  cardTitle: string;
+  rows: CostRow[];
+  footnote?: string;
+  /** Head icon (lib.py head_icon), default receipt. */
+  icon?: IconName | string;
+  /** Page updatedDate; printed as "Son güncelleme" when a real value exists. */
+  updated?: Date;
+  /** Gap key prefix, e.g. "cost.universite" (row n gets ".n"). */
+  gapKey?: string;
+  headingId?: string;
+}
+
+const {
+  title,
+  lead,
+  cardTitle,
+  rows: input,
+  footnote,
+  icon = 'receipt',
+  updated,
+  gapKey = 'cost',
+  headingId = 'cost-title',
+} = Astro.props;
+if (!new Set<string>(iconNames).has(icon)) throw new Error(`CostTable: unknown icon "${icon}"`);
+const all = input.map((r, i) => ({ ...r, key: `${gapKey}.${i + 1}` }));
+all.filter((r) => r.value === null && isProd).forEach((r) => need(null, r.key));
+const rows = all.filter((r) => r.kind !== 'text');
+const notes = all.filter((r) => r.kind === 'text' && r.value !== null);
+const hasValue = rows.some((r) => r.value !== null);
+---
+{rows.length > 0 && (
+  <section class="section" aria-labelledby={headingId} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={headingId} class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      <div class="offer-grid mt-8">
+        <div class="offer">
+          <div class="offer-top">
+            <span class="offer-kind"><Icon name={icon as IconName} />Teklif örneği</span>
+            <img src="/brand/logo-mark-112.png" alt="" width="28" height="28" loading="lazy" decoding="async" />
+          </div>
+          <p class="offer-title">{cardTitle}</p>
+          <ul class="offer-rows" data-cg="mfold" data-mfold-items="3" data-mfold-label="Tüm kalemleri gör ({n} kalem daha)">
+            {rows.map((r) => (
+              <li class="offer-row">
+                <span class="offer-l"><b>{r.label}</b>{r.note && <small>{r.note}</small>}</span>
+                <span class="offer-dots" aria-hidden="true"></span>
+                <span class:list={['offer-v', r.value === null && 'is-open']}>
+                  {r.value ?? 'Teklifte yazılı'}
+                  {r.value === null && !isProd && <span data-gap-host><Ph key={r.key} label={r.gap ?? 'tutar'} /></span>}
+                </span>
+              </li>
+            ))}
+          </ul>
+          {notes.map((n) => <p class="offer-note"><b>{n.label}:</b> {n.value}</p>)}
+          {hasValue && updated && (
+            <p class="offer-note"><Icon name="calendar-days" />Son güncelleme: <time datetime={formatIsoDate(updated)}>{formatDate(updated)}</time></p>
+          )}
+        </div>
+        <div class="offer-aside">
+          {footnote && <p>{footnote}</p>}
+          <a class="btn btn-primary" href={localHref('lead')} data-local-anchor={localTargets.lead.anchor}>Bana teklif hazırlayın</a>
+        </div>
+      </div>
+    </div>
+  </section>
+)}

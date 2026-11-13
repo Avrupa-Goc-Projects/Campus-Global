@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan devlet üniversiteleri ücretsiz mi?",
+  "a": "Hayır. Debrecen ve BME İngilizce programlar için ücretlerini kendi sayfalarında yayımlıyor. Ücretsiz yol Stipendium Hungaricum gibi burslardan geçiyor; bu burslar için şartlar ve kontenjan ayrıca okunur ve sonuç garanti edilemez.",
+  "scope": [
+    "/universite/macaristan/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

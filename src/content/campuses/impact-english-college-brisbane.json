@@ -1,0 +1,22 @@
+{
+  "id": "impact-english-college-brisbane",
+  "school": "impact-english-college",
+  "country": "avustralya",
+  "city": "brisbane",
+  "cityName": "Brisbane",
+  "address": "Level 1, 110 Eagle Street, Brisbane QLD 4000, Avustralya",
+  "pricesUrl": "https://www.impactenglish.edu.au/2026-intake-dates--fees.html",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "AUD",
+  "notes": [
+    "Okulun fiyat sayfasında tutarların yanında yalnızca “$” işareti var; okul ödeme ve şartlar sayfalarında ücretlerin Avustralya doları (AUD) olarak havale edilmesini istediğini yazıyor, bu yüzden tutarlar AUD girildi. Fiyatlar haftalık ve kişi başıdır. Okulun fiyat listesi Melbourne ve Brisbane için ortaktır: ders, başvuru ve materyal ücretleri iki kampüste aynı, konaklama ve havalimanı karşılama ücretleri kampüse göre farklıdır.",
+    "Okul ders ücretini tüm kurslar için tek bir haftalık tutar olarak yazıyor; süreye göre değişen bir basamak yok. Brisbane’de General English ve IELTS/EAP veriliyor; Business English’in kurs sayfası “yalnızca Melbourne” yazıyor, bu yüzden Brisbane tablosunda yok. Tabloda her kursun okulun yazdığı süre aralığı kullanıldı: General English en az 4 hafta (okul 4-60 hafta yazıyor, hesaplayıcının teknik üst sınırı 52 haftadır ve tabloda “+” olarak görünür), IELTS/EAP 5 ile 30 hafta (okulun IELTS/EAP kurs sayfasındaki kurs süresi).",
+    "Ders kitabı ve materyal ücreti zorunludur: haftada 15 AUD, kurs başına en az 60 AUD. Okulun en kısa kayıt süreleri 4 ve 5 hafta olduğundan haftalık 15 AUD bu alt sınırın üstünde kalır; hesaplayıcı tutarı hafta sayısıyla çarpıp toplama ekler. Başvuru ücreti 200 AUD, tek seferliktir ve toplamdadır.",
+    "Hesaplayıcının toplamında olmayan kalemler: konaklama yerleştirme ücreti 350 AUD, öğrenci vizesi için zorunlu OSHC sağlık sigortası (okul tek kişi için ayda 54 AUD, çift için ayda 488 AUD, aile için ayda 866 AUD yazıyor; toplam kalış süresine ve vizeye göre değişebilir), geç ödeme ücreti 200 AUD, öğrenci konutundan çıkışta temizlik ücreti 250 AUD ve Brisbane havalimanı karşılama (Brisbane 160 AUD, Gold Coast 280 AUD). 19 Aralık 2026 - 2 Ocak 2027 arasında konaklamaya giriş ve havalimanı karşılama rezervasyonu yapılamıyor.",
+    "Konaklamada okulun listesindeki ev sahibi ailede tek kişilik oda (hafta içi 2, hafta sonu 3 öğün) ve Brisbane öğrenci konutları (Student One ve Iglu Brisbane City, tek kişilik oda) girildi. Okul çift kişilik ev sahibi aile odası için 780 AUD yazıyor ama bunun kişi başı mı oda başı mı olduğunu belirtmiyor; bu satır girilmedi.",
+    "Tabloya alınmayan kurslar: Extreme English (her seviye 10 hafta, kapalı sınıf), Barista/Café English (5 hafta, ayrıca 450 AUD Barista eğitim ücreti), Cambridge FCE ve CAE hazırlık (10-12 hafta, sınav ve posta ücreti 450 AUD) ve Demi Pair. Okul listede bütün kurslar için aynı haftalık ders ücretini yazıyor.",
+    "Okulun 2027 sayfasında şimdilik yalnızca kurs tarihleri var, fiyat yok. Fiyat listesi PDF’i “Updated Sep 2026” olarak işaretli."
+  ],
+  "validityNote": "Okul, 2026 ders ücretinin 31 Aralık 2026’ya kadar yapılan tüm başvurular için geçerli olduğunu, bu ücretten yararlanmak için ödemenin 31 Ocak 2027’den önce okula ulaşması gerektiğini yazıyor. Fiyatların haber verilmeden değişebileceğini de belirtiyor. Konaklama, havalimanı karşılama ve OSHC ücretleri ise başlangıç tarihine göre alınıyor ve değişebilir."
+}

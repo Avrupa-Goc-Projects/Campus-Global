@@ -1,0 +1,193 @@
+{
+  "topic": "michigan-universitesi",
+  "title": "Michigan Üniversitesi (Ann Arbor): NCES verileri ve sıralama",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "tuition-out-of-state-2024-25",
+      "label": "Eyalet dışı (out-of-state) lisans öğrencisi için öğrenim ve zorunlu ücretler, 2024-2025",
+      "value": "60.946 ABD doları",
+      "amount": 60946,
+      "unit": "USD/year",
+      "validFrom": "2024-2025 akademik yılı",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Tuition and fees In-state $16,178 $16,736 $17,228 $17,736 2.9% Out-of-state $53,232 $55,334 $58,072 $60,946 4.9%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "tuition-in-state-2024-25",
+      "label": "Michigan eyaleti sakini (in-state) lisans öğrencisi için öğrenim ve zorunlu ücretler, 2024-2025",
+      "value": "17.736 ABD doları",
+      "amount": 17736,
+      "unit": "USD/year",
+      "validFrom": "2024-2025 akademik yılı",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Tuition and fees In-state $16,178 $16,736 $17,228 $17,736 2.9% Out-of-state $53,232 $55,334 $58,072 $60,946 4.9%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "food-housing-2024-25",
+      "label": "Kampüste yemek ve konaklama tahmini, 2024-2025",
+      "value": "15.328 ABD doları",
+      "amount": 15328,
+      "unit": "USD/year",
+      "validFrom": "2024-2025 akademik yılı",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Living arrangement On Campus Food and Housing $12,592 $13,171 $13,856 $15,328 10.6%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "total-out-of-state-2024-25",
+      "label": "Eyalet dışı öğrenci, kampüste kalırsa toplam tahmini yıllık gider, 2024-2025",
+      "value": "80.142 ABD doları",
+      "amount": 80142,
+      "unit": "USD/year",
+      "validFrom": "2024-2025 akademik yılı",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Out-of-state On Campus $69,326 $72,154 $75,626 $80,142 6.0%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "application-fee-2024-25",
+      "label": "Lisans başvuru ücreti, 2024-2025",
+      "value": "75 ABD doları başvuru ücreti",
+      "amount": 75,
+      "unit": "USD",
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Undergraduate application fee (2024-2025): $75",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "applicants-fall-2024",
+      "label": "Lisans başvuru sayısı, 2024 güz dönemi",
+      "value": "98.310 başvuru",
+      "amount": 98310,
+      "unit": "applicants",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Undergraduate Admissions Fall 2024 Total Male Female Number of applicants 98,310 48,101 50,209 Percent admitted 16% 14% 17%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "admit-rate-fall-2024",
+      "label": "Kabul oranı, 2024 güz dönemi",
+      "value": "yüzde 16",
+      "amount": 16,
+      "unit": "percent",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Undergraduate Admissions Fall 2024 Total Male Female Number of applicants 98,310 48,101 50,209 Percent admitted 16% 14% 17%",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "students-total",
+      "label": "Toplam öğrenci sayısı (2024 güz)",
+      "value": "52.855 öğrenci",
+      "amount": 52855,
+      "unit": "persons",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Student population: 52,855 (34,454 undergraduate) Student-to-faculty ratio: 11 to 1",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "students-undergraduate",
+      "label": "Lisans öğrencisi sayısı (2024 güz)",
+      "value": "34.454 lisans öğrencisi",
+      "amount": 34454,
+      "unit": "persons",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Student population: 52,855 (34,454 undergraduate) Student-to-faculty ratio: 11 to 1",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "bachelor-awards-2024-25",
+      "label": "2024-2025’te verilen lisans diploması sayısı (birinci anadal)",
+      "value": "9.047 lisans diploması",
+      "amount": 9047,
+      "unit": "awards",
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor (Programs/Majors)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Grand total 295 9,047 5,639 1,699",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "cs-bachelor-2024-25",
+      "label": "Computer and Information Sciences, General: 2024-2025 lisans diploması",
+      "value": "1.216 lisans diploması",
+      "amount": 1216,
+      "unit": "awards",
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor (Programs/Majors)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Computer and Information Sciences, General - 1,216 198 d 0",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "business-bachelor-2024-25",
+      "label": "Business Administration and Management, General: 2024-2025 lisans diploması",
+      "value": "635 lisans diploması",
+      "amount": 635,
+      "unit": "awards",
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor (Programs/Majors)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Business Administration and Management, General 0 635 694 -",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "economics-bachelor-2024-25",
+      "label": "Economics, General: 2024-2025 lisans diploması",
+      "value": "608 lisans diploması",
+      "amount": 608,
+      "unit": "awards",
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor (Programs/Majors)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Economics, General - 608 15 -",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "student-faculty-ratio",
+      "label": "Öğrenci / öğretim üyesi oranı",
+      "value": "11’e 1",
+      "amount": 11,
+      "unit": "ratio",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Student population: 52,855 (34,454 undergraduate) Student-to-faculty ratio: 11 to 1",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "grant-share-2023-24",
+      "label": "2023-2024’te ilk kez başlayan tam zamanlı lisans öğrencilerinden hibe ya da burs alanların payı (tüm kaynaklar)",
+      "value": "yüzde 59 (hibe ya da burs alan)",
+      "amount": 59,
+      "unit": "percent",
+      "validFrom": "2023-2024",
+      "sourceName": "NCES College Navigator, University of Michigan-Ann Arbor (Financial Aid)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=170976",
+      "quote": "Grant or scholarship aid 4,416 59% $110,837,059 $25,099",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "23. sırada",
+      "amount": 23,
+      "unit": "rank",
+      "sourceName": "Times Higher Education, University of Michigan-Ann Arbor",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-michigan-ann-arbor",
+      "quote": "University of Michigan-Ann Arbor Ranked Ann Arbor, United States 23 rd in World University Rankings 2027",
+      "checked": "2026-11-11"
+    }
+  ]
+}

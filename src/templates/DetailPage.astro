@@ -1,0 +1,95 @@
+---
+// Content-clusters plan 6.2: an optional Markdown body renders after TopicCards via <ProseBody>
+// (sourced long-form copy, "Son güncelleme" and Kaynaklar); pages without a body are unchanged.
+// Detail template (T03, T04, T05, T07), plan 9.1 / R 01 section 3.3. Fixed section order:
+// Breadcrumbs > Hero(inner, rings) > Facts > SubChooser + QuestionForm >
+// [DestinationGrid] > TopicCards (spec) > Process(basic) > CostTable > Faq > RelatedCards > LeadForm.
+// DestinationGrid renders only when the page has sections.destinations (mock yaz-okulu/ingiltere:
+// "Başka ülkelerde de yaz okulu var"), with no filter chips.
+// `checklist` frontmatter entries render the Checklist block (tool X7) right after the body.
+// The stubs of PricePage, GuidePage and ExamPage render this skeleton until their owners land.
+// `costsFirst` (PricePage, plan 9.1 T06) moves CostTable directly under Facts.
+// JSON-LD (WebPage, Service for T04/T07, FAQPage) comes from buildPageModel().
+// School list (plan 1): a language-school country hub (T04) or city page (T05) shows the SchoolList block
+// right after TopicCards when the school database has campuses for that country or city.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import ParentPath from '@/components/blocks/ParentPath.astro';
+import VideoWall from '@/components/sections/VideoWall.astro';
+import { videoGapsFor, videosFor } from '@/data/videoStories';
+import SubChooser from '@/components/sections/SubChooser.astro';
+import Process from '@/components/sections/Process.astro';
+import DestinationGrid from '@/components/sections/DestinationGrid.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import TopicCards from '@/components/blocks/TopicCards.astro';
+import ProseBody from '@/components/blocks/ProseBody.astro';
+import Checklist from '@/components/blocks/Checklist.astro';
+import CostTable from '@/components/blocks/CostTable.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import SchoolList from '@/components/blocks/SchoolList.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { render } from 'astro:content';
+import { schoolItemsFor } from '@/lib/schools/load';
+import { buildPageModel, chooserOptions, gapPrefix, tocOf, type PageEntry, type RelatedInput } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+  costsFirst?: boolean;
+}
+
+const { costsFirst = false } = Astro.props;
+const m = await buildPageModel(Astro.props.entry);
+const { data, sections: s, heads } = m;
+// Student videos right under the hero (2026-11-05): explicit list, else the line's own on its hub
+// and on pages about the videos' country.
+const videos = videosFor({ ids: s.videos, line: data.line, country: data.country, isHub: data.template === 'T02', path: data.path });
+const where = `page ${data.path}`;
+const gk = gapPrefix(data.path);
+const costs = s.costs && heads.costs ? { head: heads.costs, table: s.costs } : null;
+const toc = (m.entry.body ?? '').trim() ? tocOf((await render(m.entry)).headings) : [];
+const isSchoolHub = data.line === 'dil' && !!data.country && (data.template === 'T04' || (data.template === 'T05' && !!data.city));
+const schoolItems = isSchoolHub ? await schoolItemsFor({ country: data.country, ...(data.template === 'T05' ? { city: data.city } : {}) }) : [];
+const schoolPlace = data.breadcrumb[data.breadcrumb.length - 1][0];
+---
+<BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" line={data.line} flag={m.flag} countryName={m.country} pill={data.pill} h1={data.h1} lead={data.lead} trust={m.trust} railTitle={s.hero?.railTitle} micro={s.hero?.micro} stories={m.stories} toc={toc} facts={s.facts}  />
+  <VideoWall videos={videos} gaps={videoGapsFor(data.path)} />
+  {s.facts && heads.facts && <Facts items={s.facts} title={heads.facts.title} lead={heads.facts.lead} gapKey={`facts.${gk}`} versions flag={m.flag ?? undefined} country={m.country ?? undefined} />}
+  <ParentPath line={data.line} country={data.country} path={data.path} />
+  {costsFirst && costs && (
+    <CostTable title={costs.head.title} lead={costs.head.lead} cardTitle={costs.table.title} rows={costs.table.rows} footnote={costs.table.footnote} icon={costs.table.icon} updated={data.updatedDate} gapKey={`cost.${gk}`} />
+  )}
+  {s.chooser && heads.chooser && (
+    <SubChooser
+      qid={s.chooser.qid}
+      title={heads.chooser.title}
+      lead={heads.chooser.lead}
+      question={s.chooser.question}
+      more={s.chooser.more}
+      options={chooserOptions(s, where)}
+      program={data.line}
+      country={m.country}
+      template={data.template}
+      storiesButton={m.stories.length > 0}
+    />
+  )}
+  {m.tileInput.length > 0 && <DestinationGrid tiles={m.tileInput} title={heads.destinations?.title} lead={heads.destinations?.lead} />}
+  {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
+  <SchoolList title="Okullar ve haftalık fiyatlar" lead={`${schoolPlace}: okulların kendi fiyat listelerinden aldığımız haftalık ders ücretleri.`} groups={[{ items: schoolItems }]} indexLink />
+  <ProseBody entry={m.entry} />
+  {data.checklist.map((c) => (
+    <Checklist country={c.country} level={c.level} title={c.title} lead={c.lead} id={`belgeler-${c.country}${c.level ? `-${c.level}` : ''}`} />
+  ))}
+  {s.process && <Process variant={s.process.variant} steps={s.process.steps} title={heads.process?.title} lead={heads.process?.lead} />}
+  {!costsFirst && costs && (
+    <CostTable title={costs.head.title} lead={costs.head.lead} cardTitle={costs.table.title} rows={costs.table.rows} footnote={costs.table.footnote} icon={costs.table.icon} updated={data.updatedDate} gapKey={`cost.${gk}`} />
+  )}
+  <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} art={!(s.chooser && heads.chooser)} />
+  <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
+  <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />
+</BaseLayout>

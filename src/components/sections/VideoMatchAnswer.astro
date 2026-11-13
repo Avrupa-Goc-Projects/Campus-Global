@@ -1,0 +1,35 @@
+---
+// One answer of "Hangisi sana benziyor?" (VideoMatch.astro): the students at that stage (a tap plays
+// their video in the wall above) and our pages to read first, then the lead form.
+import Icon from '@/components/ui/Icon.astro';
+import { localHref, localTargets } from '@/data/nav';
+import type { MatchAnswer } from './video-match';
+
+interface Props {
+  answer: MatchAnswer;
+  /** Hide the call to action (the side-by-side version shows one for both columns). */
+  cta?: boolean;
+}
+
+const { answer: a, cta = true } = Astro.props;
+const parent = a.who === 'parent';
+---
+<div class="vm-col">
+  <p class="vm-h">{parent ? 'Bu aşamada gidenler anlatıyor' : 'Senin gibi gidenler anlatıyor'}</p>
+  <ul class="vm-peers">
+    {a.peers.map((v) => (
+      <li><button type="button" class="vm-peer" data-watch={v.id}>
+        <span class="vm-face"><img src={`/videos/stories/${v.id}-t.webp`} alt="" width="64" height="64" loading="lazy" decoding="async" /></span>
+        <span class="vm-peer-t">{v.title}</span>
+        <Icon name="play" />
+      </button></li>
+    ))}
+  </ul>
+</div>
+<div class="vm-col">
+  <p class="vm-h">{parent ? 'Önce bunları okuyun' : 'Önce bunlara bak'}</p>
+  <ul class="vm-links">
+    {a.links.map((l) => <li><a href={l.href} data-astro-prefetch>{l.title}</a></li>)}
+  </ul>
+  {cta && <a class="btn btn-primary vm-cta" href={localHref('lead')} data-local-anchor={localTargets.lead.anchor}>{parent ? 'Aile olarak görüşelim' : 'Ücretsiz görüşme al'}</a>}
+</div>

@@ -1,0 +1,52 @@
+---
+// C21 topics() `.topic` cards (gen-c/lib.py topics(), the "…ya özel olanlar" spec section of the
+// detail pages, e.g. universite/almanya `section.soft-panel[aria-labelledby=spec-title]`).
+// H3, paragraph, optional check list (2026-11-05: the decorative icon circle is gone, user: icons on
+// every card read as a template; a short teal rule on top carries the rhythm instead). The mock highlighted this title; the UX pass (A2)
+// keeps .hl on the H1 and the process H2 only.
+import Icon from '@/components/ui/Icon.astro';
+import { iconNames, type IconName } from '@/data/icons';
+
+export interface TopicItem {
+  icon: IconName | string;
+  title: string;
+  body: string;
+  checks?: string[];
+  /** Anchor id of the card (mergedFrom target of a merged legacy page). */
+  id?: string;
+}
+
+interface Props {
+  title: string;
+  lead?: string;
+  items: TopicItem[];
+  /** Wrap the title in `.hl`. Default false: only the H1 and the process H2 keep the highlight (UX pass A2). */
+  highlight?: boolean;
+  headingId?: string;
+  /** Large-screen column count (lib.py topics cols); default 3 columns. Rendered by `.tri-grid` in
+   *  inner.css, which balances a short last row instead of leaving an orphan card (UX pass A9). */
+  cols?: 'lg:grid-cols-2' | 'lg:grid-cols-3';
+}
+
+const { title, lead, items, highlight = false, headingId = 'spec-title', cols = 'lg:grid-cols-3' } = Astro.props;
+const known = new Set<string>(iconNames);
+const cards = items.map((t) => {
+  if (!known.has(t.icon)) throw new Error(`TopicCards: unknown icon "${t.icon}"`);
+  return { ...t, icon: t.icon as IconName, checks: t.checks ?? [] };
+});
+---
+{cards.length > 0 && (
+  <section class="soft-panel" aria-labelledby={headingId} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8 py-14 md:py-20 cg-py">
+      <div class="sec-head">
+        <h2 id={headingId} class="h2">{highlight ? <span class="hl">{title}</span> : title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      <div class:list={['mt-8 tri-grid', cols === 'lg:grid-cols-3' ? 'tri-grid-3' : 'tri-grid-2']}>{cards.map((c) => (
+        <div class="topic topic-plain" id={c.id}><h3 class="h3">{c.title}</h3><p class="mt-1.5 text-[0.98rem] text-ink-700">{c.body}</p>{c.checks.length > 0 && (
+          <ul class="topic-list">{c.checks.map((b) => <li><Icon name="check" /><span>{b}</span></li>)}</ul>
+        )}</div>
+      ))}</div>
+    </div>
+  </section>
+)}

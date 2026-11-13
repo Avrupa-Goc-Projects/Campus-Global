@@ -1,0 +1,16 @@
+---
+// One JSON-LD graph per page. The graph is checked at build time; any problem fails the build.
+import { check, serializeGraph, type JsonLdGraph } from '@/lib/jsonld';
+
+interface Props {
+  graph: JsonLdGraph;
+}
+
+const { graph } = Astro.props;
+const problems = check(graph);
+if (problems.length) {
+  throw new Error(`JSON-LD problems on ${Astro.url.pathname}:\n- ${problems.join('\n- ')}`);
+}
+---
+
+<script type="application/ld+json" set:html={serializeGraph(graph)} />

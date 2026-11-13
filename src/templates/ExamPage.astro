@@ -1,0 +1,136 @@
+---
+// Exam template (T08), plan 9.1: the detail skeleton without destinations, plus one block that reads
+// the exam record (`src/content/exams/<slug>.json`, slug = last path segment):
+// Breadcrumbs > Hero(inner, no rail) > Facts > SubChooser + QuestionForm > TopicCards
+// (spec) > exam source block (official site, Campus Global support) > Process(basic) > CostTable >
+// Faq > RelatedCards > LeadForm. A Markdown body (e.g. the merged ACT summary of /sinavlar/sat/) renders in a
+// `.prose-cg` section after the exam source block, so mergedFrom anchors exist in the built HTML.
+// Rules: no Course schema ever (Course only for a priced own course, plan 6.4); JSON-LD is WebPage,
+// BreadcrumbList and FAQPage from buildPageModel(). The official link renders only when the record has
+// a verified URL. Whether Campus Global teaches the exam is a client answer: `cgOffersCourse` and
+// `cgOffersMock` stay null until then, preview shows a gap chip and production omits the card text.
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import SubChooser from '@/components/sections/SubChooser.astro';
+import Process from '@/components/sections/Process.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import TopicCards from '@/components/blocks/TopicCards.astro';
+import CostTable from '@/components/blocks/CostTable.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import VideoWall from '@/components/sections/VideoWall.astro';
+import { videoGapsFor, videosFor } from '@/data/videoStories';
+import Icon from '@/components/ui/Icon.astro';
+import Ph from '@/components/ui/Ph.astro';
+import { isProd, need } from '@/lib/placeholder';
+import { buildPageModel, chooserOptions, gapPrefix, type PageEntry, type RelatedInput } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+const m = await buildPageModel(Astro.props.entry);
+const { data, sections: s, heads } = m;
+const where = `page ${data.path}`;
+const gk = gapPrefix(data.path);
+const costs = s.costs && heads.costs ? { head: heads.costs, table: s.costs } : null;
+
+const slug = data.path.split('/').filter(Boolean).pop() ?? '';
+const exam = (await getCollection('exams')).find((e) => e.data.slug === slug)?.data;
+if (!exam) throw new Error(`${where}: no exam record src/content/exams/${slug}.json`);
+
+const officialHost = exam.officialUrl ? new URL(exam.officialUrl).host.replace(/^www\./, '') : null;
+const offersKnown = exam.cgOffersCourse !== null || exam.cgOffersMock !== null;
+if (!offersKnown) need(null, `exam.${slug}.cg-offer`);
+if (!exam.officialUrl) need(null, `exam.${slug}.official-url`);
+const showOfferGap = !offersKnown && !isProd;
+const offersText = exam.cgOffersCourse === true && exam.cgOffersMock === true
+  ? 'Hazırlık kursu ve deneme sınavı konusunda danışmanımızla konuş; hedef skorunu ve takvimini birlikte netleştirelim.'
+  : exam.cgOffersCourse === true
+    ? 'Hazırlık kursu konusunda danışmanımızla konuş; hedef skorunu ve takvimini birlikte netleştirelim.'
+    : exam.cgOffersMock === true
+      ? 'Deneme sınavı konusunda danışmanımızla konuş; hedef skorunu ve takvimini birlikte netleştirelim.'
+      : 'Hedef kurumun şartını, sınav tarihini ve başvuru takvimini birlikte netleştirelim.';
+const sources = data.sources;
+// Videos pinned to this exam page (videoStories `pages`, 2026-11-10), e.g. IMAT.
+const videos = videosFor({ ids: s.videos, line: data.line, country: data.country, path: data.path });
+const hasBody = (m.entry.body ?? '').trim().length > 0;
+const Body = hasBody ? (await render(m.entry)).Content : null;
+---
+<BaseLayout seo={m.seo} page={m.page} stories={[]}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" line={data.line} flag={m.flag} countryName={m.country} pill={data.pill} h1={data.h1} lead={data.lead} trust={m.trust} micro={s.hero?.micro} stories={[]} facts={s.facts} />
+  <VideoWall videos={videos} gaps={videoGapsFor(data.path)} />
+  {s.facts && heads.facts && <Facts items={s.facts} title={heads.facts.title} lead={heads.facts.lead} gapKey={`facts.${gk}`} versions flag={m.flag ?? undefined} country={m.country ?? undefined} />}
+  {s.chooser && heads.chooser && (
+    <SubChooser
+      qid={s.chooser.qid}
+      title={heads.chooser.title}
+      lead={heads.chooser.lead}
+      question={s.chooser.question}
+      more={s.chooser.more}
+      options={chooserOptions(s, where)}
+      program={data.line}
+      country={m.country}
+      template={data.template}
+      storiesButton={false}
+    />
+  )}
+  {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
+  <section id="resmi-kaynak" class="section" aria-labelledby="exam-src-title" data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id="exam-src-title" class="h2">Resmi kaynak ve hazırlık planı</h2>
+        <p class="lead mt-3">Format, ücret ve tarihler zamanla değişir. Karar vermeden önce resmi siteyi kontrol et.</p>
+      </div>
+      <div class="mt-8 grid gap-4 md:grid-cols-2">
+        <div class="topic">
+          <span class="done-icon"><Icon name="globe" /></span>
+          <h3 class="h3 mt-3">Resmi sınav sitesi</h3>
+          <p class="mt-1.5 text-[0.98rem] text-ink-700">Kayıt, ücret, sınav merkezi ve güncel format bilgisi sınavı yapan kurumun sitesinde yayımlanır.</p>
+          {exam.officialUrl ? (
+            <p class="mt-3"><a class="link" href={exam.officialUrl} rel="noopener">{officialHost}</a></p>
+          ) : (
+            !isProd && <p class="mt-3"><Ph key={`exam.${slug}.official-url`} label="resmi sınav sitesi bağlantısı" /></p>
+          )}
+        </div>
+        <div class="topic">
+          <span class="done-icon"><Icon name="clipboard-check" /></span>
+          <h3 class="h3 mt-3">Campus Global ile planla</h3>
+          {offersKnown ? (
+            <p class="mt-1.5 text-[0.98rem] text-ink-700">{offersText}</p>
+          ) : (
+            <p class="mt-1.5 text-[0.98rem] text-ink-700">Hedef kurumun şartını, sınav tarihini ve başvuru takvimini birlikte netleştirelim.{showOfferGap && <> <Ph key={`exam.${slug}.cg-offer`} label="hazırlık kursu ve deneme sınavı bilgisi" /></>}</p>
+          )}
+        </div>
+      </div>
+      {sources.length > 0 && (
+        <div class="mt-6 micro" data-sources>
+          <p><b>Kaynaklar</b></p>
+          <ul class="mt-1.5 grid gap-1">{sources.map((src) => (
+            <li><a class="link" href={src.url} rel="noopener">{src.name}</a></li>
+          ))}</ul>
+        </div>
+      )}
+    </div>
+  </section>
+  {Body && (
+    <section class="section" aria-label="Ek bilgi" data-cg="reveal">
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="prose-cg max-w-[46rem]" data-cg="mfold" data-mfold-h="640"><Body /></div>
+      </div>
+    </section>
+  )}
+  {s.process && <Process variant={s.process.variant} steps={s.process.steps} title={heads.process?.title} lead={heads.process?.lead} />}
+  {costs && (
+    <CostTable title={costs.head.title} lead={costs.head.lead} cardTitle={costs.table.title} rows={costs.table.rows} footnote={costs.table.footnote} icon={costs.table.icon} updated={data.updatedDate} gapKey={`cost.${gk}`} />
+  )}
+  <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} art={!(s.chooser && heads.chooser)} />
+  <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
+  <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />
+</BaseLayout>

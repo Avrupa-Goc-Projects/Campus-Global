@@ -1,0 +1,10 @@
+{
+  "q": "DSH sonucunu her Alman üniversitesi kabul eder mi?",
+  "a": "Her üniversite kendi dil kabul kurallarını belirler. DSH yaygın olarak tanınır, ancak bazı üniversiteler sınavın kendi bünyesinde ya da belirli kurumlarda yapılmış olmasını isteyebilir ve programa göre farklı bir DSH seviyesi arayabilir. Başvurmadan önce hedef üniversitenin kabul ettiği dil belgeleri listesini ve istenen seviyeyi kontrol et.",
+  "scope": [
+    "/sinavlar/testdaf-dsh/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": null
+}

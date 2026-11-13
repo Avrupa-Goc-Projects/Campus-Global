@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da tıp okumak için kaç puan gerekir?",
+  "a": "Herkes için geçerli tek bir puan yok. Tıp ülke genelinde kontenjanlıdır ve sonuç yıla, üniversiteye ve aday grubuna göre değişir. Kesin bir eşik söylemek yerine hedef üniversitenin güncel kabul sayfasını ve yedek seçenekleri birlikte değerlendirmek gerekir.",
+  "scope": [
+    "/universite/almanya/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

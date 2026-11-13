@@ -1,0 +1,118 @@
+{
+  "topic": "tip-siralamalari-yontem",
+  "title": "Tıp ve sağlık alanı sıralamalarının yöntemi: QS, THE ve ARWU GRAS",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "qs-subject-count",
+      "label": "QS konu sıralamalarının kapsadığı konu sayısı",
+      "value": "55 konu",
+      "amount": 55,
+      "unit": "subjects",
+      "sourceName": "QS, How to use the QS World University Rankings by Subject (sayfada “Updated Mar 25, 2026”)",
+      "sourceUrl": "https://www.topuniversities.com/subject-rankings/methodology",
+      "quote": "The recently launched QS World University Rankings by Subject ranks universities for 55 subjects.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "qs-indicator-count",
+      "label": "QS konu sıralamalarının gösterge sayısı",
+      "value": "beş gösterge",
+      "sourceName": "QS, How to use the QS World University Rankings by Subject (sayfada “Updated Mar 25, 2026”)",
+      "sourceUrl": "https://www.topuniversities.com/subject-rankings/methodology",
+      "quote": "Academic programmes are ranked over five indicators to effectively reflect their performance, taking into account academic reputation, employer reputation and faculty research.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-subject-count",
+      "label": "THE konu sıralamalarının konu alanı sayısı",
+      "value": "11 konu alanı",
+      "amount": 11,
+      "unit": "subject areas",
+      "sourceName": "Times Higher Education, World University Rankings by Subject 2026: methodology (yayın 7 Ocak 2026, güncelleme 16 Eylül 2026)",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology",
+      "quote": "designed to evaluate universities across 11 subject areas",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-med-teaching-rep",
+      "label": "THE Medical and Health: öğretim itibarı ağırlığı",
+      "value": "puanın yüzde 17,9’u",
+      "amount": 17.9,
+      "unit": "percent",
+      "validFrom": "2026 konu sıralamaları",
+      "sourceName": "Times Higher Education, World University Rankings by Subject 2026: methodology (yayın 7 Ocak 2026, güncelleme 16 Eylül 2026)",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology",
+      "quote": "Pillar Indicator Overall Arts and Humanities Business and Economics Computer Science Education Studies Engineering Law Life Sciences Medical and Health Physical Sciences Psychology Social Sciences … Teaching Teaching reputation 15% 25.3% 21.1% 19.5% 20% 19.5% 21% 17.9% 17.9% 17.90% 17.9% 21.1%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-med-research-rep",
+      "label": "THE Medical and Health: araştırma itibarı ağırlığı",
+      "value": "puanın yüzde 19,3’ü",
+      "amount": 19.3,
+      "unit": "percent",
+      "validFrom": "2026 konu sıralamaları",
+      "sourceName": "Times Higher Education, World University Rankings by Subject 2026: methodology (yayın 7 Ocak 2026, güncelleme 16 Eylül 2026)",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology",
+      "quote": "Research environment Research reputation 18% 30% 22.8% 21% 20% 21% 21% 19.3% 19.3% 19.3% 19.3% 22.8%",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "the-med-citation",
+      "label": "THE Medical and Health: atıf etkisi ağırlığı",
+      "value": "puanın yüzde 17,5’i",
+      "amount": 17.5,
+      "unit": "percent",
+      "validFrom": "2026 konu sıralamaları",
+      "sourceName": "Times Higher Education, World University Rankings by Subject 2026: methodology (yayın 7 Ocak 2026, güncelleme 16 Eylül 2026)",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology",
+      "quote": "Research quality Citation impact 15% 7.5% 13% 13.7% 13.7% 13.7% 12.4% 17.5% 17.5% 17.5% 17.5% 12.4%",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "the-med-publications",
+      "label": "THE Medical and Health: yayın eşiği",
+      "value": "beş yılda en az 500 yayın",
+      "amount": 500,
+      "unit": "publications",
+      "validFrom": "2020-2024 yayınları (2026 sıralamaları için)",
+      "sourceName": "Times Higher Education, World University Rankings by Subject 2026: methodology (yayın 7 Ocak 2026, güncelleme 16 Eylül 2026)",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology",
+      "quote": "Engineering 500 Law 100 Life Sciences 500 Medical and Health 500 Physical Sciences 500",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "the-med-staff",
+      "label": "THE Medical and Health: akademik personel eşiği",
+      "value": "alanda akademik personelin en az yüzde 5’i ya da en az 50 kişi",
+      "amount": 50,
+      "unit": "staff",
+      "validFrom": "2026 konu sıralamaları",
+      "sourceName": "Times Higher Education, World University Rankings by Subject 2026: methodology (yayın 7 Ocak 2026, güncelleme 16 Eylül 2026)",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-subject-2026-methodology",
+      "quote": "Life Sciences 5% 50 Medical and Health 5% 50 Physical Sciences 5% 50",
+      "checked": "2026-11-13"
+    },
+    {
+      "key": "gras-subject-count",
+      "label": "ARWU GRAS konu sayısı",
+      "value": "57 konu",
+      "amount": 57,
+      "unit": "subjects",
+      "sourceName": "ShanghaiRanking, Global Ranking of Academic Subjects (GRAS) Methodology 2026",
+      "sourceUrl": "https://www.shanghairanking.com/methodology/gras/2026",
+      "quote": "institutions are ranked in 57 subjects across Natural Sciences, Engineering, Life Sciences, Medical Sciences, and Social Sciences.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gras-categories",
+      "label": "ARWU GRAS gösterge kategorileri",
+      "value": "beş kategori",
+      "sourceName": "ShanghaiRanking, Global Ranking of Academic Subjects (GRAS) Methodology 2026",
+      "sourceUrl": "https://www.shanghairanking.com/methodology/gras/2026",
+      "quote": "The indicators are grouped into five categories: World-Class Faculty, World-Class Output, High-Quality Research, Research Impact, and International Collaboration.",
+      "checked": "2026-11-12"
+    }
+  ]
+}

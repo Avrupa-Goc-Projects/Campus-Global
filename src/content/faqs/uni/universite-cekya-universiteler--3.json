@@ -1,0 +1,10 @@
+{
+  "q": "Çekya’da kaç üniversite var?",
+  "a": "Study in Czechia, ülkede 50’den fazla yükseköğretim kurumu olduğunu söyler ve bunları kamu, özel ve devlet kurumları olarak ayırır. Büyük üniversiteler Prag, Brno, Olomouc ve Ostrava gibi şehirlerde toplanır.",
+  "scope": [
+    "/universite/cekya/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

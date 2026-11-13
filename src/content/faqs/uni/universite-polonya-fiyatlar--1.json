@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da üniversite ücretli mi?",
+  "a": "Yabancı dilde yürütülen programlar, devlet üniversitelerinde de ücretli olabilir; örneğin Varşova, Lodz ve Wroclaw’daki İngilizce tıp ve diş hekimliği programlarının hepsi ücretlidir. Lehçe yürütülen tam zamanlı eğitim, devlet üniversitelerinde yalnızca yasal muafiyet koşullarını taşıyanlar için ücretsizdir. Ücreti üniversite belirler, ulusal bir sabit tutar yoktur. Bu yüzden hedef programın resmî ücret sayfasına bak.",
+  "scope": [
+    "/universite/polonya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

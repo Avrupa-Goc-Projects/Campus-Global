@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global ne yapar?",
+  "a": "Okul listesi, belge, denklik/nostrifikasyon ve vize takvimini planlamaya destek olur.",
+  "scope": [
+    "/universite/cekya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

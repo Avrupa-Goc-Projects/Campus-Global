@@ -1,0 +1,10 @@
+{
+  "q": "Öğrenci vizesiyle çalışma hakkı herkes için aynı mıdır?",
+  "a": "Hayır; pasaport, kurs süresi, okul tipi ve güncel düzenlemelere göre değişir. Resmî İçişleri veya göçmenlik kaynaklarından teyit edilmelidir; danışmanlık hukuki danışmanlık vermez, evrak ve okul koordinasyonunda yardımcı olur.",
+  "scope": [
+    "/dil-okullari/malta/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Standart IELTS Academic İngiltere öğrenci vizesi için yeterli mi?",
+  "a": "GOV.UK, güvenli İngilizce sınavı (SELT) olarak standart IELTS Academic’i değil, IELTS SELT Consortium’un “IELTS for UKVI” ya da “IELTS Life Skills” sınavlarını listeler. Lisans düzeyinde kurum bazı durumlarda İngilizceni kendisi de değerlendirebilir. Hangi yolun geçerli olduğunu üniversitenin bildirimine ve GOV.UK’daki güncel kurala göre teyit et.",
+  "scope": [
+    "/sinavlar/ielts/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

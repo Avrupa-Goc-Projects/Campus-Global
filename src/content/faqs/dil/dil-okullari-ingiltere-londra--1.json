@@ -1,0 +1,10 @@
+{
+  "q": "Londra’da dil okulu öğrencisi indirimli ulaşım kartı alabilir mi?",
+  "a": "Transport for London’ın 18+ Student Oyster kartı dönemlik biletlerde %30 indirim sağlıyor; ama yalnızca TfL programına kayıtlı bir okulda, haftada en az 15 ders saati olan ve aynı kursta en az 14 hafta süren tam zamanlı eğitime kayıtlı öğrencilere veriliyor. Kısa dil kurslarının çoğu bu koşulu karşılamayabilir, bu yüzden kayıttan önce okula sormak gerekir.",
+  "scope": [
+    "/dil-okullari/ingiltere/londra/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

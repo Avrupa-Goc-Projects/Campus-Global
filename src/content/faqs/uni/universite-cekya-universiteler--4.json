@@ -1,0 +1,10 @@
+{
+  "q": "Çekya’da İngilizce okuyabileceğim üniversiteler hangileri?",
+  "a": "Charles, Masaryk, Çek Teknik, VŠE, UCT, CZU, Brno Teknik ve Anglo-American University gibi kurumlar İngilizce yürütülen programlar sunar. Hangi bölümün hangi dilde okunduğu programdan programa değişir, bu yüzden bölümün sayfasına ayrıca bakmak gerekir.",
+  "scope": [
+    "/universite/cekya/universiteler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

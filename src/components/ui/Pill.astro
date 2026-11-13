@@ -1,0 +1,23 @@
+---
+// teal: inner-page kicker `.pill` (mock `<p class="pill mb-4">`). ink: the dark ICEF chip
+// `.cg-icef-pill` (mock `<li class="cg-icef-pill"><i badge-check/><span>ICEF IAS #7081</span></li>`).
+import Icon from './Icon.astro';
+import type { IconName } from '@/data/icons';
+
+interface Props {
+  text: string;
+  icon?: IconName;
+  tone?: 'teal' | 'ink';
+  /** Element to render. Defaults: `p` for teal, `li` for ink (it sits in a proof list). */
+  as?: 'p' | 'span' | 'li' | 'div';
+  class?: string;
+}
+
+const { text, icon, tone = 'teal', as, class: className } = Astro.props;
+const Tag = as ?? (tone === 'ink' ? 'li' : 'p');
+---
+{tone === 'ink' ? (
+  <Tag class:list={['cg-icef-pill', className]}>{icon && <Icon name={icon} />}<span>{text}</span></Tag>
+) : (
+  <Tag class:list={['pill', className]}>{icon && <Icon name={icon} />}{text}</Tag>
+)}

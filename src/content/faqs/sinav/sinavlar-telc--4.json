@@ -1,0 +1,10 @@
+{
+  "q": "telc sınav tarihleri nerede yayımlanır?",
+  "a": "telc tek bir merkezi tarih yayımlamıyor; telc sayfası sınav merkezi aramasıyla uygun tarihi bulmanı söylüyor. Her merkez kendi takvimini belirler, bu yüzden tarihi kayıttan önce merkezden teyit et.",
+  "scope": [
+    "/sinavlar/telc/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

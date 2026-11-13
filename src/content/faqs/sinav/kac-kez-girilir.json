@@ -1,0 +1,10 @@
+{
+  "q": "Kaç kez girilir?",
+  "a": "Tekrar hakkı ve bekleme süreleri resmî sınav kurallarına bağlıdır. Başvuru son tarihinden önce skorun yetişmesi için tekrar ihtimali takvime eklenmelidir.",
+  "scope": [
+    "/sinavlar/gre/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

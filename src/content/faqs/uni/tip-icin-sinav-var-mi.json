@@ -1,0 +1,10 @@
+{
+  "q": "Tıp için sınav var mı?",
+  "a": "Birçok tıp programı biyoloji/kimya odaklı sınav veya mülakat isteyebilir; güncel şartlar kurumdan alınmalıdır.",
+  "scope": [
+    "/universite/macaristan/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

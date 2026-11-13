@@ -1,0 +1,39 @@
+{
+  "campus": "atlas-language-school-liverpool",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "GE20: Atlas Language School, Course Fees sayfası, Atlas Liverpool bloğu (2027’de başlayan kurslar, normal fiyat). GE26, ek ücretler ve konaklama: Price List 2026 (PDF, v4 Dec 2025), s. 3: Atlas Liverpool ve s. 7: Useful Info",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 50 },
+    { "name": "Ders kitabı (ilk kitap, zorunlu)", "amount": 40 }
+  ],
+  "notIncluded": [
+    "Sonraki ders kitapları: yeni dönem başında ya da seviye değişiminde kitap başına 40 GBP",
+    "Konaklama yerleştirme ücreti: 35 GBP (aile yanı ya da rezidans seçersen)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon (kahvaltı ve akşam yemeği)", "perWeek": 210 },
+    { "type": "Aile yanı (homestay), tek kişilik oda, tam pansiyon (kahvaltı, öğle ve akşam yemeği)", "perWeek": 230 },
+    { "type": "Moorfield rezidansı, tek kişilik özel banyolu (en-suite) oda, kendi yemeğini yapma", "perWeek": 195 },
+    { "type": "Moorfield rezidansı, tek kişilik premium oda (Single Premium), kendi yemeğini yapma", "perWeek": 205 },
+    { "type": "Benson Yard rezidansı, tek kişilik premium özel banyolu (en-suite) oda, kendi yemeğini yapma", "perWeek": 215 }
+  ],
+  "courses": [
+    {
+      "course": "General English Fluency, GE20 (haftada 20 ders; 2027 başlangıçlı kursların normal fiyatı)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 245 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 235 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 210 }
+      ]
+    },
+    {
+      "course": "General English Fluency Plus, GE26 (haftada 20 grup dersi ve en fazla 6 öğleden sonra grup dersi; 2026 listesi, okul 2027 fiyatını yayımlamadı)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 8, "pricePerWeek": 265 },
+        { "weeksMin": 9, "weeksMax": 16, "pricePerWeek": 255 },
+        { "weeksMin": 17, "weeksMax": 52, "pricePerWeek": 245 }
+      ]
+    }
+  ]
+}

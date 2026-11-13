@@ -1,0 +1,10 @@
+{
+  "q": "Okul ile doğrudan görüşme yapılır mı?",
+  "a": "Koordinasyon modeli okul ve başvuru türüne göre değişir. Öğrencinin bilgisi ve onayı olmadan şeffaflığı zedeleyecek iletişim kurulmaz.",
+  "scope": [
+    "/yuksek-lisans/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

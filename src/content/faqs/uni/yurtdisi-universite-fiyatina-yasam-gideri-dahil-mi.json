@@ -1,0 +1,10 @@
+{
+  "q": "Üniversite fiyatına yaşam gideri dahil mi?",
+  "a": "Hayır. Öğrenim ücreti yalnızca okulun aldığı ücret; yaşam gideri, dönem katkı payı, başvuru ve kayıt ücreti ile vize için gösterilecek tutar ayrı kalemler. Toplam maliyet için en ucuz yurtdışı üniversite sayfamıza ve bütçe hesaplama aracına bak.",
+  "scope": [
+    "/universite/yurtdisi-universite-fiyatlari/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

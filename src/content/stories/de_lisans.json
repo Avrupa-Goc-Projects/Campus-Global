@@ -1,0 +1,48 @@
+{
+  "key": "de_lisans",
+  "sub": "Almanya, lisans",
+  "place": "Almanya",
+  "flag": "de",
+  "railLabel": "Almanya",
+  "railSub": "Lisans",
+  "homeOrder": 1,
+  "formProgram": "uni",
+  "formCountry": "Almanya",
+  "parent": false,
+  "slides": [
+    {
+      "video": "DYDMggjxo5j",
+      "alt": "Öğrencimiz Durmuşhan, Almanya’da bir parkta Campus Global mikrofonuyla konuşuyor",
+      "kicker": "Başlarken",
+      "title": "YKS’de kazandı, 1 yıldır Almanya’da",
+      "text": "İstanbul’dan geldi; şimdi C1 için dil kursunda, Eylül-Ekim’de üniversiteye başlamayı hedefliyor.",
+      "end": false
+    },
+    {
+      "video": "DaYH7yVDR8U",
+      "alt": "Öğrencimiz Eflal, Almanya’da bir sokakta Campus Global mikrofonuyla konuşuyor",
+      "kicker": "Süreçte",
+      "title": "İki kurumdan kabul aldı",
+      "text": "En çok yalnız kalmaktan korkuyordu; yurtlarda herkesin yeni bir hayata başladığını anlatıyor.",
+      "end": false
+    },
+    {
+      "video": "DaqL7zvAg41",
+      "alt": "Öğrencimiz Damla, Almanya’da bir parkta röportaj veriyor",
+      "kicker": "Şimdi",
+      "title": "Bremen ve Duisburg-Essen’den kabul aldı",
+      "text": "Antalya’dan geldi. Tavsiyesi: A1 sertifikasından sonra Almancaya ara vermemek.",
+      "end": true
+    }
+  ],
+  "card": {
+    "quote": "Vize sürecinden sonra zaten 2-3 ay içinde buradaydım.",
+    "byline": "Durmuşhan, 22, İstanbul"
+  },
+  "consent": {
+    "written": true,
+    "date": "2026-11-12",
+    "ref": "owner confirmation 2026-11-12: consent obtained by Campus Global"
+  },
+  "isSample": false
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Berlin’in nüfusu kaç?",
+  "a": "Eyalet istatistik ofisinin sayım temelli güncellemesine göre 31 Temmuz 2026’da yaklaşık 3,70 milyon; nüfus kaydına göre 30 Haziran 2026’da yaklaşık 3,92 milyon. İki rakam farklı yöntemle hesaplanıyor, bu yüzden aynı kaynağın rakamlarını karşılaştır.",
+  "scope": [
+    "/rehber/sehirler/berlin/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

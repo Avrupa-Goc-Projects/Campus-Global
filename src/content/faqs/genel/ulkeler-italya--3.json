@@ -1,0 +1,10 @@
+{
+  "q": "İtalya için ilk görüşme ücretli mi?",
+  "a": "İlk görüşme ücretsizdir. Hedefini, bütçeni, dil seviyeni ve takvimini konuşuruz; görüşmenin sonunda hangi adımların sıradaki olduğunu birlikte netleştiririz.",
+  "scope": [
+    "/ulkeler/italya/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

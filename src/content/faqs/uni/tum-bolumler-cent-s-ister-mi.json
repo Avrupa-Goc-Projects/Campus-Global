@@ -1,0 +1,10 @@
+{
+  "q": "Tüm bölümler CEnT-S ister mi?",
+  "a": "Hayır. Sınav şartı bölüm ve üniversiteye göre değişir; bazı programlarda CEnT-S, bazılarında IMAT, bazılarında kurum içi değerlendirme veya sınavsız başvuru olabilir.",
+  "scope": [
+    "/universite/italya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

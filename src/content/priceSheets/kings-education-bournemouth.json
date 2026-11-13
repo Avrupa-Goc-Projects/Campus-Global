@@ -1,0 +1,51 @@
+{
+  "campus": "kings-education-bournemouth",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Kings Education, Kings English Prices sayfası, Bournemouth bölümü (Tuition, Accommodation, Supplements and other charges tabloları, 2027 sütunu)",
+  "extraFees": [{ "name": "Kayıt ücreti", "amount": 85 }],
+  "accommodation": [
+    { "type": "Aile yanı (homestay), tek kişilik oda, yarım pansiyon, düşük sezon (yaz yüksek sezonunda haftada 250 GBP)", "perWeek": 220 },
+    { "type": "Homestay Extra, geniş oda, özel banyolu (en-suite) tek kişilik, yarım pansiyon, düşük sezon (yaz yüksek sezonunda haftada 365 GBP)", "perWeek": 330 },
+    { "type": "Belaton House rezidansı, özel banyolu (en-suite) oda, kendi yemeğini yapma, 18 yaş ve üzeri", "perWeek": 340 }
+  ],
+  "courses": [
+    {
+      "course": "General English (haftada 20 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 310 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 285 }
+      ]
+    },
+    {
+      "course": "Intensive English (haftada 28 ders)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 380 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 350 }
+      ]
+    },
+    {
+      "course": "IELTS Preparation (haftada 28 ders, 8’i IELTS odaklı)",
+      "bands": [
+        { "weeksMin": 2, "weeksMax": 11, "pricePerWeek": 380 },
+        { "weeksMin": 12, "weeksMax": 23, "pricePerWeek": 350 }
+      ]
+    },
+    {
+      "course": "Diploma of General English (haftada 20 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 255 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 250 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 245 }
+      ]
+    },
+    {
+      "course": "Diploma of Intensive English (haftada 28 ders, 24 hafta ve üzeri)",
+      "bands": [
+        { "weeksMin": 24, "weeksMax": 31, "pricePerWeek": 310 },
+        { "weeksMin": 32, "weeksMax": 39, "pricePerWeek": 305 },
+        { "weeksMin": 40, "weeksMax": 48, "pricePerWeek": 300 }
+      ]
+    }
+  ]
+}

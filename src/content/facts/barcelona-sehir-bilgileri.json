@@ -1,0 +1,31 @@
+{
+  "topic": "barcelona-sehir-bilgileri",
+  "title": "Barcelona: nüfus ve yüzölçümü (INE, Idescat)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2025",
+      "label": "Barcelona belediyesi nüfusu",
+      "value": "1.731.649 kişi",
+      "amount": 1731649,
+      "unit": "persons",
+      "validFrom": "1 Ocak 2025 itibarıyla (belediye nüfus kütüğü resmî rakamı)",
+      "sourceName": "INE (İspanya Ulusal İstatistik Enstitüsü), Cifras oficiales del padrón por municipio (tablo 29005; Revisión del Padrón Municipal a 1 de enero)",
+      "sourceUrl": "https://www.ine.es/jaxiT3/Tabla.htm?t=29005&L=0",
+      "quote": "\"Nombre\":\"Barcelona. Total. Total habitantes. Personas. \", \"FK_Unidad\":3, \"FK_Escala\":1, \"Data\":[{\"Fecha\":1735686000000, \"FK_TipoDato\":1, \"FK_Periodo\":28, \"Anyo\":2025, \"Valor\":1731649.0",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "area-km2",
+      "label": "Barcelona belediyesinin yüzölçümü",
+      "value": "101,35 km²",
+      "amount": 101.35,
+      "unit": "km2",
+      "validFrom": "2025",
+      "sourceName": "Idescat (Katalonya İstatistik Enstitüsü), El municipi en xifres / Fitxa municipal: Surface area, Barcelona (EMEX API)",
+      "sourceUrl": "https://api.idescat.cat/emex/v1/dades.json?id=080193&lang=en",
+      "quote": "\"r\":\"2025\",\"c\":\"Surface area\",\"u\":\"km²\",\"v\":\"101.35,145.75,32107.98\"",
+      "checked": "2026-11-12"
+    }
+  ]
+}

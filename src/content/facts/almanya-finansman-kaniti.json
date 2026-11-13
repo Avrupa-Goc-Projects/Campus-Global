@@ -1,0 +1,67 @@
+{
+  "topic": "almanya-finansman-kaniti",
+  "title": "Almanya vizesi için mali kanıt tutarları",
+  "changedAt": "2026-11-10",
+  "items": [
+    {
+      "key": "monthly-student",
+      "label": "Öğrenci vizesi: aylık mali kanıt",
+      "value": "992 euro",
+      "amount": 992,
+      "unit": "EUR/month",
+      "validFrom": "1.7.2024 tarihinden itibaren",
+      "sourceName": "Almanya’nın Türkiye’deki temsilcilikleri, Almanya’da yüksek öğrenim bilgi notu (son güncelleme 18.08.2025)",
+      "sourceUrl": "https://tuerkei.diplo.de/resource/blob/2730508/cac0ec3ac67784a9af9d37917a45dbeb/merkblatt-studium-tur-data.pdf",
+      "quote": "Almanya´da yaşayan bir kişinin (Örn. akrabanın) öğreniminiz süresince geçiminizi ayda en az 992,- (1.7.2024 tarihinden itibaren) AVRO ile finanse edeceğini taahütte bulunan kişinin oturduğu yerdeki Yabancılar Dairesinden tasdikli bir beyanla (İkamet Yasası’nın 66-68. Maddelereine göre ve dil kursu veya öğrenim için olduğu belirtilmeli) taahhüt etmesi ile gerçekleşir.",
+      "checked": "2026-11-10",
+      "stale": ["934 euro"]
+    },
+    {
+      "key": "annual-student",
+      "label": "Öğrenci vizesi: bir yıllık mali kanıt (bloke hesap)",
+      "value": "11.904 euro",
+      "amount": 11904,
+      "unit": "EUR/year",
+      "sourceName": "Almanya’nın Türkiye’deki temsilcilikleri, Almanya’da yüksek öğrenim bilgi notu (son güncelleme 18.08.2025)",
+      "sourceUrl": "https://tuerkei.diplo.de/resource/blob/2730508/cac0ec3ac67784a9af9d37917a45dbeb/merkblatt-studium-tur-data.pdf",
+      "quote": "veya Almanya’da bloke hesap açıldığına dair kanıt. Federal Eğitim Teşvik Kanunu’na göre 11.904,- AVRO para yatırılmalı ve bu paradan aylık 1/12’si çekilebilecek durumda olmalı.",
+      "checked": "2026-11-10",
+      "stale": ["11.208 euro"]
+    },
+    {
+      "key": "monthly-language-course",
+      "label": "Dil kursu vizesi: aylık mali kanıt (44F notu, Almanca sürüm)",
+      "value": "1.091 euro",
+      "amount": 1091,
+      "unit": "EUR/month",
+      "sourceName": "Almanya’nın Türkiye’deki temsilcilikleri, bilgi notu 44F: dil kursu (Almanca sürüm)",
+      "sourceUrl": "https://tuerkei.diplo.de/tr-de/service/05-visaeinreise/2725588-2725588",
+      "quote": "Nachweis über die Finanzierung: es müssen monatlich mindestens 1091 EUR zur Verfügung stehen.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "monthly-student-daad",
+      "label": "Öğrenci vizesi: aylık mali kanıt (DAAD)",
+      "value": "992 euro",
+      "amount": 992,
+      "unit": "EUR/month",
+      "validFrom": "1 Ocak 2025 itibarıyla",
+      "sourceName": "DAAD, eğitim ve yaşam maliyetleri",
+      "sourceUrl": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/",
+      "quote": "Currently (as of 1 January 2025), you must prove that you have 992 euros per month at your disposal.",
+      "checked": "2026-11-10"
+    },
+    {
+      "key": "annual-student-daad",
+      "label": "Öğrenci vizesi: yıllık mali kanıt (DAAD)",
+      "value": "11.904 euro",
+      "amount": 11904,
+      "unit": "EUR/year",
+      "validFrom": "Ocak 2025’ten beri",
+      "sourceName": "DAAD, başvuru koşulları genel bakış",
+      "sourceUrl": "https://www.daad.de/en/studying-in-germany/requirements/overview/",
+      "quote": "Students are expected to prove funds of 992 EUR per month / 11,904 EUR per year since January of 2025.",
+      "checked": "2026-11-10"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ilsc-dublin",
+  "school": "ilsc",
+  "country": "irlanda",
+  "city": "dublin",
+  "cityName": "Dublin",
+  "address": "1-4 Swift’s Alley, The Liberties, Dublin 8, İrlanda (Eircode D08 WRK6)",
+  "pricesUrl": "https://www.ilsc.com/language-schools/price-list/dublin",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı, haftalık ve euro (EUR) cinsindendir; bir ders 50 dakikadır.",
+    "Okul 2027 ücretlerini 1 Ocak - 31 Aralık 2027 arasında alınan yetişkin program kayıtlarına, 2026 ücretlerini 2026’da alınan kayıtlara uyguluyor. Okul 2026 listesini aynı sayfada ayrı sekmede yayımlıyor. Bu sayfada 2027 listesi gösteriliyor.",
+    "Okul haftada 18 derslik programları “Standard Schedule”, 22,5 ve 30 derslik programları “Full-time Schedule” başlığı altında veriyor; bu yüzden Standard programlar tabloda yarı zamanlı işaretlendi ve sayfanın “en düşük haftalık ders ücreti” hesabına katılmadı. Standard Afternoon ile ILSC 30Plus için okul hafta aralığı vermeden “1+ Weeks” yazıyor; bu satırlar tüm sürelerde aynı haftalık fiyat olarak girildi. Dublin Experience için okul yalnızca 1-12 ve 13-25 hafta satırlarını yazıyor; 26 hafta ve üzeri için fiyat yazmadığı için tabloda da yok.",
+    "Study and Work programı (33 hafta, sabah 6.000 EUR, öğleden sonra 5.750 EUR, sigorta hariç) paket fiyatlı olduğu için tabloya alınmadı. Okul Dublin Experience ve ILSC 30Plus için bazı gezilerde ek giriş ücreti alınabileceğini yazıyor; bu ücretler toplamda yok.",
+    "Kayıt ücreti 75 EUR’dur, tek seferliktir ve iade edilmez; hesaplayıcının toplamına eklenir.",
+    "Materyal ücreti zorunludur: 1-4 hafta için 20 EUR, 5 hafta ve üzeri için haftada 5 EUR (en fazla 120 EUR). Süreye göre değiştiği için hesaplayıcının toplamına dahil değildir. Okulun listesinde aynı “5+ weeks” etiketiyle ayrıca 60 EUR yazan ikinci bir satır var; neyi kapsadığı belli olmadığı için bu satır hesaba katılmadı.",
+    "Konaklama tutarları 18 yaş ve üstü için düşük sezon haftalık fiyatlardır. Yüksek sezon 13 Haziran - 16 Ağustos arasıdır (okul yıl yazmıyor): Standard oda 325 EUR, Twin oda 295 EUR. Executive aile yanı için okul fiyat yazmıyor, bilgi istemeni söylüyor. Konaklama istersen okul ayrıca 75 EUR konaklama yönetim ücreti alır; havalimanı transferi tek yön 100 EUR’dur. Bu tutarlar toplamda yoktur.",
+    "Okulun ek ücretler listesinde 30 EUR Learner Protection Fee de yer alıyor; kimler için zorunlu olduğunu okul yazmıyor, tabloya alınmadı. Öğrenci yurdu ve apartman fiyatlarını sağlayıcılar belirlediği için okul sabit bir liste vermiyor."
+  ],
+  "validityNote": "31 Aralık 2026’ya kadar yapılan kayıtlarda okulun 2026 fiyatları uygulanıyor. Bu tablodaki 2027 fiyatları 1 Ocak - 31 Aralık 2027 arasında alınan kayıtlar için geçerli."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Tüm geziler ücrete dahil mi?",
+  "a": "Hayır, tüm geziler otomatik dahil olmayabilir. Premium müze, tema parkı, şehir dışı gezi veya ulaşım biletleri ayrı ücretlendirilebilir; veliye dahil ve opsiyonel liste yazılı verilmelidir.",
+  "scope": [
+    "/yaz-okulu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

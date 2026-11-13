@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan üniversite fiyatlarında tek seferlik ücretler var mı?",
+  "a": "Evet. Semmelweis başvuru işlem ücreti, kayıt ücreti ve depozito alır; Debrecen başvuru ve giriş sınavı ücreti ister; Corvinus lisans başvurusunda başvuru ücreti alır. Depozito ve iade koşullarını imzadan önce yazılı okumak gerekir.",
+  "scope": [
+    "/universite/macaristan/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

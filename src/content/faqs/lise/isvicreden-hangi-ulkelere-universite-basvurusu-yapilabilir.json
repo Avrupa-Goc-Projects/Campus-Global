@@ -1,0 +1,10 @@
+{
+  "q": "İsviçre’den hangi ülkelere üniversite başvurusu yapılabilir?",
+  "a": "IB veya uygun diploma yapısıyla Avrupa, İngiltere, Kanada ve ABD gibi farklı ülkelere başvuru stratejisi kurulabilir. Ders seçimi hedef ülkeye göre planlanmalıdır.",
+  "scope": [
+    "/lise/isvicre/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

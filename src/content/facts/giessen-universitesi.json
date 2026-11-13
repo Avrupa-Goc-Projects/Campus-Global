@@ -1,0 +1,148 @@
+{
+  "topic": "giessen-universitesi",
+  "title": "Giessen Üniversitesi (JLU): harç, dönem katkı payı, başvuru tarihleri ve rakamlar",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "tuition",
+      "label": "Öğrenim harcı (Hessen eyaleti, JLU öğrenci işleri)",
+      "value": "Öğrenim harcı yok",
+      "sourceName": "JLU Giessen, Semester Contributions",
+      "sourceUrl": "https://www.uni-giessen.de/en/org/admin/departments/b/5/studoffice/sc",
+      "quote": "There are no tuition fees in Hessen! You only have to pay the above-mentioned semester contributions.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-fee-ws2627",
+      "label": "Dönem katkı payı, 2026/27 kış dönemi (ilk kayıt ve yeniden kayıt)",
+      "value": "421,43 euro",
+      "amount": 421.43,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi (her dönem değişebilir)",
+      "sourceName": "JLU Giessen, Semester Contributions",
+      "sourceUrl": "https://www.uni-giessen.de/en/org/admin/departments/b/5/studoffice/sc",
+      "quote": "€ 421.43 for the winter semester 2026/2027:",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "semester-ticket",
+      "label": "Katkı payının içindeki Deutschland semester bileti (ulaşım) payı",
+      "value": "226,80 euro",
+      "amount": 226.8,
+      "unit": "EUR/semester",
+      "validFrom": "2026/27 kış dönemi",
+      "sourceName": "JLU Giessen, Semester Contributions",
+      "sourceUrl": "https://www.uni-giessen.de/en/org/admin/departments/b/5/studoffice/sc",
+      "quote": "€ 226.80 Germany semester ticket",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students",
+      "label": "Öğrenci sayısı (JLU’nun tanıtım sayfası, yaklaşık)",
+      "value": "yaklaşık 25.000 öğrenci",
+      "amount": 25000,
+      "sourceName": "JLU Giessen, About JLU",
+      "sourceUrl": "https://www.uni-giessen.de/en/about",
+      "quote": "Founded in 1607, Justus Liebig University Giessen (JLU) has currently around 25,000 students.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "programmes",
+      "label": "Program sayısı (JLU’nun uluslararası öğrenci sayfası)",
+      "value": "100’den fazla program",
+      "amount": 100,
+      "sourceName": "JLU Giessen, Study in Giessen",
+      "sourceUrl": "https://www.uni-giessen.de/en/international-pages/study/courses/index",
+      "quote": "With over 100 degree programmes, JLU offers a broad range of opportunities.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-ss27-ba-open-foreign",
+      "label": "2027 yaz dönemi, kontenjansız lisans programları, yabancı giriş yeterliliğiyle son başvuru",
+      "value": "28 Şubat 2027",
+      "validFrom": "Başvuru 1 Aralık 2026’da açılıyor",
+      "sourceName": "JLU Giessen, Application Deadlines",
+      "sourceUrl": "https://www.uni-giessen.de/en/study/application/deadlines",
+      "quote": "for applicants with a foreign university entrance qualification: 28.02.2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-ss27-nc",
+      "label": "2027 yaz dönemi, kontenjanlı (NC) lisans ve master programları, son başvuru",
+      "value": "15 Ocak 2027",
+      "validFrom": "Başvuru 1 Aralık 2026’da açılıyor",
+      "sourceName": "JLU Giessen, Application Deadlines",
+      "sourceUrl": "https://www.uni-giessen.de/en/study/application/deadlines",
+      "quote": "With admission restriction Opening of application period 01.12.2026 Application deadline 15.01.2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-ss27-ma-open-intl",
+      "label": "2027 yaz dönemi, kontenjansız master programları, yurtdışı lisans diplomasıyla son başvuru",
+      "value": "28 Şubat 2027",
+      "validFrom": "Başvuru 1 Aralık 2026’da açılıyor",
+      "sourceName": "JLU Giessen, Application Deadlines",
+      "sourceUrl": "https://www.uni-giessen.de/en/study/application/deadlines",
+      "quote": "for applicants with an international Bachelor's degree: 28.02.2027",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "living-monthly",
+      "label": "Giessen’de öğrenci için aylık yaşam gideri (JLU’nun tahmini)",
+      "value": "yaklaşık 1.000 euro",
+      "amount": 1000,
+      "unit": "EUR/month",
+      "sourceName": "JLU Giessen, Studying at JLU from A to Z",
+      "sourceUrl": "https://www.uni-giessen.de/en/international-pages/study/a-z",
+      "quote": "The cost of living in Giessen for students is around 1,000 € per month, covering rent, food, health insurance, transportation, and leisure activities.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "health-insurance",
+      "label": "Öğrenciler için yasal sağlık sigortası (JLU’nun tahmini)",
+      "value": "ayda yaklaşık 130-140 euro",
+      "unit": "EUR/month",
+      "sourceName": "JLU Giessen, Costs and Financing",
+      "sourceUrl": "https://www.uni-giessen.de/en/international-pages/study/enrol/costs",
+      "quote": "Before enrolment, we strongly recommend that you take out German statutory health insurance for students (approx. € 130-140 per month).",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "dorm-places",
+      "label": "Studierendenwerk Gießen yurt kapasitesi (Giessen, Fulda ve Friedberg toplam)",
+      "value": "yaklaşık 3.500 kişilik, 18 yurt",
+      "amount": 3500,
+      "sourceName": "JLU Giessen, Where to Live in Giessen",
+      "sourceUrl": "https://www.uni-giessen.de/en/international-pages/study/enrol/accommodation",
+      "quote": "which has at its disposal accommodation for about 3,500 students in 18 halls of residence and apartment buildings spread throughout Giessen, Fulda, and Friedberg.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027, genel sıra",
+      "value": "401-450 aralığında",
+      "sourceName": "Times Higher Education, Justus Liebig University Giessen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/justus-liebig-university-giessen",
+      "quote": "World University Rankings 2027 401-450th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-psychology-2026",
+      "label": "THE konu sıralaması 2026, psikoloji",
+      "value": "176-200 aralığında",
+      "sourceName": "Times Higher Education, Justus Liebig University Giessen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/justus-liebig-university-giessen",
+      "quote": "Psychology 2026 176-200th",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-medical-2026",
+      "label": "THE konu sıralaması 2026, tıp ve sağlık",
+      "value": "251-300 aralığında",
+      "sourceName": "Times Higher Education, Justus Liebig University Giessen profili",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/justus-liebig-university-giessen",
+      "quote": "Medical and Health 2026 251-300th",
+      "checked": "2026-11-12"
+    }
+  ]
+}

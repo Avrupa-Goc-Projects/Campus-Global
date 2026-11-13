@@ -1,0 +1,103 @@
+{
+  "topic": "almanya-kulturu",
+  "title": "Almanya kültürü: din, Noel dönemi rakamları ve fındık ithalatı (Destatis)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "church-members-2022",
+      "label": "Katolik ya da Protestan kiliseye üye nüfus payı (Zensus 2022)",
+      "value": "yüzde 48 (39,9 milyon kişi)",
+      "amount": 48,
+      "unit": "percent",
+      "validFrom": "15 Mayıs 2022 (Zensus 2022)",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "knapp die Hälfte (48 %) der Bevölkerung Mitglied in der römisch-katholischen oder der evangelischen Kirche: Das waren 39,9 Millionen Menschen.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "catholic-2022",
+      "label": "Roma Katolik kilisesine üye nüfus payı (Zensus 2022)",
+      "value": "yüzde 25 (20,7 milyon kişi)",
+      "amount": 25,
+      "unit": "percent",
+      "validFrom": "15 Mayıs 2022 (Zensus 2022)",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "Ein Viertel (25 %) aller Einwohnerinnen und Einwohner waren römisch-katholisch (20,7 Millionen) und 23 % waren evangelisch (19,1 Millionen).",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "protestant-2022",
+      "label": "Protestan (evangelische) kiliseye üye nüfus payı (Zensus 2022)",
+      "value": "yüzde 23 (19,1 milyon kişi)",
+      "amount": 23,
+      "unit": "percent",
+      "validFrom": "15 Mayıs 2022 (Zensus 2022)",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "Ein Viertel (25 %) aller Einwohnerinnen und Einwohner waren römisch-katholisch (20,7 Millionen) und 23 % waren evangelisch (19,1 Millionen).",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "christmas-tree-farms-2024",
+      "label": "Noel ağacı yetiştiren tarım işletmesi sayısı",
+      "value": "3.310 işletme",
+      "amount": 3310,
+      "unit": "farms",
+      "validFrom": "2024",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "Insgesamt unterhielten 3 310 landwirtschaftliche Betriebe im Jahr 2024 Weihnachtsbaumkulturen.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "christmas-tree-imports-2024",
+      "label": "Almanya'ya ithal edilen Noel ağacı",
+      "value": "1,8 milyon ağaç",
+      "amount": 1.8,
+      "unit": "million trees",
+      "validFrom": "2024",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "Im Jahr 2024 wurden 1,8 Millionen Weihnachtsbäume nach Deutschland importiert.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "lebkuchen-2024",
+      "label": "Lebkuchen (Noel zencefilli kurabiyesi) üretimi",
+      "value": "yaklaşık 81.000 ton",
+      "amount": 81000,
+      "unit": "tonnes",
+      "validFrom": "2024",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "Im Jahr 2024 wurden in Deutschland rund 81 000 Tonnen des Weihnachtsgebäcks produziert.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "hazelnut-imports-2024",
+      "label": "Almanya'nın fındık ithalatı",
+      "value": "70.900 ton",
+      "amount": 70900,
+      "unit": "tonnes",
+      "validFrom": "2024",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "2024 wurden 70 900 Tonnen solcher Nüsse eingeführt, 1,4 % weniger als 2023.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "hazelnut-turkey-share-2024",
+      "label": "İthal fındığın Türkiye'den gelen payı",
+      "value": "yüzde 71",
+      "amount": 71,
+      "unit": "percent",
+      "validFrom": "2024 ithalatı",
+      "sourceName": "Statistisches Bundesamt (Destatis), Advent und Weihnachten: Zahlen und Fakten",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt.html",
+      "quote": "Die wichtigsten Herkunftsländer für Haselnüsse waren im vergangenen Jahr die Türkei (71 %), Italien (11 %)",
+      "checked": "2026-11-12"
+    }
+  ]
+}

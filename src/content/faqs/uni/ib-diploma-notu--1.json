@@ -1,0 +1,10 @@
+{
+  "q": "IB 45 üzerinden mi değerlendirilir?",
+  "a": "Evet. IB Diploma toplam puanı 45 üzerinden hesaplanır; ancak üniversiteler genellikle toplam puanın yanında belirli HL derslerinden minimum not da isteyebilir.",
+  "scope": [
+    "/universite/ib-diploma-notu/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

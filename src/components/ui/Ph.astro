@@ -1,0 +1,21 @@
+---
+// Missing client value, decision U1: on preview it renders the mock's amber dashed `.ph` chip
+// "[veri: label]"; in production it renders nothing (the caller's block degrades) and the key
+// is recorded for the gap report. `core` marks NAP, legal or consent values: a production build
+// fails on those (needCore). Never put an invented value here.
+import { isProd, need, needCore } from '@/lib/placeholder';
+
+interface Props {
+  /** Stable gap key, for example `office.izmir.address` or `price.dil.malta`. */
+  key: string;
+  /** Turkish label shown inside the chip. */
+  label: string;
+  core?: boolean;
+  class?: string;
+}
+
+const { key, label, core = false, class: className } = Astro.props;
+if (core) needCore(null, key);
+else need(null, key);
+---
+{!isProd && <span class:list={['ph', className]} data-gap={key}>[veri: {label}]</span>}

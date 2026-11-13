@@ -1,0 +1,29 @@
+---
+// "/hakkimizda/" (WP-07, T12, AboutPage via pageTypeFor). Only confirmed facts: office count and
+// cities (offices collection), ICEF IAS id (site.ts). Founding year and student count are client
+// gaps: chips on preview, cells omitted in production (decision U1). Then the Markdown body of
+// core/hakkimizda.md, links to the line hubs and the lead form.
+import UtilityPage from '@/templates/UtilityPage.astro';
+import Facts, { type FactItem } from '@/components/blocks/Facts.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import { line, type LineId } from '@/data/nav';
+import { site } from '@/data/site';
+import { corePage, knownRelated } from '@/templates/core-data';
+import { getOffices } from '@/templates/office-data';
+
+const entry = await corePage('/hakkimizda/');
+const offices = (await getOffices()).map((o) => o.data);
+const facts: FactItem[] = [
+  { value: String(offices.length), label: `şehirde ofis: ${offices.map((o) => o.cityName).join(', ')}` },
+  { value: `IAS #${site.icef.iasId}`, label: 'ICEF akrediteli acente kaydı' },
+  { value: '', label: 'kuruluş yılı', gap: 'kuruluş yılı' },
+  { value: '', label: 'öğrenci bizimle yola çıktı', gap: 'öğrenci sayısı' },
+];
+// Line hubs; title, text and icon come from each hub page (RelatedCards fallbacks).
+const hubs = (['dil', 'uni', 'yl', 'lise'] as LineId[]).map((id) => ({ path: line(id).hubPath }));
+const related = knownRelated(hubs, 'page /hakkimizda/');
+---
+<UtilityPage entry={entry}>
+  <Facts slot="before" items={facts} title="Kısaca biz" gapKey="facts.hakkimizda" />
+  <RelatedCards items={related} title="Programlarımız" lead="Her hattın sayfasında ülkeleri, adımları ve bütçe kalemlerini anlatıyoruz." where="/hakkimizda/" />
+</UtilityPage>

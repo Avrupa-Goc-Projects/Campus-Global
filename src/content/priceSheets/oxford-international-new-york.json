@@ -1,0 +1,171 @@
+{
+  "campus": "oxford-international-new-york",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "Oxford International English Schools, Global Adult English Gross Price List 2027, New York City sayfası (sayfa 18-19): English Language Courses, Accommodation, Ancillary Fees",
+  "extraFees": [
+    {
+      "name": "Kayıt ücreti (Enrolment Fee, rezervasyon başına)",
+      "amount": 200
+    }
+  ],
+  "notIncluded": [
+    "Ders materyali ücreti (iade edilmez): 1-6 hafta için toplam 60 USD, 7 hafta ve üzeri için haftada 10 USD (kurs başına en az 60, en fazla 330 USD)",
+    "Konaklama yerleştirme ücreti (konaklama alırsan, iade edilmez): 175 USD",
+    "Yüksek sezonda (1 Haziran - 31 Ağustos) konaklama için tablodakinden yüksek haftalık fiyat geçerli (tutarlar sayfadaki notlarda)"
+  ],
+  "accommodation": [
+    {
+      "type": "Aile yanı (18+), Manhattan dışı, tek kişilik oda, ortak olanaklar, kahvaltı dahil (okula 30-45 dk, yüksek sezon dışı)",
+      "perWeek": 450
+    },
+    {
+      "type": "Aile yanı (16+), Manhattan dışı, tek kişilik oda, ortak olanaklar, yarım pansiyon (okula 30-45 dk, yüksek sezon dışı)",
+      "perWeek": 530
+    },
+    {
+      "type": "Aile yanı (18+), Manhattan içi, tek kişilik oda, ortak olanaklar, kahvaltı dahil (okula 15-30 dk, yüksek sezon dışı)",
+      "perWeek": 710
+    },
+    {
+      "type": "Aile yanı (16+), Manhattan içi, tek kişilik oda, ortak olanaklar, yarım pansiyon (okula 15-30 dk, yüksek sezon dışı)",
+      "perWeek": 830
+    },
+    {
+      "type": "West Side YMCA (18+), tek kişilik oda, ortak koridor banyosu (okula toplu taşımayla 15 dk, yüksek sezon dışı)",
+      "perWeek": 945
+    },
+    {
+      "type": "West Side YMCA (18+), deluxe tek kişilik oda, yarı özel banyo (okula toplu taşımayla 15 dk, yüksek sezon dışı)",
+      "perWeek": 1090
+    },
+    {
+      "type": "HI NYC Hostel (18+), aynı cinsiyetten 4-8 kişilik ortak oda, ortak koridor banyosu, kişi başı (okula toplu taşımayla 25 dk, yüksek sezon dışı)",
+      "perWeek": 560
+    }
+  ],
+  "courses": [
+    {
+      "course": "Vacation Morning 18 (haftada 18 ders, 09:00-12:35; F1 vizesi koşullarını karşılamıyor)",
+      "partTime": true,
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 320
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 305
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 290
+        }
+      ]
+    },
+    {
+      "course": "Vacation Afternoon 18 (haftada 18 ders: akademik İngilizce veya seçmeli dersler, 13:30-17:05; F1 vizesi koşullarını karşılamıyor)",
+      "partTime": true,
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 290
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 275
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 260
+        }
+      ]
+    },
+    {
+      "course": "Morning 20 (haftada 20 ders, 09:00-12:35)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 335
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 320
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 305
+        }
+      ]
+    },
+    {
+      "course": "Afternoon 20 (haftada 20 ders: akademik İngilizce veya seçmeli dersler, 13:30-17:05)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 305
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 300
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 275
+        }
+      ]
+    },
+    {
+      "course": "Semi-Intensive 23 (haftada 23 ders: 18 sabah dersi ve 5 öğleden sonra seçmeli ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 390
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 370
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 355
+        }
+      ]
+    },
+    {
+      "course": "Intensive 27 (haftada 27 ders: 18 sabah dersi ve 9 öğleden sonra seçmeli ders)",
+      "bands": [
+        {
+          "weeksMin": 1,
+          "weeksMax": 11,
+          "pricePerWeek": 435
+        },
+        {
+          "weeksMin": 12,
+          "weeksMax": 23,
+          "pricePerWeek": 415
+        },
+        {
+          "weeksMin": 24,
+          "weeksMax": 52,
+          "pricePerWeek": 400
+        }
+      ]
+    }
+  ]
+}

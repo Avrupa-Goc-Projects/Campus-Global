@@ -1,0 +1,21 @@
+{
+  "id": "college-of-english-language-vancouver",
+  "school": "college-of-english-language",
+  "country": "kanada",
+  "city": "vancouver",
+  "cityName": "Vancouver",
+  "address": "1190 Melville St, #300, Vancouver, BC V6E 3W1, Kanada",
+  "pricesUrl": "https://www.englishcollege.com/vancouver/cost-of-studying-english",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "CAD",
+  "validityNote": "Okulun maliyet sayfası bu tutarları “Cost of Studying English in Vancouver 2026” başlığıyla yayımlıyor ve ayrı bir bitiş tarihi yazmıyor; biz listeyi 2026 sonuna kadar geçerli sayıyoruz. Sayfada ayrıca indirim kampanyaları listeleniyor (13 Kasım 2026’da kampanya sayaçlarında 26 Kasım 2026 tarihi görünüyordu); bu tablo indirimsiz liste fiyatıdır. 2027 başlangıçları için güncel tutarı okuldan yazılı teyit et.",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır, Kanada doları (CAD) cinsindendir; okul sayfadaki tüm tutarların C$ olduğunu yazıyor. Tablo okulun “General English 20” kursu içindir: haftada 20 ders, bir ders 45 dakika, asgari yaş 16, kurslar her pazartesi başlıyor.",
+    "Okul haftalık fiyatın 13. haftadan ve 20. haftadan itibaren düştüğünü yazıyor: sütunlar 1-6, 7-12, 13-19, 20-29 ve 30 hafta ve üzeri içindir. Okulun 4 hafta için verdiği 1.850 CAD ve 12 hafta için verdiği 5.090 CAD toplamları (kayıt ücreti dahil) bu haftalık fiyatlarla uyuşuyor.",
+    "Kayıt ücreti 170 CAD’dir ve hesaplayıcının toplamına eklenir. Ders materyali zorunludur ve her seviye için 70 CAD’dir; bir kalışta birden fazla seviye geçersen birden fazla set alırsın, bu yüzden hesaplayıcının toplamında yoktur. Okul kısa süre kullanılacak materyal için, müsaitliğe bağlı olarak, haftada 5 CAD’lik kiralama seçeneğinden söz ediyor.",
+    "22 Haziran - 21 Ağustos 2026 arasındaki yaz yüksek sezonunda ders ücretine haftada 35 CAD eklenir; bu dönemin dışında okul ücretin başlangıç tarihine göre değişmediğini yazıyor.",
+    "Okul konaklama için yalnızca “başlangıç” fiyatları yayımlıyor: aile yanı haftada 240 CAD’den, Student House Budget 350 CAD’den, Student House 440 CAD’den, Silverstone ortak daire 430 CAD’den, Downtown ortak daire 580 CAD’den, okulun yönettiği Economy APT Living stüdyosu 475 CAD’den. Her konaklama seçeneğine 260 CAD’lik tek seferlik yerleştirme ücreti eklenir. Kesin tutar oda tipine göre değiştiği için konaklama satırları tabloya alınmadı.",
+    "Okul Kanada için “General English 28” gibi daha yoğun kurslar da sunuyor, ama sayfasında bunların yalnızca başlangıç fiyatını yazıyor; tabloya yalnızca tam fiyat tablosu verilen General English 20 alındı. Sınav hazırlık, kariyer ve özel ders programları da tabloda yok."
+  ]
+}

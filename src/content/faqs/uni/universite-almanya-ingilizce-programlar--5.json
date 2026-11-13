@@ -1,0 +1,10 @@
+{
+  "q": "İngilizce lisans, Studienkolleg ihtiyacını kaldırır mı?",
+  "a": "Hayır. İngilizce program dil şartını etkiler, giriş yeterliliğini değil. Okul bitirme belgen doğrudan tanınmıyorsa Studienkolleg ya da benzeri bir hazırlık yolu gerekebilir.",
+  "scope": [
+    "/universite/almanya/ingilizce-programlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

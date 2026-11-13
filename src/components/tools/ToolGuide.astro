@@ -1,0 +1,89 @@
+---
+// /araclar/ tool guide (user 2026-11-05: "everyone should understand every tool"; the plain rows were
+// "not cheerful", so two warmer versions to compare). Each tool keeps its own soft colour and topic
+// doodle (src/data/tools.ts): the visitor's question, one sentence of what you do and get, about how
+// long, and one quiet "open" pill (no wall of red buttons). The whole tile opens the tool.
+//   A (default, production): colour tiles, the doodle standing on the tile's bottom edge
+//   B (preview only): zigzag rows with a large doodle on a soft halo
+// "Nereden başlamalıyım?" rings the tools for the visitor's situation (tool-guide.ts).
+import Icon from '@/components/ui/Icon.astro';
+import { illuSrc } from '@/components/sections/topic-art';
+import { isProd } from '@/lib/placeholder';
+import { startHints, toolByPath } from '@/data/tools';
+
+interface Props {
+  cards: Array<{ href: string; title: string; action?: string }>;
+  title: string;
+  lead?: string;
+}
+
+const { cards, title, lead } = Astro.props;
+const rows = cards.flatMap((c) => {
+  const t = toolByPath(c.href);
+  return t ? [{ ...t, href: c.href, name: c.title, action: c.action ?? 'Aracı aç' }] : [];
+});
+const shown = new Set(rows.map((r) => r.path));
+const hints = startHints.map((h) => ({ ...h, paths: h.paths.filter((p) => shown.has(p)) })).filter((h) => h.paths.length > 0);
+// Teal doodles on the teal tints, coral doodles on the red and coral tints (the logo's two families).
+const art = (r: (typeof rows)[number]) => illuSrc(r.art.illu, r.art.tone === 'coral' || r.art.tone === 'rose' ? 'coral' : 'teal');
+const preview = !isProd;
+---
+{rows.length > 0 && (
+  <section id="araclar" class="section" aria-labelledby="tg-title" data-cg="tool-guide">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id="tg-title" class="h2">{title}</h2>
+        {lead && <p class="lead mt-3">{lead}</p>}
+      </div>
+      {hints.length > 1 && (
+        <div class="tg-start" role="group" aria-labelledby="tg-start-t">
+          <span id="tg-start-t">Nereden başlamalıyım?</span>
+          {hints.map((h) => <button type="button" class="tg-hint" data-hint={h.paths.join(' ')} aria-pressed="false">{h.label}</button>)}
+        </div>
+      )}
+      <div data-cg={preview ? 'line-art' : undefined} data-art={preview ? 'alts' : undefined}>
+        <div data-alt="tiles">
+          <ul class="tga">
+            {rows.map((r) => (
+              <li data-tool={r.path}>
+                <a class={`tga-card tone-${r.art.tone}`} href={r.href} data-astro-prefetch>
+                  <span class="tga-top"><span class="tga-name"><Icon name={r.icon} />{r.name}</span><span class="tga-time"><Icon name="clock" />{r.minutes} dk</span></span>
+                  <b class="tga-q">{r.q}</b>
+                  <span class="tga-s">{r.sentence}</span>
+                  <span class="tga-foot"><span class="tga-go">{r.action}<Icon name="arrow-right" /></span></span>
+                  <img class="tga-art" src={art(r)} data-illu={r.art.illu} alt="" width="200" height="150" loading="lazy" decoding="async" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        {preview && (
+          <>
+            <div data-alt="zigzag" hidden>
+              <ol class="tgb">
+                {rows.map((r) => (
+                  <li data-tool={r.path}>
+                    <a class={`tgb-row tone-${r.art.tone}`} href={r.href} data-astro-prefetch>
+                      <span class="tgb-art"><img src={art(r)} data-illu={r.art.illu} alt="" width="320" height="240" loading="lazy" decoding="async" /></span>
+                      <span class="tgb-text">
+                        <span class="tga-name"><Icon name={r.icon} />{r.name}</span>
+                        <b class="tgb-q">{r.q}</b>
+                        <span class="tga-s">{r.sentence}</span>
+                        <span class="tga-foot"><span class="tga-go">{r.action}<Icon name="arrow-right" /></span><span class="tga-time"><Icon name="clock" />{r.minutes} dk</span></span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div class="la-switch" role="group" aria-label="Önizleme: araç listesi" data-sample>
+              <span>Önizleme:</span>
+              <button type="button" data-show="tiles" aria-pressed="true">A Renkli kartlar</button>
+              <button type="button" data-show="zigzag" aria-pressed="false">B Zikzak</button>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  </section>
+)}

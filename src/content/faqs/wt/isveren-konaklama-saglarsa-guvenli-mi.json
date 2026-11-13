@@ -1,0 +1,10 @@
+{
+  "q": "İşveren konaklama sağlarsa güvenli mi?",
+  "a": "Konaklama sağlanması avantaj olabilir; ancak kira kesintisi, oda tipi, depozito, ulaşım ve iptal şartı yazılı olarak okunmalıdır.",
+  "scope": [
+    "/work-and-travel/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

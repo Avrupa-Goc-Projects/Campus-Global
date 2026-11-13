@@ -1,0 +1,10 @@
+{
+  "q": "Ulaşım kartı dahil mi?",
+  "a": "Ulaşım kartı her pakette otomatik dahil olmayabilir. Öğrencinin okul, konaklama ve aktivite noktaları arasında toplu taşıma kullanması gerekiyorsa haftalık kart, bölge sınırı ve ek ücretler faturada net görünmelidir.",
+  "scope": [
+    "/yaz-okulu/almanya/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

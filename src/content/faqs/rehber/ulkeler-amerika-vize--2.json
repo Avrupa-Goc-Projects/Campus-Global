@@ -1,0 +1,10 @@
+{
+  "q": "I-20 belgesi nedir, kim verir?",
+  "a": "I-20, F ve M öğrencileri için gereken ve kabul sonrası okulun atanmış yetkilisinin (DSO) düzenlediği bir uygunluk belgesidir. Üzerinde okul kodu, program başlangıç tarihi ve SEVIS kimlik numaran bulunur. Bilgilerin pasaportunla uyumlu olup olmadığını teslim aldığında kontrol et.",
+  "scope": [
+    "/ulkeler/amerika/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

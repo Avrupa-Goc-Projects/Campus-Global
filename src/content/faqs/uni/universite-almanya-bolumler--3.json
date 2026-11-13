@@ -1,0 +1,10 @@
+{
+  "q": "Studienkolleg kursu bölüme göre mi seçilir?",
+  "a": "Evet. DAAD’a göre üniversitelerde M-Kurs tıp, biyoloji ve eczacılığa, T-Kurs matematik, fen ve teknik bölümlere, W-Kurs ekonomi ve sosyal bilimlere, G-Kurs beşeri bilimlere, S-Kurs dil programlarına hazırlar. Hazırlık genellikle iki dönem sürer; çok iyi başarıda bir döneme inebilir.",
+  "scope": [
+    "/universite/almanya/bolumler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

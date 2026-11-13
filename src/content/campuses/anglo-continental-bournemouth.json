@@ -1,0 +1,21 @@
+{
+  "id": "anglo-continental-bournemouth",
+  "school": "anglo-continental",
+  "country": "ingiltere",
+  "city": "bournemouth",
+  "cityName": "Bournemouth",
+  "address": "29-35 Wimborne Road, Bournemouth BH2 6NA, İngiltere",
+  "pricesUrl": "https://www.anglo-continental.com/wp-content/uploads/2025/07/Anglo-Continental-Prospectus-2027.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Tutarlar okulun 2027 prospektüsündeki “Intensive Courses 2027” ve “Long-Term Intensive Courses 2027” tablolarından alındı; kişi başı ve sterlin cinsindendir. Okul bu fiyatların 1 Ocak - 31 Aralık 2027 arasında geçerli olduğunu, 2027’de başlayıp yeni yıla uzayan kayıtlar için revize ücretlerin uygulanacağını yazıyor. Bir ders 45 dakikadır; kurslar 2-60 hafta sürer, uzun dönem kursları 20-60 hafta.",
+    "Okul ders ücretini hafta bandı olarak değil iki adımda yazıyor: G-1.20 için “First 2 weeks 780, Each additional week 300”; G-1.30 için 1.020 ve 420; uzun dönem G-1.20L için “First 20 weeks 5.380, Each additional week 260”; G-1.30L için 7.380 ve 360. Tablonun ilk sütunu ilk adımın haftalık karşılığıdır (780 / 2 = 390; 1.020 / 2 = 510; 5.380 / 20 = 269; 7.380 / 20 = 369, bölmeler tam); “her ek hafta” sütunu yalnızca ilk adımdan sonraki her hafta için eklenir. Hesaplayıcı okulun formülüyle hesaplar: G-1.20, 12 hafta = 780 + 10 x 300 = 3.780 GBP (haftalık ortalama 315). Gerçek haftalık ortalama G-1.20 için 2 haftada 390, 4 haftada 345, 12 haftada 315 GBP; G-1.20L için 20 haftada 269, 60 haftada 263 GBP. “En düşük haftalık ders ücreti” kutusu da bu ortalamayı gösterir.",
+    "Okul, kurs ücretine kayıt ücretinin (enrolment fee), seviye testinin, ders kitapları ve öğretim materyallerinin, her seviyenin ortasında ve sonunda yapılan bireysel görüşmelerin ve öğrenci kartının dahil olduğunu yazıyor; bu yüzden tabloda ayrı bir kayıt ücreti satırı yok. G-1.20 kursunda dersler bazı haftalar öğleden sonra olabilir.",
+    "G-1.20L ve G-1.30L için ek koşullar var (okulun 53. sayfası): kurs başladıktan sonra kısaltırsan ücret iadesi yok, kurs değişikliği ancak okulun onayıyla ve uzatma ya da üst seviyeye geçişte mümkün, tatil her on iki haftalık çalışma için en fazla iki hafta, başvuru en az iki hafta önceden.",
+    "Konaklama tablosu okulun standart aile yanı (homestay) fiyatıdır: 18 yaş ve üzeri tek kişilik oda, kahvaltı ve akşam yemeği her gün, hafta sonu hafif öğle yemeği. Okul “First 2 weeks 490, Each additional week 205” yazıyor; hesaplayıcı bu formülle hesaplar (490 + 205 x (hafta - 2) GBP), örneğin 4 hafta = 900 GBP, 12 hafta = 2.540 GBP.",
+    "Konaklama için yüksek sezon ek ücreti (20 Haziran - 7 Ağustos 2027) haftada £75’tir ve toplamda yok. 16-17 yaşındakiler için okul ikili oda yazıyor (aynı tutara 18 yaş altı denetim ek ücreti dahil); bu yaş grubu için tek kişilik oda ek ücreti haftada £30’dur. Cumartesi gezilerini önceden ayırtmak haftada £65’tir (19 Haziran - 14 Ağustos).",
+    "Sınav hazırlık, iş ve özel programlar, çevrimiçi dersler, birebir dersler (ders başına £60), gençler ve yaz programları bu tabloya alınmadı."
+  ]
+}

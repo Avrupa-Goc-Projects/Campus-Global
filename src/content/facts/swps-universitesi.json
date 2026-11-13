@@ -1,0 +1,97 @@
+{
+  "topic": "swps-universitesi",
+  "title": "SWPS Üniversitesi: öğrenci sayısı, 2026-2027 ücretleri ve başvuru yolu",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "students-total",
+      "label": "Toplam öğrenci sayısı",
+      "value": "19.000 öğrenci",
+      "amount": 19000,
+      "validFrom": "SWPS sayfası yıl yazmıyor",
+      "sourceName": "SWPS University, About SWPS University",
+      "sourceUrl": "https://english.swps.pl/we-the-university/who-we-are/about-swps-university",
+      "quote": "19,000 students 1,350 international students from over 80 countries",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-international",
+      "label": "Uluslararası öğrenci sayısı",
+      "value": "1.350 uluslararası öğrenci, 80’den fazla ülkeden",
+      "amount": 1350,
+      "validFrom": "SWPS sayfası yıl yazmıyor",
+      "sourceName": "SWPS University, About SWPS University",
+      "sourceUrl": "https://english.swps.pl/we-the-university/who-we-are/about-swps-university",
+      "quote": "19,000 students 1,350 international students from over 80 countries",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "programs-english",
+      "label": "İngilizce yürütülen program sayısı",
+      "value": "14 İngilizce program",
+      "amount": 14,
+      "validFrom": "SWPS sayfası yıl yazmıyor",
+      "sourceName": "SWPS University, About SWPS University",
+      "sourceUrl": "https://english.swps.pl/we-the-university/who-we-are/about-swps-university",
+      "quote": "70 undergraduate and graduate programs 14 programs in English",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-poland-rank",
+      "label": "THE Dünya Üniversite Sıralaması 2027, Polonya içi sıra (üniversitenin kendi beyanı)",
+      "value": "Polonya’da genel 6. sıra",
+      "amount": 6,
+      "validFrom": "Üniversitenin kendi sayfasındaki beyanı",
+      "sourceName": "SWPS University, About SWPS University",
+      "sourceUrl": "https://english.swps.pl/we-the-university/who-we-are/about-swps-university",
+      "quote": "1st in Poland in international outlook 6th university overall in Poland",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "psychology-ba-fee-2026-27",
+      "label": "Psychology lisans (Varşova, İngilizce, 3 yıl) öğrenim ücreti, tek taksitle, 2026-2027",
+      "value": "7.400 euro",
+      "amount": 7400,
+      "unit": "EUR/year",
+      "validFrom": "2026-2027 akademik yılı (program sayfası)",
+      "sourceName": "SWPS University, Bachelor's in Psychology in Warsaw",
+      "sourceUrl": "https://english.swps.pl/academics/warsaw/ba-programs/psychology",
+      "quote": "1 installment EUR 7,400",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cs-ba-fee-2026-27",
+      "label": "Computer Science lisans (Varşova, İngilizce, 3,5 yıl) öğrenim ücreti, tek taksitle, 2026-2027",
+      "value": "4.900 euro",
+      "amount": 4900,
+      "unit": "EUR",
+      "validFrom": "2026-2027 akademik yılı (program sayfası, tablo '2026-2027 Tuition Fee Amount')",
+      "sourceName": "SWPS University, Bachelor's in Computer Science in Warsaw",
+      "sourceUrl": "https://english.swps.pl/academics/warsaw/ba-programs/computer-science",
+      "quote": "tuition fee EUR 4,900",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee-2026-27",
+      "label": "Başvuru ücreti (Psychology lisansı sayfasında verilen standart tutar), 2026/2027",
+      "value": "85 zloti",
+      "amount": 85,
+      "unit": "PLN",
+      "validFrom": "2026/2027 akademik yılı (program sayfası)",
+      "sourceName": "SWPS University, Bachelor's in Psychology in Warsaw",
+      "sourceUrl": "https://english.swps.pl/academics/warsaw/ba-programs/psychology",
+      "quote": "Application fee in the amount of PLN 85.00 should be paid via PayU while submitting university application through the Application Portal",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "admissions-start-2027",
+      "label": "Yeni dönem başvurularının açılışı (lisans ve çoğu yüksek lisans)",
+      "value": "28 Ocak 2027",
+      "validFrom": "Program sayfası, Kasım 2026’da",
+      "sourceName": "SWPS University, Bachelor's in Psychology in Warsaw",
+      "sourceUrl": "https://english.swps.pl/academics/warsaw/ba-programs/psychology",
+      "quote": "Applications closed Admissions start: January 28, 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Polonya öğrenci vizesi için hangi belgeler gerekir?",
+  "a": "Başlıca belgeler imzalı başvuru formu, biyometrik fotoğraf, yeterli geçerliliği olan pasaport, en az 30.000 euro teminatlı sağlık sigortası, mali kaynak kanıtı, konaklama belgesi ve kalış amacını gösteren evraktır. Öğrenim için üniversitenin kabul belgesi de bu evrakın parçasıdır. Liste değişebildiği için temsilciliğin güncel sayfasına bak.",
+  "scope": [
+    "/ulkeler/polonya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

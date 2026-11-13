@@ -1,0 +1,10 @@
+{
+  "q": "Almanya’da tıp başvurusu diğer bölümlerden farklı mı?",
+  "a": "Evet. Tıp, diş hekimliği, veterinerlik ve eczacılık hochschulstart kapsamında yürür. Almanlarla eşit sayılmayan uluslararası adaylar bu bölümlere kural olarak doğrudan üniversiteye ya da uni-assist üzerinden başvurur. Hangi yolun geçerli olduğunu hedef üniversitenin sayfasından teyit et.",
+  "scope": [
+    "/universite/almanya/bolumler/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-05"
+}

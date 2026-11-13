@@ -1,0 +1,10 @@
+{
+  "q": "Maliyet nasıl hesaplanır?",
+  "a": "Birebir ve mini grup derslerde maliyet saat paketine, öğretmen profiline, okulun bulunduğu ülkeye ve dersin özel amacına göre değişir. Haftalık blok indirimi, ek materyal ve sınav geri bildirimi ücretleri ayrıca sorulmalıdır.",
+  "scope": [
+    "/dil-okullari/kurslar/birebir/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

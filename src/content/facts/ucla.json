@@ -1,0 +1,338 @@
+{
+  "topic": "ucla",
+  "title": "UCLA: 2025 güz kabul rakamları, 2026 bütçe tablosu, İngilizce puanları ve bölümler",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "applicants-fall-2025",
+      "label": "Birinci sınıf (first-year) başvuru sayısı, 2025 güz",
+      "value": "145.085 başvuru",
+      "amount": 145085,
+      "validFrom": "2025 güz dönemi",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Profile Fall 2025",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "quote": "Applicants 145,085",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "admits-fall-2025",
+      "label": "Kabul edilen birinci sınıf öğrenci sayısı, 2025 güz",
+      "value": "13.659 kabul",
+      "amount": 13659,
+      "validFrom": "2025 güz dönemi",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Profile Fall 2025",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "quote": "Admits 13,659",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "enrolled-fall-2025",
+      "label": "Kaydını yaptıran birinci sınıf öğrenci sayısı, 2025 güz",
+      "value": "6.553 kayıt",
+      "amount": 6553,
+      "validFrom": "2025 güz dönemi",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Profile Fall 2025",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "quote": "Enrolled 6,553",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "admit-rate-fall-2025",
+      "label": "Kabul oranı, birinci sınıf, 2025 güz (UCLA’nın yuvarlanmış değeri)",
+      "value": "yüzde 9",
+      "amount": 9,
+      "validFrom": "2025 güz dönemi",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Profile Fall 2025",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "quote": "Admit Rate 9%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "gpa-median-unweighted",
+      "label": "Kabul edilen birinci sınıf öğrencilerinin unweighted GPA medyanı ve orta yüzde 50 aralığı (UC’nin 10. ve 11. sınıf notlarından hesabı)",
+      "value": "medyan 4,00; orta yüzde 50 için 3,95 ile 4,00",
+      "validFrom": "2025 güz dönemi",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Profile Fall 2025",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "quote": "Unweighted GPA 4.00 3.95-4.00",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-share-first-year",
+      "label": "Giren birinci sınıf öğrencilerinin uluslararası payı",
+      "value": "yüzde 9",
+      "amount": 9,
+      "validFrom": "2025 güz dönemi profili",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Profile Fall 2025",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "quote": "9% of the entering first year class are international students",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "countries-admitted",
+      "label": "Her yıl öğrenci kabul edilen ülke sayısı",
+      "value": "yaklaşık 90 ülke",
+      "amount": 90,
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "Each year we admit students from nearly 90 countries.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "budget-nonres-halls",
+      "label": "Yıllık tahmini toplam bütçe, eyalet dışı (nonresident), UCLA yurdunda kalan",
+      "value": "84.770 dolar",
+      "amount": 84770,
+      "unit": "USD/year",
+      "validFrom": "2026-27 akademik yılında başlayan yeni öğrenciler (UCLA Financial Aid tablosu)",
+      "sourceName": "UCLA Undergraduate Admission, Tuition and Fees",
+      "sourceUrl": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+      "quote": "Total – Nonresidents $84,770 $87,056 $75,977",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "budget-nonres-offcampus",
+      "label": "Yıllık tahmini toplam bütçe, eyalet dışı, kampüs dışı apartmanda kalan",
+      "value": "87.056 dolar",
+      "amount": 87056,
+      "unit": "USD/year",
+      "validFrom": "2026-27 akademik yılında başlayan yeni öğrenciler (UCLA Financial Aid tablosu)",
+      "sourceName": "UCLA Undergraduate Admission, Tuition and Fees",
+      "sourceUrl": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+      "quote": "Total – Nonresidents $84,770 $87,056 $75,977",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "budget-nonres-commuter",
+      "label": "Yıllık tahmini toplam bütçe, eyalet dışı, evden gidip gelen (commuter)",
+      "value": "75.977 dolar",
+      "amount": 75977,
+      "unit": "USD/year",
+      "validFrom": "2026-27 akademik yılında başlayan yeni öğrenciler (UCLA Financial Aid tablosu)",
+      "sourceName": "UCLA Undergraduate Admission, Tuition and Fees",
+      "sourceUrl": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+      "quote": "Total – Nonresidents $84,770 $87,056 $75,977",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "supplemental-tuition",
+      "label": "Eyalet dışı öğrencinin ek öğrenim ücreti (Nonresident Supplemental Tuition), yıllık",
+      "value": "eyalet dışı ek öğrenim ücreti 39.270 dolar (yıllık)",
+      "amount": 39270,
+      "unit": "USD/year",
+      "validFrom": "2026-27 akademik yılında başlayan yeni öğrenciler (UCLA Financial Aid tablosu)",
+      "sourceName": "UCLA Undergraduate Admission, Tuition and Fees",
+      "sourceUrl": "https://admission.ucla.edu/tuition-aid/tuition-fees",
+      "quote": "Nonresident Supplemental Tuition $39,270 $39,270 $39,270",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "min-funds-fall-2026",
+      "label": "2026 güz dönemi kabulü için gösterilmesi gereken asgari tutar",
+      "value": "yaklaşık 80.739 dolar",
+      "amount": 80739,
+      "unit": "USD",
+      "validFrom": "2026 güz dönemi (Fall Quarter 2026) kabul edilenler için",
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "students admitted to Fall Quarter 2026 will need a minimum of about $80,739",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "min-funds-extra",
+      "label": "Asgari tutara ek olarak önerilen kişisel harcama, beklenmedik gider ve yaz dönemi payı",
+      "value": "5.000 dolarlık ek pay",
+      "amount": 5000,
+      "unit": "USD",
+      "validFrom": "2026 güz dönemi (Fall Quarter 2026) kabul edilenler için",
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "with an additional $5,000 recommended for additional personal expenses, contingencies and summer expenses",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "no-aid-intl",
+      "label": "Vatandaş ve daimi oturum sahibi olmayan lisans öğrencilerine UCLA’nın burs ve mali yardımı",
+      "value": "UCLA, uluslararası lisans öğrencisine burs ve mali yardım vermiyor",
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "UCLA does not award scholarships or financial aid to undergraduate students who are not citizens or permanent residents of the United States.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sat-act",
+      "label": "SAT ve ACT’nin kabulde kullanılması",
+      "value": "SAT ve ACT kabulde ve burs değerlendirmesinde dikkate alınmıyor",
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "UCLA does not consider SAT or ACT scores for admission or scholarship purposes.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts-recommended",
+      "label": "UCLA’nın rekabetçi saydığı IELTS puanı",
+      "value": "IELTS 7,5 ve üzeri",
+      "amount": 7.5,
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "7.5 or above on the IELTS",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-recommended",
+      "label": "UCLA’nın rekabetçi saydığı TOEFL iBT puanı (21 Ocak 2026’dan sonraki yeni ölçekte)",
+      "value": "yeni ölçekte 5 ve üzeri (alt puanlar da 5 ve üzeri), eski 120’lik ölçekte 100 üstü",
+      "validFrom": "21 Ocak 2026 sonrası yeni ölçek",
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "a TOEFL iBT score of 5 or higher (with sub-scores of 5 or higher) on the revised scale (effective January 21, 2026), or above 100 (with sub-scores above 24) on the previous 120-point scale",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "duolingo-recommended",
+      "label": "UCLA’nın rekabetçi saydığı Duolingo English Test puanı",
+      "value": "Duolingo English Test 135 ve üzeri",
+      "amount": 135,
+      "sourceName": "UCLA Undergraduate Admission, International Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "quote": "135 or higher on the Duolingo English Test (DET)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "window-uc-application",
+      "label": "UC başvurusunun yapılabildiği dönem (UCLA’nın tarih listesinde)",
+      "value": "UC başvuru dönemi 1 Ekim - 30 Kasım",
+      "validFrom": "2027 güz girişi (başvuru 2026); UCLA sayfasının giriş paragrafı 1 Ekim - 1 Aralık diyor",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year",
+      "quote": "October 1 - November 30 Application filing period",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "notification",
+      "label": "Kabul sonuçlarının duyurulması",
+      "value": "Kabul bildirimi Mart sonu",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year",
+      "quote": "Late March Admission notification",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deposit-deadline",
+      "label": "Kayıt depozitosu ve kampüs yurdu başvurusu son günü",
+      "value": "1 Mayıs (kayıt depozitosu ve kampüs yurdu başvurusu)",
+      "sourceName": "UCLA Undergraduate Admission, First-Year Applicants",
+      "sourceUrl": "https://admission.ucla.edu/apply/first-year",
+      "quote": "May 1 Deadline to submit your enrollment deposit and application for on-campus housing.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-total",
+      "label": "Toplam öğrenci sayısı, 2024 güz",
+      "value": "47.335 öğrenci",
+      "amount": 47335,
+      "validFrom": "2024 güz dönemi",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Total enrollment 47,335",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-undergraduate",
+      "label": "Lisans öğrenci sayısı, 2024 güz",
+      "value": "33.475 öğrenci",
+      "amount": 33475,
+      "validFrom": "2024 güz dönemi",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Undergraduate enrollment 33,475",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "student-faculty-ratio",
+      "label": "Öğrenci başına öğretim kadrosu oranı",
+      "value": "20’ye 1",
+      "validFrom": "NCES yılını yazmıyor",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Student-to-faculty ratio: 20 to 1",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "bachelor-awards-2024-25",
+      "label": "Verilen toplam lisans diploması (ilk bölüm esas), 2024-2025",
+      "value": "9.759 diploma",
+      "amount": 9759,
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Grand total 1 9,759 3,820 1,376",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "econ-bachelor",
+      "label": "Econometrics and Quantitative Economics, lisans diploması, 2024-2025",
+      "value": "772 diploma",
+      "amount": 772,
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Econometrics and Quantitative Economics - 772 141 15",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "psychology-bachelor",
+      "label": "Psychology, General, lisans diploması, 2024-2025",
+      "value": "692 diploma",
+      "amount": 692,
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Psychology, General 0 692 25 28",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "polisci-bachelor",
+      "label": "Political Science and Government, General, lisans diploması, 2024-2025",
+      "value": "674 diploma",
+      "amount": 674,
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Political Science and Government, General 0 674 13 18",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sociology-bachelor",
+      "label": "Sociology, General, lisans diploması, 2024-2025",
+      "value": "672 diploma",
+      "amount": 672,
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Sociology, General 0 672 0 0",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "cs-bachelor",
+      "label": "Computer Science, lisans diploması, 2024-2025",
+      "value": "379 diploma",
+      "amount": 379,
+      "validFrom": "2024-2025",
+      "sourceName": "NCES College Navigator, University of California-Los Angeles (ABD Eğitim Bakanlığı verisi, kamu malı)",
+      "sourceUrl": "https://nces.ed.gov/collegenavigator/?id=110662",
+      "quote": "Computer Science 0 379 172 45",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "20. sıra",
+      "amount": 20,
+      "sourceName": "Times Higher Education, University of California, Los Angeles",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/university-california-los-angeles",
+      "quote": "20 th in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+---
+// /ofisler/ (T11H, WP-11): the office index. Breadcrumbs > Hero(inner, no rail) > Facts >
+// OfficeCards (all offices, the mock iletisim "Ofislerimiz" markup) > RelatedCards (one card per
+// office page) > Faq > LeadForm. Existing blocks only. JSON-LD: CollectionPage with an ItemList that
+// is built from the same office list the cards render, plus FAQPage when FAQs are visible.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import OfficeCards from '@/components/blocks/OfficeCards.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { getCollection } from 'astro:content';
+import { site } from '@/data/site';
+import { applyPageGates } from '@/lib/gates';
+import { faqPage, itemList } from '@/lib/jsonld';
+import { resolveSeo } from '@/lib/seo';
+import { loadFaqItems } from '@/templates/page-data';
+import { getOffices, indexFacts, officePath, toCardData } from '@/templates/office-data';
+
+await applyPageGates();
+const PATH = '/ofisler/';
+const entry = (await getCollection('pages')).find((p) => p.data.path === PATH);
+if (!entry) throw new Error('ofisler/index: missing page file src/content/pages/offices/index.md (path /ofisler/)');
+if (entry.data.template !== 'T11H') throw new Error(`${PATH}: expected template T11H, got ${entry.data.template}`);
+const data = entry.data;
+
+const offices = await getOffices();
+const cards = offices.map((o) => toCardData(o.data));
+const related = offices.map((o) => ({
+  path: officePath(o.data.slug),
+  icon: 'map-pin',
+  title: `${o.data.cityName} ofisi`,
+  text: o.data.district ? `${o.data.district}, ${o.data.cityName}` : 'Ofis bilgileri ve görüşme formu',
+}));
+const withAddress = offices.filter((o) => o.data.address !== null);
+const cardsLead =
+  withAddress.length === 1
+    ? `Şu an adresi doğrulanmış ofis: ${withAddress[0].data.cityName}. Diğer ofislerin adresi eklenecek.`
+    : withAddress.length === 0
+      ? 'Ofislerimizin adresi henüz sayfamıza eklenmedi; gelmeden önce bizi arayabilirsin.'
+      : undefined;
+const faqs = await loadFaqItems(data.sections.faqs, `page ${PATH}`);
+const seo = resolveSeo(entry, {
+  jsonld: [
+    itemList(PATH, offices.map((o) => ({ name: `${site.name} ${o.data.cityName} ofisi`, path: officePath(o.data.slug) }))),
+    faqPage(PATH, faqs),
+  ],
+});
+const trust = [
+  { icon: 'phone' as const, text: `${site.phone.display}, ${site.hours.label}` },
+];
+---
+<BaseLayout seo={seo} page={{}}>
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" pill={data.pill ?? 'Ofisler'} h1={data.h1} lead={data.lead} trust={trust} />
+  <Facts items={indexFacts(offices.length)} title="Bize ulaşmanın dört yolu" gapKey="ofisler.facts" />
+  <OfficeCards
+    offices={cards}
+    title="Ofislerimiz"
+    lead={cardsLead}
+  />
+  <RelatedCards items={related} title="Şehrine göre ofis sayfası" lead="Ofisini seç, ayrıntıları ve ön görüşme formunu orada bul." where={PATH} />
+  <Faq items={faqs} title="Aklına takılanlar" lead="Ofis ziyareti ve ön görüşme için sık sorulanlar." />
+  <LeadForm variant="office" officesLink={false} template={data.template} title="Planını birlikte yazalım" intro="Dört kısa soru. İstersen ofise gelmeden online de görüşebiliriz." />
+</BaseLayout>

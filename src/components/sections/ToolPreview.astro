@@ -1,0 +1,65 @@
+---
+// Tool hero preview (user 2026-11-05: "amaca odaklı", fewer words): a small picture of what the
+// tool does, instead of the "Bu rehberde" text card. Values are a worked example computed with the
+// real tool code (NC) or plain labels without figures (the others).
+import Icon from '@/components/ui/Icon.astro';
+import { convert, formatGrade } from '@/components/tools/nc-math';
+
+interface Props {
+  tool: string;
+}
+
+const { tool } = Astro.props;
+const nc = convert({ nmax: 100, nmin: 50, nd: 85 });
+const ncGrade = nc.ok ? formatGrade(nc.result.grade) : '';
+---
+<div class="tp" data-tool={tool}>
+  {tool === 'nc-hesaplama' && (
+    <div class="tp-card">
+      <p class="tp-k">Örnek hesap</p>
+      <div class="tp-nc">
+        <div class="tp-in"><small>En yüksek not</small><b>100</b></div>
+        <div class="tp-in"><small>Geçme notu</small><b>50</b></div>
+        <div class="tp-in tp-in-me"><small>Senin ortalaman</small><b>85</b></div>
+      </div>
+      <div class="tp-arrow" aria-hidden="true"><Icon name="arrow-down" /></div>
+      <div class="tp-result"><small>Alman notu</small><b>{ncGrade}</b><span class="tp-scale" aria-hidden="true"><i style={`--p:${nc.ok ? ((4 - nc.result.grade) / 3) * 100 : 0}%`}></i></span><span class="tp-ends" aria-hidden="true"><span>4,0</span><span>1,0</span></span></div>
+    </div>
+  )}
+  {tool === 'butce-hesaplama' && (
+    <div class="tp-card">
+      <p class="tp-k">Bütçeni kalem kalem gör</p>
+      <ul class="tp-bars">
+        {[['school', 'Okul ücreti', 72], ['home', 'Konaklama', 58], ['utensils', 'Yaşam', 44], ['shield-check', 'Sigorta', 18], ['file-check', 'Vize ve belgeler', 12]].map(([ic, l, w], k) => (
+          <li style={`--w:${w}%;--d:${k * 0.12}s`}><Icon name={ic as 'home'} /><span>{l}</span><i></i></li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {tool === 'price' && (
+    <div class="tp-card">
+      <p class="tp-k">Fiyat nasıl oluşur?</p>
+      <div class="tp-sum">
+        <span class="tp-chip"><Icon name="book-open" />Kurs</span><b>+</b>
+        <span class="tp-chip"><Icon name="bed-double" />Konaklama</span><b>+</b>
+        <span class="tp-chip"><Icon name="receipt" />Ek ücretler</span>
+      </div>
+      <div class="tp-total"><Icon name="wallet" />Toplam, kalem kalem</div>
+    </div>
+  )}
+  {tool === 'eligibility' && (
+    <div class="tp-card">
+      <p class="tp-k">3 soruda ön kontrol</p>
+      <ul class="tp-checks">
+        {['Diplomam doğrudan geçerli mi?', 'Dil şartını karşılıyor muyum?', 'Notum yetiyor mu?'].map((t, k) => <li style={`--d:${0.4 + k * 0.5}s`}><b><Icon name="check" /></b>{t}</li>)}
+      </ul>
+    </div>
+  )}
+  {tool === 'yks-ile-almanya-tercih-robotu' && (
+    <div class="tp-card">
+      <p class="tp-k">YKS puanından Almanya listesine</p>
+      <div class="tp-yks"><span class="tp-in tp-in-me"><small>YKS puanın</small><b>?</b></span><Icon name="arrow-right" /><span class="tp-list"><i></i><i></i><i></i></span></div>
+      <p class="tp-note"><Icon name="bot" />Puanına uyan bölümler listelenir</p>
+    </div>
+  )}
+</div>

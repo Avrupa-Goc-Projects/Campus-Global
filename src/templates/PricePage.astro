@@ -1,0 +1,62 @@
+---
+// Content-clusters plan 6.2: an optional Markdown body renders after TopicCards via <ProseBody>
+// (sourced long-form copy, "Son güncelleme" and Kaynaklar); pages without a body are unchanged.
+// Price page template (T06, plan 9.1): the detail skeleton with CostTable promoted directly under
+// Facts and, on language-school pages, the embedded price calculator:
+// Breadcrumbs > Hero > Facts > CostTable > PriceCalculator > TopicCards > Process >
+// Faq > RelatedCards > LeadForm.
+// The calculator carries the page's only LeadForm (variant calc, with the quote as `calc`), so the
+// closing full LeadForm renders only on pages without a calculator (/work-and-travel/fiyatlar/).
+// All price values are client data (Q4, `price-matrix`): the pages carry dataGaps and are built on
+// preview only; CostTable shows [veri: ...] chips for every null value.
+// Model, SEO and JSON-LD (FAQPage) come from buildPageModel() (src/templates/page-data.ts).
+// School prices (plan 1): a language-school price page with a country shows the per-school table
+// (SchoolPriceSummary) right after CostTable, built from the same rows as the campus pages.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import Process from '@/components/sections/Process.astro';
+import Facts from '@/components/blocks/Facts.astro';
+import TopicCards from '@/components/blocks/TopicCards.astro';
+import ProseBody from '@/components/blocks/ProseBody.astro';
+import CostTable from '@/components/blocks/CostTable.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import RelatedCards from '@/components/blocks/RelatedCards.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import PriceCalculator from '@/components/tools/PriceCalculator.astro';
+import SchoolPriceSummary from '@/components/blocks/SchoolPriceSummary.astro';
+import { schoolPriceEntriesFor } from '@/lib/schools/load';
+import { buildPageModel, gapPrefix, type PageEntry, type RelatedInput } from './page-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+const m = await buildPageModel(Astro.props.entry);
+const { data, sections: s, heads } = m;
+const gk = gapPrefix(data.path);
+const costs = s.costs && heads.costs ? { head: heads.costs, table: s.costs } : null;
+// Language-school price pages embed the calculator, limited to the page's country when it has one.
+const withCalculator = data.line === 'dil';
+const schoolPrices = withCalculator && data.country ? await schoolPriceEntriesFor({ country: data.country }) : [];
+---
+<BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <Hero variant="inner" line={data.line} flag={m.flag} countryName={m.country} pill={data.pill} h1={data.h1} lead={data.lead} trust={m.trust} railTitle={s.hero?.railTitle} micro={s.hero?.micro} stories={m.stories} facts={s.facts} />
+  {s.facts && heads.facts && <Facts items={s.facts} title={heads.facts.title} lead={heads.facts.lead} gapKey={`facts.${gk}`} versions flag={m.flag ?? undefined} country={m.country ?? undefined} />}
+  {costs && (
+    <CostTable title={costs.head.title} lead={costs.head.lead} cardTitle={costs.table.title} rows={costs.table.rows} footnote={costs.table.footnote} icon={costs.table.icon} updated={data.updatedDate} gapKey={`cost.${gk}`} />
+  )}
+  <SchoolPriceSummary title="Okul okul haftalık fiyatlar" lead={`${m.country ?? ''}: okulların kendi fiyat listelerinden aldığımız haftalık ders ücretleri, süreye göre.`} entries={schoolPrices} />
+  {withCalculator && (
+    <PriceCalculator country={data.country} updated={data.updatedDate} template={data.template} />
+  )}
+  {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
+  <ProseBody entry={m.entry} />
+  {s.process && <Process variant={s.process.variant} steps={s.process.steps} title={heads.process?.title} lead={heads.process?.lead} />}
+  <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} />
+  <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
+  {!withCalculator && <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />}
+</BaseLayout>

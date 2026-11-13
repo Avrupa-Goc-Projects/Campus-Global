@@ -1,0 +1,10 @@
+{
+  "q": "Yeşil pasaportla Polonya’da üniversite okumak mümkün mü?",
+  "a": "Açtığımız resmî sayfa genel pasaportla yapılan D tipi vize başvurusunu anlatıyor ve yeşil pasaport için ayrı bir kural yazmıyor. Pasaport türünün belge listesini ya da muafiyetleri etkileyip etkilemediğini başvuracağın temsilcilikten yazılı olarak teyit etmelisin.",
+  "scope": [
+    "/ulkeler/polonya/vize/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,10 @@
+{
+  "q": "Meslek lisesi mezunu Almanya’da üniversite okuyabilir mi?",
+  "a": "Başvuru yapılabilir. Büyükelçilik notunun doğrudan giriş maddesi genel liselere atıf yapıyor; uni-assist ise teknik ve imam hatip lisesi mezunlarından son dört yılın ders ve not özetini ek belge olarak istiyor. Giriş yolunun nasıl sayılacağı program ve üniversiteye göre netleşir.",
+  "scope": [
+    "/universite/almanya/lise-mezunu/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

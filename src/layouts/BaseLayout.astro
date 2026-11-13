@@ -1,0 +1,116 @@
+---
+// Page shell (plan 6.1). One layout for every page: head set, chrome, page config JSON and the boot script.
+import '@/styles/global.css';
+import { Font } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import SeoHead from '@/components/seo/SeoHead.astro';
+import SkipLink from '@/components/chrome/SkipLink.astro';
+import TopBar from '@/components/chrome/TopBar.astro';
+import Header from '@/components/chrome/Header.astro';
+import MobileMenu from '@/components/chrome/MobileMenu.astro';
+import Footer from '@/components/chrome/Footer.astro';
+import StickyBar from '@/components/chrome/StickyBar.astro';
+import WhatsAppSheet from '@/components/chrome/WhatsAppSheet.astro';
+import ConsentBanner from '@/components/chrome/ConsentBanner.astro';
+import StoryViewer from '@/components/story/StoryViewer.astro';
+import { site } from '@/data/site';
+import { gapKeys, isProd, resetGaps } from '@/lib/placeholder';
+import type { PageSeo } from '@/lib/seo';
+import type { lineId } from '@/content.config';
+import type { z } from 'astro/zod';
+
+export type LineId = z.infer<typeof lineId>;
+/** Serialisable story record for the rail and viewer (shape owned by WP-06). */
+export type StoryRef = { key: string } & Record<string, unknown>;
+
+interface Props {
+  seo: PageSeo;
+  /** Emitted as the FIRST <link rel=preload> in the head. */
+  lcpImage?: { src: string; type?: 'image/avif' | 'image/webp'; media?: string };
+  /** Preselects forms (replaces window.CG_PAGE). */
+  page?: { program?: LineId; country?: string; who?: 'student' | 'parent' };
+  /** Rail + viewer data for this page (replaces window.CG_STORIES). */
+  stories?: StoryRef[];
+  /** topbar/mbar default true; viewer defaults to stories.length > 0. */
+  chrome?: { topbar?: boolean; mbar?: boolean; viewer?: boolean };
+  /** Line whose nav link gets aria-current, when it differs from the form program (tools: 'arac'). */
+  nav?: LineId;
+}
+
+const { seo, lcpImage, page = {}, stories = [], chrome = {}, nav } = Astro.props;
+const navCurrent = nav ?? page.program;
+const showTopbar = chrome.topbar ?? true;
+const showMbar = chrome.mbar ?? true;
+const showViewer = chrome.viewer ?? stories.length > 0;
+
+// Render the page body first so every need() call made by the page and its sections is recorded
+// before the head (and its preview-only cg-gaps meta) is written. Pages build one at a time
+// (build.concurrency 1), so the module-level gap set is per page between resets.
+const content = await Astro.slots.render('default');
+const gaps = gapKeys();
+resetGaps();
+
+// Organization.department lists only verified offices with an address (home page only).
+const departments =
+  seo.path === '/'
+    ? (await getCollection('offices', ({ data }) => data.verified && data.address !== null)).map((o) => o.data.slug)
+    : [];
+
+const pageConfig = {
+  ...(page.program ? { program: page.program } : {}),
+  ...(page.country ? { country: page.country } : {}),
+  ...(page.who ? { who: page.who } : {}),
+  stories,
+};
+const pageJson = JSON.stringify(pageConfig).replace(/</g, '\\u003c');
+---
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="only light" />
+    {
+      lcpImage && (
+        <link
+          rel="preload"
+          as="image"
+          href={lcpImage.src}
+          type={lcpImage.type}
+          media={lcpImage.media}
+          fetchpriority="high"
+        />
+      )
+    }
+    <Font cssVariable="--font-figtree" preload={[{ subset: 'latin', style: 'normal' }]} />
+    <SeoHead seo={seo} departments={departments} gaps={gaps} />
+    <meta name="theme-color" content={site.themeColor} />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script is:inline>document.documentElement.classList.add('cg-js');</script>
+    {
+      /* Preview only (UX pass A3): gap chips stay hidden unless ?gaps=1 (kept for the tab session, ?gaps=0 turns it off). */
+      !isProd && (
+        <script is:inline set:html={`(function(){var on=false;try{var q=new URLSearchParams(location.search).get('gaps');if(q==='1')sessionStorage.setItem('cg-gaps','1');if(q==='0')sessionStorage.removeItem('cg-gaps');on=q==='1'||(q!=='0'&&sessionStorage.getItem('cg-gaps')==='1');}catch(e){on=/[?&]gaps=1(&|$)/.test(location.search);}if(on)document.documentElement.classList.add('cg-gaps');})();`} />
+      )
+    }
+  </head>
+  <body>
+    <SkipLink />
+    {showTopbar && <TopBar />}
+    <Header current={navCurrent} />
+    <MobileMenu current={navCurrent} />
+    <main id="main"><Fragment set:html={content} /></main>
+    <Footer />
+    {showMbar && <StickyBar />}
+    <WhatsAppSheet />
+    <ConsentBanner />
+    {showViewer && <StoryViewer />}
+    <script type="application/json" id="cg-page" set:html={pageJson} />
+    <script>
+      import '@/scripts/boot.ts';
+    </script>
+  </body>
+</html>

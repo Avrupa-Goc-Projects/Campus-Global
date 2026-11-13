@@ -1,0 +1,11 @@
+---
+// "/kvkk/" (WP-07). KVKK notice, adapted 2026-11-11 from Avrupa Göç's text with Campus Global's own
+// published data (see the comment in the content file). Adding `legal-text` back to its dataGaps
+// gates the page again (production build fails, see UtilityPage.astro).
+// Content: src/content/pages/core/kvkk.md.
+import UtilityPage from '@/templates/UtilityPage.astro';
+import { corePage } from '@/templates/core-data';
+
+const entry = await corePage('/kvkk/');
+---
+<UtilityPage entry={entry} leadForm={false} />

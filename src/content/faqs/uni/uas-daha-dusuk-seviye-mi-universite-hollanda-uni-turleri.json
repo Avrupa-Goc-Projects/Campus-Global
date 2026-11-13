@@ -1,0 +1,10 @@
+{
+  "q": "UAS daha düşük seviye mi?",
+  "a": "Hayır. UAS farklı bir eğitim modelidir; uygulamalı proje, staj ve mesleki beceriye odaklanır. Research university ise daha akademik ve teorik ilerler.",
+  "scope": [
+    "/universite/hollanda/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "oxford-school-of-english-oxford",
+  "school": "oxford-school-of-english",
+  "country": "ingiltere",
+  "city": "oxford",
+  "cityName": "Oxford",
+  "address": "14 Friars Entry, Oxford OX1 2BZ, İngiltere",
+  "pricesUrl": "https://oxfordschoolofenglish.com/wp-content/uploads/2026/11/OSE-Adult-Courses-Price-List-2027.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Tutarlar okulun “Course Fees and Information 2027” listesindendir ve kişi başı, haftalıktır. Okulun 2026 listesinde Morning 20 için 1-4 hafta £421, Intensive 30 için 1-4 hafta £526 yazıyor.",
+    "Okul listeyi “2027” başlığıyla yayımlıyor ve ayrıca başlangıç ya da bitiş tarihi yazmıyor; sayfadaki 1 Ocak - 31 Aralık 2027 aralığı bu başlığa dayanan bizim çıkarımımızdır.",
+    "Cambridge sınavlarına hazırlık kursları (sınav ücreti hariç) General English ile aynı haftalık fiyatlarla listelenir; ayrı satır olarak eklenmedi.",
+    "Enrolment (kayıt) ücreti £85 toplama dahildir; okul bu ücretin seviye testi, karşılama paketi ve ders sonu sertifikasını kapsadığını yazıyor.",
+    "Konaklama yerleştirme ücreti £45 ve okulda satılan gerekli ders kitapları (2027 listesinde £45-£55) ayrıca ödenir.",
+    "Konaklama tutarları haftalık fiyatlardır. Aile yanında 2 haftalık Noel döneminde haftalık £50, özel diyet isteğinde haftalık £25 ek ücret yazıyor. Üniversite yurdu yalnızca Temmuz-Ağustos arasında verilir; yurt için £360, OSE rezidansı için £389 iade edilebilir depozito istenir.",
+    "Birebir ders paketleri, IELTS, Business English, TOEFL ve OET paketleri, öğretmen yenileme kursları ve yaz okulu bu tabloya alınmadı."
+  ]
+}

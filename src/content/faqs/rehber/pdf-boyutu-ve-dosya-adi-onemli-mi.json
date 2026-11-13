@@ -1,0 +1,10 @@
+{
+  "q": "PDF boyutu ve dosya adı önemli mi?",
+  "a": "Evet. Başvuru portalları dosya boyutu, format ve isimlendirme konusunda sınır koyabilir. Okunabilirliği bozacak aşırı sıkıştırma veya karışık dosya adları başvuru kontrolünü zorlaştırır.",
+  "scope": [
+    "/rehber/universite-basvuru-belgeleri/"
+  ],
+  "source": "live",
+  "reviewed": true,
+  "updated": null
+}

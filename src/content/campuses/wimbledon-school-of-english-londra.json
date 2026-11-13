@@ -1,0 +1,22 @@
+{
+  "id": "wimbledon-school-of-english-londra",
+  "school": "wimbledon-school-of-english",
+  "country": "ingiltere",
+  "city": "londra",
+  "cityName": "Londra",
+  "address": "41 Worple Road, London SW19 4JZ, İngiltere",
+  "pricesUrl": "https://wimbledon-school.ac.uk/img/ckeditor_uploads/files/2027-WSE-Adults-Course-Dates-and-Fees.pdf",
+  "pricesChecked": "2026-11-11",
+  "priceYear": 2027,
+  "currency": "GBP",
+  "notes": [
+    "Tutarlar okulun 2027 yetişkin “Course Dates & Fees” PDF’indeki ücret tablosundan alındı; kişi başı, haftalık ve sterlin cinsindendir. Okul listeyi “2027” diye etiketliyor ve ayrı bir bitiş tarihi yazmıyor; 1 Ocak - 31 Aralık 2027 aralığı bu etikete dayanan bizim çıkarımımızdır. Okul 2026 için aynı adla ayrı bir PDF yayımlıyor, biz onu tabloya almadık.",
+    "Okul her hafta sayısı için toplam yazıyor ve her aralığın yanına haftalık fiyatı yazıyor (1-4, 5-11, 12-23 ve 24-36 hafta). Tabloya o haftalık fiyatları girdik ve okulun 108 toplamının her birini kontrol ettik: her toplam hafta sayısı çarpı yanındaki haftalık fiyata eşit (örneğin Intensive 5 hafta £2.430 = 5 x £486). 4 haftalık Intensive toplamı PDF’te “£2.052” diye yazılmış, haftalık £513 ile 4 x £513 = £2.052 çıkıyor. Tablo 36 haftada bitiyor; daha uzun kalışlar için okul fiyat yazmıyor.",
+    "Okul üç yoğunluk yazıyor: Essential haftada 17,5 saat, Standard haftada 21 saat, Intensive haftada 24,5 saat (Standard artı bir seçmeli ders). Okul bu kurslardan hiçbirini yarı zamanlı olarak adlandırmıyor, bu yüzden tabloda yarı zamanlı işaretlenen kurs yok.",
+    "Kayıt ücreti £65’tir ve hesaplayıcının toplamına eklenir. Okul, 2027’de ders materyali ücretinin tüm öğrenciler için geçerli olduğunu yazıyor: 1-3 hafta £45, 4-8 hafta £55, 9-12 hafta £70, 13-23 hafta £85, 24-35 hafta £95, 36 hafta ve üzeri £110. Süreye göre değiştiği için hesaplayıcının toplamında yok. Her konaklama seçeneğinde ilk hafta için £60 ek ücret alınır, o da toplamda yok.",
+    "Konaklama için okulun PDF’i tutarların yanına birim yazmıyor. Okul aile yanı satırını “full week” (tam hafta) diye adlandırıyor ve aile yanı ek ücretlerini haftalık yazıyor; bu yüzden tutarları haftalık girdik. Aile yanında varış ve ayrılış günü cumartesi ya da pazar. Bu bizim okumamız; kayıt öncesinde okuldan teyit et.",
+    "Tabloya yalnızca Standard bölgedeki aile yanı seçenekleri, Zone 5 ve 6 için yarım pansiyon, Standard Plus ve Superior yarım pansiyon alındı. Okulun PDF’inde aynı gruplar için kahvaltılı, kendi yemeğini yapma ve diğer yemek seçenekleri de var. Aile yanı için yaz ek ücreti (26 Haziran - 1 Ağustos 2027) haftada £20, iki haftalık Noel tatili için haftada £80, özel diyet ek ücreti haftada £50’dir. Queens Lodge, Kings Lodge, Beverley Lodge öğrenci evleri ve Signal House rezidansı okulun listesinde ayrıca fiyatlanıyor, tabloya alınmadı.",
+    "Okulun esnek iptal ücreti haftada £10, en fazla £100’dür ve rezervasyon sırasında eklenir; üniversite rezidansları için geçerli değil. Bu ücret toplamda yok.",
+    "Birebir ve ikili dersler, OET hazırlık, 50+ English & Culture: Experience London ve Global Leaders programları, seçmeli dersler ve sınav ücretleri bu tabloya alınmadı."
+  ]
+}

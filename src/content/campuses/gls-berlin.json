@@ -1,0 +1,20 @@
+{
+  "id": "gls-berlin",
+  "school": "gls",
+  "country": "almanya",
+  "city": "berlin",
+  "cityName": "Berlin",
+  "address": "Kastanienallee 82, 10435 Berlin, Almanya",
+  "pricesUrl": "https://www.gls-berlin.de/2047.html",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2026,
+  "currency": "EUR",
+  "notes": [
+    "Fiyatlar kişi başı ve haftalıktır; bir ders 45 dakikadır. Okul haftalık fiyatın uzun kalışlarda düştüğünü yazıyor: sütunlar 1-9, 10-19 ve 20 hafta ve üzeri içindir (okulun tablosunda 1-9, 10+ ve 20+ olarak geçiyor).",
+    "Okul listeyi “Termine & Preise 2026/27” başlığıyla yayımlıyor ve ayrı bir bitiş tarihi yazmıyor; yaz ek ücretleri yalnızca 2026 tarihleriyle verilmiş. Biz listeyi 2026 sonuna kadar geçerli sayıyoruz; 2027 başlangıçları için güncel fiyatı okuldan teyit et.",
+    "Kayıt ücreti 35 EUR’dur ve hesaplayıcının toplamına eklenir. Materyal ücreti zorunludur ve her 4 haftada bir 20 EUR’dur; haftalık bir tutar olmadığı için hesaplayıcının toplamında yoktur. 29 Haziran - 31 Temmuz 2026 arasında ders ücretine haftada 30 EUR yaz ek ücreti eklenir.",
+    "Konaklama için okul 1, 2, 3 ve 4 hafta için sabit toplam, “> 5” satırı için haftalık fiyat yazıyor. Hesaplayıcıda her sabit toplam, o hafta sayısına bölünmüş haftalık tutar olarak girildi; hesaplayıcı hafta sayısıyla çarpınca okulun yazdığı toplamı verir (örneğin 2 hafta, kampüs apartmanı tek kişilik: 1.560 EUR = haftada 780 EUR). Haftaya tam bölünmeyen iki toplam (3 hafta: ortak kampüs apartmanı 1.300 EUR, kahvaltılı aile yanı 1.000 EUR) girilmedi, bu seçenekler 3 haftada hesaplayıcıda çıkmaz. Okul 5 hafta için fiyat yazmıyor; “> 5” satırı 6 hafta ve üzeri olarak girildi. Okulun tablosunu sayfadaki Konaklama bölümünde olduğu gibi verdik. 28 Haziran - 1 Ağustos 2026 arasında konaklamaya haftada 70 EUR yaz ek ücreti eklenir.",
+    "Kampüs apartmanlarında her başlayan ay için 70 EUR temizlik ücreti ve Berlin şehir vergisi (ilk 26 hafta için yüzde 7,5) ayrıca alınır; havalimanı transferi tek yön 140 EUR’dur. Bunlar toplamda yoktur.",
+    "Hotel Oderberger odaları, akşam kursları (aylık fiyat), birebir ve özel mini grup dersleri (ders başına fiyat), iş Almancası, sınav hazırlığı ve staj paketleri bu tabloya alınmadı."
+  ]
+}

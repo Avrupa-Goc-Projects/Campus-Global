@@ -1,0 +1,22 @@
+{
+  "id": "ilsc-toronto",
+  "school": "ilsc",
+  "country": "kanada",
+  "city": "toronto",
+  "cityName": "Toronto",
+  "address": "443 University Ave., 3rd floor, Toronto, Ontario M5G 2H6, Kanada",
+  "pricesUrl": "https://www.ilsc.com/language-schools/price-list/toronto",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "CAD",
+  "notes": [
+    "Fiyatlar kişi başı, haftalık ve Kanada doları (CAD) cinsindendir; bir ders 50 dakikadır.",
+    "Okul 2027 ücretlerini 1 Ocak - 31 Aralık 2027 arasında alınan yetişkin program kayıtlarına, 2026 ücretlerini 2026’da alınan kayıtlara uyguluyor. Okul 2026 listesini aynı sayfada ayrı sekmede yayımlıyor. Bu sayfada 2027 listesi gösteriliyor.",
+    "Materyal ücreti zorunludur: 1-4 hafta için 60 CAD, 5 hafta ve üzeri için haftada 15 CAD (en fazla 450 CAD). Süreye göre değiştiği için hesaplayıcının toplamına dahil değildir.",
+    "Kayıt ücreti 220 CAD, tek seferliktir ve iade edilmez; hesaplayıcının toplamına eklenir.",
+    "Konaklama tutarları 18 yaş ve üstü için düşük sezon haftalık fiyatlardır. 16 Mayıs - 6 Eylül arasında yüksek sezon uygulanır (aile yanı, tam pansiyon 390 CAD, yarım pansiyon 365 CAD). Konaklama istersen okul ayrıca 250 CAD konaklama yönetim ücreti alır; bu tutar toplamda yoktur.",
+    "Öğrenci yurdu ve apartman fiyatlarını sağlayıcılar belirlediği için okul sabit bir liste vermiyor; bu seçenekler tabloya alınmadı.",
+    "Junior, lise, üniversite hazırlık ve gönüllülük gibi özel programlar ile ek hizmet ücretleri bu tabloya alınmadı."
+  ],
+  "validityNote": "31 Aralık 2026’ya kadar yapılan kayıtlarda okulun 2026 fiyatları uygulanıyor. Bu tablodaki 2027 fiyatları 1 Ocak - 31 Aralık 2027 arasında alınan kayıtlar için geçerli."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "IMAT sınavı hangi dilde yapılıyor?",
+  "a": "Sınav İngilizcedir ve yalnızca İngilizce yürütülen programlar için kullanılır. Programın kendi dil şartı ayrıdır: vize aşamasında en az B2 düzeyinde İngilizce belgesi istenir.",
+  "scope": [
+    "/sinavlar/imat/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

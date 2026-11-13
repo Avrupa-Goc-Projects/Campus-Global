@@ -1,0 +1,10 @@
+{
+  "q": "IMAT sınav ücreti ne kadar?",
+  "a": "Kararname, adayların ödediği tutarı sınava kayıt katkı payı olarak tanımlıyor; tutar ve ödeme adımları kararnamenin ekinde ve kayıt ekranında yer alıyor. Tutar yıldan yıla değişebilir; güncel rakamı kayıt açıldığında Universitaly’den kontrol et.",
+  "scope": [
+    "/sinavlar/imat/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

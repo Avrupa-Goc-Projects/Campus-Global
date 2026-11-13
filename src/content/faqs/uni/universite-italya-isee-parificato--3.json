@@ -1,0 +1,10 @@
+{
+  "q": "ISEE parificato belgesi nereden alınır?",
+  "a": "Kuruma göre değişir. Politecnico di Milano ve Padova Üniversitesi anlaşmalı bir CAF üzerinden ister, Lazio DiSCo kendi tanıdığı CAF’ları kullanır, Bologna ve ER.GO ise yurt dışı gelir belgelerinin çevrimiçi yüklenmesini ister. Hedef kurumun sayfasına bak.",
+  "scope": [
+    "/universite/italya/isee-parificato/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

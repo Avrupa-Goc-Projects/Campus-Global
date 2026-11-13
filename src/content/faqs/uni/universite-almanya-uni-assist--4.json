@@ -1,0 +1,10 @@
+{
+  "q": "VPD belgesi ne kadar süre geçerli?",
+  "a": "Uni-assist’e göre VPD, düzenlendiği tarihten itibaren bir yıl geçerlidir ve hangi yarıyılı seçtiğin bu süreyi değiştirmez. VPD’yi başvuru belgelerinle birlikte, son tarihten önce doğrudan üniversiteye yüklersin.",
+  "scope": [
+    "/universite/almanya/uni-assist/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

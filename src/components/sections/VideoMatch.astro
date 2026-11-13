@@ -1,0 +1,129 @@
+---
+// "Hangisi sana benziyor?" under the video wall (user 2026-11-05, replaces the sample results strip).
+// Answers show the students at the visitor's stage (their videos above get a ring) and two real pages
+// of ours; parents get the parent guide. In Turkey the family decides together, so every version
+// speaks to parents as well as students. No invented numbers, nothing moves on its own.
+// Preview builds render three versions with a switcher (user asked for versions to compare):
+//   cards: four tiles (student or parent x stage), one tap, the first answer open from the start
+//   chat:  two questions in the process section's chat window, with a typing indicator and a soft
+//          two-note tick per reply (mutable), ends with "WhatsApp'tan devam et"
+//   side:  "Öğrenciyim / Veliyim" toggle, both stages side by side, always open
+// Production ships `chat` (user 2026-11-05 picked the question-and-answer version). Behaviour: src/scripts/video-wall.ts (picker).
+import Icon from '@/components/ui/Icon.astro';
+import { isProd } from '@/lib/placeholder';
+import { localHref, localTargets } from '@/data/nav';
+import { site } from '@/data/site';
+import type { VideoStory } from '@/data/videoStories';
+import VideoMatchAnswer from './VideoMatchAnswer.astro';
+import { buildMatch } from './video-match';
+
+interface Props {
+  videos: VideoStory[];
+}
+
+const { stages, answers } = await buildMatch(Astro.props.videos);
+const show = stages.length === 2;
+const preview = !isProd;
+const ans = (key: string) => answers.find((a) => a.key === key)!;
+const peersOf = (key: string) => ans(key).peers.map((v) => v.id).join(' ');
+const first = `self-${stages[0]?.id}`;
+const mark = '/brand/logo-mark-112.png';
+const tiles = show ? [
+  { key: `self-${stages[0].id}`, label: stages[0].self },
+  { key: `self-${stages[1].id}`, label: stages[1].self },
+  { key: `parent-${stages[0].id}`, label: `Çocuğum ${stages[0].parent.toLocaleLowerCase('tr')}` },
+  { key: `parent-${stages[1].id}`, label: `Çocuğum ${stages[1].parent.toLocaleLowerCase('tr')}` },
+] : [];
+---
+{show && (
+  <div class="vm-wrap" data-vm-wrap>
+    {/* Version 2: chat, in the same chat window as "Nasıl çalışıyoruz?" (logo avatar, bubbles). */}
+    <div class="vm vm-chat" data-vm data-vm-v="chat">
+      <div class="vm2-grid">
+        <div class="vm2-intro">
+          <p class="vm-t">Hangisi sana benziyor?</p>
+          <p class="vm2-lead">İki kısa soru. Sonra senin gibi gidenleri ve önce okuman gerekenleri gösterelim.</p>
+          <span class="vm1-faces vm2-faces" aria-hidden="true">{[...new Set(stages.flatMap((st) => st.peers))].map((v) => <img src={`/videos/stories/${v.id}-t.webp`} alt="" width="64" height="64" loading="lazy" decoding="async" />)}</span>
+        </div>
+        <div class="chat vm2-win">
+          <div class="chat-head">
+            <img src={mark} alt="" width="36" height="36" loading="lazy" decoding="async" />
+            <div class="leading-tight"><p class="font-bold">Campus Global</p><p class="text-sm text-ink-700">{site.hours.label}</p></div>
+            <button type="button" class="vm2-mute" data-mute aria-pressed="false" aria-label="Bildirim sesini kapat"><span data-on><Icon name="volume-2" /></span><span data-off hidden><Icon name="volume-x" /></span></button>
+          </div>
+          <div class="vm2-log" data-log>
+            <div class="msg msg-cg" data-intro><img class="msg-avatar" src={mark} alt="" width="30" height="30" loading="lazy" decoding="async" /><p class="bubble">Merhaba! Kimin için bakıyorsun?</p></div>
+            <div class="vm2-replies" data-intro>
+              <button type="button" class="vm-opt" data-who="self" aria-pressed="false">Kendim için</button>
+              <button type="button" class="vm-opt" data-who="parent" aria-pressed="false">Çocuğum için</button>
+            </div>
+            <div class="msg msg-me" data-after="who" hidden><span class="msg-avatar" aria-hidden="true"><span data-for="self">Sen</span><span data-for="parent" hidden>Veli</span></span><p class="bubble" data-echo="who"></p></div>
+            <div class="msg msg-cg" data-after="who" hidden><img class="msg-avatar" src={mark} alt="" width="30" height="30" loading="lazy" decoding="async" /><p class="bubble"><span data-for="self">Şu an neredesin?</span><span data-for="parent" hidden>Çocuğun şu an nerede?</span></p></div>
+            <div class="vm2-replies" data-after="who" hidden>
+              {stages.map((st) => <button type="button" class="vm-opt" data-stage={st.id} aria-pressed="false"><span data-for="self">{st.self}</span><span data-for="parent" hidden>{st.parent}</span></button>)}
+            </div>
+            <div class="msg msg-me" data-after="stage" hidden><span class="msg-avatar" aria-hidden="true"><span data-for="self">Sen</span><span data-for="parent" hidden>Veli</span></span><p class="bubble" data-echo="stage"></p></div>
+            <div class="msg msg-cg vm2-answer" data-after="stage" hidden aria-live="polite">
+              <img class="msg-avatar" src={mark} alt="" width="30" height="30" loading="lazy" decoding="async" />
+              <div class="vm2-card">
+                {answers.map((a) => <div class="vm-pane" data-pane={a.key} data-peers={peersOf(a.key)} hidden><VideoMatchAnswer answer={a} cta={false} /></div>)}
+                <div class="vm2-actions">
+                  <a class="btn btn-primary btn-sm" href={localHref('lead')} data-local-anchor={localTargets.lead.anchor}>Ücretsiz görüşme al</a>
+                  <button type="button" class="btn btn-soft btn-sm" data-wa><Icon name="message-circle" class="text-teal-700" />WhatsApp’tan devam et</button>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="vm2-reset" data-reset data-after="stage" hidden>Baştan başla</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {preview && (
+      <>
+        {/* Version 1: cards */}
+        <div class="vm vm-cards" data-vm data-vm-v="cards" hidden>
+          <p class="vm-t">Hangisi sana benziyor?</p>
+          <div class="vm1-opts">
+            {tiles.map((t) => (
+              <button type="button" class="vm1-opt" data-key={t.key} aria-pressed={t.key === first ? 'true' : 'false'}>
+                <span class="vm1-faces" aria-hidden="true">{ans(t.key).peers.map((v) => <img src={`/videos/stories/${v.id}-t.webp`} alt="" width="64" height="64" loading="lazy" decoding="async" />)}</span>
+                <span class="vm1-l">{t.label}</span>
+              </button>
+            ))}
+          </div>
+          <div class="vm-res" aria-live="polite">
+            {answers.map((a) => <div class="vm-pane" data-pane={a.key} data-peers={peersOf(a.key)} hidden={a.key !== first}><VideoMatchAnswer answer={a} /></div>)}
+          </div>
+        </div>
+
+        {/* Version 3: side by side */}
+        <div class="vm vm-side" data-vm data-vm-v="side" data-who-default="self" hidden>
+          <div class="vm3-head">
+            <p class="vm-t">Hangisi sana benziyor?</p>
+            <div class="vm3-toggle" role="group" aria-label="Kimin için bakıyorsun?">
+              <button type="button" data-who="self" aria-pressed="true">Öğrenciyim</button>
+              <button type="button" data-who="parent" aria-pressed="false">Veliyim</button>
+            </div>
+          </div>
+          <div class="vm3-cols">
+            {stages.map((st) => (
+              <div class="vm3-col">
+                <p class="vm3-ct"><span data-for="self">{st.self}</span><span data-for="parent" hidden>Çocuğum {st.parent.toLocaleLowerCase('tr')}</span></p>
+                {(['self', 'parent'] as const).map((w) => <div class="vm3-body" data-for={w} hidden={w !== 'self'}><VideoMatchAnswer answer={ans(`${w}-${st.id}`)} cta={false} /></div>)}
+              </div>
+            ))}
+          </div>
+          <a class="btn btn-primary vm-cta" href={localHref('lead')} data-local-anchor={localTargets.lead.anchor}>Ücretsiz görüşme al</a>
+        </div>
+
+        <div class="la-switch vm-switch" role="group" aria-label="Önizleme: Hangisi sana benziyor" data-sample>
+          <span>Önizleme:</span>
+          <button type="button" data-vm-show="chat" aria-pressed="true">Sohbet</button>
+          <button type="button" data-vm-show="cards" aria-pressed="false">Kartlar</button>
+          <button type="button" data-vm-show="side" aria-pressed="false">Yan yana</button>
+        </div>
+      </>
+    )}
+  </div>
+)}

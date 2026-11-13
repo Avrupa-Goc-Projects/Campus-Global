@@ -1,0 +1,57 @@
+---
+// C20 WhatsApp line chooser (mock C `#wa-sheet`). Three options map to the lines dil, uni and veli
+// of src/data/whatsapp.ts. Every `[data-wa]` button on the page opens it (wa-sheet.ts).
+// The href works without JS (plain wa.me link); wa-sheet.ts appends the page code to the text.
+// A line without a client number uses the live fallback and, on preview, shows the gap chip; a
+// line with a number shows it as the second line, keeping the mock's two-line rhythm.
+// The chip is written inline (no need()) because chrome renders after the layout's gap snapshot.
+import Icon from '@/components/ui/Icon.astro';
+import { isProd } from '@/lib/placeholder';
+import { resolveWhatsApp, waDisplay, waUrl, type WhatsAppLine } from '@/data/whatsapp';
+import type { IconName } from '@/data/icons';
+
+const options: Array<{ line: WhatsAppLine; icon: IconName; label: string }> = [
+  { line: 'dil', icon: 'languages', label: 'Dil okulu ve yaz okulu' },
+  { line: 'uni', icon: 'graduation-cap', label: 'Üniversite ve yüksek lisans' },
+  { line: 'veli', icon: 'users', label: 'Veli olarak bilgi almak istiyorum' },
+];
+const rows = options.map((o) => {
+  const line = resolveWhatsApp(o.line);
+  return { ...o, number: line.number, isGap: line.isGap, href: waUrl(o.line) };
+});
+---
+<div class="sheet" id="wa-sheet" hidden data-cg="wa-sheet">
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="wa-title">
+    <div class="flex items-start justify-between gap-4">
+      <div>
+        <p id="wa-title" class="h3">Hangi konuda yazmak istersin?</p>
+        <p class="mt-1 text-[0.95rem] text-ink-700">Konuya göre doğru danışmana yazarsın.</p>
+      </div>
+      <button type="button" class="icon-btn" data-close aria-label="Kapat"><Icon name="x" /></button>
+    </div>
+    <ul class="mt-4 grid gap-2">
+      {rows.map((r) => (
+        <li>
+          <a
+            class="wa-opt"
+            href={r.href}
+            target="_blank"
+            rel="noopener"
+            data-close
+            data-wa-line={r.line}
+            data-wa-number={r.number}
+          >
+            <span class="poll-ico"><Icon name={r.icon} /></span>
+            <span>
+              <span class="block font-bold">{r.label}</span>
+              {r.isGap
+                ? !isProd && <span class="ph text-[0.8125rem]" data-gap={`whatsapp.${r.line}`}>[veri: WhatsApp hattı]</span>
+                : <span class="block text-[0.8125rem] text-ink-700">{waDisplay(r.number)}</span>}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>

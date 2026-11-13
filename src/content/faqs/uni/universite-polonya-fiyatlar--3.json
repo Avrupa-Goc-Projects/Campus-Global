@@ -1,0 +1,10 @@
+{
+  "q": "Polonya’da yurt ücreti ne kadar?",
+  "a": "Study in Poland üniversite yurdu için aylık yaklaşık 500-1.200 PLN aralığını verir. Fiyat üniversiteye, şehre ve oda tipine göre değişir. Yurt kontenjanı sınırlı olabilir, bu yüzden kabul sonrası başvuru tarihlerini erken kontrol et.",
+  "scope": [
+    "/universite/polonya/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

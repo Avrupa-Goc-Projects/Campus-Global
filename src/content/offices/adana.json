@@ -1,0 +1,20 @@
+{
+  "slug": "adana",
+  "cityName": "Adana",
+  "district": "Seyhan",
+  "isHeadquarters": null,
+  "address": null,
+  "geo": null,
+  "phone": null,
+  "openingHours": null,
+  "mapUrl": null,
+  "googleBusinessUrl": null,
+  "photo": null,
+  "consultants": [],
+  "mapPin": {
+    "left": 49.55,
+    "top": 79.5,
+    "label": "b"
+  },
+  "verified": false
+}

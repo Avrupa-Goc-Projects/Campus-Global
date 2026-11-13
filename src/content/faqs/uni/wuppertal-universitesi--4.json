@@ -1,0 +1,10 @@
+{
+  "q": "Wuppertal Üniversitesi’nde hangi bölümler var?",
+  "a": "Üniversite dokuz fakülteden oluşuyor: beşeri bilimler, insan ve sosyal bilimler, işletme ve ekonomi, matematik ve doğa bilimleri, mimarlık ve inşaat, elektrik, bilişim ve medya mühendisliği, makine ve güvenlik mühendisliği, sanat ve tasarım, eğitim.",
+  "scope": [
+    "/universite/almanya/wuppertal-universitesi/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

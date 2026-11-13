@@ -1,0 +1,54 @@
+{
+  "topic": "irlanda-ulke-bilgileri",
+  "title": "İrlanda ve Kuzey İrlanda: nüfus, yüzölçümü ve UNESCO alanları",
+  "changedAt": "2026-11-11",
+  "items": [
+    {
+      "key": "ie-population-2026",
+      "label": "İrlanda nüfusu (Nisan 2026 tahmini)",
+      "value": "5.525.600 kişi",
+      "amount": 5525600,
+      "unit": "persons",
+      "validFrom": "Nisan 2026 sonu tahmini (CSO, 24 Ağustos 2026)",
+      "sourceName": "CSO, Population and Migration Estimates, April 2026: Key Findings",
+      "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-pme/populationandmigrationestimatesapril2026/keyfindings/",
+      "quote": "The population of Ireland rose by 66,900 people and stood at 5,525,600 people.",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "ie-area",
+      "label": "İrlanda’nın yüzölçümü",
+      "value": "69.947 km²",
+      "amount": 69947,
+      "unit": "km2",
+      "validFrom": "Eurostat 2026 rakamı (AB ülke sayfası)",
+      "sourceName": "European Union, EU countries: Ireland",
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/ireland_en",
+      "quote": "Geographical size: 69 947 km 2",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "belfast-population-2025",
+      "label": "Belfast nüfusu (belediye alanı, 2025 ortası tahmini)",
+      "value": "351.927 kişi",
+      "amount": 351927,
+      "unit": "persons",
+      "validFrom": "Haziran 2025 ortası tahmini",
+      "sourceName": "ONS / Nomis, Population estimates: local authority based by single year of age (mid-2025)",
+      "sourceUrl": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=TYPE424&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value",
+      "quote": "\"2025\",\"Belfast\",\"N09000003\",351927",
+      "checked": "2026-11-11"
+    },
+    {
+      "key": "unesco-ie-sites",
+      "label": "İrlanda’nın UNESCO Dünya Mirası Listesi’ndeki alan sayısı",
+      "value": "2 alan",
+      "amount": 2,
+      "unit": "properties",
+      "sourceName": "UNESCO World Heritage Convention, Ireland",
+      "sourceUrl": "https://whc.unesco.org/en/statesparties/ie",
+      "quote": "Properties inscribed on the World Heritage List 2",
+      "checked": "2026-11-11"
+    }
+  ]
+}

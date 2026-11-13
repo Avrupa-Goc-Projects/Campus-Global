@@ -1,0 +1,68 @@
+{
+  "campus": "ilsc-vancouver",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "ILSC, Fees and program availability for 2026/2027, Vancouver fiyat listesi sayfası (2027 sekmesi: Full-time Program, Part-time Program, Homestay, Other Program Fees)",
+  "extraFees": [
+    { "name": "Kayıt ücreti", "amount": 220 }
+  ],
+  "notIncluded": [
+    "Materyal ücreti (zorunlu): 1-4 hafta için 60 CAD, 5 hafta ve üzeri için haftada 15 CAD (en fazla 450 CAD)"
+  ],
+  "accommodation": [
+    { "type": "Aile yanı, 18 yaş ve üstü, tam pansiyon (3 öğün), düşük sezon", "perWeek": 350 },
+    { "type": "Aile yanı, 18 yaş ve üstü, yarım pansiyon (2 öğün, öğle yemeği yok), düşük sezon", "perWeek": 325 }
+  ],
+  "courses": [
+    {
+      "course": "Intensive (haftada 30 ders, Pzt-Cum 08.30-15.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 490 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 470 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 460 }
+      ]
+    },
+    {
+      "course": "Morning (haftada 24 ders, Pzt-Cum 08.30-13.00)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 440 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 420 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 410 }
+      ]
+    },
+    {
+      "course": "Afternoon (haftada 24 ders, Pzt-Cum 13.15-17.15)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 370 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 370 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 370 }
+      ]
+    },
+    {
+      "course": "Morning 30Plus (haftada 24 ders, 08.30-13.00, haftada 2 etkinlik dahil)",
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 490 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 470 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 460 }
+      ]
+    },
+    {
+      "course": "Part-Time Morning (haftada 17 ders, Pzt-Cum 08.30-11.15)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 330 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 330 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 330 }
+      ]
+    },
+    {
+      "course": "Part-Time Afternoon (haftada 15 ders, Pzt-Çar 13.15-17.15)",
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 210 },
+        { "weeksMin": 13, "weeksMax": 25, "pricePerWeek": 210 },
+        { "weeksMin": 26, "weeksMax": 52, "pricePerWeek": 210 }
+      ]
+    }
+  ]
+}

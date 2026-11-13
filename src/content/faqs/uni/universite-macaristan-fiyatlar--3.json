@@ -1,0 +1,10 @@
+{
+  "q": "Macaristan'da yurt ve özel daire kirası ne kadar?",
+  "a": "Corvinus'un tahminine göre yurt ayda 100-200 euro, özel daire 250-750 euro arasındadır. Debrecen'de ise üniversite özel daire kirasını ayda 120.000-140.000 forint olarak yazıyor. Büyük şehirlerde ve merkezi semtlerde kira daha yüksek olabilir.",
+  "scope": [
+    "/universite/macaristan/fiyatlar/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

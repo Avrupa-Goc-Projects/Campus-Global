@@ -1,0 +1,20 @@
+{
+  "slug": "izmir",
+  "cityName": "İzmir",
+  "district": "Alsancak",
+  "isHeadquarters": null,
+  "address": null,
+  "geo": null,
+  "phone": null,
+  "openingHours": null,
+  "mapUrl": null,
+  "googleBusinessUrl": null,
+  "photo": null,
+  "consultants": [],
+  "mapPin": {
+    "left": 7.87,
+    "top": 58.2,
+    "label": "b"
+  },
+  "verified": false
+}

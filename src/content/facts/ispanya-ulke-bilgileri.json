@@ -1,0 +1,31 @@
+{
+  "topic": "ispanya-ulke-bilgileri",
+  "title": "İspanya ülke bilgileri: nüfus (INE) ve yüzölçümü (Eurostat)",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "population-2026-10",
+      "label": "İspanya nüfusu (INE, Estadística Continua de Población, geçici veri)",
+      "value": "49.935.642 kişi",
+      "amount": 49935642,
+      "unit": "persons",
+      "validFrom": "1 Ekim 2026 (INE, 12 Kasım 2026 tarihli geçici veri; her çeyrekte yenileniyor)",
+      "sourceName": "Instituto Nacional de Estadística (INE), Estadística Continua de Población (ECP), 1 de octubre de 2026. Datos provisionales",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/ECP3T26.pdf",
+      "quote": "se situó en 49.935.642 habitantes a 1 de octubre de 2026.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "area-km2",
+      "label": "İspanya yüzölçümü (Eurostat 2026, Avrupa Birliği ülke sayfası)",
+      "value": "505.983 km²",
+      "amount": 505983,
+      "unit": "km2",
+      "validFrom": "Eurostat 2026 rakamı",
+      "sourceName": "European Union, EU countries: Spain (Eurostat verisi)",
+      "sourceUrl": "https://european-union.europa.eu/principles-countries-history/eu-countries/spain_en",
+      "quote": "Geographical size: 505 983 km",
+      "checked": "2026-11-12"
+    }
+  ]
+}

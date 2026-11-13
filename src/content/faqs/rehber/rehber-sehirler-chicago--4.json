@@ -1,0 +1,10 @@
+{
+  "q": "Campus Global’in Chicago’da dil okulu var mı?",
+  "a": "Hayır, şu an Chicago’da bir kampüs sayfamız yok. Amerika’da kampüs sayfalarımız olan şehirleri Amerika’da dil okulu sayfasında görebilir, ihtiyacına göre birlikte karşılaştırabiliriz.",
+  "scope": [
+    "/rehber/sehirler/chicago/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

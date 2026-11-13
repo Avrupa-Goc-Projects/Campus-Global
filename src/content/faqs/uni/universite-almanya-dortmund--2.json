@@ -1,0 +1,10 @@
+{
+  "q": "Dortmund üniversitesi şartlı kabul veriyor mu?",
+  "a": "TU Dortmund yeterli Almanca belgesi olmadan da başvuruya izin veriyor; kontenjansız programlarda geçerli Almanca belgesini başvuruda değil, kayıt aşamasında da sunabiliyorsun. Diploman doğrudan tanınmıyorsa Studienkolleg gerekebilir, ama TU Dortmund bu programı kendisi sunmuyor. Bu yollar kabul garantisi değildir; güncel kuralı üniversitenin sayfasından teyit et.",
+  "scope": [
+    "/universite/almanya/dortmund/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-12"
+}

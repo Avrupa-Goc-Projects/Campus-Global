@@ -1,0 +1,10 @@
+{
+  "q": "İtalya’da tıp okumak maliyeti ne kadar?",
+  "a": "Harç üniversiteye ve gelir belgesine göre değişir; tek bir rakam yoktur. Harcın dışında vize için MUR genelgesinde yıllık 10.179,85 euroluk geçim kaynağı gösterilmesi isteniyor. Güncel tutarı üniversitenin harç sayfasından ve konsolosluktan teyit et.",
+  "scope": [
+    "/universite/italya/tip/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,740 @@
+[
+  {
+    "id": "almanya-dil",
+    "country": "almanya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/almanya/",
+    "legacyPath": "/dil-okullari/almanya/",
+    "phase": "1"
+  },
+  {
+    "id": "almanya-uni",
+    "country": "almanya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/almanya/",
+    "legacyPath": "/universite/almanya/",
+    "phase": "1"
+  },
+  {
+    "id": "almanya-yl",
+    "country": "almanya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/almanya/",
+    "legacyPath": "/yuksek-lisans/almanya/",
+    "phase": "1"
+  },
+  {
+    "id": "amerika-dil",
+    "country": "amerika",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/amerika/",
+    "legacyPath": "/dil-okullari/amerika/",
+    "phase": "1"
+  },
+  {
+    "id": "amerika-uni",
+    "country": "amerika",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/amerika/",
+    "legacyPath": "/universite/amerika/",
+    "phase": "1"
+  },
+  {
+    "id": "amerika-yl",
+    "country": "amerika",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/amerika/",
+    "legacyPath": "/yuksek-lisans/abd/",
+    "phase": "1"
+  },
+  {
+    "id": "amerika-lise",
+    "country": "amerika",
+    "line": "lise",
+    "status": "conditional",
+    "path": "/lise/amerika/",
+    "legacyPath": "/lise/abd/",
+    "phase": "1"
+  },
+  {
+    "id": "amerika-yaz",
+    "country": "amerika",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/amerika/",
+    "legacyPath": "/yaz-okulu/abd/",
+    "phase": "1"
+  },
+  {
+    "id": "amerika-sertifika",
+    "country": "amerika",
+    "line": "sertifika",
+    "status": "conditional",
+    "path": "/sertifika/amerika/",
+    "legacyPath": "/sertifika/amerika/",
+    "phase": "1"
+  },
+  {
+    "id": "avustralya-dil",
+    "country": "avustralya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/avustralya/",
+    "legacyPath": "/dil-okullari/avustralya/",
+    "phase": "1"
+  },
+  {
+    "id": "avustralya-uni",
+    "country": "avustralya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/avustralya/",
+    "legacyPath": "/universite/avustralya-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "avustralya-yl",
+    "country": "avustralya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/avustralya/",
+    "legacyPath": "/yuksek-lisans/avustralya/",
+    "phase": "1"
+  },
+  {
+    "id": "avustralya-sertifika",
+    "country": "avustralya",
+    "line": "sertifika",
+    "status": "conditional",
+    "path": "/sertifika/avustralya/",
+    "legacyPath": "/sertifika/avustralya/",
+    "phase": "1"
+  },
+  {
+    "id": "avustralya-ws",
+    "country": "avustralya",
+    "line": "ws",
+    "status": "conditional",
+    "path": "/work-and-study/avustralya/",
+    "legacyPath": "/work-study/avustralya/",
+    "phase": "1"
+  },
+  {
+    "id": "avusturya-dil",
+    "country": "avusturya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/avusturya/",
+    "legacyPath": "/dil-okullari/avusturya/",
+    "phase": "1"
+  },
+  {
+    "id": "belcika-dil",
+    "country": "belcika",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/belcika/",
+    "legacyPath": "/dil-okullari/belcika/",
+    "phase": "1"
+  },
+  {
+    "id": "cekya-dil",
+    "country": "cekya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/cekya/",
+    "legacyPath": "/dil-okullari/cekya/",
+    "phase": "1"
+  },
+  {
+    "id": "cekya-uni",
+    "country": "cekya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/cekya/",
+    "legacyPath": "/universite/cekya-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "cekya-yl",
+    "country": "cekya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/cekya/",
+    "legacyPath": "/yuksek-lisans/cekya/",
+    "phase": "1"
+  },
+  {
+    "id": "dubai-dil",
+    "country": "dubai",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/dubai/",
+    "legacyPath": "/dil-okullari/dubai/",
+    "phase": "1"
+  },
+  {
+    "id": "dubai-ws",
+    "country": "dubai",
+    "line": "ws",
+    "status": "conditional",
+    "path": "/work-and-study/dubai/",
+    "legacyPath": "/work-study/dubai/",
+    "phase": "1"
+  },
+  {
+    "id": "fransa-dil",
+    "country": "fransa",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/fransa/",
+    "legacyPath": "/dil-okullari/fransa/",
+    "phase": "1"
+  },
+  {
+    "id": "fransa-uni",
+    "country": "fransa",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/fransa/",
+    "legacyPath": "/universite/fransa-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "fransa-yl",
+    "country": "fransa",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/fransa/",
+    "legacyPath": "/yuksek-lisans/fransa/",
+    "phase": "1"
+  },
+  {
+    "id": "guney-afrika-dil",
+    "country": "guney-afrika",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/guney-afrika/",
+    "legacyPath": "/dil-okullari/guney-afrika/",
+    "phase": "1"
+  },
+  {
+    "id": "guney-kore-dil",
+    "country": "guney-kore",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/guney-kore/",
+    "legacyPath": "/dil-okullari/guney-kore/",
+    "phase": "1"
+  },
+  {
+    "id": "guney-kore-uni",
+    "country": "guney-kore",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/guney-kore/",
+    "legacyPath": "/universite/guney-kore-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "guney-kore-yl",
+    "country": "guney-kore",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/guney-kore/",
+    "legacyPath": "/yuksek-lisans/guney-kore/",
+    "phase": "1"
+  },
+  {
+    "id": "hollanda-dil",
+    "country": "hollanda",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/hollanda/",
+    "legacyPath": "/dil-okullari/hollanda/",
+    "phase": "1"
+  },
+  {
+    "id": "hollanda-uni",
+    "country": "hollanda",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/hollanda/",
+    "legacyPath": "/universite/hollanda/",
+    "phase": "1"
+  },
+  {
+    "id": "hollanda-yl",
+    "country": "hollanda",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/hollanda/",
+    "legacyPath": "/yuksek-lisans/hollanda/",
+    "phase": "1"
+  },
+  {
+    "id": "ingiltere-dil",
+    "country": "ingiltere",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/ingiltere/",
+    "legacyPath": "/dil-okullari/ingiltere/",
+    "phase": "1"
+  },
+  {
+    "id": "ingiltere-uni",
+    "country": "ingiltere",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/ingiltere/",
+    "legacyPath": "/universite/ingiltere/",
+    "phase": "1"
+  },
+  {
+    "id": "ingiltere-yl",
+    "country": "ingiltere",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/ingiltere/",
+    "legacyPath": "/yuksek-lisans/ingiltere/",
+    "phase": "1"
+  },
+  {
+    "id": "ingiltere-lise",
+    "country": "ingiltere",
+    "line": "lise",
+    "status": "conditional",
+    "path": "/lise/ingiltere/",
+    "legacyPath": "/lise/ingiltere/",
+    "phase": "1"
+  },
+  {
+    "id": "ingiltere-yaz",
+    "country": "ingiltere",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/ingiltere/",
+    "legacyPath": "/yaz-okulu/ingiltere/",
+    "phase": "1"
+  },
+  {
+    "id": "ingiltere-sertifika",
+    "country": "ingiltere",
+    "line": "sertifika",
+    "status": "conditional",
+    "path": "/sertifika/ingiltere/",
+    "legacyPath": "/sertifika/ingiltere/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-dil",
+    "country": "irlanda",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/irlanda/",
+    "legacyPath": "/dil-okullari/irlanda/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-uni",
+    "country": "irlanda",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/irlanda/",
+    "legacyPath": "/universite/irlanda-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-yl",
+    "country": "irlanda",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/irlanda/",
+    "legacyPath": "/yuksek-lisans/irlanda/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-yaz",
+    "country": "irlanda",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/irlanda/",
+    "legacyPath": "/yaz-okulu/irlanda/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-sertifika",
+    "country": "irlanda",
+    "line": "sertifika",
+    "status": "conditional",
+    "path": "/sertifika/irlanda/",
+    "legacyPath": "/sertifika/irlanda/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-ws",
+    "country": "irlanda",
+    "line": "ws",
+    "status": "conditional",
+    "path": "/work-and-study/irlanda/",
+    "legacyPath": "/work-study/irlanda/",
+    "phase": "1"
+  },
+  {
+    "id": "ispanya-dil",
+    "country": "ispanya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/ispanya/",
+    "legacyPath": "/dil-okullari/ispanya/",
+    "phase": "1"
+  },
+  {
+    "id": "ispanya-uni",
+    "country": "ispanya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/ispanya/",
+    "legacyPath": "/universite/ispanya-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "ispanya-yl",
+    "country": "ispanya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/ispanya/",
+    "legacyPath": "/yuksek-lisans/ispanya/",
+    "phase": "1"
+  },
+  {
+    "id": "isvicre-dil",
+    "country": "isvicre",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/isvicre/",
+    "legacyPath": "/dil-okullari/isvicre/",
+    "phase": "1"
+  },
+  {
+    "id": "isvicre-lise",
+    "country": "isvicre",
+    "line": "lise",
+    "status": "conditional",
+    "path": "/lise/isvicre/",
+    "legacyPath": "/lise/isvicre/",
+    "phase": "1"
+  },
+  {
+    "id": "italya-dil",
+    "country": "italya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/italya/",
+    "legacyPath": "/dil-okullari/italya/",
+    "phase": "1"
+  },
+  {
+    "id": "italya-uni",
+    "country": "italya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/italya/",
+    "legacyPath": "/universite/italya/",
+    "phase": "1"
+  },
+  {
+    "id": "italya-yl",
+    "country": "italya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/italya/",
+    "legacyPath": "/yuksek-lisans/italya/",
+    "phase": "1"
+  },
+  {
+    "id": "italya-sertifika",
+    "country": "italya",
+    "line": "sertifika",
+    "status": "conditional",
+    "path": "/sertifika/italya/",
+    "legacyPath": "/sertifika/italya/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-dil",
+    "country": "kanada",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/kanada/",
+    "legacyPath": "/dil-okullari/kanada/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-uni",
+    "country": "kanada",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/kanada/",
+    "legacyPath": "/universite/kanada-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-yl",
+    "country": "kanada",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/kanada/",
+    "legacyPath": "/yuksek-lisans/kanada/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-lise",
+    "country": "kanada",
+    "line": "lise",
+    "status": "conditional",
+    "path": "/lise/kanada/",
+    "legacyPath": "/lise/kanada/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-yaz",
+    "country": "kanada",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/kanada/",
+    "legacyPath": "/yaz-okulu/kanada/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-sertifika",
+    "country": "kanada",
+    "line": "sertifika",
+    "status": "conditional",
+    "path": "/sertifika/kanada/",
+    "legacyPath": "/sertifika/kanada/",
+    "phase": "1"
+  },
+  {
+    "id": "kanada-ws",
+    "country": "kanada",
+    "line": "ws",
+    "status": "conditional",
+    "path": "/work-and-study/kanada/",
+    "legacyPath": "/work-study/kanada/",
+    "phase": "1"
+  },
+  {
+    "id": "letonya-uni",
+    "country": "letonya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/letonya/",
+    "legacyPath": "/universite/letonya-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "letonya-yl",
+    "country": "letonya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/letonya/",
+    "legacyPath": "/yuksek-lisans/letonya/",
+    "phase": "1"
+  },
+  {
+    "id": "litvanya-uni",
+    "country": "litvanya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/litvanya/",
+    "legacyPath": "/universite/litvanya-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "litvanya-yl",
+    "country": "litvanya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/litvanya/",
+    "legacyPath": "/yuksek-lisans/litvanya/",
+    "phase": "1"
+  },
+  {
+    "id": "macaristan-dil",
+    "country": "macaristan",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/macaristan/",
+    "legacyPath": "/dil-okullari/macaristan/",
+    "phase": "1"
+  },
+  {
+    "id": "macaristan-uni",
+    "country": "macaristan",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/macaristan/",
+    "legacyPath": "/universite/macaristan/",
+    "phase": "1"
+  },
+  {
+    "id": "macaristan-yl",
+    "country": "macaristan",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/macaristan/",
+    "legacyPath": "/yuksek-lisans/macaristan/",
+    "phase": "1"
+  },
+  {
+    "id": "malta-dil",
+    "country": "malta",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/malta/",
+    "legacyPath": "/dil-okullari/malta/",
+    "phase": "1"
+  },
+  {
+    "id": "malta-yaz",
+    "country": "malta",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/malta/",
+    "legacyPath": "/yaz-okulu/malta/",
+    "phase": "1"
+  },
+  {
+    "id": "malta-ws",
+    "country": "malta",
+    "line": "ws",
+    "status": "conditional",
+    "path": "/work-and-study/malta/",
+    "legacyPath": "/work-study/malta/",
+    "phase": "1"
+  },
+  {
+    "id": "polonya-dil",
+    "country": "polonya",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/polonya/",
+    "legacyPath": "/dil-okullari/polonya/",
+    "phase": "1"
+  },
+  {
+    "id": "polonya-uni",
+    "country": "polonya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/polonya/",
+    "legacyPath": "/universite/polonya/",
+    "phase": "1"
+  },
+  {
+    "id": "polonya-yl",
+    "country": "polonya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/polonya/",
+    "legacyPath": "/yuksek-lisans/polonya/",
+    "phase": "1"
+  },
+  {
+    "id": "rusya-uni",
+    "country": "rusya",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/rusya/",
+    "legacyPath": "/universite/rusya-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "rusya-yl",
+    "country": "rusya",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/rusya/",
+    "legacyPath": "/yuksek-lisans/rusya/",
+    "phase": "1"
+  },
+  {
+    "id": "ukrayna-uni",
+    "country": "ukrayna",
+    "line": "uni",
+    "status": "conditional",
+    "path": "/universite/ukrayna/",
+    "legacyPath": "/universite/ukrayna-uni/",
+    "phase": "1"
+  },
+  {
+    "id": "ukrayna-yl",
+    "country": "ukrayna",
+    "line": "yl",
+    "status": "conditional",
+    "path": "/yuksek-lisans/ukrayna/",
+    "legacyPath": "/yuksek-lisans/ukrayna/",
+    "phase": "1"
+  },
+  {
+    "id": "yeni-zelanda-dil",
+    "country": "yeni-zelanda",
+    "line": "dil",
+    "status": "conditional",
+    "path": "/dil-okullari/yeni-zelanda/",
+    "legacyPath": "/dil-okullari/yeni-zelanda/",
+    "phase": "1"
+  },
+  {
+    "id": "almanya-lise",
+    "country": "almanya",
+    "line": "lise",
+    "status": "conditional",
+    "path": "/lise/almanya/",
+    "legacyPath": "/lise/almanya/",
+    "phase": "1"
+  },
+  {
+    "id": "irlanda-lise",
+    "country": "irlanda",
+    "line": "lise",
+    "status": "conditional",
+    "path": "/lise/irlanda/",
+    "legacyPath": "/lise/irlanda/",
+    "phase": "1"
+  },
+  {
+    "id": "almanya-yaz",
+    "country": "almanya",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/almanya/",
+    "legacyPath": "/yaz-okulu/almanya/",
+    "phase": "1"
+  },
+  {
+    "id": "fransa-yaz",
+    "country": "fransa",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/fransa/",
+    "legacyPath": "/yaz-okulu/fransa/",
+    "phase": "1"
+  },
+  {
+    "id": "ispanya-yaz",
+    "country": "ispanya",
+    "line": "yaz",
+    "status": "conditional",
+    "path": "/yaz-okulu/ispanya/",
+    "legacyPath": "/yaz-okulu/ispanya/",
+    "phase": "1"
+  }
+]

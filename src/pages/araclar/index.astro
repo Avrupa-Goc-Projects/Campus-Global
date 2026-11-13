@@ -1,0 +1,45 @@
+---
+// /araclar/ (T10H): CollectionPage with an ItemList of the tool cards. The cards come from
+// RelatedCards (a tool the production gate drops is left out), and the ItemList is built from the
+// same resolved cards, so JSON-LD equals what the page shows (invariant 5). Content:
+// src/content/pages/araclar/index.md.
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import Hero from '@/components/sections/Hero.astro';
+import NcMini from '@/components/tools/NcMini.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import ToolGuide from '@/components/tools/ToolGuide.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { applyPageGates } from '@/lib/gates';
+import { faqPage, itemList } from '@/lib/jsonld';
+import { resolveSeo } from '@/lib/seo';
+import { headsOf, loadFaqItems, resolveRelated, type RelatedInput } from '@/templates/page-data';
+
+const PATH = '/araclar/';
+await applyPageGates();
+const entry = (await getCollection('pages')).find((e) => e.data.path === PATH);
+if (!entry) throw new Error(`Content entry for ${PATH} not found (src/content/pages/araclar/index.md)`);
+const data = entry.data;
+const s = data.sections;
+const heads = headsOf(data);
+const faqs = await loadFaqItems(s.faqs, `page ${PATH}`);
+const related = s.related as Array<string | RelatedInput>;
+const cards = await resolveRelated(related, `page ${PATH}`);
+const { Content } = await render(entry);
+const seo = resolveSeo(entry, {
+  jsonld: [itemList(PATH, cards.map((c) => ({ name: c.title, path: c.href }))), faqPage(PATH, faqs)],
+});
+---
+<BaseLayout seo={seo} nav="arac">
+  <Breadcrumbs items={data.breadcrumb} />
+  {/* Hero right column (2026-11-05): a working mini NC converter instead of the "Bu rehberde" box. */}
+  <Hero variant="inner" pill={data.pill} h1={data.h1} lead={data.lead}><NcMini slot="side" /></Hero>
+  {/* 2026-11-05: the tool guide (need / get / time / privacy per tool) replaces the plain related list. */}
+  <ToolGuide cards={cards} title="Neyi öğrenmek istiyorsun?" lead="Her araç tek bir soruya cevap verir. Ne gerektiğine bak, hazırsan başla." />
+  <section class="section" aria-label="Araçların kapsamı">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8"><div class="prose-cg" id="icerik"><Content /></div></div>
+  </section>
+  <Faq items={faqs} title={heads.faq?.title} lead={heads.faq?.lead} />
+  <LeadForm template={data.template} />
+</BaseLayout>

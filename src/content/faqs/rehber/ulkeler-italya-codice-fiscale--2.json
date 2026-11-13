@@ -1,0 +1,10 @@
+{
+  "q": "Codice fiscale başvuru formu hangisi, hangi belgeler gerekir?",
+  "a": "Agenzia delle Entrate ofisinde AA4/8 formu doldurulur. AB dışı vatandaş için gerektiğinde vizeli geçerli pasaport, temsilcilik kimlik belgesi, geçerli oturum izni ya da belediye kimlik kartı kabul edilir. Talebin gerekçesi de yazılmalıdır.",
+  "scope": [
+    "/ulkeler/italya/codice-fiscale/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

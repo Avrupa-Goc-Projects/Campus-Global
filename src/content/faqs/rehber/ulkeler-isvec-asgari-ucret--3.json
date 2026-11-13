@@ -1,0 +1,10 @@
+{
+  "q": "İsveç’te öğrenciler haftada kaç saat çalışabilir?",
+  "a": "Oturum izni 11 Haziran 2026 ya da sonrasında verilen lisans ve yüksek lisans öğrencileri dönem içinde haftada en fazla 15 saat çalışabiliyor. Haziran, temmuz ve ağustos aylarında, staj gibi eğitimin parçası olan işlerde ve okuldaki bazı görevlerde bu sınır uygulanmıyor.",
+  "scope": [
+    "/ulkeler/isvec/asgari-ucret/"
+  ],
+  "source": "new",
+  "reviewed": false,
+  "updated": "2026-11-12"
+}

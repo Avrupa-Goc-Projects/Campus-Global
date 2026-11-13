@@ -1,0 +1,10 @@
+{
+  "q": "Studienkolleg ücretli mi?",
+  "a": "DAAD’a göre kamu Studienkolleg’leri dönem katkı payı dışında ücretsiz programlar sunar. Özel Studienkolleg’ler ise çoğu zaman ücret alır ve tutarlar kuruma göre değişir. Özel kurumlarda ücreti yazılı olarak teyit etmek gerekir.",
+  "scope": [
+    "/universite/almanya/studienkolleg/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

@@ -1,0 +1,138 @@
+{
+  "campus": "ih-malta-st-julians",
+  "validFrom": "2027-01-01",
+  "validUntil": "2027-12-31",
+  "source": "International House Malta, Price List 2027 (ihmalta.com/en/price-list ve ih-malta-prices-2027.pdf): General English Courses, Accommodation, Additional Information and Fees",
+  "extraFees": [
+    { "name": "Kayıt (administration) ücreti, geri dönen öğrenciler için ücretsiz", "amount": 75 }
+  ],
+  "notIncluded": [
+    "Konaklama seçersen havalimanı karşılama transferi zorunlu: 30 EUR (gidiş transferi: 25 EUR)",
+    "Belview rezidansı: ilk gün alınan, iade edilen hasar depozitosu 50 EUR",
+    "Vize öğrencileri için vize randevu ücreti: 150 EUR (tek seferlik)"
+  ],
+  "courses": [
+    {
+      "course": "GE20 General (haftada 20 ders, grup), düşük sezon",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 245 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 280 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 385 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 280 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 490 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 200 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 160, "after": { "weeks": 12, "total": 2400 } }
+      ]
+    },
+    {
+      "course": "GE20 General (haftada 20 ders, grup), yüksek sezon (1 Haziran - 31 Ağustos başlangıçları)",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 315 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 350 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 560 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 490 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 630 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 250 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 160, "after": { "weeks": 12, "total": 3000 } }
+      ]
+    },
+    {
+      "course": "IE30 Intensive (haftada 30 ders, grup), düşük sezon",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 245 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 280 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 385 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 280 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 490 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 275 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 200, "after": { "weeks": 12, "total": 3300 } }
+      ]
+    },
+    {
+      "course": "IE30 Intensive (haftada 30 ders, grup), yüksek sezon (1 Haziran - 31 Ağustos başlangıçları)",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 315 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 350 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 560 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 490 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 630 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 325 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 200, "after": { "weeks": 12, "total": 3900 } }
+      ]
+    },
+    {
+      "course": "CI30 Combined Intensive (20 grup dersi + 10 birebir ders), düşük sezon",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 245 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 280 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 385 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 280 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 490 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 600 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 500, "after": { "weeks": 12, "total": 7200 } }
+      ]
+    },
+    {
+      "course": "CI30 Combined Intensive (20 grup dersi + 10 birebir ders), yüksek sezon (1 Haziran - 31 Ağustos başlangıçları)",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 315 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 350 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 560 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 490 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 630 }
+      ],
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 650 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 500, "after": { "weeks": 12, "total": 7800 } }
+      ]
+    },
+    {
+      "course": "GE10 Lite (haftada 10 ders, grup), düşük sezon",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 245 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 280 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 385 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 280 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 490 }
+      ],
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 130 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 110, "after": { "weeks": 12, "total": 1560 } }
+      ]
+    },
+    {
+      "course": "GE10 Lite (haftada 10 ders, grup), yüksek sezon (1 Haziran - 31 Ağustos başlangıçları)",
+      "accommodation": [
+        { "type": "Belview rezidansı, üç kişilik ortak oda, kendi yemeğini yapma", "perWeek": 315 },
+        { "type": "Belview rezidansı, iki kişilik ortak oda, kendi yemeğini yapma", "perWeek": 350 },
+        { "type": "Belview rezidansı, tek kişilik oda, kendi yemeğini yapma", "perWeek": 560 },
+        { "type": "Aile yanı, ortak oda (2-4 yatak), yarım pansiyon", "perWeek": 385 },
+        { "type": "Aile yanı, tek kişilik standart oda, yarım pansiyon", "perWeek": 490 },
+        { "type": "Aile yanı, özel banyolu tek kişilik oda, yarım pansiyon", "perWeek": 630 }
+      ],
+      "partTime": true,
+      "bands": [
+        { "weeksMin": 1, "weeksMax": 12, "pricePerWeek": 180 },
+        { "weeksMin": 13, "weeksMax": 52, "pricePerWeek": 110, "after": { "weeks": 12, "total": 2160 } }
+      ]
+    }
+  ]
+}

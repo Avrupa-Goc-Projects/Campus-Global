@@ -1,0 +1,319 @@
+{
+  "topic": "mit",
+  "title": "MIT: Class of 2029 kabul rakamları, 2026-2027 maliyeti ve İngilizce puanları",
+  "changedAt": "2026-11-12",
+  "items": [
+    {
+      "key": "applicants-class-2029",
+      "label": "Birinci sınıf (first-year) başvuru sayısı, Class of 2029",
+      "value": "29.281 başvuru",
+      "amount": 29281,
+      "validFrom": "2029 sınıfı (Class of 2029) için kabul turu",
+      "sourceName": "MIT Admissions, Admissions statistics (Class of 2029)",
+      "sourceUrl": "https://mitadmissions.org/apply/process/stats/",
+      "quote": "First-year applications 29,281",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "admits-class-2029",
+      "label": "Kabul edilen birinci sınıf öğrenci sayısı, Class of 2029",
+      "value": "1.334 kabul",
+      "amount": 1334,
+      "validFrom": "2029 sınıfı (Class of 2029) için kabul turu",
+      "sourceName": "MIT Admissions, Admissions statistics (Class of 2029)",
+      "sourceUrl": "https://mitadmissions.org/apply/process/stats/",
+      "quote": "First-year admits 1,334",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "admit-rate-class-2029",
+      "label": "Kabul oranı, Class of 2029",
+      "value": "yüzde 4,6",
+      "amount": 4.6,
+      "validFrom": "2029 sınıfı (Class of 2029) için kabul turu",
+      "sourceName": "MIT Admissions, Admissions statistics (Class of 2029)",
+      "sourceUrl": "https://mitadmissions.org/apply/process/stats/",
+      "quote": "Percentage admitted 4.6%",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "intl-applied-admitted-2029",
+      "label": "Uluslararası adaylar: başvuran ve kabul edilen, Class of 2029",
+      "value": "6.926 başvuru, 136 kabul",
+      "validFrom": "2029 sınıfı (Class of 2029) için kabul turu",
+      "sourceName": "MIT Admissions, Admissions statistics (Class of 2029)",
+      "sourceUrl": "https://mitadmissions.org/apply/process/stats/",
+      "quote": "International students Applied 6,926 Admitted 136",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "sat-act",
+      "label": "SAT ya da ACT şartı",
+      "value": "SAT ya da ACT zorunlu",
+      "sourceName": "MIT Admissions, First-year applicants: Deadlines & requirements",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "quote": "Standardized tests: We require the SAT or ACT.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "application-fee",
+      "label": "Başvuru ücreti (ücret muafiyeti ayrı)",
+      "value": "75 dolar",
+      "amount": 75,
+      "unit": "USD",
+      "sourceName": "MIT Admissions, First-year applicants: Deadlines & requirements",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "quote": "Application fee of $75 (or fee waiver)",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-early-action",
+      "label": "Early Action son başvuru günü",
+      "value": "1 Kasım",
+      "validFrom": "MIT sayfası yıl yazmıyor; Kasım 2026’da açık görünen başvuru turu (2027 güzü girişi) için okuduk",
+      "sourceName": "MIT Admissions, First-year applicants: Deadlines & requirements",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "quote": "Early Action (EA) applications are due November 1 and admission decisions are released in mid-December.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "deadline-regular-action",
+      "label": "Regular Action son başvuru günü",
+      "value": "4 Ocak",
+      "validFrom": "MIT sayfası yıl yazmıyor; Kasım 2026’da açık görünen başvuru turu (2027 güzü girişi) için okuduk",
+      "sourceName": "MIT Admissions, First-year applicants: Deadlines & requirements",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "quote": "Regular Action (RA) applications are due January 4 and admission decisions are released in mid-March.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "aid-deadlines",
+      "label": "Mali yardım başvurusu son günleri (kabul başvurusundan ayrı)",
+      "value": "EA adayları için 30 Kasım, RA adayları için 15 Şubat",
+      "validFrom": "MIT sayfası yıl yazmıyor; Kasım 2026’da açık görünen başvuru turu için okuduk",
+      "sourceName": "MIT Admissions, First-year applicants: Deadlines & requirements",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "quote": "Financial aid applications are managed separately from admissions applications, and are due November 30 for EA applicants and February 15 for RA applicants.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-before-2026",
+      "label": "TOEFL iBT, 21 Ocak 2026 öncesi girilen sınav: asgari ve önerilen",
+      "value": "asgari 90, önerilen 100",
+      "sourceName": "MIT Admissions, First-year applicants: Tests & scores",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "quote": "TOEFL (Taken before 1/21/26) Minimum: 90 Recommended: 100",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "toefl-new-scale",
+      "label": "TOEFL iBT, 21 Ocak 2026 ve sonrası (1-6 ölçeği): asgari ve önerilen",
+      "value": "asgari 5, önerilen 5,5",
+      "sourceName": "MIT Admissions, First-year applicants: Tests & scores",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "quote": "Minimum: 5 Recommended: 5.5",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "ielts",
+      "label": "IELTS: asgari ve önerilen",
+      "value": "asgari 7,0, önerilen 7,5",
+      "sourceName": "MIT Admissions, First-year applicants: Tests & scores",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "quote": "IELTS Minimum: 7 Recommended: 7.5",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "pte",
+      "label": "PTE Academic: asgari ve önerilen",
+      "value": "asgari 65, önerilen 70",
+      "sourceName": "MIT Admissions, First-year applicants: Tests & scores",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "quote": "Pearson Test of English (PTE) Academic Minimum: 65 Recommended: 70",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "duolingo",
+      "label": "Duolingo English Test: asgari ve önerilen",
+      "value": "asgari 120, önerilen 125",
+      "sourceName": "MIT Admissions, First-year applicants: Tests & scores",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "quote": "Duolingo English Test (DET) Minimum: 120 Recommended: 125",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-tuition-2026-27",
+      "label": "Öğrenim ücreti, 2026-2027",
+      "value": "66.720 dolar",
+      "amount": 66720,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Tuition $66,720",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-student-life-fee-2026-27",
+      "label": "Öğrenci yaşamı ücreti (student life fee), 2026-2027",
+      "value": "420 dolar",
+      "amount": 420,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Student life fee $420",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-housing-2026-27",
+      "label": "Yurt (en pahalı çift kişilik oda esas alınıyor), 2026-2027",
+      "value": "14.090 dolar",
+      "amount": 14090,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Housing $14,090",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-food-2026-27",
+      "label": "Yemek (en pahalı yemek planı esas alınıyor), 2026-2027",
+      "value": "8.104 dolar",
+      "amount": 8104,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Food $8,104 There are multiple meal plan options",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-books-2026-27",
+      "label": "Kitap, ders materyali, malzeme ve ekipman, 2026-2027",
+      "value": "930 dolar",
+      "amount": 930,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Books, course materials, supplies & equipment $930",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-personal-2026-27",
+      "label": "Kişisel giderler, 2026-2027",
+      "value": "2.496 dolar",
+      "amount": 2496,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Personal expenses $2,496",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "coa-total-2026-27",
+      "label": "Toplam maliyet (cost of attendance), mali yardım öncesi, 2026-2027",
+      "value": "92.760 dolar",
+      "amount": 92760,
+      "unit": "USD/year",
+      "validFrom": "2026-2027 akademik yılı",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "Total $92,760 Remember, this is the price before any financial aid.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "median-net-price-2025-26",
+      "label": "MIT Scholarship alan lisans öğrencisinin ödediği medyan net fiyat",
+      "value": "11.432 dolar",
+      "amount": 11432,
+      "unit": "USD/year",
+      "validFrom": "2025-2026 akademik yılı (MIT: tam verisi olan son yıl)",
+      "sourceName": "MIT Student Financial Services, Cost of attendance (2026-2027)",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+      "quote": "The median net price actually paid by an undergraduate who received a need-based MIT Scholarship was $11,432",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "tuition-free-income",
+      "label": "Öğrenim ücretsiz: aile geliri sınırı (tipik varlıkla)",
+      "value": "yıllık 200.000 doların altı",
+      "amount": 200000,
+      "unit": "USD/year",
+      "validFrom": "2025-2026 akademik yılından itibaren",
+      "sourceName": "MIT Admissions, Cost & affordability: How much it costs",
+      "sourceUrl": "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+      "quote": "Beginning with the 2025–2026 academic year, students whose family income is under $200,000 a year (with typical assets) attend MIT tuition-free.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "zero-parent-income",
+      "label": "Ebeveyn katkısı sıfır: aile geliri sınırı (tipik varlıkla)",
+      "value": "yıllık 100.000 doların altı",
+      "amount": 100000,
+      "unit": "USD/year",
+      "validFrom": "2025-2026 akademik yılından itibaren",
+      "sourceName": "MIT Admissions, Cost & affordability: How much it costs",
+      "sourceUrl": "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+      "quote": "Beginning with the 2025–2026 academic year, families whose total income is less than $100,000 (with typical assets) are not expected to contribute toward their student’s MIT education.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-total",
+      "label": "Toplam öğrenci sayısı",
+      "value": "11.816 öğrenci",
+      "amount": 11816,
+      "validFrom": "30 Ekim 2025 itibarıyla (MIT 'Community' tablosu)",
+      "sourceName": "MIT, About MIT",
+      "sourceUrl": "https://www.mit.edu/about/",
+      "quote": "Students 11,816 Undergraduates 4,561",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "students-undergraduate",
+      "label": "Lisans öğrencisi sayısı",
+      "value": "4.561 lisans öğrencisi",
+      "amount": 4561,
+      "validFrom": "30 Ekim 2025 itibarıyla (MIT 'Community' tablosu)",
+      "sourceName": "MIT, About MIT",
+      "sourceUrl": "https://www.mit.edu/about/",
+      "quote": "Students 11,816 Undergraduates 4,561",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "foreign-countries",
+      "label": "Öğrencilerin geldiği yabancı ülke sayısı",
+      "value": "137 yabancı ülke",
+      "amount": 137,
+      "validFrom": "2025-2026 akademik yılı",
+      "sourceName": "MIT, About MIT",
+      "sourceUrl": "https://www.mit.edu/about/",
+      "quote": "In 2025–2026, MIT students came from all 50 states, the District of Columbia, four territories, and 137 foreign countries.",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "majors",
+      "label": "Lisans bölümü (undergraduate major) sayısı",
+      "value": "56 lisans bölümü",
+      "amount": 56,
+      "validFrom": "MIT Facts sayfası; yıl belirtilmemiş",
+      "sourceName": "MIT Facts, Degrees & Majors",
+      "sourceUrl": "https://facts.mit.edu/degrees-majors/",
+      "quote": "56 Undergraduate majors",
+      "checked": "2026-11-12"
+    },
+    {
+      "key": "the-2027",
+      "label": "Times Higher Education Dünya Üniversiteleri Sıralaması 2027",
+      "value": "2. sıra",
+      "amount": 2,
+      "sourceName": "Times Higher Education, Massachusetts Institute of Technology",
+      "sourceUrl": "https://www.timeshighereducation.com/world-university-rankings/massachusetts-institute-technology",
+      "quote": "2nd in World University Rankings 2027",
+      "checked": "2026-11-12"
+    }
+  ]
+}

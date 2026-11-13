@@ -1,0 +1,10 @@
+{
+  "q": "İngiltere’de eğitimin bütçesi hangi kalemlerden oluşur?",
+  "a": "Okul ücreti, konaklama, Student visa ücreti, sağlık ücreti (IHS), vize için gösterilen yaşam gideri, ulaşım ve günlük giderler ana kalemlerdir. Ücretler sterlinle yazıldığı için kur farkı da bütçeyi etkiler. Resmî tutarlar yaşam maliyeti sayfasında.",
+  "scope": [
+    "/ulkeler/ingiltere/"
+  ],
+  "source": "new",
+  "reviewed": true,
+  "updated": "2026-11-04"
+}

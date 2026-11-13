@@ -1,0 +1,23 @@
+{
+  "id": "browns-english-gold-coast",
+  "school": "browns-english",
+  "country": "avustralya",
+  "city": "gold-coast",
+  "cityName": "Gold Coast",
+  "address": "5 Hicks Street, Southport QLD 4215, Avustralya",
+  "pricesUrl": "https://brownsenglish.edu.au/files/pdf/agents/price-list-2027-adults.pdf",
+  "pricesChecked": "2026-11-13",
+  "priceYear": 2027,
+  "currency": "AUD",
+  "notes": [
+    "Okulun yetişkin listelerinde “tüm ücretler Avustralya doları ($AU) cinsindendir” ve haber verilmeden değişebileceği yazıyor. Fiyatlar haftalık ve kişi başıdır. Gold Coast sütunundaki ders ücretleri Brisbane sütunuyla aynıdır; Melbourne sütunu ilk 17 haftada daha düşüktür ve bu sayfaya alınmadı.",
+    "Ders ücretleri okulun 2027 yetişkin listesinden alındı (liste “Ekim 2026” basımı olarak işaretli). Okulun duyurusuna göre 31 Aralık 2026 saat 17.00’ye (AEST) kadar gelen başvurulara kursun başlangıç ve bitiş tarihine bakılmadan 2026 ders ücreti, başvuru ücreti, kaynak ücreti ve konaklama yerleştirme ücreti uygulanıyor. Okulun 2026 listesinde Gold Coast için Intensive General English 1-4 hafta fiyatı 550 AUD, 2027 listesinde 560 AUD’dir.",
+    "Konaklama haftalık tutarları okulun 2027 listesindendir: okul, 1 Kasım 2026’dan sonra gelen başvurularda ders ücreti dışındaki kalemler için 2027’ye düşen kısma 2027 fiyatını uyguladığını yazıyor. 2026’ya düşen haftalarda okulun 2026 listesindeki rakamlar farklıdır (örneğin Gold Coast’ta tek kişilik ev sahibi aile, tam pansiyon: 2026 listesinde 470 AUD).",
+    "Konaklamada yalnızca Gold Coast ev sahibi aile fiyatları (tek ve çift kişilik oda, tam ve yarım pansiyon) girildi. Blue Water Bay, Bright Avenue, Charlton Street, Cotlew Street, Lenneberg Street, Outlook ve Ridge öğrenci apartman, ev ve konutları okulun listesinde zorunlu havalimanı karşılamasıyla birlikte yazıldığı için tabloya alınmadı; 18 yaşından küçükler bu konutlarda kalamıyor. Hesaplayıcının toplamında olmayan konaklama kalemleri: yerleştirme ücreti 320 AUD (2026 listesinde 300 AUD), apartman ve ev rezervasyonlarında iade edilebilir 430 AUD depozito ve çıkış temizlik ücreti 190 AUD (2027 listesi). Özel diyet yükseltmesi haftada 90 AUD; 16-17 yaş arası öğrenciler ev sahibi ailede kalırsa haftada 75 AUD refah ücreti de öder.",
+    "Başvuru ücreti 270 AUD’dir (2027 listesi; 2026 listesinde 260 AUD), tek seferliktir ve toplamdadır; birlikte başvuran arkadaşlar ya da aile aynı tarih ve konaklamayı seçerse tek başvuru ücreti alınıyor. Kaynak (resource) ücreti süreye göre değişir ve toplamda yoktur: 1-8 hafta 200 AUD, 9-17 hafta 290 AUD, 18-24 hafta 375 AUD, 25 hafta ve üzeri 450 AUD (2027 listesi).",
+    "IELTS Exam Preparation okulun listesinde 1-20 hafta, Advanced English Academic Practice 5-36 hafta olarak yazıyor ve ikisi de Intensive General English ile aynı haftalık fiyat tablosunu paylaşıyor. General English (Part-Time) listede ayrı bir satırdır; haftalık ders sayısını liste yazmıyor ve fiyatı 1-17 hafta için veriyor. Barista@BROWNS, özel dersler ve deneyim programları tabloya alınmadı.",
+    "Gold Coast’a özel “English + Sports” paketleri okulun listesinde Intensive General English artı spor olarak tek haftalık tutarla veriliyor (2027 listesi, 1-17 hafta): sörf 720 AUD, yoga 690 AUD, golf 830 AUD, tenis 820 AUD. Okulun kurs sayfası bu paketlerin çalışma tatili ya da turist vizesiyle gelenler için olduğunu yazıyor; öğrenci vizesiyle almak istiyorsan okula sor. Okulun 2026 listesinde tutarlar farklıydı (sörf 700, yoga 720, golf 810, tenis 800 AUD). PADI dalış paketi 2 hafta için toplam 1.940 AUD olduğu için (program toplamı) tabloya alınmadı.",
+    "Gold Coast ile Brisbane arasındaki şehirlerarası transfer ve havalimanı transferleri ayrı ücretlidir (2027 listesinde Gold Coast içi 195 AUD, şehirlerarası 260 AUD) ve toplamda yoktur. OSHC sağlık sigortası ücretleri okulun ayrı bir listesindedir (1 Temmuz 2026’dan itibaren gelen başvurular için); toplamda yoktur."
+  ],
+  "validityNote": "31 Aralık 2026 saat 17.00’ye (AEST) kadar yapılan başvurularda, kurs hangi tarihte başlarsa başlasın okul 2026 ders, başvuru, kaynak ve konaklama yerleştirme ücretlerini uyguluyor. Bu tablo okulun 2027 listesidir. Diğer ücretlerde 1 Kasım 2026’dan sonra yapılan başvurularda kursun 2027’ye düşen kısmı için 2027 fiyatı geçerli. Okulun 2027 listesi bir bitiş tarihi yazmıyor; listeyi 2027 takvim yılı için geçerli saymamız bizim çıkarımımız."
+}
