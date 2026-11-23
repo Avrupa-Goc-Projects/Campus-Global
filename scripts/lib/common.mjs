@@ -62,11 +62,14 @@ export function pathOfHtml(rel) {
   return `/${posix}`;
 }
 
-/** Every `.html` file of a build as `{ abs, rel, path }`. */
+/** Search Console ownership files (`public/google<hex>.html`, one text line, not a page). */
+export const VERIFICATION_FILE = /^google[0-9a-f]{8,}\.html$/;
+
+/** Every `.html` page of a build as `{ abs, rel, path }` (verification files at the root are not pages). */
 export function htmlFiles(dist) {
   const root = resolve(dist);
   return walkFiles(root)
-    .filter((f) => f.endsWith('.html'))
+    .filter((f) => f.endsWith('.html') && !VERIFICATION_FILE.test(relative(root, f)))
     .map((abs) => {
       const rel = relative(root, abs);
       return { abs, rel, path: pathOfHtml(rel) };

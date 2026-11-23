@@ -24,7 +24,7 @@ ymyl: true
 reviewBy: 2027-02-01
 updatedDate: 2026-11-04
 publishedDate: 2026-11-04
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sources:
   - { name: "Debrecen Üniversitesi, İngilizce yüksek lisans programları", url: "https://edu.unideb.hu/p/master-programs", accessed: 2026-11-04 }
   - { name: "Debrecen Üniversitesi, başvuru şartları ve tarihleri", url: "https://edu.unideb.hu/p/application-and-admission", accessed: 2026-11-04 }

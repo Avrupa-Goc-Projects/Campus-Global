@@ -22,7 +22,7 @@ supportingTerms: ["letonya yüksek lisans"]
 legacyPaths:
   - /yuksek-lisans/letonya/
 updatedDate: 2026-11-10
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sections:
   faqs:
     - yl/letonya-diplomasi-taninir-mi

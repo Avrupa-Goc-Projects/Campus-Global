@@ -1,6 +1,7 @@
 // Consent banner and consent-first analytics (plan 11.6). No tag loads and nothing reaches
 // dataLayer before the visitor accepts. GA4 (`G-...`) or GTM (`GTM-...`) is injected from
 // PUBLIC_GA_ID only after consent and only when that variable is set (TODO(client), Q11).
+// Microsoft Clarity loads the same way from PUBLIC_CLARITY_ID (the project id from clarity.ms).
 // Also counts phone and WhatsApp link clicks (delegated), after consent.
 import type { BootContext } from './boot';
 import { flushParkedEvent, getConsent, setConsent, track } from '@/lib/lead/analytics';
@@ -40,9 +41,47 @@ export function loadTag(): boolean {
   return true;
 }
 
+function clarityId(): string {
+  const raw: unknown = import.meta.env.PUBLIC_CLARITY_ID;
+  return typeof raw === 'string' && /^[a-z0-9]{6,20}$/i.test(raw.trim()) ? raw.trim() : '';
+}
+
+let clarityLoaded = false;
+
+type ClarityFn = ((...args: unknown[]) => void) & { q?: unknown[] };
+
+/** Injects Microsoft Clarity once, after consent, with the consent v2 signal. */
+export function loadClarity(): boolean {
+  const id = clarityId();
+  if (!id || clarityLoaded) return clarityLoaded;
+  const w = window as unknown as TagWindow & { clarity?: ClarityFn };
+  if (!w.clarity) {
+    const queue: ClarityFn = function clarity(..._args: unknown[]) {
+      // eslint-disable-next-line prefer-rest-params
+      (queue.q = queue.q ?? []).push(arguments);
+    };
+    w.clarity = queue;
+  }
+  // The site measures, it does not advertise: analytics granted, ads storage denied.
+  w.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = `https://www.clarity.ms/tag/${encodeURIComponent(id)}`;
+  document.head.appendChild(script);
+  clarityLoaded = true;
+  return true;
+}
+
+function loadAll(): void {
+  loadTag();
+  loadClarity();
+}
+
 function disableTag(): void {
+  const w = window as unknown as TagWindow & { clarity?: ClarityFn };
   const id = gaId();
-  if (id) (window as unknown as TagWindow)[`ga-disable-${id}`] = true;
+  if (id) w[`ga-disable-${id}`] = true;
+  if (clarityLoaded && w.clarity) w.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
 }
 
 export default function init(els: HTMLElement[], _ctx: BootContext): void {
@@ -52,7 +91,7 @@ export default function init(els: HTMLElement[], _ctx: BootContext): void {
     setConsent(analytics);
     if (banner) banner.hidden = true;
     if (analytics) {
-      loadTag();
+      loadAll();
       flushParkedEvent();
     } else {
       disableTag();
@@ -61,10 +100,10 @@ export default function init(els: HTMLElement[], _ctx: BootContext): void {
 
   const state = getConsent();
   if (state === 'granted') {
-    loadTag();
+    loadAll();
     flushParkedEvent();
-  } else if (state === null && banner && gaId()) {
-    // Only ask when a tag is configured: without PUBLIC_GA_ID nothing can load, so nothing needs
+  } else if (state === null && banner && (gaId() || clarityId())) {
+    // Only ask when a tag is configured: without PUBLIC_GA_ID or PUBLIC_CLARITY_ID nothing can load, so nothing needs
     // consent and the phone first screen stays as in mock C (no banner over the hero and #mbar).
     banner.hidden = false;
   }

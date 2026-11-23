@@ -4,7 +4,7 @@
 //   never fight, press-and-hold >= 230 ms pauses and swallows the following click, next/prev
 //   cross story boundaries, the next slide image is preloaded. Reduced motion: static, no autoplay.
 // - Default export (anchor data-cg="story-player" on #hero-player): the hero instance, created
-//   only while (min-width: 1024px) matches, so phones never request its images. Paused until 35%
+//   on every viewport (mobile included: the hero column is visible). Paused until 5%
 //   visible, on hover, on focus, while the tab is hidden and while the viewer is open.
 // Markup is cloned from <template id="cg-player"> (StoryViewer.astro), never built from strings.
 // Events: dispatches `cg:story` {s, i, source} (rail.ts marks rings) and `cg:story-open`
@@ -73,6 +73,10 @@ export class StoryPlayer {
   i = 0;
   ended = false;
   readonly pauses = new Set<string>();
+  /** Sound for video slides: off in the hero (muted autoplay), on in the viewer (opened by a tap).
+   *  The sound button flips it; an unmuted play() the browser refuses falls back to muted. */
+  private sound: boolean;
+  private soundBtn: HTMLElement;
   private img: HTMLImageElement;
   private video: HTMLVideoElement;
   private bars: HTMLElement;
@@ -97,7 +101,7 @@ export class StoryPlayer {
     this.stories = stories;
     this.opts = opts;
     el.classList.add('player');
-    if (opts.reduced) el.classList.add('is-static');
+    // reduced-motion: do not add is-static (it hid pause + froze the reel).
     el.replaceChildren(tpl.content.cloneNode(true));
     q(el, opts.closable ? '[data-act="expand"]' : '[data-act="close"]').remove();
     this.img = q<HTMLImageElement>(el, '.player-img');
@@ -116,6 +120,9 @@ export class StoryPlayer {
     this.reply = q(el, '.reply-bar');
     this.endCard = q(el, '.player-end');
     this.live = q(el, '[data-live]');
+    this.soundBtn = q(el, '[data-act="sound"]');
+    this.sound = opts.source === 'viewer';
+    this.setSound(this.sound);
     this.img.addEventListener('load', () => this.img.classList.add('is-loaded'));
     this.video.addEventListener('timeupdate', () => {
       const fill = this.bars.querySelector<HTMLElement>('.bar.is-video > i');
@@ -132,9 +139,10 @@ export class StoryPlayer {
     return this.stories[this.s];
   }
 
-  /** The current slide plays a video (never with reduced motion: the poster stays static). */
+  /** Current slide has a video URL. Reduced-motion only skips decorative auto-advance on
+   *  image slides — never strips real mp4 content (hero + user-opened viewer). */
   private videoSlide(): boolean {
-    return !this.opts.reduced && !!this.story.slides[this.i]?.video;
+    return !!this.story.slides[this.i]?.video;
   }
 
   open(s: number, i = 0): void {
@@ -176,8 +184,29 @@ export class StoryPlayer {
     if (vid) {
       if (this.video.getAttribute('src') !== vid) this.video.setAttribute('src', vid);
       this.video.poster = sl.img;
-      this.video.muted = this.opts.source !== 'viewer';
-      this.video.currentTime = 0;
+      // Hero starts muted (autoplay); the viewer, opened by a tap, starts with sound. If the browser
+      // refuses unmuted playback, sync() falls back to muted so the slide never stalls.
+      this.video.muted = !this.sound;
+      this.video.playsInline = true;
+      this.video.setAttribute('playsinline', '');
+      this.video.setAttribute('webkit-playsinline', '');
+      try {
+        if (this.video.readyState >= 1) this.video.currentTime = 0;
+      } catch {
+        /* HAVE_NOTHING: wait for metadata */
+      }
+      this.video.addEventListener(
+        'loadeddata',
+        () => {
+          try {
+            if (this.video.currentTime > 0.05) this.video.currentTime = 0;
+          } catch {
+            /* ignore */
+          }
+          this.sync();
+        },
+        { once: true },
+      );
     } else if (this.video.getAttribute('src')) {
       this.video.pause();
       this.video.removeAttribute('src');
@@ -280,13 +309,32 @@ export class StoryPlayer {
     else this.pause('user');
   }
 
+  /** Sound on or off for video slides; the button label and icon follow (.player.is-sound). */
+  setSound(on: boolean): void {
+    this.sound = on;
+    this.video.muted = !on;
+    this.el.classList.toggle('is-sound', on);
+    this.soundBtn.setAttribute('aria-label', on ? 'Sesi kapat' : 'Sesi aç');
+  }
+
+  private playing(): boolean {
+    return this.videoSlide() && !this.ended && this.pauses.size === 0;
+  }
+
   private sync(): void {
-    if (this.videoSlide() && !this.ended && this.pauses.size === 0) {
-      if (this.video.paused) {
-        void this.video.play().catch(() => {
-          // Autoplay with sound refused: play muted rather than stall on the slide.
-          this.video.muted = true;
-          void this.video.play().catch(() => {});
+    if (this.playing()) {
+      // Only play the current slide's video: open() resumes before render() sets the new src, and a
+      // play() on the old src would be aborted by the src change.
+      const src = this.story.slides[this.i]?.video;
+      if (this.video.paused && src && this.video.getAttribute('src') === src) {
+        void this.video.play().catch((err: unknown) => {
+          // Unmuted playback refused by the autoplay policy: play muted (the sound button shows
+          // "Sesi aç") rather than stall. Other rejections (src changed, paused meanwhile) are
+          // not about sound and must not mute the player.
+          if ((err as { name?: string } | null)?.name !== 'NotAllowedError' || this.video.muted) return;
+          if (this.video.getAttribute('src') !== src) return;
+          this.setSound(false);
+          if (this.playing()) void this.video.play().catch(() => {});
         });
       }
     } else if (!this.video.paused) this.video.pause();
@@ -327,6 +375,11 @@ export class StoryPlayer {
     const act = t.dataset.act;
     if (act === 'next') this.next();
     else if (act === 'prev') this.prev();
+    else if (act === 'sound') {
+      // A tap is a user gesture, so unmuted playback is allowed from here on.
+      this.setSound(!this.sound);
+      this.sync();
+    }
     else if (act === 'pause') this.toggleUser();
     else if (act === 'close') this.opts.onClose?.();
     else if (act === 'expand') this.opts.onExpand?.(this.s, this.i, t);
@@ -352,18 +405,17 @@ export function storyAction(act: PlayerAction, st: PlayerStory, fallbackHref: st
   else window.location.assign(fallbackHref);
 }
 
-/** Hero inline player on #hero-player (desktop only). */
+/** Hero inline player on #hero-player (all viewports). */
 export default function initHeroPlayer(els: HTMLElement[], ctx: BootContext): void {
   const el = els[0];
   const stories = ctx.page.stories as unknown as PlayerStory[];
   if (!el || !stories.length) return;
   initStore(ctx.page);
   const fallback = document.getElementById('viewer')?.dataset.leadHref ?? '/ucretsiz-danismanlik/';
-  const mq = window.matchMedia('(min-width: 1024px)');
   let hero: StoryPlayer | null = null;
 
   const start = () => {
-    if (hero || !mq.matches) return;
+    if (hero) return;
     let player: StoryPlayer;
     try {
       player = new StoryPlayer(el, stories, {
@@ -379,18 +431,31 @@ export default function initHeroPlayer(els: HTMLElement[], ctx: BootContext): vo
       return;
     }
     hero = player;
-    player.pause('offscreen');
-    player.open(0, 0);
-    el.addEventListener('mouseenter', () => player.pause('hover'));
-    el.addEventListener('mouseleave', () => player.resume('hover'));
-    el.addEventListener('focusin', () => player.pause('focus'));
-    el.addEventListener('focusout', (e) => {
-      if (!el.contains(e.relatedTarget as Node | null)) player.resume('focus');
-    });
+    // Open + play immediately. Do NOT start in pause('offscreen'): if IntersectionObserver
+    // is delayed or threshold never hits, the hero stayed frozen forever for some users.
+    try {
+      player.open(0, 0);
+    } catch (err) {
+      console.error('[story-player] open failed', err);
+    }
+    player.resume('offscreen');
+    // Safety net only: pause when mostly scrolled away.
     new IntersectionObserver(
       (entries) => entries.forEach((en) => (en.isIntersecting ? player.resume('offscreen') : player.pause('offscreen'))),
-      { threshold: 0.35 },
+      { threshold: 0.05 },
     ).observe(el);
+    // First gesture on the player: ensure playback (covers stubborn autoplay policies). resume()
+    // runs sync(), which retries play() and keeps the chosen sound. A tap on the pause button
+    // toggles on click, so resuming here would undo it (the play icon could never resume).
+    el.addEventListener(
+      'pointerdown',
+      (e) => {
+        player.resume('offscreen');
+        const onPause = (e.target as Element | null)?.closest?.('[data-act="pause"]');
+        if (player.pauses.has('user') && !onPause) player.resume('user');
+      },
+      { passive: true },
+    );
     document.addEventListener('visibilitychange', () => (document.hidden ? player.pause('hidden') : player.resume('hidden')));
     document.addEventListener('cg:viewer', (e) => {
       const open = (e as CustomEvent<{ open: boolean }>).detail.open;
@@ -400,5 +465,4 @@ export default function initHeroPlayer(els: HTMLElement[], ctx: BootContext): vo
   };
 
   start();
-  mq.addEventListener('change', start);
 }

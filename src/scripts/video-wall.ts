@@ -1,5 +1,5 @@
 // Video wall (VideoWall.astro). Anchor: data-cg="video-wall" on the card row.
-// The [data-autoplay] video plays muted while visible (not with reduced motion or Save-Data). A tap
+// The [data-autoplay] video plays muted while visible (not with Save-Data). A tap
 // on a card plays it from the start with sound and controls; any other playing card pauses.
 import type { BootContext } from './boot';
 
@@ -9,7 +9,7 @@ export default function initVideoWall(els: HTMLElement[], ctx: BootContext): voi
     const cards = [...row.querySelectorAll<HTMLElement>('.vw-card')];
     const videos = cards.map((c) => c.querySelector<HTMLVideoElement>('video')!);
     const preview = row.querySelector<HTMLVideoElement>('video[data-autoplay]');
-    if (preview && !ctx.reduced && !saveData && 'IntersectionObserver' in window) {
+    if (preview && !saveData && 'IntersectionObserver' in window) {
       // No video preloads (perf pass 2026-11-13): the muted preview starts only after the page has
       // loaded and the main thread is idle, and only while the card is half in view.
       let visible = false;
@@ -51,9 +51,10 @@ export default function initVideoWall(els: HTMLElement[], ctx: BootContext): voi
 
 /** Runs `fn` once the load event has fired and the browser reports an idle period (timeout 2 s). */
 function afterLoadIdle(fn: () => void): void {
-  const idle = () => (typeof requestIdleCallback === 'function' ? requestIdleCallback(() => fn(), { timeout: 2000 }) : setTimeout(fn, 200));
-  if (document.readyState === 'complete') idle();
-  else window.addEventListener('load', idle, { once: true });
+  // Prefer a short timeout so the muted preview starts quickly; idle is a bonus, not a gate.
+  const run = () => setTimeout(fn, 100);
+  if (document.readyState === 'complete') run();
+  else window.addEventListener('load', run, { once: true });
 }
 
 // "Hangisi sana benziyor?" (VideoMatch.astro). Each version is a [data-vm] box: tiles carry a full

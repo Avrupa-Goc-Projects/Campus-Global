@@ -176,7 +176,11 @@ async function main() {
     }
     mkdirSync(config, { recursive: true });
     for (const f of HIDDEN_BUILD_FILES) if (existsSync(join(site, f))) renameSync(join(site, f), join(config, f));
-    run('node', ['scripts/server-config.mjs', '--rules', config, '--out', config, '--root', join(home, 'current/site')]);
+    const appProxy = `http://127.0.0.1:${process.env.APP_PORT || '8787'}`;
+    // NGINX_BASIC_AUTH_FILE (deploy/.env): the htpasswd of the panel's second lock. Without it every release
+    // shipped the auth_basic line commented out and the lock had to be re-enabled by hand (2026-11-18).
+    const lock = process.env.NGINX_BASIC_AUTH_FILE ? ['--basic-auth-file', process.env.NGINX_BASIC_AUTH_FILE] : [];
+    run('node', ['scripts/server-config.mjs', '--rules', config, '--out', config, '--root', join(home, 'current/site'), '--app', appProxy, ...lock]);
     timings.precompressed = precompress(site);
     const { bundleServer } = await import('../build.mjs');
     await bundleServer(join(staging, 'app/app.mjs'));

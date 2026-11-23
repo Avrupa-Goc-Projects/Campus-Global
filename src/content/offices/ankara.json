@@ -9,11 +9,33 @@
     "locality": "Çankaya",
     "region": "Ankara"
   },
-  "geo": null,
+  "geo": {
+    "lat": 39.906769,
+    "lng": 32.8612151
+  },
   "phone": null,
-  "openingHours": null,
-  "mapUrl": null,
-  "googleBusinessUrl": null,
+  "openingHours": [
+    {
+      "days": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr"
+      ],
+      "opens": "09:30",
+      "closes": "19:30"
+    },
+    {
+      "days": [
+        "Sa"
+      ],
+      "opens": "09:30",
+      "closes": "15:00"
+    }
+  ],
+  "mapUrl": "https://www.google.com/maps?cid=9757485692753387887",
+  "googleBusinessUrl": "https://www.google.com/maps?cid=9757485692753387887",
   "photo": null,
   "consultants": [],
   "mapPin": {

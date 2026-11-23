@@ -1,7 +1,7 @@
 ---
 # WP-A5: /universite/guney-kore/ (T07 country page, P2, conditional). Migrated verbatim from live /universite/guney-kore-uni/; gated by src/data/countryLines.json (guney-kore-uni).
 path: /universite/guney-kore/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T07
 title: "Güney Kore’de üniversite: TOPIK ve burs | Campus Global"
 description: "Kore üniversiteleri için TOPIK, İngilizce programlar, GKS bursu, D-2 vize, kampüs yaşamı ve belgeler: Güney Kore lisans başvurusu rehberi."

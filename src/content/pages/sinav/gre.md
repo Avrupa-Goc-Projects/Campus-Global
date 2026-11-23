@@ -16,11 +16,15 @@ priority: P2
 phase: "1"
 legacyPaths:
   - /yuksek-lisans/gre-rehber/
-updatedDate: 2026-11-10
+updatedDate: 2026-11-19
 publishedDate: 2026-11-04
+reviewBy: 2027-05-19
 headTerm: "gre sınavı"
 sources:
-  - { name: "ETS, GRE resmî sınav sitesi", url: "https://www.ets.org/gre.html", accessed: 2026-11-04 }
+  - { name: "ETS, GRE resmî sınav sitesi (kabul eden program sayısı, test merkezi sayısı, skor geçerliliği)", url: "https://www.ets.org/gre.html", accessed: 2026-11-19 }
+  - { name: "ETS, GRE General Test at Home", url: "https://www.ets.org/gre/test-takers/general-test/register/at-home-testing.html", accessed: 2026-11-19 }
+  - { name: "ETS, Approved GRE Score Recipients", url: "https://www.ets.org/gre/test-takers/general-test/scores/send-scores/approved-recipients.html", accessed: 2026-11-19 }
+  - { name: "University of Toronto School of Graduate Studies, Admission & Application Requirements (GRE bölüme göre)", url: "https://www.sgs.utoronto.ca/admissions/admission-application-requirements/", accessed: 2026-11-19 }
   - { name: "ETS, GRE General Test hakkında", url: "https://www.ets.org/gre/test-takers/general-test/about.html", accessed: 2026-11-04 }
   - { name: "ETS, GRE General Test puanlama ve raporlama (puan ölçekleri)", url: "https://www.ets.org/gre/score-users/about/general-test/scoring.html", accessed: 2026-11-10 }
 sections:
@@ -112,3 +116,11 @@ GRE General Test, ETS’in yaptığı ve bazı yüksek lisans programlarının b
 ## GRE sınavı için puan ve kayıt nasıl planlanır?
 
 ETS’e göre Verbal Reasoning ve Quantitative Reasoning 130 ile 170 arasında tam puanlarla, Analytical Writing ise 0 ile 6 arasında yarım puanlarla raporlanır. Hedef puanı önce programların beklentisinden çıkar. Skor, başvuru son tarihinden önce okula resmî olarak ulaşmalı; bu yüzden sınav kaydını, skor gönderimini ve olası bir tekrarı takvime tamponla birlikte yerleştir.
+
+## GRE hangi ülkelerde geçerli, hangi ülkelerde isteniyor?
+
+GRE’yi bir ülke değil, başvurduğun program ister. ETS’e göre GRE General Test dünya genelinde 20.000’den fazla yüksek lisans, işletme ve hukuk programında kabul ediliyor; bunların 1.300’den fazlası MBA programı. Bir okulun GRE skorunu kabul edip etmediğini ETS’in “Approved GRE Score Recipients” listesinde ülke seçerek arayabilirsin.
+
+Kabul etmek, istemek anlamına gelmiyor. Aynı ülkede bir program GRE’yi zorunlu tutarken bir diğeri hiç sormayabilir. Örneğin Toronto Üniversitesi’nin lisansüstü okulu, GRE’yi bazı bölümlerin istediğini ve bölüme sorman gerektiğini yazıyor. Kararı ülkeye göre değil, hedef listendeki her programın başvuru sayfasına göre ver. Kanada ve Hollanda için kısa cevaplar [Kanada’da yüksek lisans](/yuksek-lisans/kanada/) ve [Hollanda’da yüksek lisans](/yuksek-lisans/hollanda/) sayfalarında.
+
+Sınava nerede gireceğine gelince: ETS’e göre GRE General Test yılın 365 günü, dünya genelinde 1.000’den fazla test merkezinde ya da evde yapılıyor. Evden sınav, sınavın normalde sunulduğu her yerde var; uygunluğu ETS hesabındaki adresinin ülkesi belirliyor ve sınavı canlı bir gözetmen izliyor. ETS iki yolda da skorun aynı sayıldığını ve skorların beş yıl geçerli olduğunu belirtiyor. Bu rakamları 19 Kasım 2026’da ETS’in sitesinden aldık.

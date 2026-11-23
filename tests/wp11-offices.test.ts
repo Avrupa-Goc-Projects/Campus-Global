@@ -27,12 +27,18 @@ describe('office data helpers', () => {
     expect(toCardData(offices.find((o) => o.slug === 'izmir')).verified).toBe(false);
   });
 
-  it('indexes only verified offices (Ankara, user answer 2026-11-04) and emits no LocalBusiness without geo', () => {
+  it('indexes only verified offices (Ankara, user answer 2026-11-04) and emits LocalBusiness only with geo', () => {
     for (const o of offices) {
       expect(o.verified).toBe(o.slug === 'ankara');
       expect(isIndexable(o)).toBe(o.verified);
-      expect(o.geo).toBeNull(); // no confirmed coordinates yet
-      expect(localBusinessInput(o)).toBeNull();
+      // Ankara's coordinates and hours come from its own Google Business Profile (read 2026-11-19).
+      if (o.slug === 'ankara') {
+        expect(o.geo).toEqual({ lat: 39.906769, lng: 32.8612151 });
+        expect(localBusinessInput(o)).not.toBeNull();
+      } else {
+        expect(o.geo).toBeNull();
+        expect(localBusinessInput(o)).toBeNull();
+      }
     }
   });
 

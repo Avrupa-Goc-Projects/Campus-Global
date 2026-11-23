@@ -2,8 +2,8 @@
 # WP-10: /yuksek-lisans/kanada/ (row 65, T07). No mock. Seed: live /yuksek-lisans/kanada/ (486w, the thinnest page; rewritten).
 path: /yuksek-lisans/kanada/
 template: T07
-title: "Kanada’da yüksek lisans: study permit | Campus Global"
-description: "Kanada’da yüksek lisans: thesis ve course-based master farkı, süpervizör araması, co-op, TA fırsatları ve study permit. Dosyanı birlikte planlayalım."
+title: "Kanada’da yüksek lisans: şartlar, programlar | Campus Global"
+description: "Kanada’da yüksek lisans şartları, bölümler ve programlar: thesis ve course-based master, İngilizce sınavı, süpervizör, co-op ve study permit."
 h1: "Kanada’da yüksek lisans: Program modeli ve vize planı birlikte."
 lead: "Thesis mi course-based mi, süpervizör gerekiyor mu, study permit ne zaman? Programı, süreyi ve göçmenlik kurallarını aynı planda toplayalım."
 pill: "Yüksek lisans · Ülke rehberi"
@@ -18,9 +18,23 @@ phase: "1"
 headTerm: "kanada yüksek lisans"
 legacyPaths:
   - /yuksek-lisans/kanada/
-updatedDate: 2026-11-10
+updatedDate: 2026-11-19
+reviewBy: 2027-05-19
 sources:
   - { name: "IRCC, mezuniyet sonrası çalışma izni (PGWP) hakkında", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html", accessed: 2026-11-10 }
+  - { name: "IRCC, Apply for a study permit as a graduate student (okulların başvuru kuralı, kabul mektubu, 1 Ocak 2026 PAL/TAL istisnası, Quebec)", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/graduate-student/how-to-apply.html", accessed: 2026-11-19 }
+  - { name: "IRCC, Study permit: Provincial attestation letter or territorial attestation letter (kamu kurumlarındaki yüksek lisans ve doktora istisnası)", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html", accessed: 2026-11-19 }
+  - { name: "IRCC, Study permit: Get the right documents (kabul mektubu, geçim kanıtı)", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html", accessed: 2026-11-19 }
+  - { name: "IRCC, Study permit: Proof of financial support (öğrenim ücreti, ulaşım ve ilk yıl geçim tutarı)", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html", accessed: 2026-11-19 }
+  - { name: "IRCC, Biometrics", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics.html", accessed: 2026-11-19 }
+  - { name: "IRCC, Work in a student work placement (1 Nisan 2026 co-op kuralı)", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/intern.html", accessed: 2026-11-19 }
+  - { name: "IRCC, Designated learning institutions list", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html", accessed: 2026-11-19 }
+  - { name: "EduCanada (Global Affairs Canada), Explore graduate studies in Canada (üniversite sayısı, master süresi ve türleri, alanlar)", url: "https://www.educanada.ca/study-plan-etudes/graduate-studies-etudes-superieures.aspx?lang=eng", accessed: 2026-11-19 }
+  - { name: "EduCanada (Global Affairs Canada), Find programs and costs for international students in Canada", url: "https://www.educanada.ca/programs-programmes/index.aspx?lang=eng", accessed: 2026-11-19 }
+  - { name: "University of Toronto School of Graduate Studies, Admission & Application Requirements", url: "https://www.sgs.utoronto.ca/admissions/admission-application-requirements/", accessed: 2026-11-19 }
+  - { name: "UBC Graduate and Postdoctoral Studies, Application & Admission (referans, statement of interest, tez danışmanı, GRE ve GMAT)", url: "https://www.grad.ubc.ca/prospective-students/application-admission", accessed: 2026-11-19 }
+  - { name: "UBC Graduate and Postdoctoral Studies, Check your eligibility (İngilizce sınavı ve IELTS asgarisi)", url: "https://www.grad.ubc.ca/prospective-students/application-admission/check-your-eligibility", accessed: 2026-11-19 }
+  - { name: "UBC Graduate and Postdoctoral Studies, Graduate Degree Programs (derece adları ve program türü filtresi)", url: "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs", accessed: 2026-11-19 }
 sections:
   heads:
     facts: { title: "Kanada’da master, kısaca" }
@@ -105,9 +119,34 @@ sections:
     - /sinavlar/gre/
     - /araclar/uygunluk-kontrolu/
 ---
-Kanada’da master yapmak için program modelini, süpervizör görüşmesini ve study permit takvimini birlikte planlamak gerekir. Yukarıdaki kartlar yolu özetliyor; burada çalışma izni ve destek sorularına kısa cevap veriyoruz.
+Kanada’da master yapmak için program modelini, süpervizör görüşmesini ve study permit takvimini birlikte planlamak gerekir. Yukarıdaki kartlar yolu özetliyor; burada şartlar, program türleri, çalışma izni ve destek sorularına kısa cevap veriyoruz.
 
 > Son kontrol: Kasım 2026. Göçmenlik kuralları değişebilir; başvurudan önce IRCC’nin resmî sayfasından teyit edin. Campus Global çalışma izni ya da study permit kararı vermez.
+
+## Kanada’da yüksek lisans şartları
+
+Kanada’da yüksek lisans şartlarını her üniversite kendisi belirliyor. IRCC de lisansüstü başvuru sayfasında her okulun kuralının farklı olduğunu ve belge listesini okulun vereceğini yazıyor. [Toronto Üniversitesi](/universite/kanada/toronto-universitesi/) ve UBC’nin (University of British Columbia) lisansüstü sayfalarında dosya şu parçalardan oluşuyor:
+
+- **Lisans diploması:** Toronto Üniversitesi, master için uygun bir lisans derecesi ve son yıl ortalamasında en az “mid-B” istiyor. Birçok bölümün eşiği bundan yüksek.
+- **İngilizce sınavı:** Lisansını eğitim dili İngilizce olmayan bir üniversitede okuduysan IELTS ya da TOEFL gibi bir sonuç istenir. İki okul da sonucun son 24 ay içinde alınmış olmasını şart koşuyor. UBC’nin asgarisi akademik IELTS’te genel 6,5, her bölümde 6,0.
+- **Referans ve niyet mektubu:** UBC en az iki referans istiyor; çoğu başvuruda bir statement of interest da bekleniyor.
+- **Süpervizör:** Tezli programlarda bölüm, başvurudan önce olası danışmanınla yazışmanı bekleyebilir. Bunu programın sayfasından kontrol et.
+- **GRE ya da GMAT:** Bazı programlar istiyor.
+
+Kabul geldikten sonra sıra öğrenim izninde (study permit). IRCC’ye göre başvuru için önce okulun kabul mektubu (LOA) gerekiyor. 1 Ocak 2026’dan beri kamu kurumlarındaki (public DLI) derece veren yüksek lisans ve doktora programları için eyalet onay mektubu (PAL/TAL) istenmiyor; Quebec’te eyaletin kendi şartları geçerli. Öğrenim ücretini, gidiş dönüş yolunu ve geçimini karşılayacak parayı da gösteriyorsun. İlk yıl için tek kişinin geçim tutarı {{fact:kanada-vizesi.funds-1-person}} (Quebec dışı, 1 Eylül 2026 ve sonrası başvurular). Muaf değilsen biyometri de veriyorsun. Belgelerin sırası [Kanada vizesi](/ulkeler/kanada/vize/) sayfasında.
+
+## Kanada yüksek lisans bölümleri ve programları
+
+EduCanada’ya (Kanada hükümetinin uluslararası öğrenci sitesi) göre Kanada’da 85 üniversite yüksek lisans derecesi veriyor. Master, lisansın ardından bir ila iki yıl sürüyor; program tez, uygulama (practicum), araştırma ödevi ya da yalnızca derslerle tamamlanabiliyor. Bu yüzden program ararken alanın yanında modele de bak:
+
+- **Thesis-based:** Araştırma ve tezle biter, süpervizör ilişkisi merkezdedir. Doktora düşünüyorsan önce bunlara bak.
+- **Course-based:** Derslerle biter; bazılarında proje ya da staj dönemi de var.
+
+Derece adları çeşitli. UBC’nin lisansüstü program listesinde MSc, MA, MEng, MBA ve MEd gibi dereceler var ve listeyi “course based”, “thesis optional” ve “thesis required” diye süzebiliyorsun. Modeli derece adından tahmin etme, programın kendi sayfasından oku.
+
+Co-op için IRCC’ye göre 1 Nisan 2026’dan beri yükseköğretim öğrencileri, programın zorunlu parçası olan co-op ya da staj için ayrı bir co-op çalışma izni almak zorunda değil. Şartlar: öğrenim izninde kampüste çalışabileceğin yazmalı, okulun stajın zorunlu olduğunu yazıyla belgelemeli ve staj programın yarısını geçmemeli.
+
+Bölüm ararken üç kaynak işini görür: EduCanada’nın program arama aracı, üniversitelerin lisansüstü program listeleri ve IRCC’nin tanımlı eğitim kurumları (DLI) listesi. DLI listesi okulun uluslararası öğrenci kabul edebildiğini gösteriyor ve PAL gerektirmeyen lisansüstü programları olan okulları ayrı bir sekmede topluyor. EduCanada, araştırmada öne çıkan alanlar olarak veri bilimi, yapay zekâ, mühendislik, sağlık ve çevre bilimlerini sayıyor.
 
 ## Kanada yüksek lisans sonrası çalışma izni nasıl işler?
 

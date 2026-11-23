@@ -4,12 +4,13 @@
 //   nginx-site.conf    include inside an nginx `server { }` block
 //   apache-site.conf   Include inside an Apache <VirtualHost>
 // Behaviour copied from Cloudflare static assets (html_handling auto-trailing-slash, 404-page), checked
-// with `wrangler dev` on 2026-11-12: `/x` -> 307 `/x/` when x/index.html exists, `/x/index.html` -> 307
+// with `wrangler dev` on 2026-11-12: `/x` -> 307 `/x/` when x/index.html exists, `/x/index.html` -> 307 (we emit 301 since 2026-11-18)
 // `/x/`, the query string is kept, an unknown path answers 404 with 404.html. `_redirects`, `_headers`
 // and `_redirects-report.md` are never served.
 //
 // Usage: node scripts/server-config.mjs --rules <dir with _redirects> [--headers public/_headers]
 //          [--out deploy/generated] [--app http://127.0.0.1:8787] [--root /srv/campusglobal/current/site]
+//          [--basic-auth-file /etc/nginx/campusglobal.htpasswd]   (nginx: the panel's second lock is active)
 // `--rules` is a production build (or a release's config/ folder), so gated rows resolve as in production.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -93,9 +94,9 @@ export function renderCaddy({ redirects, headers }) {
   lines.push(`# 301 map: ${redirects.length} rules from _redirects (production build). The query string is kept.`);
   for (const r of redirects) lines.push(`redir ${r.from} ${r.to}{?query} ${r.status}`);
   lines.push('');
-  lines.push('# Trailing slash, as Cloudflare auto-trailing-slash: /x/index.html -> /x/ and /x -> /x/ (307).');
-  lines.push('@cg_index path_regexp cg_index ^(.*/)index\\.html$', 'redir @cg_index {re.cg_index.1}{?query} 307');
-  lines.push('@cg_dir {', '\tnot path */', '\tfile {path}/index.html', '}', 'redir @cg_dir {path}/{?query} 307', '');
+  lines.push('# Trailing slash, permanent (2026-11-18: Cloudflare used 307; 301 is the clearer migration signal): /x/index.html -> /x/ and /x -> /x/ (301).');
+  lines.push('@cg_index path_regexp cg_index ^(.*/)index\\.html$', 'redir @cg_index {re.cg_index.1}{?query} 301');
+  lines.push('@cg_dir {', '\tnot path */', '\tfile {path}/index.html', '}', 'redir @cg_dir {path}/{?query} 301', '');
   lines.push(`# Headers of public/_headers. Paths answered by the app (${APP_PATHS.join(', ')}) keep the app's own headers.`);
   lines.push(`@cg_static not path ${appNot.join(' ')}`);
   lines.push('header @cg_static {');
@@ -119,7 +120,11 @@ export function renderCaddy({ redirects, headers }) {
 
 // ---------------------------------------------------------------- nginx
 
-export function renderNginx({ redirects, headers, app }) {
+/**
+ * `basicAuthFile`: an htpasswd file for the second lock in front of the panel. Set, the auth_basic lines are
+ * active; unset, they stay a commented hint (the VPS sets NGINX_BASIC_AUTH_FILE, see build-site.mjs).
+ */
+export function renderNginx({ redirects, headers, app, basicAuthFile }) {
   const { global, cache, other } = headerModel(headers);
   const add = (n, v, indent = '    ') => `${indent}add_header ${n} ${quote(v)} always;`;
   // nginx drops inherited add_header lines once a location has its own, so every location repeats them.
@@ -143,11 +148,11 @@ export function renderNginx({ redirects, headers, app }) {
   lines.push(`# 301 map: ${redirects.length} rules from _redirects (production build). The query string is kept.`);
   for (const r of redirects) lines.push(`location = ${r.from} { return ${r.status} ${r.to}$is_args$args; }`);
   lines.push('');
-  lines.push('# /x -> /x/ (307) when x/index.html exists, as Cloudflare. Server-level `if` with only `set` and');
+  lines.push('# /x -> /x/ (301, permanent: 2026-11-18 SEO pass; Cloudflare used 307) when x/index.html exists. Server-level `if` with only `set` and');
   lines.push('# `return` runs before location matching and is safe (the "if is evil" problems are inside locations).');
-  lines.push('set $cg_t "";', 'if ($uri ~ "[^/]$") { set $cg_t "a"; }', 'if (-f $document_root$uri/index.html) { set $cg_t "${cg_t}b"; }', 'if ($cg_t = "ab") { return 307 $uri/$is_args$args; }', '');
-  lines.push('# /x/index.html -> /x/ (307), as Cloudflare.');
-  lines.push('location ~ "^(?<cg_dir>.*/)index\\.html$" { return 307 $cg_dir$is_args$args; }', '');
+  lines.push('set $cg_t "";', 'if ($uri ~ "[^/]$") { set $cg_t "a"; }', 'if (-f $document_root$uri/index.html) { set $cg_t "${cg_t}b"; }', 'if ($cg_t = "ab") { return 301 $uri/$is_args$args; }', '');
+  lines.push('# /x/index.html -> /x/ (301), permanent.');
+  lines.push('location ~ "^(?<cg_dir>.*/)index\\.html$" { return 301 $cg_dir$is_args$args; }', '');
   if (app) {
     const proxy = [
       `    proxy_pass ${app};`,
@@ -160,7 +165,18 @@ export function renderNginx({ redirects, headers, app }) {
     lines.push('# The Node app: lead endpoint and panel.');
     lines.push('location /api/ {', ...proxy, '}');
     lines.push('location = /yonetim { return 301 /yonetim/; }');
-    lines.push('location /yonetim/ {', '    # Second lock in front of the app login (recommended):', '    # auth_basic "Yonetim"; auth_basic_user_file /etc/nginx/campusglobal.htpasswd;', ...proxy, '}', '');
+    const lock = basicAuthFile
+      ? ['    # Second lock in front of the app login:', `    auth_basic "Yonetim"; auth_basic_user_file ${basicAuthFile};`]
+      : ['    # Second lock in front of the app login (recommended):', '    # auth_basic "Yonetim"; auth_basic_user_file /etc/nginx/campusglobal.htpasswd;'];
+    if (basicAuthFile) {
+      // Panel API keys (`Authorization: Bearer cgp_...`, docs/PANEL-API.md) use the same header as basic auth,
+      // so they could never pass the lock. A Bearer cgp_ request skips the lock (realm "off") and the app checks
+      // the key; cookie requests from the browser still need the lock. The `if` sits at server level (only `set`).
+      lines.push('set $cg_panel_realm "Yonetim";', 'if ($http_authorization ~ "^Bearer cgp_") { set $cg_panel_realm off; }');
+      const apiProxy = proxy.map((l) => (l.includes('client_max_body_size') ? '    client_max_body_size 2m;' : l));
+      lines.push('location /yonetim/api/v1/ {', '    # Bearer cgp_ keys skip the second lock; the app checks the key.', `    auth_basic $cg_panel_realm; auth_basic_user_file ${basicAuthFile};`, ...apiProxy, '}');
+    }
+    lines.push('location /yonetim/ {', ...lock, ...proxy, '}', '');
   }
   for (const [prefix, extra] of prefixes) {
     if (HIDDEN_FILES.includes(prefix)) continue; // answered 404 above
@@ -185,9 +201,9 @@ export function renderApache({ redirects, headers, app, root }) {
   lines.push(`# 301 map: ${redirects.length} rules from _redirects (production build). mod_rewrite keeps the query string.`);
   for (const r of redirects) lines.push(`RewriteRule "^${re(r.from)}$" "${r.to}" [R=${r.status},L]`);
   lines.push('');
-  lines.push('# Trailing slash, as Cloudflare: /x/index.html -> /x/ and /x -> /x/ (307).');
-  lines.push('RewriteCond %{THE_REQUEST} "^\\S+\\s(/(?:[^?\\s]*/)?)index\\.html[?\\s]"', 'RewriteRule ^ %1 [R=307,L]');
-  lines.push('RewriteCond %{REQUEST_URI} "[^/]$"', 'RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f', 'RewriteRule "^(.*)$" "$1/" [R=307,L]', '');
+  lines.push('# Trailing slash, permanent: /x/index.html -> /x/ and /x -> /x/ (301).');
+  lines.push('RewriteCond %{THE_REQUEST} "^\\S+\\s(/(?:[^?\\s]*/)?)index\\.html[?\\s]"', 'RewriteRule ^ %1 [R=301,L]');
+  lines.push('RewriteCond %{REQUEST_URI} "[^/]$"', 'RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f', 'RewriteRule "^(.*)$" "$1/" [R=301,L]', '');
   if (app) {
     lines.push('# The Node app: lead endpoint and panel.', 'ProxyPreserveHost On', 'RequestHeader set X-Forwarded-Proto "https" env=HTTPS');
     lines.push(`ProxyPass "/api/" "${app}/api/"`, `ProxyPassReverse "/api/" "${app}/api/"`);
@@ -208,7 +224,7 @@ export function renderApache({ redirects, headers, app, root }) {
   return lines.join('\n');
 }
 
-export function generate({ rulesDir, headersFile, outDir, app = 'http://127.0.0.1:8787', root = '/srv/campusglobal/current/site' }) {
+export function generate({ rulesDir, headersFile, outDir, app = 'http://127.0.0.1:8787', root = '/srv/campusglobal/current/site', basicAuthFile }) {
   const file = join(rulesDir, '_redirects');
   if (!existsSync(file)) throw new Error(`_redirects not found in ${rulesDir}: run the production build first`);
   const redirects = parseRedirects(readFileSync(file, 'utf8'));
@@ -216,7 +232,7 @@ export function generate({ rulesDir, headersFile, outDir, app = 'http://127.0.0.
   mkdirSync(outDir, { recursive: true });
   const files = {
     'caddy-site.caddy': renderCaddy({ redirects, headers }),
-    'nginx-site.conf': renderNginx({ redirects, headers, app }),
+    'nginx-site.conf': renderNginx({ redirects, headers, app, basicAuthFile }),
     'apache-site.conf': renderApache({ redirects, headers, app, root }),
   };
   for (const [name, text] of Object.entries(files)) writeFileSync(join(outDir, name), text);
@@ -224,9 +240,9 @@ export function generate({ rulesDir, headersFile, outDir, app = 'http://127.0.0.
 }
 
 if (isMain(import.meta.url)) {
-  const { flags } = parseArgs(process.argv.slice(2), { strings: ['rules', 'headers', 'out', 'app', 'root'] });
+  const { flags } = parseArgs(process.argv.slice(2), { strings: ['rules', 'headers', 'out', 'app', 'root', 'basic-auth-file'] });
   if (!flags.rules) {
-    console.error('usage: node scripts/server-config.mjs --rules <dir with _redirects> [--headers public/_headers] [--out deploy/generated] [--app URL] [--root DIR]');
+    console.error('usage: node scripts/server-config.mjs --rules <dir with _redirects> [--headers public/_headers] [--out deploy/generated] [--app URL] [--root DIR] [--basic-auth-file /etc/nginx/x.htpasswd]');
     process.exit(2);
   }
   const r = generate({
@@ -235,6 +251,7 @@ if (isMain(import.meta.url)) {
     outDir: resolve(flags.out ?? 'deploy/generated'),
     app: flags.app,
     root: flags.root,
+    basicAuthFile: flags['basic-auth-file'],
   });
   console.log(`OK server-config: ${r.redirects} redirect rules, ${r.headerRules} header rules -> ${r.files.join(', ')}`);
 }

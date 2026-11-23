@@ -33,6 +33,9 @@ const run = (opts: { prod?: boolean; omit?: string[]; rows?: Row[]; strict?: boo
 describe('redirects.json', () => {
   // 162 rows from report 04 Appendix A, then the rows added by the live-menu migration
   // (user decision 2026-11-05). The /topluluk/referanslar-* pages are built, so they need no row.
+  // 2026-11-18 SEO pass: the roots of the Feb 2026 multilingual site (/tr/, /en/, /de/, seen in the
+  // Wayback Machine) answered 404 on the live site; they now go home. Then 19 old WordPress URLs that
+  // Search Console still listed as 404 go to the closest new page (junk and Russia rows stay 404).
   const appendixRows = allRows.slice(0, 162);
   const addedRows = allRows.slice(162);
 
@@ -40,7 +43,11 @@ describe('redirects.json', () => {
     expect(appendixRows).toHaveLength(162);
     const count = (kind: string) => appendixRows.filter((r) => r.kind === kind).length;
     expect([count('ayni'), count('tasi'), count('birlestir'), count('kosullu')]).toEqual([40, 51, 38, 33]);
-    expect(addedRows).toEqual([]);
+    expect(addedRows.slice(0, 3).map((r) => `${r.from} ${r.to} ${r.kind}`)).toEqual(['/tr/ / tasi', '/en/ / tasi', '/de/ / tasi']);
+    const gsc404 = addedRows.slice(3);
+    expect(gsc404).toHaveLength(19);
+    expect(gsc404.every((r) => r.kind !== 'kosullu' && r.note?.includes('Search Console'))).toBe(true);
+    expect(gsc404.some((r) => /rusya|kazan|moskova|petersburg/.test(r.from + r.to))).toBe(false);
   });
 
   it('matches report 04 Appendix A row by row', () => {
@@ -86,15 +93,27 @@ describe('resolveRows', () => {
     const redirects = resolved.filter((r) => r.target !== null);
     expect(redirects.every((r) => r.row.kind !== 'ayni')).toBe(true);
     expect(resolved.filter((r) => r.outcome === 'page')).toHaveLength(61);
-    expect(redirects).toHaveLength(101);
+    expect(redirects).toHaveLength(123);
   });
 
-  it('production sends unconfirmed kosullu rows to the hub', () => {
-    const { resolved, failures } = run({ prod: true });
+  it('production sends a kosullu row to the hub while its page is gated (line not confirmed)', () => {
+    const { resolved, failures } = run({ prod: true, omit: ['/universite/rusya/'] });
     expect(failures).toEqual([]);
-    const row = resolved.find((r) => r.row.from === '/universite/kanada-uni/');
+    const row = resolved.find((r) => r.row.from === '/universite/rusya-uni/');
     expect(row?.target).toBe('/universite/');
     expect(row?.outcome).toBe('fallback');
+  });
+
+  it('production follows a kosullu row to its page once the page is built (line confirmed on the page, 2026-11-18)', () => {
+    const { resolved, failures } = run({ prod: true });
+    expect(failures).toEqual([]);
+    const moved = resolved.find((r) => r.row.from === '/universite/kanada-uni/');
+    expect(moved?.target).toBe('/universite/kanada/');
+    expect(moved?.outcome).toBe('redirect');
+    // Same-path rows need no redirect at all: the old URL is the page.
+    expect(resolved.find((r) => r.row.from === '/yuksek-lisans/polonya/')?.outcome).toBe('page');
+    // countryLines still says `conditional` for these: tiles stay gated, redirects follow the page.
+    expect(countryLines.find((c) => c.country === 'kanada' && c.line === 'uni')?.status).toBe('conditional');
   });
 
   it('production with /work-and-travel/fiyatlar/ gated resolves butce-genel to the hub', () => {
@@ -155,7 +174,7 @@ describe('renderRedirects', () => {
     const lines = text.split('\n').filter((l) => l && !l.startsWith('#'));
     expect(lines).toContain('/dil-okullari/hub/ /dil-okullari/ 301');
     expect(lines).toContain('/dil-okullari/hub /dil-okullari/ 301');
-    expect(lines).toHaveLength(101 * 2);
+    expect(lines).toHaveLength(123 * 2);
     expect(lines.some((l) => l.startsWith('/dil-okullari/almanya'))).toBe(false);
     expect(lines.every((l) => /^\/\S* \/\S* 301$/.test(l))).toBe(true);
     expect(text).not.toContain(String.fromCharCode(0x2014));

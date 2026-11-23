@@ -1,7 +1,7 @@
 ---
 # WP-A5: /universite/fransa/ (T07 country page, P2, conditional). Migrated verbatim from live /universite/fransa-uni/; gated by src/data/countryLines.json (fransa-uni).
 path: /universite/fransa/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T07
 title: "Fransa’da üniversite: Parcoursup, Licence | Campus Global"
 description: "Fransa üniversiteleri için Parcoursup, Campus France, Licence sistemi, grande école farkı ve Fransızca/İngilizce programlar: lisans başvurusu rehberi."

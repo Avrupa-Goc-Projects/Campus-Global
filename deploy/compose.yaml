@@ -135,6 +135,7 @@ services:
       # Build-time values that end up in the public pages (never secrets).
       PUBLIC_TURNSTILE_SITE_KEY: ${PUBLIC_TURNSTILE_SITE_KEY:-}
       PUBLIC_GA_ID: ${PUBLIC_GA_ID:-}
+      PUBLIC_CLARITY_ID: ${PUBLIC_CLARITY_ID:-}
       <<: *git-safe
     volumes:
       - ..:${CG_HOME}/repo
@@ -152,6 +153,7 @@ services:
     init: true
     user: "1000:1000"
     working_dir: ${CG_HOME}/repo
+    env_file: .env
     environment: *build-env
     command: ["node", "server/ops/build-site.mjs", "--home", "${CG_HOME}/web"]
     volumes:

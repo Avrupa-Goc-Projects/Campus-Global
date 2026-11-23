@@ -1,0 +1,28 @@
+---
+// "Yeni rehberler" on the /rehber/ hub (2026-11-19): the built, indexable one-level guides the hub does not link by
+// hand yet, newest first (rules: newGuides() in src/templates/page-data.ts). It gives a guide published from the panel
+// or by the weekly SEO job (ops/hermes-seo) its inbound link in the same build, so check-links rule 5 passes. Same
+// look as the hub body above it (.prose-cg list, ProseBody column); renders nothing when the list is empty.
+import { applyPageGates, getBuiltPages } from '@/lib/gates';
+import { href } from '@/lib/urls';
+import { newGuides, type PageEntry } from '@/templates/page-data';
+
+interface Props {
+  hub: PageEntry;
+  title?: string;
+}
+
+const { hub, title = 'Yeni rehberler' } = Astro.props;
+await applyPageGates();
+const items = newGuides((await getBuiltPages()).map((e) => e.data), { path: hub.data.path, body: hub.body, sections: hub.data.sections });
+---
+{items.length > 0 && (
+  <section class="section" aria-labelledby="yeni-rehberler" data-cg="reveal" data-new-guides>
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="prose-cg">
+        <h2 id="yeni-rehberler">{title}</h2>
+        <ul>{items.map((g) => <li><a href={href(g.path)}>{g.title}</a></li>)}</ul>
+      </div>
+    </div>
+  </section>
+)}

@@ -18,9 +18,17 @@ phase: "1"
 headTerm: "hollanda yüksek lisans"
 legacyPaths:
   - /yuksek-lisans/hollanda/
-updatedDate: 2026-11-10
+updatedDate: 2026-11-19
+reviewBy: 2027-05-19
 sources:
   - { name: "Study in NL (Nuffic), NL scholarship", url: "https://www.studyinnl.org/finances/nl-scholarship", accessed: 2026-11-10 }
+  - { name: "Study in NL (Nuffic), Admission requirements (kurum şartı, diploma kontrolü, kabul edilen İngilizce sınavları, hazırlık yılı)", url: "https://www.studyinnl.org/plan-your-stay/admission-requirements", accessed: 2026-11-19 }
+  - { name: "Studielink, Studielink Info", url: "https://info.studielink.nl/en/", accessed: 2026-11-19 }
+  - { name: "Utrecht University, Application & admission: FAQ (aynı ya da yakın alanda lisans şartı)", url: "https://www.uu.nl/en/masters/admission-application-faq", accessed: 2026-11-19 }
+  - { name: "IND (Hollanda Göçmenlik ve Vatandaşlık Dairesi), Student residence permit for university or higher professional education", url: "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education", accessed: 2026-11-19 }
+  - { name: "IND, Provisional residence permit (MVV): MVV gerekmeyen uyruklar", url: "https://ind.nl/en/provisional-residence-permit-mvv", accessed: 2026-11-19 }
+  - { name: "IND, Income requirements study (study norm, 12 aylık kanıt)", url: "https://ind.nl/en/income-requirements-study", accessed: 2026-11-19 }
+  - { name: "IND, Fees: costs of an application (öğrenim oturum izni ücreti; Türk vatandaşlarına indirim listesinde öğrenim yok)", url: "https://ind.nl/en/fees-costs-of-an-application", accessed: 2026-11-19 }
 sections:
   heads:
     facts: { title: "Hollanda’da master, kısaca" }
@@ -109,9 +117,21 @@ sections:
     - /yuksek-lisans/maliyetler/
     - /araclar/uygunluk-kontrolu/
 ---
-Hollanda’da yüksek lisans için program türü, önkoşul dersler ve konaklama planı aynı takvimde ilerler. Yukarıdaki kartlar yolu özetliyor; burada burs ve şehir sorularına kısa cevap veriyoruz.
+Hollanda’da yüksek lisans için program türü, önkoşul dersler ve konaklama planı aynı takvimde ilerler. Yukarıdaki kartlar yolu özetliyor; burada şartlar, burs ve şehir sorularına kısa cevap veriyoruz.
 
 > Son kontrol: Kasım 2026. Burs şartları ve tarihleri her yıl değişir; başvurudan önce Study in NL ve seçtiğin kurumun resmî sayfasından teyit edin. Campus Global burs kararı vermez.
+
+## Hollanda’da yüksek lisans şartları
+
+Study in NL’ye (Nuffic) göre kabul şartlarını seçtiğin kurum belirliyor ve şartlar programdan programa değişiyor. Çoğu kurumda ortak olanlar şunlar:
+
+- **Lisans diploması ve önkoşullar:** Kurum genelde asgari bir diploma şartı koyuyor; diplomanın karşılığını Nuffic’in sitesinden kontrol edebilirsin. Utrecht Üniversitesi örneğin tüm master programları için aynı ya da yakın alanda lisans istiyor. Şartı henüz karşılamıyorsan okula hazırlık yılı ya da pre-master seçeneğini sor.
+- **İngilizce sınavı:** İngilizce bir program için dil sınavını geçmiş olman gerekiyor. Kurumların genelde kabul ettikleri IELTS, TOEFL iBT, Cambridge English, Pearson, LanguageCert ve TOEIC; gereken puanı programdan öğren.
+- **Studielink:** Studielink’e göre Hollanda’daki programlara başvuruyu öğrenci kendisi Studielink’te yapıyor. Okulun kendi portalında ayrıca belge yükleme adımı olabilir.
+
+Oturum izninde IND’nin kuralı net: üniversite ve UAS (hbo) öğrencisi için başvuruyu yalnızca okul yapabiliyor. Okul IND’nin tanıdığı bir sponsor olmalı, program da akredite ve tam zamanlı; her yıl kredilerin en az yarısını alman da şart. Türkiye, IND’nin MVV gerektirmeyen ülkeler listesinde yok; bu yüzden okul giriş vizesini (MVV) ve oturum iznini birlikte başvuruyor. Başvuru ücreti {{fact:ogrenci-vizesi-ucretleri.nl-study-residence-permit}} ve okul üzerinden ödeniyor. IND’ye göre izin, gerekiyorsa genelde 1 yıl süren hazırlık dönemini de kapsıyor.
+
+Para kanıtında IND, Hollanda’da 12 ay yaşayıp okuyacak kadar paran olduğunu göstermeni istiyor. Aylık tutara “study norm” diyor; öğrenim ücretini kapsamıyor ve her yıl 1 Ocak’ta değişiyor. Kanıtı okul istiyor: kendi hesabında 12 aylık tutar, okulun hesabına yatırılan para ya da burs belgesi gibi.
 
 ## Hollanda burslu yüksek lisans: NL scholarship
 

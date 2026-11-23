@@ -1,7 +1,7 @@
 ---
 # WP-A5: /universite/irlanda/ (T07 country page, P2, conditional). Migrated verbatim from live /universite/irlanda-uni/; gated by src/data/countryLines.json (irlanda-uni).
 path: /universite/irlanda/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T07
 title: "İrlanda’da üniversite: CAO ve foundation | Campus Global"
 description: "İrlanda üniversiteleri için CAO, uluslararası başvuru portalları, foundation, IELTS ve Dublin yaşam maliyeti: lisans başvurusunda izlenecek yol."

@@ -23,7 +23,7 @@ supportingTerms: ["italya'da yüksek lisans", "italya'da yüksek lisans nasıl y
 reviewBy: 2027-02-01
 updatedDate: 2026-11-10
 publishedDate: 2026-11-04
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sources:
   - { name: "İtalya Dışişleri Bakanlığı (ambislamabad.esteri.it), 2026/27 uluslararası öğrenci ön kayıt duyurusu", url: "https://ambislamabad.esteri.it/en/news/dall_ambasciata/2026/05/new-procedures-for-enrolment-in-higher-education-courses-in-italy-for-international-students-academic-year-2026-2027-documentary-requirements-and-opening-of-applications/", accessed: 2026-11-04 }
   - { name: "İtalya Büyükelçiliği (ambpodgorica.esteri.it), 2026/27 yabancı öğrenci ön kayıt prosedürü", url: "https://ambpodgorica.esteri.it/wp-content/uploads/2026/06/info-preiscrizioni-2026-27-it-mne.pdf", accessed: 2026-11-04 }

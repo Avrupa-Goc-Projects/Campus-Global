@@ -51,6 +51,8 @@ export default function initViewer(els: HTMLElement[], ctx: BootContext): void {
     }
     announce(true);
     p.pauses.clear();
+    // Opened by a tap: the player starts video slides with sound and falls back to muted (with the
+    // "Sesi aç" button) only if the browser refuses unmuted playback.
     p.open(Number.isFinite(s) ? s : 0, i);
     setTimeout(() => viewer.querySelector<HTMLElement>('[data-act="close"]')?.focus(), 30);
   }

@@ -2,7 +2,7 @@
 # Migrated from live /dil-okullari/isvicre/ (conditional country page, gated like its dil siblings via countryLines.json).
 # Text is copied from the live page; prices are gaps (the client price matrix is pending).
 path: /dil-okullari/isvicre/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T04
 title: "İsviçre’de dil okulu: Zürih ve Cenevre | Campus Global"
 description: "İsviçre dil okulları; şehir seçimi, yoğun İngilizce ve iş dili modülleri, konaklama ve yüksek yaşam maliyetine karşı bütçe planı."

@@ -23,7 +23,7 @@ supportingTerms: ["almanya'da yüksek lisans", "almanya da yüksek lisans nasıl
 reviewBy: 2027-03-01
 updatedDate: 2026-11-10
 publishedDate: 2026-11-04
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sources:
   - { name: "DAAD Türkiye, Almanya’da yükseköğrenim (master programları, süre, belgeler, başvuru dönemleri)", url: "https://www.daad-turkiye.org/tr/almanyada-yueksekoegrenim-ve-arastirma/almanyada-ueniversite-egitimi/almanyada-yuksekogrenim/", accessed: 2026-11-04 }
   - { name: "DAAD, Almanya’da öğrenim ve yaşam giderleri (harç, dönem katkısı, aylık bütçe)", url: "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/", accessed: 2026-11-04 }

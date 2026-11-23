@@ -105,6 +105,7 @@ export function settingsModel(ctx) {
       group: 'Ölçüm ve arama',
       rows: [
         row('Google Analytics (PUBLIC_GA_ID)', set(env.PUBLIC_GA_ID) ? env.PUBLIC_GA_ID : 'boş', set(env.PUBLIC_GA_ID) ? 'ok' : 'warn', 'Değer sayfalara derlenir; değişince yeni yayın gerekir.'),
+        row('Microsoft Clarity (PUBLIC_CLARITY_ID)', set(env.PUBLIC_CLARITY_ID) ? env.PUBLIC_CLARITY_ID : 'boş', set(env.PUBLIC_CLARITY_ID) ? 'ok' : 'warn', 'Değer sayfalara derlenir; değişince yeni yayın gerekir.'),
         row('IndexNow (INDEXNOW_KEY)', set(config.builder.indexNowKey) ? 'tanımlı' : 'boş', set(config.builder.indexNowKey) ? 'ok' : 'off'),
         row('Search Console', gsc ? 'doğrulandı' : 'işaretlenmedi', gsc ? 'ok' : 'warn'),
       ],

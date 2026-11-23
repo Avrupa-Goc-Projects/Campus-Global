@@ -24,7 +24,7 @@ ymyl: true
 reviewBy: 2027-02-01
 updatedDate: 2026-11-12
 publishedDate: 2026-11-04
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sources:
   - { name: "Study in Poland (NAWA), başvuru şartları sayfası", url: "https://study.gov.pl/how-to-apply", accessed: 2026-11-04 }
   - { name: "Study in Poland (NAWA), yabancı öğrenciler için öğrenim ücretleri", url: "https://study.gov.pl/tuition-fees", accessed: 2026-11-04 }

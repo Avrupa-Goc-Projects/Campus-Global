@@ -21,7 +21,7 @@ headTerm: "ispanya yüksek lisans"
 legacyPaths:
   - /yuksek-lisans/ispanya/
 updatedDate: 2026-11-10
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sections:
   faqs:
     - yl/propio-master-kotu-mu

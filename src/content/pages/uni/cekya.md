@@ -23,7 +23,7 @@ supportingTerms: ["çekya üniversite başvuru şartları", "çekya'da ücretsiz
 reviewBy: 2027-02-01
 updatedDate: 2026-11-04
 publishedDate: 2026-11-04
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sources:
   - { name: "Study in Czechia, öğrenim ücretleri ve burslar", url: "https://studyin.gov.cz/plan-your-studies/scholarships-and-finances", accessed: 2026-11-04 }
   - { name: "Study in Czechia, başvuru adımları (How to apply)", url: "https://studyin.gov.cz/plan-your-studies/how-to-apply", accessed: 2026-11-04 }

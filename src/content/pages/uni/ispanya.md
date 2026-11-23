@@ -1,7 +1,7 @@
 ---
 # WP-A5: /universite/ispanya/ (T07 country page, P2, conditional). Migrated verbatim from live /universite/ispanya-uni/; gated by src/data/countryLines.json (ispanya-uni).
 path: /universite/ispanya/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T07
 title: "İspanya’da üniversite: PCE, Selectividad | Campus Global"
 description: "İspanya üniversiteleri için PCE/Selectividad, denklik, İspanyolca ve İngilizce programlar, şehir seçimi ve harç: lisans başvurusunda izlenecek yol."

@@ -1,6 +1,6 @@
 // Redirect pipeline (plan 12.1), a port of Avrupa Goc YAYIN/redirects.py.
 //
-// Reads src/data/redirects.json (162 rows of the 301 map) and the built dist/, then writes
+// Reads src/data/redirects.json (162 rows of the 301 map + 22 added 2026-11-18) and the built dist/, then writes
 //   dist/_redirects           `from to 301` lines (+ a slashless twin per redirect-only path)
 //   dist/_redirects-report.md counts per kind, gated and conditional rows, failures
 // and exits 1 when a target is not a built page, when a redirect chain or loop exists, or when the
@@ -23,12 +23,6 @@ const KINDS = ['ayni', 'tasi', 'birlestir', 'kosullu'];
  * @typedef {{ country: string, line: string, status: string, path: string }} CountryLine
  * @typedef {{ row: Row, outcome: string, target: string | null, reason: string }} Resolved
  */
-
-/** Same rule as gates.ts destinationIsShown(): `none` never shows, production needs `confirmed`. */
-function destinationIsShown(status, prod) {
-  if (status === 'none') return false;
-  return !prod || status === 'confirmed';
-}
 
 /** Path shape of the 301 map: absolute, slashed, no query or hash. */
 function isPath(value) {
@@ -84,7 +78,11 @@ export function resolveRows({ rows, countryLines, isBuilt, prod, strict = false 
         failures.push(`${row.from}: no countryLines row for ${JSON.stringify(row.condition)}`);
         continue;
       }
-      if (!(destinationIsShown(cl.status, prod) && isBuilt(row.to))) {
+      // 2026-11-18: the target page's own `line-confirmation` data gap is the confirmation. Once the owner
+      // confirms a line its page is built and the old URL follows it; countryLines.status keeps gating only
+      // the destination tiles (confirming a few lines there would show a partial grid on the home page).
+      // A `none` line never resolves.
+      if (cl.status === 'none' || !isBuilt(row.to)) {
         target = row.fallback;
         reason = `conditional: ${cl.country}/${cl.line} is ${cl.status}${isBuilt(row.to) ? '' : ', target not built'}`;
       }

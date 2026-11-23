@@ -126,7 +126,8 @@ export async function handlePanel(request, baseCtx) {
   if (fromToken === null) return apiError(401, 'bad_token', 'the Bearer token is unknown or revoked');
 
   const cookies = parseCookies(request.headers.get('cookie'));
-  let session = fromToken ? null : getSession(db, cookies[SESSION_COOKIE]);
+  // Same clock as createSession below (an injected now() made sessions look expired otherwise).
+  let session = fromToken ? null : getSession(db, cookies[SESSION_COOKIE], now());
   let user = fromToken ?? (session ? sessionUser(baseCtx, session) : null);
   if (session && !user) {
     // The account was disabled or deleted: the session ends.

@@ -2,8 +2,9 @@
 // C09 story viewer shell (mock index.html lines 1289-1293) plus the player markup as a <template>.
 // BaseLayout renders this once when the page has stories (no props; story data is #cg-page).
 // The player (src/scripts/story-player.ts) clones <template id="cg-player"> instead of building an
-// HTML string with runtime icons (plan 10.2), so the 7 player icons are build-time SVG here
-// (pause, play, maximize-2, x, send; chevron-left/right on the viewer arrows).
+// HTML string with runtime icons (plan 10.2), so the 9 player icons are build-time SVG here
+// (volume-x, volume-2, pause, play, maximize-2, x, send; chevron-left/right on the viewer arrows).
+// The sound button shows only on video slides (CSS: .player:not(.is-vid) .pbtn-sound).
 // It removes either the close or the expand button: close in the viewer, expand in the hero.
 // data-lead-href: where a story CTA goes on a page without a lead form (viewer.ts).
 import Icon from '@/components/ui/Icon.astro';
@@ -27,6 +28,7 @@ const leadHref = localHref('lead');
       <span class="player-meta"><span class="player-name">Campus Global</span><span class="player-sub"></span></span>
       <span class="chip-sample">örnek</span>
       <span class="player-actions">
+        <button type="button" class="pbtn pbtn-sound" data-act="sound" aria-label="Sesi aç"><Icon name="volume-x" class="ico-muted" /><Icon name="volume-2" class="ico-sound" /></button>
         <button type="button" class="pbtn" data-act="pause" aria-label="Duraklat"><Icon name="pause" class="ico-pause" /><Icon name="play" class="ico-play" /></button>
         <button type="button" class="pbtn" data-act="close" aria-label="Hikâyeyi kapat"><Icon name="x" /></button>
         <button type="button" class="pbtn" data-act="expand" aria-label="Tam ekran izle"><Icon name="maximize-2" /></button>

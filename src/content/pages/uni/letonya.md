@@ -1,7 +1,7 @@
 ---
 # WP-A5: /universite/letonya/ (T07 country page, P2, conditional). Migrated verbatim from live /universite/letonya-uni/; gated by src/data/countryLines.json (letonya-uni).
 path: /universite/letonya/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T07
 title: "Letonya’da üniversite: Riga’da İngilizce | Campus Global"
 description: "Letonya üniversitesi seçenekleri: Riga’daki İngilizce programlar, tıp ve mühendislik, yaşam maliyeti, belge hazırlığı ve diploma tanıma konuları."

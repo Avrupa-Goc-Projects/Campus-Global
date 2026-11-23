@@ -24,7 +24,7 @@ ymyl: true
 reviewBy: 2027-02-01
 updatedDate: 2026-11-10
 publishedDate: 2026-11-04
-dataGaps: [line-confirmation]
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 sources:
   - { name: "Study in Czechia, Çek yükseköğretim sistemi (derece yapısı)", url: "https://studyin.gov.cz/plan-your-studies/czech-education-system", accessed: 2026-11-04 }
   - { name: "Study in Czechia, program bulma (Find your programme)", url: "https://studyin.gov.cz/plan-your-studies/find-your-programme", accessed: 2026-11-04 }

@@ -1,7 +1,7 @@
 ---
 # WP-A5: /universite/litvanya/ (T07 country page, P2, conditional). Migrated verbatim from live /universite/litvanya-uni/; gated by src/data/countryLines.json (litvanya-uni).
 path: /universite/litvanya/
-dataGaps: [line-confirmation]  # kosullu country page: preview only until the client confirms the line (Q5)
+dataGaps: []  # line confirmed by the owner 2026-11-18 (old-site URL, ranked on Google)
 template: T07
 title: "Litvanya’da üniversite: Vilnius ve Kaunas | Campus Global"
 description: "Litvanya üniversiteleri: Vilnius ve Kaunas, İngilizce programlar, belge hazırlığı, IELTS ve yaşam maliyeti için lisans başvurusu rehberi."
