@@ -77,4 +77,4 @@ Tutarlar euro cinsinden, kişi başı ve haftalık. Süre uzadıkça haftalık �
 
 ## Kaydolmadan önce
 
-Fiyatlar okulun fiyat sayfasından alındı ve 13 Kasım 2026’da kontrol edildi. Kayıt aşamasında güncel teklifi okuldan yazılı olarak teyit ederiz. Düzeyine, süreye ve bütçene göre hangi kursun sana uyduğunu birlikte seçmek için bize yaz.
+Fiyatlar okulun fiyat sayfasından alındı ve 13 Kasım 2026’da kontrol edildi. Kayıt aşamasında güncel teklifi okuldan yazılı olarak teyit ederiz. Düzeyine, süreye ve bütçene göre hangi kursun sana uyduğunu birlikte seçmek için bize yaz. Bu okulu Almanya’daki diğer şehir ve okullarla haftalık ücret üzerinden karşılaştırmak için [Almanya dil okulu](/dil-okullari/almanya/) sayfasındaki şehir tablosuna bakabilirsin.

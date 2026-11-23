@@ -138,6 +138,9 @@ const pages = defineCollection({
           stories: z.array(reference('stories')).max(8).default([]),
           // Student videos (src/data/videoStories.ts ids) shown as a video wall; added 2026-11-05.
           videos: z.array(z.string()).max(8).optional(),
+          // Country hub comparison block (2026-11-24): cities, tuition by intensity and accommodation by kind, computed
+          // from the school price rows. `otherLanguages`: course-name prefixes left out of the intensity table.
+          compare: z.object({ otherLanguages: z.array(z.string()).default([]) }).optional(),
         })
         .prefault({}), // NOT .default({}): see the Zod 4 rule above
       headTerm: z.string().min(3).nullable().default(null), // the one head term this URL owns; non-null values unique (check-seo)

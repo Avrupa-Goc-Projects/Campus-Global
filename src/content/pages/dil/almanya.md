@@ -4,8 +4,8 @@
 path: /dil-okullari/almanya/
 template: T04
 register: R032
-title: "Almanya dil okulu: Almanca kurs planı | Campus Global"
-description: "Almanya dil okulu seçerken Almanca yoğun kurs, şehir, vize ve üniversite hazırlığı nasıl planlanır? Resmî kaynaklı Almanya dil okulu rehberi."
+title: "Almanya dil okulu: şehirler, fiyatlar, vize | Campus Global"
+description: "Almanya dil okulları şehir şehir: haftalık kurs ve konaklama ücretleri, dil kursu vizesi, yaş ve başlangıç. Resmî kaynaklı Almanya dil okulu rehberi."
 cardTitle: "Almanya dil okulu"
 cardText: "Almanca yoğun kurs, şehir ve vize planı."
 h1: "Almanya dil okulu: Önce hedefi, sonra şehri seç."
@@ -23,13 +23,14 @@ headTerm: "almanya dil okulu"
 supportingTerms: ["almanya dil kursu", "almanya dil okulu ile gidip kalmak", "almanya'ya dil okulu ile gidilir mi", "almanya dil okulu ingilizce", "almanya ücretsiz dil kursu", "almanya dil okulu danışmanlık"]
 legacyPaths:
   - /dil-okullari/almanya/
-updatedDate: 2026-11-10
+updatedDate: 2026-11-24
 publishedDate: 2026-11-04
 reviewBy: 2027-02-01
 sources:
   - { name: "Alman Dışişleri Bakanlığı Türkiye temsilcilikleri, Bilgi Notu 44F: Dil Kursu", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2769658-2769658", accessed: 2026-11-04 }
   - { name: "Landeshauptstadt München, Aufenthaltserlaubnis Deutsch-Intensivsprachkurs", url: "https://stadt.muenchen.de/service/info/aufenthaltserlaubnis-deutsch-intensivsprachkurs/10258787/", accessed: 2026-11-04 }
   - { name: "Service Berlin, Residence permit for attending a language course", url: "https://service.berlin.de/dienstleistung/324289/en/", accessed: 2026-11-04 }
+  - { name: "Alman Dışişleri Bakanlığı Türkiye temsilcilikleri, Merkblatt 44F: Sprachkurs (Almanca sürüm)", url: "https://tuerkei.diplo.de/tr-de/service/05-visaeinreise/2725588-2725588", accessed: 2026-11-24 }
   - { name: "Hochschulrektorenkonferenz, Rahmenordnung über Deutsche Sprachprüfungen (RO-DT)", url: "https://www.hrk.de/fileadmin/redaktion/hrk/02-Dokumente/02-07-Internationales/Rahmenordnung_ueber_Deutsche_Sprachpruefungen_fuer_das_Studium_an_deutschen_Hochschulen__RO-DT__2020.pdf", accessed: 2026-11-04 }
 sections:
   heads:
@@ -46,6 +47,7 @@ sections:
     trust:
       - { icon: scale, text: "Vize kararını konsolosluk verir, dosyayı birlikte hazırlarız" }
   stories: [veli]
+  compare: { otherLanguages: ["İngilizce"] }
   facts:
     - { value: "18+", label: "dil kursu vizesi için aranan haftalık asgari ders saati" }
     - { value: "12 ay", label: "dil kursu oturumunun azami süresi, uzatılmaz" }
@@ -105,7 +107,7 @@ sections:
     title: "Almanya dil okulu bütçesinde kalemler"
     icon: wallet
     rows:
-      - { label: "Kurs ücreti", note: "Okula, şehre ve süreye göre", value: null, gap: "haftalık ücret aralığı", kind: price }
+      - { label: "Kurs ücreti", note: "Okula, şehre ve süreye göre; okul ve şehir tablosuna bak", value: null, gap: "haftalık ücret aralığı", kind: price }
       - { label: "Vize harcı (yetişkin)", note: "0-17 yaş için 40 €", value: "75 €", kind: price }
       - { label: "Mali kanıt (yıllık)", note: "Berlin Yabancılar Dairesi 2026 değeri; konsolosluk güncel tutarını teyit et", value: "13.094,40 €", kind: price }
       - { label: "Sağlık sigortası", note: "Vize süresini kapsayan özel sigorta", value: null, gap: "sigorta tutarı", kind: price }
@@ -147,7 +149,31 @@ Münih yabancılar dairesine göre dil kursu izni için kursun Almanca olması g
 
 ## Almanya’daki dil okulları: Berlin, Münih ve diğer şehirler
 
-Şehir seçimi kursun kendisi kadar önemli: kira, ulaşım ve kurs seçenekleri değişir. Kısa listede en çok Berlin ve Münih geçiyor; her birinin kendi sayfası var: [Berlin dil okulu](/dil-okullari/almanya/berlin/) ve [Münih dil okulu](/dil-okullari/almanya/munih/). Maliyet kalemlerini [Almanya dil okulu fiyatları](/dil-okullari/almanya/fiyatlar/) sayfasında, kendi kalemlerinle hesaplamak için [dil okulu fiyat hesaplama](/araclar/dil-okulu-fiyat-hesaplama/) aracında görebilirsin.
+Şehir seçimi kursun kendisi kadar önemli: kira, ulaşım ve kurs seçenekleri değişir. Birlikte çalıştığımız okulların Almanya şubeleri Berlin, Frankfurt, Hamburg, Konstanz ve Münih’te; yukarıdaki şehir tablosu her şehirdeki okulları ve haftalık ücretleri yan yana gösteriyor. Berlin en çok seçeneğin olduğu şehir: genel Almanca, yoğun kurs ve uzun kalış için farklı okullar aynı şehirde. En çok sorulan iki şehrin kendi sayfası var: [Berlin dil okulu](/dil-okullari/almanya/berlin/) ve [Münih dil okulu](/dil-okullari/almanya/munih/).
+
+Tablodan çıkan bir not: DID Deutsch-Institut ders ücretini Berlin, Frankfurt, Hamburg ve Münih’te aynı tutuyor. Bu dört şehir arasındaki fark derste değil, konaklamada ve şehir giderlerinde çıkıyor; örneğin aynı listede Münih’teki öğrenci yurdu iki hafta ve üzeri kalışta diğer üç şehirden pahalı. Konstanz ise Bodensee kıyısında bir üniversite şehri; oradaki okul kursu yurt ve yemekle birlikte paket olarak da satıyor. Okulların ayrıntılı fiyat tablosu, ek ücretleri ve fiyat listesinin bağlantısı her okulun kendi sayfasında. Bütün kalemleri bir arada görmek için [Almanya dil okulu fiyatları](/dil-okullari/almanya/fiyatlar/) sayfasına, kendi süren ve konaklamanla hesaplamak için [dil okulu fiyat hesaplama](/araclar/dil-okulu-fiyat-hesaplama/) aracına bakabilirsin.
+
+## Kurs yoğunluğu: haftada kaç ders seçmelisin
+
+Okulların fiyat listelerinde ücret “haftada kaç ders” üzerinden yazılır ve listemizdeki dört okulun dördü de bir dersin 45 dakika olduğunu yazıyor. Buna göre haftada 20 ders 15 saat, 25 ders yaklaşık 19 saat, 30 ders 22,5 saat sınıf içi eğitim demek. Alman temsilciliğinin dil kursu bilgi notu, kayıt belgesinde haftada en az 18 ders saati arıyor; Almanca sürümü bunu “18 Unterrichtseinheiten”, yani 18 ders birimi olarak yazıyor. Yukarıdaki tablolardaki tam zamanlı kursların hepsi haftada en az 20 ders. Yine de vizeye uygunluğu sayı değil, okulun düzenlediği kayıt belgesi gösterir: belgede haftalık ders sayısı, kursun başlangıç ve bitiş tarihi yazmalı.
+
+Hangi yoğunluğun sana uyduğu hedefine bağlı. Kısa sürede seviye atlamak ya da bir sınav tarihine yetişmek istiyorsan 24-30 derslik kurslar daha hızlı ilerler, ama haftalık ücret de buna göre artar. Uzun kalacaksan 20 derslik standart kurs, onu sunan okullarda haftalık ücreti en düşük seçenek. Akşam ve cumartesi kursları da listelerde var, ama bunlar haftada birkaç ders olduğu için dil kursu vizesi için yetmez ve tablolarda gösterilmez.
+
+## Kurs ne zaman başlar, kaç yaşında gidilir
+
+Önceden Almanca bilenler için okulların hepsinde kurs her pazartesi başlıyor; hangi sınıfa gireceğini okulun seviye tespiti belirler. Hiç Almanca bilmeyenler için başlangıç seyrek: DID’de ayda bir ya da iki tarih var ve Aralık’ta başlangıç yok, GLS’de sıfırdan başlayanlar ayın ilk pazartesisi başlıyor, Humboldt-Institut Konstanz’da sıfırdan başlayanlar için ayda bir tarih var. Takvimi bu tarihlere göre kurmak gerekir; uçak ve konaklama da buna bağlı.
+
+Yaş sınırı okula göre değişiyor: English Path Berlin’de en düşük yaş 16, DID’de 17, Humboldt-Institut’un yetişkin kurslarında 18. Konaklamada da sınır var: DID’in öğrenci yurdu ile English Path’in hostel, otel ve aparthotel seçenekleri 18 yaş ve üzeri için. Okulların yazdığı sınıf mevcutları birbirine yakın: DID 10 ile 15 kişi arası, English Path en fazla 15, Humboldt-Institut ortalama 10 kişi diyor. 18 yaşından küçük bir öğrenci için yetişkin kursu yerine gözetimli bir program daha uygundur; bunun için [Almanya’da yaz okulu](/yaz-okulu/almanya/) sayfasına bak.
+
+## Sınav hazırlığı ve sınav merkezleri
+
+Üniversite hedefin varsa okulun sınav merkezi olup olmadığı işini kolaylaştırır. DID dört şehirdeki okulunun, GLS Berlin ve Humboldt-Institut da kendi merkezlerinin TestDaF ve telc sınav merkezi olduğunu yazıyor. DID ve GLS genel kursun yanında sınav hazırlık kursu da sunuyor; bu kursların fiyatı genel kurstan ayrı ve yukarıdaki tablolarda yok. Hangi sınavın sana uyduğunu [TestDaF ve DSH](/sinavlar/testdaf-dsh/) ile [telc sınavına hazırlık](/dil-okullari/telc-hazirlik/) sayfalarında anlattık.
+
+## Ders ücretinin dışında ne ödersin
+
+Haftalık ders ücreti bütçenin yalnızca bir kalemi. Okulların listelerinde şu ek kalemler de var: bir kerelik kayıt ücreti (GLS’de 35, DID’de 50, English Path’te 70 EUR; Humboldt-Institut’un 2027 listesinde ayrı bir kayıt ücreti satırı yok), ders materyali (Humboldt-Institut’ta fiyata dahil, diğerlerinde ayrı), yaz aylarında bazı kurslara eklenen sezon ücreti ve konaklamada şehir vergisi. Berlin’de okulların listeleri konaklamaya yüzde 7,5 şehir vergisi eklendiğini yazıyor. Bu kalemlerin her okuldaki tutarı ve koşulu okulun kendi sayfasında yazıyor.
+
+Okul dışı giderler için resmî bir alt sınır var: Alman temsilciliğinin dil kursu bilgi notu, geçim kanıtı olarak ayda en az {{fact:almanya-finansman-kaniti.monthly-language-course}} istiyor. Bu tutar bir yaşam maliyeti tahmini değil, vize için gösterilmesi gereken asgari geçim parasıdır; kira ve günlük giderin şehre göre bunun üstüne çıkabileceğini hesaba kat. Kanıtın bloke hesapla nasıl gösterildiğini [bloke hesap Almanya](/ulkeler/almanya/bloke-hesap/) rehberinde anlattık.
 
 ## Almanya ücretsiz dil kursu var mı
 

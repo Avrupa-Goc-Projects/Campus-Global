@@ -11,7 +11,8 @@
 // `costsFirst` (PricePage, plan 9.1 T06) moves CostTable directly under Facts.
 // JSON-LD (WebPage, Service for T04/T07, FAQPage) comes from buildPageModel().
 // School list (plan 1): a language-school country hub (T04) or city page (T05) shows the SchoolList block
-// right after TopicCards when the school database has campuses for that country or city.
+// right after TopicCards when the school database has campuses for that country or city; a country hub with
+// `sections.compare` adds the SchoolCompare tables (cities, intensity, accommodation) right after it.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
 import Hero from '@/components/sections/Hero.astro';
@@ -29,10 +30,11 @@ import CostTable from '@/components/blocks/CostTable.astro';
 import Faq from '@/components/blocks/Faq.astro';
 import RelatedCards from '@/components/blocks/RelatedCards.astro';
 import SchoolList from '@/components/blocks/SchoolList.astro';
+import SchoolCompare from '@/components/blocks/SchoolCompare.astro';
 import GapBanner from '@/components/blocks/GapBanner.astro';
 import LeadForm from '@/components/blocks/LeadForm.astro';
 import { render } from 'astro:content';
-import { schoolItemsFor } from '@/lib/schools/load';
+import { countryCompareFor, schoolItemsFor } from '@/lib/schools/load';
 import { buildPageModel, chooserOptions, gapPrefix, tocOf, type PageEntry, type RelatedInput } from './page-data';
 
 interface Props {
@@ -53,6 +55,8 @@ const toc = (m.entry.body ?? '').trim() ? tocOf((await render(m.entry)).headings
 const isSchoolHub = data.line === 'dil' && !!data.country && (data.template === 'T04' || (data.template === 'T05' && !!data.city));
 const schoolItems = isSchoolHub ? await schoolItemsFor({ country: data.country, ...(data.template === 'T05' ? { city: data.city } : {}) }) : [];
 const schoolPlace = data.breadcrumb[data.breadcrumb.length - 1][0];
+// City / intensity / accommodation comparison: opt-in per country hub (sections.compare).
+const compare = isSchoolHub && data.template === 'T04' && data.country && s.compare ? await countryCompareFor(data.country, s.compare.otherLanguages) : null;
 ---
 <BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
   <GapBanner gaps={data.dataGaps} />
@@ -81,6 +85,7 @@ const schoolPlace = data.breadcrumb[data.breadcrumb.length - 1][0];
   {m.tileInput.length > 0 && <DestinationGrid tiles={m.tileInput} title={heads.destinations?.title} lead={heads.destinations?.lead} />}
   {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
   <SchoolList title="Okullar ve haftalık fiyatlar" lead={`${schoolPlace}: okulların kendi fiyat listelerinden aldığımız haftalık ders ücretleri.`} groups={[{ items: schoolItems }]} indexLink />
+  {compare && data.country && <SchoolCompare country={data.country} countryName={m.country ?? schoolPlace} data={compare} />}
   <ProseBody entry={m.entry} />
   {data.checklist.map((c) => (
     <Checklist country={c.country} level={c.level} title={c.title} lead={c.lead} id={`belgeler-${c.country}${c.level ? `-${c.level}` : ''}`} />

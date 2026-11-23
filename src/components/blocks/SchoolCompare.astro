@@ -1,0 +1,136 @@
+---
+// Country hub comparison (DetailPage, opt-in with `sections.compare`, 2026-11-24): one table per city (schools,
+// weekly tuition for a 4-week stay, lowest long-stay weekly price, price list year), then weekly tuition by course
+// intensity and weekly accommodation by kind. Every figure is computed at build time from the same price rows as
+// the campus pages (src/content/priceSheets), so a new price list updates the tables. Renders nothing without cities.
+import { formatIso, formatMoney } from '@/components/tools/price-math';
+import { resolveLink } from '@/data/nav';
+import { href } from '@/lib/urls';
+import { COMPARE_WEEKS, type PriceSpan } from '@/lib/schools/model';
+import type { CountryCompare } from '@/lib/schools/load';
+
+interface Props {
+  country: string;
+  countryName: string;
+  data: CountryCompare;
+  id?: string;
+}
+
+const { country, countryName, data, id = 'sehir-karsilastirma' } = Astro.props;
+const { cities, intensity, stays, checked } = data;
+const span = (s: PriceSpan) => (s.min === s.max ? formatMoney(s.min, s.currency) : `${formatMoney(s.min, s.currency)} - ${formatMoney(s.max, s.currency)}`);
+const cityLink = (city: string) => resolveLink(`/dil-okullari/${country}/${city}/`, true);
+const years = [...new Set(cities.flatMap((c) => c.years))].sort((a, b) => a - b);
+---
+{cities.length > 0 && (
+  <section id={id} class="section" aria-labelledby={`${id}-title`} data-cg="reveal">
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      <div class="sec-head">
+        <h2 id={`${id}-title`} class="h2">{countryName} dil okulları şehir şehir</h2>
+        <p class="lead mt-3">Birlikte çalıştığımız okulların {countryName} şubeleri, şehre göre. Ücretler okulların kendi fiyat listelerinden hesaplandı: kişi başı, haftalık, konaklama hariç.</p>
+      </div>
+      <div class="sc-wrap mt-8" role="region" aria-label={`${countryName} dil okulları, şehirlere göre haftalık ücret`} tabindex="0">
+        <table class="sc-table">
+          <thead>
+            <tr>
+              <th scope="col">Şehir</th>
+              <th scope="col">Okullar</th>
+              <th scope="col">{COMPARE_WEEKS} haftalık kursta haftalık</th>
+              <th scope="col">Uzun kalışta en düşük haftalık</th>
+              <th scope="col">Fiyat listesi</th>
+            </tr>
+          </thead>
+          <tbody>
+            {cities.map((c) => {
+              const link = cityLink(c.city);
+              return (
+                <tr>
+                  <th scope="row">{link ? <a class="link" href={link}>{c.cityName}</a> : c.cityName}<small>{c.schools.length} okul</small></th>
+                  <td>
+                    <ul class="sc-schools">
+                      {c.schools.map((s) => <li><a class="link" href={href(s.path)}>{s.name}</a></li>)}
+                    </ul>
+                  </td>
+                  <td>{c.short ? <b>{span(c.short)}</b> : 'Okula sor'}{c.short && c.schools.length > 1 && <small>okulların en uygun tam zamanlı kursu</small>}</td>
+                  <td>{c.long ? <><b>{formatMoney(c.long.amount, c.long.currency)}</b><small>{c.long.label}</small></> : 'Okula sor'}</td>
+                  <td>{c.years.join(', ')}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+
+      {intensity.length > 0 && (
+        <>
+          <h3 class="h3 mt-12">Kurs yoğunluğuna göre haftalık ücret</h3>
+          <p class="mt-3 sc-text">Aynı okulda haftalık ders sayısı arttıkça ücret de artar. Aralık, {COMPARE_WEEKS} haftalık bir kursta bu yoğunluktaki grup kurslarının en düşük ve en yüksek haftalık ücretidir; birebir dersli kurslar ve konaklamalı paketler dahil değil.</p>
+          <div class="sc-wrap mt-6" role="region" aria-label="Kurs yoğunluğuna göre haftalık ücret" tabindex="0">
+            <table class="sc-table sc-narrow">
+              <thead>
+                <tr>
+                  <th scope="col">Kurs yoğunluğu</th>
+                  <th scope="col">Haftalık ücret ({COMPARE_WEEKS} hafta)</th>
+                  <th scope="col">Şube sayısı</th>
+                </tr>
+              </thead>
+              <tbody>
+                {intensity.map((l) => (
+                  <tr>
+                    <th scope="row">{l.label}</th>
+                    <td><b>{span(l.span)}</b></td>
+                    <td>{l.campuses}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+
+      {stays.length > 0 && (
+        <>
+          <h3 class="h3 mt-12">Konaklama türüne göre haftalık ücret</h3>
+          <p class="mt-3 sc-text">Okulların ayarladığı konaklamanın {COMPARE_WEEKS} haftalık kalışta kişi başı haftalık ücreti. Yalnızca birlikte gelen iki kişiye verilen oda fiyatları dahil değil; sezon ekleri, şehir turizm vergisi ve yerleştirme ücretleri her okulun sayfasında ayrıca yazıyor.</p>
+          <div class="sc-wrap mt-6" role="region" aria-label="Konaklama türüne göre haftalık ücret" tabindex="0">
+            <table class="sc-table sc-narrow">
+              <thead>
+                <tr>
+                  <th scope="col">Konaklama türü</th>
+                  <th scope="col">Haftalık ücret ({COMPARE_WEEKS} hafta)</th>
+                  <th scope="col">Şube sayısı</th>
+                </tr>
+              </thead>
+              <tbody>
+                {stays.map((l) => (
+                  <tr>
+                    <th scope="row">{l.label}</th>
+                    <td><b>{span(l.span)}</b></td>
+                    <td>{l.campuses}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+
+      <p class="micro mt-4">
+        Kaynak: okulların {years.join(' ve ')} fiyat listeleri{checked && <>, son kontrol <time datetime={checked.last}>{formatIso(checked.last)}</time></>}. Ders ücreti dışındaki kayıt, materyal ve sezon ücretleri ile listenin bağlantısı her okulun sayfasında. Kesin tutar, okuldan yazılı teklifle netleşir.
+      </p>
+    </div>
+  </section>
+)}
+
+<style>
+  .sc-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 1px var(--color-teal-100); }
+  .sc-table { width: 100%; min-width: 40rem; border-collapse: collapse; font-size: 0.9375rem; }
+  .sc-narrow { min-width: 28rem; }
+  .sc-table th, .sc-table td { padding: 0.8rem 1rem; text-align: left; vertical-align: top; border-top: 1px solid var(--color-ink-100); }
+  .sc-table thead th { border-top: 0; background: var(--color-teal-50); color: var(--color-teal-900); font-weight: 720; }
+  .sc-table tbody th { min-width: 8rem; font-weight: 700; }
+  .sc-table small { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--color-ink-700); }
+  .sc-table td b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sc-schools { display: grid; gap: 0.25rem; }
+  .sc-text { max-width: 46rem; color: var(--color-ink-700); }
+</style>

@@ -61,4 +61,4 @@ Okul ders ücretini kümülatif olarak veriyor: ilk sekiz hafta için bir tarife
 
 ## Kaydolmadan önce
 
-Fiyatlar okulun 2027 yetişkin fiyat listesinden alındı ve 11 Kasım 2026’da kontrol edildi; okul listeyi “Status 7 / 2026” olarak işaretliyor. Kayıt aşamasında güncel teklifi okuldan yazılı olarak teyit ederiz. Düzeyine, süreye ve bütçene göre hangi kursun sana uyduğunu birlikte seçmek için bize yaz.
+Fiyatlar okulun 2027 yetişkin fiyat listesinden alındı ve 11 Kasım 2026’da kontrol edildi; okul listeyi “Status 7 / 2026” olarak işaretliyor. Kayıt aşamasında güncel teklifi okuldan yazılı olarak teyit ederiz. Düzeyine, süreye ve bütçene göre hangi kursun sana uyduğunu birlikte seçmek için bize yaz. Bu şubeyi Almanya’daki diğer şehir ve okullarla haftalık ücret üzerinden karşılaştırmak için [Almanya dil okulu](/dil-okullari/almanya/) sayfasındaki şehir tablosuna bakabilirsin.

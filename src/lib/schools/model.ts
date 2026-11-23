@@ -1,6 +1,6 @@
 // Pure helpers behind the school pages (T14 campus page, T15 list pages, SchoolList blocks): URLs,
 // price table shaping, grouping and "other schools" lookups. No Astro, no IO: unit tested in tests/schools-model.test.ts.
-import { formatIso, perWeekAt, type Currency, type PriceRow, type Stay, type Step, type WeeklyFee } from '@/components/tools/price-math';
+import { formatIso, perWeekAt, stayCovers, type Currency, type PriceRow, type Stay, type Step, type WeeklyFee } from '@/components/tools/price-math';
 import type { CampusRecord, SchoolRecord } from './schema';
 import { OPEN_ENDED_WEEKS } from './sheets';
 
@@ -277,4 +277,153 @@ export function groupCampuses(campuses: readonly CampusRecord[], countryNames: R
 export function otherCampuses(campuses: readonly CampusRecord[], campus: CampusRecord): { sameCity: CampusRecord[]; sameCountry: CampusRecord[] } {
   const rest = campuses.filter((c) => c.id !== campus.id && c.country === campus.country);
   return { sameCity: rest.filter((c) => c.city === campus.city), sameCountry: rest.filter((c) => c.city !== campus.city) };
+}
+
+/** Stay length the country comparison tables quote weekly prices for (the calculator's default stay). */
+export const COMPARE_WEEKS = 4;
+
+/** A min-max span of weekly prices (same currency); `min === max` when only one price exists. */
+export interface PriceSpan {
+  min: number;
+  max: number;
+  currency: Currency;
+}
+
+const spanOf = (prices: readonly number[], currency: Currency): PriceSpan | null =>
+  prices.length > 0 ? { min: Math.min(...prices), max: Math.max(...prices), currency } : null;
+
+/** Full-time rows that serve a stay of `weeks` (part-time courses never count in a comparison). */
+const fullTimeAt = (rows: readonly PriceRow[], weeks: number) => rows.filter((r) => !r.partTime && weeks >= r.weeksMin && weeks <= r.weeksMax);
+
+/** The cheapest full-time weekly tuition of one campus for a stay of `weeks`, or null. */
+export function cheapestAt(rows: readonly PriceRow[], weeks: number): number | null {
+  const prices = fullTimeAt(rows, weeks).map((r) => perWeekAt(r, weeks));
+  return prices.length > 0 ? Math.min(...prices) : null;
+}
+
+export interface CityCompareLine {
+  city: string;
+  cityName: string;
+  schools: SchoolListItem[];
+  /** Cheapest full-time weekly tuition of each campus at COMPARE_WEEKS: from the cheapest to the dearest campus. */
+  short: PriceSpan | null;
+  /** The lowest "from" price of the city (long stay) and the stay length it belongs to. */
+  long: (LowestPrice & { label: string }) | null;
+  /** Price list years of the city's campuses, ascending. */
+  years: number[];
+}
+
+/**
+ * One line per city of a country hub's comparison table, cities in the order of `items` (schoolItemsFor sorts by
+ * city). `rows` are every price row; a campus without rows is listed but adds no price. Mixed currencies in a city
+ * leave its spans empty rather than compare euros with pounds.
+ */
+export function cityCompare(items: readonly SchoolListItem[], rows: readonly PriceRow[], cityOf: (item: SchoolListItem) => string, weeks = COMPARE_WEEKS): CityCompareLine[] {
+  const cities = new Map<string, CityCompareLine>();
+  for (const item of items) {
+    const city = cityOf(item);
+    const line = cities.get(city) ?? { city, cityName: item.cityName, schools: [], short: null, long: null, years: [] };
+    line.schools.push(item);
+    cities.set(city, line);
+  }
+  for (const line of cities.values()) {
+    const mine = rows.filter((r) => line.schools.some((s) => s.id === r.campus));
+    const currencies = new Set(mine.map((r) => r.currency));
+    line.years = [...new Set(line.schools.map((s) => s.priceYear))].sort((a, b) => a - b);
+    if (currencies.size !== 1) continue;
+    const currency = mine[0].currency;
+    const perCampus = line.schools.flatMap((s) => {
+      const p = cheapestAt(mine.filter((r) => r.campus === s.id), weeks);
+      return p === null ? [] : [p];
+    });
+    line.short = spanOf(perCampus, currency);
+    const low = lowestWeekly(mine);
+    line.long = low ? { ...low, label: lowestLabel(low) } : null;
+  }
+  return [...cities.values()];
+}
+
+/** Weekly lesson count written in a course name ("Standard (haftada 20 ders)"), or null. */
+export function lessonsPerWeek(course: string): number | null {
+  const m = /haftada\s+(\d+)\s+ders/i.exec(course);
+  return m ? Number(m[1]) : null;
+}
+
+/** Intensity bands of the comparison table: lessons per week. */
+export const INTENSITY_BANDS: ReadonlyArray<{ min: number; max: number; label: string }> = [
+  { min: 20, max: 20, label: 'Standart: haftada 20 ders' },
+  { min: 21, max: 26, label: 'Yoğun: haftada 24-25 ders' },
+  { min: 27, max: 40, label: 'Çok yoğun: haftada 28-30 ders' },
+];
+
+/** Courses left out of the intensity table: accommodation packages (the price is not tuition alone) and one-to-one courses. */
+const notGroupTuition = /paket|birebir/i;
+
+export interface IntensityLine {
+  label: string;
+  /** Weekly tuition at COMPARE_WEEKS across the campuses' courses of this band. */
+  span: PriceSpan;
+  /** Campuses that offer a course of this band. */
+  campuses: number;
+}
+
+/**
+ * Weekly group tuition by intensity (lessons per week read from the course name) at `weeks`, across the given
+ * campuses. Skips part-time courses, packages, one-to-one courses and courses whose name starts with one of
+ * `otherLanguages`. A band without a course is left out; mixed currencies give no lines.
+ */
+export function intensityCompare(rows: readonly PriceRow[], otherLanguages: readonly string[] = [], weeks = COMPARE_WEEKS): IntensityLine[] {
+  const usable = fullTimeAt(rows, weeks).filter((r) => !notGroupTuition.test(r.course) && !otherLanguages.some((l) => r.course.startsWith(l)));
+  if (new Set(usable.map((r) => r.currency)).size !== 1) return [];
+  const currency = usable[0].currency;
+  return INTENSITY_BANDS.flatMap((band) => {
+    const inBand = usable.filter((r) => {
+      const n = lessonsPerWeek(r.course);
+      return n !== null && n >= band.min && n <= band.max;
+    });
+    const span = spanOf(inBand.map((r) => perWeekAt(r, weeks)), currency);
+    return span ? [{ label: band.label, span, campuses: new Set(inBand.map((r) => r.campus)).size }] : [];
+  });
+}
+
+/** Accommodation kinds of the comparison table, matched on the type text in this order (first match wins). */
+export const STAY_KINDS: ReadonlyArray<{ label: string; test: RegExp }> = [
+  { label: 'Aile yanı', test: /aile yanı/i },
+  { label: 'Öğrenci yurdu, kampüs apartmanı', test: /yurdu|kampüs apartmanı/i },
+  { label: 'Aparthotel, stüdyo, özel oda', test: /aparthotel|stüdyo|özel oda/i },
+  { label: 'Hostel, gençlik oteli, otel', test: /hostel|otel/i },
+];
+
+/** Prices that only hold for two people booking together are not what one student pays alone. */
+const sharedWithCompanion = /iki kişi|birlikte/i;
+
+export interface StayLine {
+  label: string;
+  span: PriceSpan;
+  campuses: number;
+}
+
+/**
+ * Weekly accommodation price by kind for a stay of `weeks`, across the given campuses: every entry that serves
+ * that stay (all seasons), except prices for two people travelling together. Mixed currencies give no lines.
+ */
+export function stayCompare(rows: readonly PriceRow[], weeks = COMPARE_WEEKS): StayLine[] {
+  const byCampus = new Map<string, Stay[]>();
+  for (const row of rows) if (row.campus) byCampus.set(row.campus, [...(byCampus.get(row.campus) ?? []), ...row.accommodation]);
+  const currency = rows[0]?.currency;
+  if (!currency || new Set(rows.map((r) => r.currency)).size !== 1) return [];
+  return STAY_KINDS.flatMap((kind) => {
+    const prices: number[] = [];
+    const campuses = new Set<string>();
+    for (const [campus, stays] of byCampus) {
+      for (const stay of stays) {
+        if (sharedWithCompanion.test(stay.type) || !stayCovers(stay, weeks)) continue;
+        if (STAY_KINDS.find((k) => k.test.test(stay.type)) !== kind) continue;
+        prices.push(perWeekAt({ pricePerWeek: stay.perWeek, after: stay.after }, weeks));
+        campuses.add(campus);
+      }
+    }
+    const span = spanOf(prices, currency);
+    return span ? [{ label: kind.label, span, campuses: campuses.size }] : [];
+  });
 }

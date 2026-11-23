@@ -50,4 +50,4 @@ Tutarlar euro cinsinden, kişi başı ve haftalık. Yoğun kursta iki sütun var
 
 ## Kaydolmadan önce
 
-Fiyatlar okulun 2027 fiyat listesinden alındı ve 10 Kasım 2026’da kontrol edildi. Kayıt aşamasında güncel teklifi okuldan yazılı olarak teyit ederiz. Süre ve bütçene göre konaklamasız kurs mu yoksa paket mi sana uyduğunu birlikte seçmek için bize yaz.
+Fiyatlar okulun 2027 fiyat listesinden alındı ve 10 Kasım 2026’da kontrol edildi. Kayıt aşamasında güncel teklifi okuldan yazılı olarak teyit ederiz. Süre ve bütçene göre konaklamasız kurs mu yoksa paket mi sana uyduğunu birlikte seçmek için bize yaz. Bu merkezi Almanya’daki diğer şehir ve okullarla haftalık ücret üzerinden karşılaştırmak için [Almanya dil okulu](/dil-okullari/almanya/) sayfasındaki şehir tablosuna bakabilirsin.

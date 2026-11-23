@@ -62,4 +62,4 @@ Ders ücretinde okulun kuralı şu: ilk sekiz haftanın toplamına dokuzuncu haf
 
 ## Kaydolmadan önce
 
-Hamburg rakamları DID’in 2027 yetişkin listesinden (“Status 7 / 2026”); kontrol tarihi 11 Kasım 2026. Liste Hamburg için bir turizm katkısı basmadığından, bu kalemi ve kesin toplamı kayıttan önce okulun yazılı teklifinde görmek isteriz. Esplanade’deki bu şube için kurs ve konaklama seçimini birlikte yapmak istersen bize yaz.
+Hamburg rakamları DID’in 2027 yetişkin listesinden (“Status 7 / 2026”); kontrol tarihi 11 Kasım 2026. Liste Hamburg için bir turizm katkısı basmadığından, bu kalemi ve kesin toplamı kayıttan önce okulun yazılı teklifinde görmek isteriz. Esplanade’deki bu şube için kurs ve konaklama seçimini birlikte yapmak istersen bize yaz. Bu şubeyi Almanya’daki diğer şehir ve okullarla haftalık ücret üzerinden karşılaştırmak için [Almanya dil okulu](/dil-okullari/almanya/) sayfasındaki şehir tablosuna bakabilirsin.

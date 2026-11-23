@@ -55,4 +55,4 @@ Sosyal programda Berlin Duvarı Anıtı gibi yerlere ziyaretler var; çevredeki 
 
 ## Kaydolmadan önce
 
-Fiyatlar okulun 2026 listesinden alındı, liste 13 Kasım 2026’da okundu ve 31 Aralık 2026’ya kadar geçerli. 2027’de başlayacak kurslar için okuldan güncel fiyat almak gerekiyor. Almanca mı İngilizce mi, hangi yoğunlukta, hangi konaklamayla, bunu birlikte seçmek ve teklifi yazılı doğrulatmak için bize yaz.
+Fiyatlar okulun 2026 listesinden alındı, liste 13 Kasım 2026’da okundu ve 31 Aralık 2026’ya kadar geçerli. 2027’de başlayacak kurslar için okuldan güncel fiyat almak gerekiyor. Almanca mı İngilizce mi, hangi yoğunlukta, hangi konaklamayla, bunu birlikte seçmek ve teklifi yazılı doğrulatmak için bize yaz. Bu okulu Almanya’daki diğer şehir ve okullarla haftalık ücret üzerinden karşılaştırmak için [Almanya dil okulu](/dil-okullari/almanya/) sayfasındaki şehir tablosuna bakabilirsin.

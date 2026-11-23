@@ -5,7 +5,7 @@ import { getCollection } from 'astro:content';
 import type { Currency, PriceRow } from '@/components/tools/price-math';
 import countries from '@/data/countries.json';
 import type { CampusRecord, SchoolRecord } from './schema';
-import { campusesWhere, listItem, summaryLines, type CampusFilter, type SchoolListItem, type SummaryLine } from './model';
+import { campusesWhere, cityCompare, intensityCompare, listItem, stayCompare, summaryLines, type CampusFilter, type CityCompareLine, type IntensityLine, type SchoolListItem, type StayLine, type SummaryLine } from './model';
 import { expandPriceSheet, sheetProblems } from './sheets';
 
 export interface SchoolData {
@@ -86,4 +86,32 @@ export async function schoolPriceEntriesFor(filter: CampusFilter = {}): Promise<
     if (mine.length === 0) return [];
     return [{ item, currency: mine[0].currency, checked: mine[0].checked, sourceUrl: mine[0].sourceUrl, lines: summaryLines(mine) }];
   });
+}
+
+export interface CountryCompare {
+  cities: CityCompareLine[];
+  intensity: IntensityLine[];
+  stays: StayLine[];
+  /** ISO dates the country's price rows were last checked, oldest and newest. */
+  checked: { first: string; last: string } | null;
+}
+
+/**
+ * Country hub comparison (DetailPage `sections.compare`): cities, tuition by intensity and accommodation by kind,
+ * all computed from the same price rows as the campus pages. `otherLanguages` are course-name prefixes left out of
+ * the intensity table (the English courses of a German school on the German hub).
+ */
+export async function countryCompareFor(country: string, otherLanguages: readonly string[] = []): Promise<CountryCompare> {
+  const { campuses, rows } = await loadSchoolData();
+  const items = await schoolItemsFor({ country });
+  const ids = new Set(items.map((i) => i.id));
+  const mine = rows.filter((r) => r.campus && ids.has(r.campus));
+  const cityById = new Map(campuses.map((c) => [c.id, c.city]));
+  const dates = mine.flatMap((r) => (r.checked ? [r.checked] : [])).sort();
+  return {
+    cities: cityCompare(items, mine, (item) => cityById.get(item.id) ?? item.cityName),
+    intensity: intensityCompare(mine, otherLanguages),
+    stays: stayCompare(mine),
+    checked: dates.length > 0 ? { first: dates[0], last: dates[dates.length - 1] } : null,
+  };
 }

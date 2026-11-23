@@ -62,4 +62,4 @@ Ders ücreti kümülatif ilerliyor: ilk sekiz hafta daha yüksek, dokuzuncu haft
 
 ## Kaydolmadan önce
 
-Bu sayfadaki her tutar DID’in “Status 7 / 2026” işaretli 2027 yetişkin listesinden; listeyi 11 Kasım 2026’da açıp okuduk. Frankfurt’a özgü turizm katkısı dahil bütün kalemleri kayıttan önce okuldan alacağımız yazılı bir teklifle doğrularız. Seviyene, kalış süresine ve bütçene uyan kurs ile konaklamayı seçmek için bize yazman yeterli.
+Bu sayfadaki her tutar DID’in “Status 7 / 2026” işaretli 2027 yetişkin listesinden; listeyi 11 Kasım 2026’da açıp okuduk. Frankfurt’a özgü turizm katkısı dahil bütün kalemleri kayıttan önce okuldan alacağımız yazılı bir teklifle doğrularız. Seviyene, kalış süresine ve bütçene uyan kurs ile konaklamayı seçmek için bize yazman yeterli. Bu şubeyi Almanya’daki diğer şehir ve okullarla haftalık ücret üzerinden karşılaştırmak için [Almanya dil okulu](/dil-okullari/almanya/) sayfasındaki şehir tablosuna bakabilirsin.

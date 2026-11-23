@@ -23,6 +23,11 @@ import {
   uniqueAccommodation,
   uniqueFees,
   uniqueWeeklyFees,
+  cheapestAt,
+  cityCompare,
+  intensityCompare,
+  lessonsPerWeek,
+  stayCompare,
 } from '@/lib/schools/model';
 
 const school = schoolSchema.parse({
@@ -434,5 +439,72 @@ describe('part-time courses and the "from" price', () => {
   it('applies the same rule to the list item and keeps the part-time rows in the table', () => {
     expect(listItem(campus, school, rows, { ingiltere: 'İngiltere' }).from).toMatchObject({ amount: 249 });
     expect(courseBands(rows).map((c) => c.course)).toContain('Saturday 5');
+  });
+});
+
+describe('country comparison helpers', () => {
+  const city2 = campusSchema.parse({ ...campus, id: 'test-school-brighton', city: 'brighton', cityName: 'Brighton', priceYear: 2026 });
+  const sheet2 = priceSheetSchema.parse({
+    campus: 'test-school-brighton',
+    validFrom: '2026-01-01',
+    validUntil: '2026-12-31',
+    source: 'Test School, Prices 2026',
+    extraFees: [],
+    accommodation: [
+      { type: 'Aile yanı, tek kişilik oda', perWeek: 300 },
+      { type: 'Aile yanı, çift kişilik oda (iki kişi birlikte)', perWeek: 200 },
+      { type: 'Öğrenci yurdu', perWeek: 500, weeksMin: 1, weeksMax: 1 },
+      { type: 'Öğrenci yurdu', perWeek: 350, weeksMin: 2 },
+      { type: 'Aparthotel, stüdyo', perWeek: 600 },
+      { type: 'Gençlik oteli, tek kişilik', perWeek: 360 },
+    ],
+    courses: [
+      { course: 'Standard (haftada 20 ders)', bands: [{ weeksMin: 1, weeksMax: 8, pricePerWeek: 200 }, { weeksMin: 9, weeksMax: 52, pricePerWeek: 100, after: { weeks: 8, total: 1600 } }] },
+      { course: 'Premium (haftada 30 ders)', bands: [{ weeksMin: 1, weeksMax: 52, pricePerWeek: 300 }] },
+      { course: 'Intensive 30, yurt paketi (haftada 30 ders)', bands: [{ weeksMin: 1, weeksMax: 52, pricePerWeek: 900 }] },
+      { course: 'İngilizce Classic (haftada 20 ders)', bands: [{ weeksMin: 1, weeksMax: 52, pricePerWeek: 150 }] },
+      { course: 'Evening (haftada 6 ders)', partTime: true, bands: [{ weeksMin: 1, weeksMax: 52, pricePerWeek: 50 }] },
+    ],
+  });
+  const rows2 = expandPriceSheet(sheet2, city2, school);
+
+  it('reads the weekly lesson count from a course name', () => {
+    expect(lessonsPerWeek('Standard (haftada 20 ders)')).toBe(20);
+    expect(lessonsPerWeek('Morning 20')).toBeNull();
+  });
+
+  it('takes the cheapest full-time weekly tuition at a stay length, step rows included', () => {
+    expect(cheapestAt(rows2, 4)).toBe(150);
+    expect(cheapestAt(rows2.filter((r) => !r.course.startsWith('İngilizce')), 12)).toBeCloseTo(2000 / 12, 2);
+    expect(cheapestAt([], 4)).toBeNull();
+  });
+
+  it('builds one line per city with the span of the campuses and their price years', () => {
+    const items = [listItem(campus, school, [], {}), listItem(city2, school, rows2, {})];
+    const lines = cityCompare(items, rows2, (i) => (i.id === city2.id ? 'brighton' : 'londra'));
+    expect(lines.map((l) => l.city)).toEqual(['londra', 'brighton']);
+    expect(lines[0]).toMatchObject({ short: null, long: null, years: [2027] });
+    expect(lines[1].short).toEqual({ min: 150, max: 150, currency: 'GBP' });
+    expect(lines[1].years).toEqual([2026]);
+  });
+
+  it('groups group tuition by intensity without packages, part-time or other-language courses', () => {
+    const lines = intensityCompare(rows2, ['İngilizce']);
+    expect(lines.map((l) => [l.label, l.span.min, l.span.max, l.campuses])).toEqual([
+      ['Standart: haftada 20 ders', 200, 200, 1],
+      ['Çok yoğun: haftada 28-30 ders', 300, 300, 1],
+    ]);
+    expect(intensityCompare(rows2)[0].span.min).toBe(150);
+  });
+
+  it('groups accommodation by kind for the stay length and skips prices for two people together', () => {
+    expect(stayCompare(rows2).map((l) => [l.label, l.span.min, l.span.max])).toEqual([
+      ['Aile yanı', 300, 300],
+      ['Öğrenci yurdu, kampüs apartmanı', 350, 350],
+      ['Aparthotel, stüdyo, özel oda', 600, 600],
+      ['Hostel, gençlik oteli, otel', 360, 360],
+    ]);
+    expect(stayCompare(rows2, 1).find((l) => l.label.startsWith('Öğrenci'))?.span.min).toBe(500);
+    expect(stayCompare([])).toEqual([]);
   });
 });
