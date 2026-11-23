@@ -21,7 +21,7 @@ headTerm: "cv ne demek"
 supportingTerms: ["cv nedir", "cv açılımı", "curriculum vitae", "cv türkçe karşılığı"]
 ymyl: false
 reviewBy: 2027-05-12
-updatedDate: 2026-11-12
+updatedDate: 2026-11-23
 publishedDate: 2026-11-12
 sources:
   - { name: "UC Berkeley Career Engagement, The CV, Part 1: Overview", url: "https://career.berkeley.edu/grad-students-postdocs/academic-job-search/the-cv-part-1-overview/", accessed: 2026-11-12 }
@@ -43,6 +43,7 @@ sections:
     - rehber/cv-ile-ozgecmis-ayni-sey-mi
     - rehber/europass-cv-yurtdisi-basvurusunda-kabul-edilir-mi
     - rehber/cvde-bosluk-olursa-ne-olur
+    - rehber/cv-nin-turkce-karsiligi-nedir-turkce-adi-ozgecmis-mi
   related:
     - /rehber/universite-basvuru-belgeleri/
     - /rehber/niyet-mektubu-nedir/
