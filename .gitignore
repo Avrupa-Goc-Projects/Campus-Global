@@ -35,3 +35,7 @@ pnpm-debug.log*
 .npm-cache/
 release-out/
 .release-build/
+
+# hand backups left on the server (never part of a build)
+*.bak
+*.bak-*

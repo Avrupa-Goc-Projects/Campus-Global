@@ -1,0 +1,40 @@
+---
+// One guide card of the blog (hub rows, category pages, the "Bu kategoride" row): cover, category label, title,
+// one line of text and the update date; the whole card is the link. The picture is decorative here (alt=""), the
+// link is named by its title. No cover file: a soft brand tile with the category icon (lucide-static, ISC).
+import { Image } from 'astro:assets';
+import Icon from '@/components/ui/Icon.astro';
+import { guideCategory } from '@/lib/guides/categories';
+import { formatDate, formatIsoDate } from '@/lib/format';
+import type { GuideCard } from '@/templates/guide-data';
+
+interface Props {
+  card: GuideCard;
+  /** Show the category label above the title (off on a category page, where every card shares it). */
+  showCategory?: boolean;
+  /** `sizes` of the cover for the layout the card sits in. */
+  sizes?: string;
+  /** Heading level of the title. */
+  as?: 'h2' | 'h3';
+  /** Load the cover eagerly (the first card above the fold). */
+  eager?: boolean;
+}
+
+const { card, showCategory = true, sizes = '(min-width: 1024px) 360px, (min-width: 640px) 45vw, 74vw', as: Tag = 'h3', eager = false } = Astro.props;
+const cat = guideCategory(card.category);
+---
+<a class="gcard" href={card.href}>
+  <span class="gcard-media" data-cat={cat.id} data-cover={card.cover.kind}>
+    {card.cover.image ? (
+      <Image src={card.cover.image} alt="" widths={[240, 360, 480, 720, 960]} sizes={sizes} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} />
+    ) : (
+      <span class="gcard-ph"><Icon name={cat.icon} /></span>
+    )}
+  </span>
+  <span class="gcard-body">
+    {showCategory && <span class="gcard-cat">{cat.short}</span>}
+    <Tag class="gcard-t">{card.title}</Tag>
+    {card.text && <span class="gcard-x">{card.text}</span>}
+    <time class="gcard-d" datetime={formatIsoDate(card.updated)}>{formatDate(card.updated)}</time>
+  </span>
+</a>

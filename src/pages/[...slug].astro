@@ -10,11 +10,13 @@ import LineHubPage from '@/templates/LineHubPage.astro';
 import DetailPage from '@/templates/DetailPage.astro';
 import PricePage from '@/templates/PricePage.astro';
 import GuidePage from '@/templates/GuidePage.astro';
+import GuideHubPage from '@/templates/GuideHubPage.astro';
 import ExamPage from '@/templates/ExamPage.astro';
 import SchoolPage from '@/templates/SchoolPage.astro';
 import SchoolListPage from '@/templates/SchoolListPage.astro';
 import { applyPageGates, getBuiltPages } from '@/lib/gates';
 import { SLUG_TEMPLATES, type PageEntry } from '@/templates/page-data';
+import { GUIDE_HUB } from '@/templates/guide-data';
 
 export const getStaticPaths = (async () => {
   await applyPageGates();
@@ -46,7 +48,8 @@ const COMPONENTS = {
   T14: SchoolPage,
   T15: SchoolListPage,
 } as const;
-const Template = COMPONENTS[entry.data.template as keyof typeof COMPONENTS];
+// The /rehber/ hub (T02) is the blog index (2026-11-23).
+const Template = entry.data.path === GUIDE_HUB ? GuideHubPage : COMPONENTS[entry.data.template as keyof typeof COMPONENTS];
 if (!Template) throw new Error(`[...slug]: no template for ${entry.data.template} (${entry.data.path})`);
 ---
 <Template entry={entry} />

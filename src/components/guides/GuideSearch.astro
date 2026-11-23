@@ -1,0 +1,21 @@
+---
+// Blog search field (2026-11-23). Instant filter in the browser (src/scripts/guide-search.ts) over the cards of the
+// page: each result <li> carries its folded search text in data-s. Without JS the form only reloads the page with
+// ?q=, which still lists everything. The live region announces the result count.
+import Icon from '@/components/ui/Icon.astro';
+
+interface Props {
+  /** Where the form submits to without JS (this page). */
+  action: string;
+  placeholder?: string;
+}
+
+const { action, placeholder = 'Ara: vize, Almanya, yüksek lisans…' } = Astro.props;
+---
+<div class="gsearch mx-auto max-w-[1200px] px-5 md:px-8">
+  <form class="gsearch-form" role="search" action={action} method="get" data-guide-search-form>
+    <label for="rehber-ara" class="sr-only">Rehberlerde ara</label>
+    <Icon name="search" />
+    <input id="rehber-ara" type="search" name="q" placeholder={placeholder} autocomplete="off" enterkeyhint="search" spellcheck="false" data-guide-search-input />
+  </form>
+</div>

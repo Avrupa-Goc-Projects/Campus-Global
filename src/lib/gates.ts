@@ -20,8 +20,15 @@ export function withoutSamples<T extends { isSample?: boolean }>(items: readonly
   return prod ? items.filter((item) => !item.isSample) : [...items];
 }
 
+/**
+ * Data gap of the weekly bot's template page (src/content/pages/rehber/otomatik-sablon.md). The panel clones the
+ * source file; the page itself is never built, on preview either (it would be an orphan with placeholder copy).
+ */
+export const TEMPLATE_GAP = 'hermes-template';
+
 /** A page with non-empty dataGaps is built on preview (with a banner) and skipped in production. */
 export function pageIsBuilt(page: { dataGaps: readonly string[] }, prod: boolean = isProd): boolean {
+  if (page.dataGaps.includes(TEMPLATE_GAP)) return false;
   return !prod || page.dataGaps.length === 0;
 }
 

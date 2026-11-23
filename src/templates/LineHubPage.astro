@@ -1,7 +1,7 @@
 ---
 // Content-clusters plan 6.2: an optional Markdown body renders after TopicCards via <ProseBody>
-// (sourced long-form copy, "Son güncelleme" and Kaynaklar); pages without a body are unchanged. The /rehber/ hub
-// adds <NewGuides> after it: the guides its body does not link yet (no orphan after a panel publish, 2026-11-19).
+// (sourced long-form copy, "Son güncelleme" and Kaynaklar); pages without a body are unchanged. The /rehber/ hub has
+// its own template since 2026-11-23 (GuideHubPage, the blog index).
 // Line hub template (T02, T03H, T10H, T11H), plan 9.1 / R 01 section 3.2. Fixed section order:
 // Breadcrumbs > Hero(inner, rings) > Facts > SubChooser + QuestionForm >
 // DestinationGrid > Process(basic) > CostTable > Faq > RelatedCards > LeadForm.
@@ -20,7 +20,6 @@ import Process from '@/components/sections/Process.astro';
 import Facts from '@/components/blocks/Facts.astro';
 import TopicCards from '@/components/blocks/TopicCards.astro';
 import ProseBody from '@/components/blocks/ProseBody.astro';
-import NewGuides from '@/components/blocks/NewGuides.astro';
 import { isProd } from '@/lib/placeholder';
 import PageMap, { type PageMapItem } from '@/components/blocks/PageMap.astro';
 import CostTable from '@/components/blocks/CostTable.astro';
@@ -28,7 +27,7 @@ import Faq from '@/components/blocks/Faq.astro';
 import RelatedCards from '@/components/blocks/RelatedCards.astro';
 import GapBanner from '@/components/blocks/GapBanner.astro';
 import LeadForm from '@/components/blocks/LeadForm.astro';
-import { buildPageModel, chooserOptions, gapPrefix, NEW_GUIDES_HUB, type PageEntry, type RelatedInput } from './page-data';
+import { buildPageModel, chooserOptions, gapPrefix, type PageEntry, type RelatedInput } from './page-data';
 
 interface Props {
   entry: PageEntry;
@@ -104,7 +103,6 @@ const chooserMore = s.chooser?.more && (m.tiles.length > 0 || !s.chooser.more.in
   {m.tileInput.length > 0 && <DestinationGrid tiles={m.tileInput} title={heads.destinations?.title} lead={heads.destinations?.lead} />}
   {s.topics && heads.topics && <TopicCards title={heads.topics.title} lead={heads.topics.lead} items={s.topics.items} />}
   <ProseBody entry={m.entry} />
-  {data.path === NEW_GUIDES_HUB && <NewGuides hub={m.entry} />}
   {s.process && <Process variant={s.process.variant} steps={s.process.steps} title={heads.process?.title} lead={heads.process?.lead} />}
   {s.costs && heads.costs && (
     <CostTable title={heads.costs.title} lead={heads.costs.lead} cardTitle={s.costs.title} rows={s.costs.rows} footnote={s.costs.footnote} icon={s.costs.icon} updated={data.updatedDate} gapKey={`cost.${gk}`} />

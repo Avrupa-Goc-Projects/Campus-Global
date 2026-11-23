@@ -11,31 +11,36 @@ interface Props {
   pill?: string;
   h1: string;
   lead: string;
-  cta?: { label: string; href?: string };
+  /** false: no button (the blog index, 2026-11-23: few buttons; the lead form is at the end of the page). */
+  cta?: { label: string; href?: string } | false;
   /** Secondary text link "WhatsApp'tan sor" next to the button. */
   wa?: boolean;
   /** Small grey line under the buttons, e.g. "4 dk okuma · Güncelleme: 5 Kasım 2026". */
   meta?: string;
+  /** Shorter hero with a smaller H1 (blog index and category pages). */
+  compact?: boolean;
 }
 
-const { pill, h1, lead, cta, wa = false, meta } = Astro.props;
+const { pill, h1, lead, cta, wa = false, meta, compact = false } = Astro.props;
 const split = h1.match(/^(.{8,60}?[:?])\s+(.+)$/s);
 const kicker = split ? split[1].replace(/:$/, '') : null;
 const hook = split ? split[2].charAt(0).toLocaleUpperCase('tr') + split[2].slice(1) : h1;
 const em = splitEmphasis(hook);
-const leadHref = cta?.href ?? localHref('lead');
+const leadHref = (cta && cta.href) || localHref('lead');
 const hasSide = Astro.slots.has('side');
 ---
-<section class="hero-calm" aria-labelledby="hero-title" data-cg="rough">
+<section class:list={['hero-calm', compact && 'hc-compact']} aria-labelledby="hero-title" data-cg="rough">
   <div class:list={['hc-in mx-auto max-w-[1200px] px-5 md:px-8', hasSide && 'hc-has-side']}>
     <div class="hc-text">
       {!kicker && pill && <p class="hc-kicker">{pill}</p>}
       <h1 id="hero-title" class="hc-h1">{kicker && <span class="hc-kicker">{kicker}<span class="sr-only">{kicker.endsWith('?') ? ' ' : ': '}</span></span>}{em.before}<span class="rough-em" data-rough="underline">{em.em}</span>{em.after}</h1>
       <p class="hc-lead">{lead}</p>
-      <div class="hc-row">
-        <a class="btn btn-primary btn-lg" id="hero-cta" href={leadHref} data-local-anchor={cta?.href ? undefined : localTargets.lead.anchor}>{cta?.label ?? 'Ücretsiz danışmanlık al'}</a>
-        {wa && <button type="button" class="hc-link" data-wa>WhatsApp’tan sor<Icon name="arrow-right" /></button>}
-      </div>
+      {(cta !== false || wa) && (
+        <div class="hc-row">
+          {cta !== false && <a class="btn btn-primary btn-lg" id="hero-cta" href={leadHref} data-local-anchor={cta?.href ? undefined : localTargets.lead.anchor}>{cta?.label ?? 'Ücretsiz danışmanlık al'}</a>}
+          {wa && <button type="button" class="hc-link" data-wa>WhatsApp’tan sor<Icon name="arrow-right" /></button>}
+        </div>
+      )}
       {meta && <p class="hc-meta">{meta}</p>}
     </div>
     {hasSide && <div class="hc-side"><slot name="side" /></div>}

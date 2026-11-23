@@ -112,12 +112,28 @@ export function createRunner(opts) {
     }
   }
 
-  function checkRepo() {
-    if (!existsSync(join(repo, '.git'))) throw new JobError(`${repo} is not a git repository; the panel needs one to record edits`);
+  const dirtyLines = () => {
+    const inputs = BUILD_INPUTS.filter((p) => existsSync(join(repo, p)));
     const tracked = git(['status', '--porcelain', '--untracked-files=no']).out;
-    const untracked = git(['status', '--porcelain', '--', ...BUILD_INPUTS.filter((p) => existsSync(join(repo, p)))]).out;
-    const dirty = [...new Set([...tracked.split('\n'), ...untracked.split('\n')].filter(Boolean))];
-    if (dirty.length) throw new JobError(`the repo has changes that are not committed, commit or remove them first:\n${dirty.slice(0, 20).join('\n')}`, { code: 'dirty' });
+    const untracked = git(['status', '--porcelain', '--', ...inputs]).out;
+    return { inputs, lines: [...new Set([...tracked.split('\n'), ...untracked.split('\n')].filter(Boolean))] };
+  };
+
+  /**
+   * The working tree must match HEAD so a panel commit (and its revert) only holds the panel's own change.
+   * Files copied onto the server by hand or by a release that skipped the commit are already live (every
+   * build reads the working tree), so they are recorded in one sync commit instead of blocking every edit.
+   */
+  function checkRepo(state = null) {
+    if (!existsSync(join(repo, '.git'))) throw new JobError(`${repo} is not a git repository; the panel needs one to record edits`);
+    const { inputs, lines } = dirtyLines();
+    if (!lines.length) return;
+    git(['add', '-u']);
+    git(['add', '-A', '--', ...inputs]);
+    git(['commit', '-q', '-m', `Sync ${lines.length} uncommitted server file(s) before a panel job`], { allowFail: true });
+    const left = dirtyLines().lines;
+    if (left.length) throw new JobError(`the repo has changes that are not committed and could not be recorded, commit or remove them first:\n${left.slice(0, 20).join('\n')}`, { code: 'dirty' });
+    state?.lines.push(`recorded ${lines.length} uncommitted server file(s) in sync commit ${head().slice(0, 10)}`);
   }
 
   function checkDisk() {
@@ -266,7 +282,7 @@ export function createRunner(opts) {
   /** Commit, build, revert on red. `files`: [{ file, content, baseBlob? }]. */
   async function changeAndRelease(job, state, { files, message, paths }) {
     const author = job.author_name ? { name: job.author_name, email: job.author_email } : null;
-    checkRepo();
+    checkRepo(state);
     checkDisk();
     checkBase(files);
     const preHead = head();
@@ -467,7 +483,7 @@ export function createRunner(opts) {
       const paths = runPaths(repo, runId);
       const path = String(files.brief?.path ?? '');
       const file = pagePathFor(path);
-      checkRepo();
+      checkRepo(state);
       checkDisk();
       if (files.publish?.ok !== true) {
         if (files.verify?.ok !== true) throw new JobError('the draft has not passed the verify step (verify.json is not ok)');
@@ -518,7 +534,7 @@ export function createRunner(opts) {
         withLedger((l) => l.resolveFlags(runId, `rejected by ${author?.name ?? 'panel'}: ${reason}`));
       };
       if (inRepo) {
-        checkRepo();
+        checkRepo(state);
         checkDisk();
         await engineCommandOrFail(job, state, { runId: null, step: 'unpublish', args: ['unpublish', '--path', path, '--reason', reason], author, code: 'gate' });
         result.commit = head();
@@ -659,7 +675,7 @@ export function createRunner(opts) {
     },
 
     async rebuild(job, state) {
-      checkRepo();
+      checkRepo(state);
       const { release, previous } = await build(job, state);
       return { release, previous, commit: head(), ...(await afterRelease(job, state, { release, previous })) };
     },

@@ -1,9 +1,10 @@
 ---
 # Neutral template for guide pages that the weekly Hermes SEO job (ops/hermes-seo) creates with POST icerik/yeni.
 # A clone keeps every key the panel cannot edit (pill, sections.heads, sections.related, sources, ymyl, reviewBy),
-# so this page carries only generic values and no sources. Its own dataGaps flag keeps it out of production (never
-# remove it); a clone gets "panel-draft" instead. A published clone is linked from the /rehber/ hub automatically
-# ("Yeni rehberler", src/components/blocks/NewGuides.astro), so it is never an orphan.
+# so this page carries only generic values and no sources. Its own dataGaps flag ("hermes-template") means it is
+# never built, on preview either (src/lib/gates.ts TEMPLATE_GAP; never remove it); a clone gets "panel-draft" instead.
+# A published clone appears automatically on the blog: its category page (/rehber/kategori/<id>/, linked from the
+# /rehber/ hub) and, while it is among the newest of its category, the hub row itself. So it is never an orphan.
 path: /rehber/otomatik-sablon/
 template: T09
 title: "Rehber şablonu | Campus Global"

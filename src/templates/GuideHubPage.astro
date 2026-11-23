@@ -1,0 +1,114 @@
+---
+// The /rehber/ hub as a blog index (2026-11-23, owner: "a real blog with pictures and categories"). Keeps the page's
+// SEO head (title, description, H1, breadcrumb, CollectionPage) and its long-form body, and replaces the chooser and
+// facts with: compact hero > category chips > featured guides (the page's `sections.related`, an editor's pick) >
+// one row per category (newest first, up to ROW cards, "Tümünü gör" to the category page) > body > FAQ > lead form.
+// Every built guide is on its category page and every category page is linked here, so a guide published later is
+// never an orphan; the newest guides of each category are also on this page itself.
+// Search and countries (2026-11-23): a search field under the hero filters every guide in place (results section,
+// hidden until there is a query; src/scripts/guide-search.ts), and "Ülkeye göre" tiles run that search with a
+// country name. Tile counts use the same matcher, so a tile's number equals its result count.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import HeroCalm from '@/components/sections/HeroCalm.astro';
+import GuideChips from '@/components/guides/GuideChips.astro';
+import GuideCard from '@/components/guides/GuideCard.astro';
+import GuideEmpty from '@/components/guides/GuideEmpty.astro';
+import GuideSearch from '@/components/guides/GuideSearch.astro';
+import { Image } from 'astro:assets';
+import { countryPhoto } from '@/lib/guides/cover-images';
+import ProseBody from '@/components/blocks/ProseBody.astro';
+import Faq from '@/components/blocks/Faq.astro';
+import GapBanner from '@/components/blocks/GapBanner.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { itemList } from '@/lib/jsonld';
+import { categoryPath } from '@/lib/guides/categories';
+import { href, normalizePath } from '@/lib/urls';
+import { buildPageModel, type PageEntry, type RelatedInput } from './page-data';
+import { countryCounts, groupGuides, listGuides } from './guide-data';
+
+interface Props {
+  entry: PageEntry;
+}
+
+/** Cards per category row on the hub. */
+const ROW = 6;
+
+const guides = await listGuides();
+const data0 = Astro.props.entry.data;
+const byPath = new Map(guides.map((g) => [g.path, g]));
+const related = (Astro.props.entry.data.sections.related as Array<string | RelatedInput>).map((r) => normalizePath(typeof r === 'string' ? r : r.path));
+const featured = related.map((p) => byPath.get(p)).filter((g): g is NonNullable<typeof g> => !!g);
+const inFeatured = new Set(featured.map((g) => g.path));
+const groups = groupGuides(guides).map((g) => {
+  const rest = g.guides.filter((x) => !inFeatured.has(x.path));
+  return { ...g, total: g.guides.length, shown: rest.slice(0, ROW) };
+});
+// Whole rows of four on large screens: the countries with the fewest guides beyond a full row stay reachable by search.
+const allCountries = countryCounts(guides, 2);
+const countries = (allCountries.length >= 4 ? allCountries.slice(0, allCountries.length - (allCountries.length % 4)) : allCountries).map((c) => ({ ...c, photo: countryPhoto(c.id), href: `${href(data0.path)}?q=${encodeURIComponent(c.name)}` }));
+const listed = [...featured, ...groups.flatMap((g) => g.shown)];
+const m = await buildPageModel(Astro.props.entry, [itemList(Astro.props.entry.data.path, listed.map((g) => ({ name: g.title, path: g.path })))]);
+const { data, heads } = m;
+---
+<BaseLayout seo={m.seo} page={m.page} stories={m.stories}>
+  <GapBanner gaps={data.dataGaps} />
+  <Breadcrumbs items={data.breadcrumb} />
+  <HeroCalm pill={data.pill} h1={data.h1} lead={data.lead} cta={false} compact />
+  <GuideSearch action={data.path} />
+  <GuideChips />
+  <section class="section gsec gres" aria-label="Arama sonuçları" data-cg="guide-search" data-search-scope="hub" data-guide-results hidden>
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      {/* data-cg-rv="off": no scroll reveal inside a section that is hidden at load (reveal.ts would never show it). */}
+      <p class="gres-count" aria-live="polite" data-search-count data-cg-rv="off"></p>
+      <ul class="ggrid">{guides.map((c) => (
+        <li data-s={c.search} data-cg-rv="off"><GuideCard card={c} /></li>
+      ))}</ul>
+      <GuideEmpty inPlace />
+    </div>
+  </section>
+  {featured.length > 0 && (
+    <section class="section gsec" aria-labelledby="one-cikan" data-cg="reveal" data-guide-featured data-search-hide>
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="gsec-head"><h2 id="one-cikan" class="h2">{heads.related?.title ?? 'Öne çıkan rehberler'}</h2></div>
+        <ul class="gfeat">{featured.map((g, i) => (
+          <li><GuideCard card={g} eager={i === 0} sizes={i === 0 ? '(min-width: 1024px) 640px, 92vw' : '112px'} /></li>
+        ))}</ul>
+      </div>
+    </section>
+  )}
+  {countries.length > 0 && (
+    <section class="section gsec" aria-labelledby="ulkeye-gore" data-cg="reveal" data-guide-countries data-search-hide>
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="gsec-head"><h2 id="ulkeye-gore" class="h2">Ülkeye göre</h2></div>
+        <ul class="gctry">{countries.map((c) => (
+          <li><a class="gctry-a" href={c.href} data-q={c.name}>
+            <span class="gctry-media">{c.photo
+              ? <Image src={c.photo} alt="" widths={[200, 320, 480]} sizes="(min-width: 1024px) 200px, 40vw" loading="lazy" decoding="async" />
+              : <span class="gcard-ph" />}</span>
+            <span class="gctry-t"><b>{c.name}</b><span>{c.count} rehber</span></span>
+          </a></li>
+        ))}</ul>
+      </div>
+    </section>
+  )}
+  {groups.map((g) => (
+    <section class="section gsec" aria-labelledby={`kat-${g.category.id}`} data-cg="reveal" data-guide-row={g.category.id} data-search-hide>
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="gsec-head">
+          <h2 id={`kat-${g.category.id}`} class="h2">{g.category.name}</h2>
+          <a class="gsec-all" href={href(categoryPath(g.category.id))}>Tümünü gör<span class="sr-only">: {g.category.name}, {g.total} rehber</span><Icon name="arrow-right" /></a>
+        </div>
+        {g.shown.length > 0 && (
+          <ul class="grow">{g.shown.map((c) => (
+            <li><GuideCard card={c} showCategory={false} /></li>
+          ))}</ul>
+        )}
+      </div>
+    </section>
+  ))}
+  <ProseBody entry={m.entry} label="Yurtdışında okumak için gerekenler" />
+  <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} art />
+  <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />
+</BaseLayout>

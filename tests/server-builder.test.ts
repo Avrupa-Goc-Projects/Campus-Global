@@ -147,15 +147,28 @@ describe('builder runner', () => {
     expect(page()).toContain('Başkası değiştirdi.');
   });
 
-  it('refuses files outside the content folders and a dirty repo', async () => {
+  it('refuses files outside the content folders', async () => {
     const { db, runner } = setup();
     const a = enqueueJob(db, { type: 'publish-edit', payload: { files: [{ file: 'server/app.mjs', baseBlob: null, content: 'x' }] } });
     await runner.runOne();
     expect(getJob(db, a).error).toContain('may not write');
+  });
+
+  it('records hand-copied server files in a sync commit, then publishes the edit on top', async () => {
+    const { db, runner } = setup();
+    const headBefore = git('rev-parse', 'HEAD');
     writeFileSync(join(repo, 'src/data/register.json'), '[]\n');
+    writeFileSync(join(repo, 'src/new-by-hand.txt'), 'copied by a release\n');
     const b = enqueueJob(db, { type: 'publish-edit', payload: { files: [{ file: 'src/content/pages/rehber/deneme.md', baseBlob: blobHash(page()), content: page() + 'x\n' }] } });
     await runner.runOne();
-    expect(getJob(db, b).error).toContain('not committed');
+    const job = jobView(getJob(db, b));
+    expect(job.status).toBe('done');
+    const log = git('log', '--format=%s', `${headBefore}..HEAD`).split('\n');
+    expect(log).toHaveLength(2);
+    expect(log[1]).toMatch(/^Sync 2 uncommitted server file\(s\)/);
+    expect(git('show', '--name-only', '--format=', 'HEAD~1').split('\n').sort()).toEqual(['src/data/register.json', 'src/new-by-hand.txt']);
+    expect(git('show', '--name-only', '--format=', 'HEAD')).toBe('src/content/pages/rehber/deneme.md');
+    expect(git('status', '--porcelain')).toBe('');
   });
 
   it('rollback switches current to an earlier release without touching the repo', async () => {

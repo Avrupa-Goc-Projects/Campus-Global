@@ -1,0 +1,25 @@
+---
+// Empty state of the blog search: a short line, four suggestions and a person to ask. On the hub the suggestions
+// search in place (data-q); on a category page they open the search over every guide on /rehber/.
+import { href } from '@/lib/urls';
+import { GUIDE_HUB } from '@/templates/guide-data';
+
+interface Props {
+  /** true on the hub: suggestions filter this page. */
+  inPlace?: boolean;
+}
+
+const { inPlace = false } = Astro.props;
+const SUGGESTIONS = ['Vize', 'Almanya', 'Yüksek lisans', 'Dil okulu'];
+const hub = href(GUIDE_HUB);
+---
+<div class="gempty" data-search-empty data-cg-rv="off" hidden>
+  <p class="gempty-t">Bu aramayla eşleşen rehber yok.</p>
+  <p class="gempty-k">{inPlace ? 'Şunlardan birini dene:' : 'Tüm rehberlerde ara:'}</p>
+  <ul class="gempty-s">{SUGGESTIONS.map((s) => (
+    <li>{inPlace
+      ? <a href={`${hub}?q=${encodeURIComponent(s)}`} data-q={s}>{s}</a>
+      : <a href={`${hub}?q=${encodeURIComponent(s)}`}>{s}</a>}</li>
+  ))}</ul>
+  <p class="gempty-wa">Aradığın konu burada yoksa <button type="button" class="link" data-wa>WhatsApp’tan sor</button>, danışmanımız cevaplasın.</p>
+</div>

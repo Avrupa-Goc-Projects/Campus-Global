@@ -736,5 +736,6 @@
 /* ---- cg-extra.css: unlayered and LAST (phone pass overrides depend on it) ---- */
 @import "./mega.css";
 @import "./line-art.css";
+@import "./guides.css";
 @import "./cg-extra.css";
 @import "./mobile.css";

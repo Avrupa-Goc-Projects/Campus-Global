@@ -1,0 +1,32 @@
+---
+// Category chip bar of the blog: plain links (no JS tabs) to the hub and the seven category pages, each with its
+// guide count; the current one carries aria-current. One row that scrolls sideways on a phone, sticky under the
+// header while the page scrolls (guides.css).
+import { categoryPath, GUIDE_CATEGORIES, type GuideCategoryId } from '@/lib/guides/categories';
+import { href } from '@/lib/urls';
+import { GUIDE_HUB, listGuides } from '@/templates/guide-data';
+
+interface Props {
+  /** The current category; undefined on the hub ("Tümü"). */
+  active?: GuideCategoryId;
+}
+
+const { active } = Astro.props;
+const guides = await listGuides();
+const items = [
+  { href: href(GUIDE_HUB), label: 'Tümü', count: guides.length, current: !active },
+  ...GUIDE_CATEGORIES.map((c) => ({
+    href: href(categoryPath(c.id)),
+    label: c.short,
+    count: guides.filter((g) => g.category === c.id).length,
+    current: c.id === active,
+  })),
+];
+---
+<nav class="gchips" aria-label="Rehber kategorileri">
+  <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+    <ul>{items.map((i) => (
+      <li><a href={i.href} aria-current={i.current ? 'page' : undefined}>{i.label}<span class="gchips-n"><span class="sr-only">, </span>{i.count}<span class="sr-only"> rehber</span></span></a></li>
+    ))}</ul>
+  </div>
+</nav>

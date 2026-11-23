@@ -23,6 +23,14 @@ const DEDICATED: RouteRecord[] = [
   ['/araclar/', 'Araçlar', 'T10H'],
   ['/araclar/dil-okulu-fiyat-hesaplama/', 'Dil okulu fiyat hesaplama', 'T10'],
   ['/araclar/uygunluk-kontrolu/', 'Uygunluk kontrolü', 'T10'],
+  // Blog category pages (src/pages/rehber/kategori/[category].astro); one row per GUIDE_CATEGORIES id (tested).
+  ['/rehber/kategori/sehirler/', 'Şehirler', 'T02'],
+  ['/rehber/kategori/ulkeler/', 'Ülkeler', 'T02'],
+  ['/rehber/kategori/vize/', 'Vize ve izinler', 'T02'],
+  ['/rehber/kategori/basvuru/', 'Başvuru ve belgeler', 'T02'],
+  ['/rehber/kategori/universite/', 'Üniversite ve yüksek lisans', 'T02'],
+  ['/rehber/kategori/dil/', 'Dil okulu ve lise', 'T02'],
+  ['/rehber/kategori/aile/', 'Aile ve öğrenci hayatı', 'T02'],
 ].map(([path, title, template]) => ({ path, title, template, built: true }));
 
 /** Path shape rule: starts with "/", ends with "/" (or is a file with an extension), no query or hash. */

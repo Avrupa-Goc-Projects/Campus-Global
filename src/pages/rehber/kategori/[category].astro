@@ -1,0 +1,73 @@
+---
+// Blog category page /rehber/kategori/<id>/ (2026-11-23), one per GUIDE_CATEGORIES entry: compact hero, the chip
+// bar with this category marked, and every guide of the category as a card, newest first. Indexable; the head
+// copy lives in src/lib/guides/categories.ts and the routes are rows of DEDICATED in src/lib/urls.ts.
+// JSON-LD: CollectionPage + BreadcrumbList (BaseLayout) and an ItemList built from the same cards.
+// Search (2026-11-23): the field filters this category only; "Şehirler" and "Ülkeler" add country chips that run
+// the same search with the country name (src/scripts/guide-search.ts).
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
+import HeroCalm from '@/components/sections/HeroCalm.astro';
+import GuideChips from '@/components/guides/GuideChips.astro';
+import GuideCard from '@/components/guides/GuideCard.astro';
+import GuideEmpty from '@/components/guides/GuideEmpty.astro';
+import GuideSearch from '@/components/guides/GuideSearch.astro';
+import LeadForm from '@/components/blocks/LeadForm.astro';
+import { itemList } from '@/lib/jsonld';
+import { categoryPath, GUIDE_CATEGORIES, type GuideCategory } from '@/lib/guides/categories';
+import { resolveSeo, withBrand, type Crumb } from '@/lib/seo';
+import { countryCounts, GUIDE_HUB, listGuides } from '@/templates/guide-data';
+
+export const getStaticPaths = (() => GUIDE_CATEGORIES.map((c) => ({ params: { category: c.id }, props: { category: c } }))) satisfies GetStaticPaths;
+
+interface Props {
+  category: GuideCategory;
+}
+
+const { category } = Astro.props;
+const path = categoryPath(category.id);
+const guides = (await listGuides()).filter((g) => g.category === category.id);
+/** Categories that get country chips. */
+const COUNTRY_CHIPS = new Set(['sehirler', 'ulkeler']);
+const countries = COUNTRY_CHIPS.has(category.id) ? countryCounts(guides, 1) : [];
+const breadcrumb: Crumb[] = [['Ana sayfa', '/'], ['Rehber', GUIDE_HUB], [category.name, path]];
+const seo = resolveSeo(
+  {
+    data: {
+      path,
+      title: withBrand(category.title),
+      description: category.description,
+      template: 'T02',
+      breadcrumb,
+      ...(guides[0] ? { updatedDate: guides[0].updated } : {}),
+    },
+  },
+  { jsonld: [itemList(path, guides.map((g) => ({ name: g.title, path: g.path })))] },
+);
+---
+<BaseLayout seo={seo} page={{}} nav="rehber">
+  <Breadcrumbs items={breadcrumb} />
+  <HeroCalm h1={category.h1} lead={category.lead} cta={false} compact />
+  <GuideSearch action={path} placeholder={`${category.short} rehberlerinde ara`} />
+  <GuideChips active={category.id} />
+  <section class="section gsec gres" aria-label={`${category.name} rehberleri`} data-cg="guide-search" data-search-scope="category" data-guide-grid>
+    <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+      {countries.length > 1 && (
+        <div class="gfilter" role="group" aria-label="Ülkeye göre süz" data-cg-rv="off">
+          {countries.map((c) => <button type="button" data-q={c.name} aria-pressed="false">{c.name}<span class="gchips-n">{c.count}</span></button>)}
+        </div>
+      )}
+      <p class="gres-count" aria-live="polite" data-search-count data-cg-rv="off"></p>
+      {guides.length > 0 ? (
+        <ul class="ggrid">{guides.map((g, i) => (
+          <li data-s={g.search}><GuideCard card={g} showCategory={false} as="h2" eager={i === 0} /></li>
+        ))}</ul>
+      ) : (
+        <p class="lead">Bu konuda yeni rehberler hazırlıyoruz.</p>
+      )}
+      <GuideEmpty />
+    </div>
+  </section>
+  <LeadForm title="Okuduğun rehberi planına çevirelim" intro="Hedefini, takvimini ve bütçeni yaz. Rehberdeki adımları senin durumuna göre konuşalım." />
+</BaseLayout>

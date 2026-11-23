@@ -7,7 +7,15 @@
 // is a consultant only when `author` is set (they wrote the text); until then the Organization is
 // referenced. A reviewer appears in the visible byline only, never in the schema (AG byline rule).
 // Reviewer gap: preview shows a chip, production omits the line and need() records the gap (U1).
+// Blog (2026-11-23): a guide with a cover file (src/lib/guides/covers.ts) shows it beside the H1 in place of the topic
+// doodle, and uses it as og:image when the page sets none; "Bu kategoride diğer rehberler" (3 cards) follows the FAQ.
 import { getEntry, render } from 'astro:content';
+import { getImage, Image } from 'astro:assets';
+import GuideCard from '@/components/guides/GuideCard.astro';
+import Icon from '@/components/ui/Icon.astro';
+import { categoryPath, guideCategory } from '@/lib/guides/categories';
+import { href } from '@/lib/urls';
+import { isBlogGuide, listGuides, siblingGuides, toGuideCard } from './guide-data';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/chrome/Breadcrumbs.astro';
 import HeroCalm from '@/components/sections/HeroCalm.astro';
@@ -67,8 +75,16 @@ const inlineIds = inlineVideoIds(m.entry.body ?? '');
 const pageVideos = [...new Set([...inlineIds, ...videos.map((v) => v.id)])]
   .map((id) => videoStories.find((v) => v.id === id))
   .filter((v): v is NonNullable<typeof v> => !!v);
+// Cover and the same-category row (only for blog guides: T09 under /rehber/, indexable).
+const card = isBlogGuide(data) ? toGuideCard(m.entry) : null;
+const cover = card?.cover.image ? card.cover : null;
+const siblings = card ? siblingGuides(await listGuides(), data.path, 3) : [];
+const category = card ? guideCategory(card.category) : null;
+const coverOg = !data.ogImage && cover?.image
+  ? (await getImage({ src: cover.image, width: Math.min(1200, cover.image.width), format: 'jpg' })).src
+  : undefined;
 const seo = resolveSeo(m.entry, {
-  ogImage: data.ogImage?.src,
+  ogImage: data.ogImage?.src ?? coverOg,
   jsonld: [article(graphPage, { headline: data.h1, author: articleAuthor }), faqPage(data.path, m.faqs), ...pageVideos.map((v) => videoObject(graphPage, v))],
 });
 const sources = data.sources;
@@ -76,7 +92,11 @@ const sources = data.sources;
 <BaseLayout seo={seo} page={m.page} stories={[]}>
   <GapBanner gaps={data.dataGaps} />
   <Breadcrumbs items={data.breadcrumb} />
-  <HeroCalm pill={data.pill} h1={data.h1} lead={data.lead} wa meta={meta}><TopicArt slot="side" line={data.line} path={data.path} /></HeroCalm>
+  <HeroCalm pill={data.pill} h1={data.h1} lead={data.lead} wa meta={meta}>
+    {cover?.image
+      ? <figure slot="side" class="gcover" data-cover={cover.kind}><Image src={cover.image} alt={cover.alt} widths={[360, 480, 720, 880]} sizes="(min-width: 1024px) 440px, 92vw" loading="eager" fetchpriority="high" decoding="async" /></figure>
+      : <TopicArt slot="side" line={data.line} path={data.path} />}
+  </HeroCalm>
   <VideoWall videos={videos} gaps={videoGapsFor(data.path)} />
   <section class="section" aria-label="Rehber içeriği" data-cg="reveal">
     <div class="mx-auto max-w-[1200px] px-5 md:px-8 lg:grid lg:grid-cols-[minmax(0,46rem)_280px] lg:gap-16">
@@ -107,6 +127,17 @@ const sources = data.sources;
     <Checklist country={c.country} level={c.level} title={c.title} lead={c.lead} id={`belgeler-${c.country}${c.level ? `-${c.level}` : ''}`} />
   ))}
   <Faq items={m.faqs} title={heads.faq?.title} lead={heads.faq?.lead} art={false} />
+  {category && siblings.length > 0 && (
+    <section class="section gsec" aria-labelledby="ayni-kategori" data-cg="reveal" data-guide-siblings>
+      <div class="mx-auto max-w-[1200px] px-5 md:px-8">
+        <div class="gsec-head">
+          <h2 id="ayni-kategori" class="h2">Bu kategoride diğer rehberler</h2>
+          <a class="gsec-all" href={href(categoryPath(category.id))}>Tümünü gör<span class="sr-only">: {category.name}</span><Icon name="arrow-right" /></a>
+        </div>
+        <ul class="grow">{siblings.map((g) => <li><GuideCard card={g} showCategory={false} /></li>)}</ul>
+      </div>
+    </section>
+  )}
   <RelatedCards items={s.related as Array<string | RelatedInput>} title={heads.related?.title} lead={heads.related?.lead} where={data.path} />
   <LeadForm program={data.line} country={m.country} template={data.template} title={heads.lead?.title} intro={heads.lead?.lead} />
 </BaseLayout>

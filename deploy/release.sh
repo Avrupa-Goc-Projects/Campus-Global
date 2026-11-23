@@ -17,4 +17,21 @@ else
   docker compose --profile app-only restart app-local
   echo "Now reload your web server, for example: sudo nginx -t && sudo systemctl reload nginx"
 fi
+# Record what was just released, so the panel's next edit starts from a clean repo (it refuses or sync-commits
+# otherwise). Runs as the repo owner: a root-owned object in .git would break the panel's later commits.
+REPO="$(cd .. && pwd)"
+OWNER="$(stat -c %u "$REPO/.git" 2>/dev/null || stat -f %u "$REPO/.git")"
+rgit() {
+  if [ "$(id -u)" = 0 ] && [ "$OWNER" != 0 ] && command -v setpriv >/dev/null; then
+    setpriv --reuid="$OWNER" --regid="$(stat -c %g "$REPO/.git")" --init-groups env HOME=/tmp git -C "$REPO" -c safe.directory="$REPO" "$@"
+  else
+    git -C "$REPO" -c safe.directory="$REPO" "$@"
+  fi
+}
+if [ -d "$REPO/.git" ] && [ -n "$(rgit status --porcelain)" ]; then
+  rgit add -A
+  rgit -c user.name="Campus Global release" -c user.email="panel@campusglobal.local" commit -q -m "Record release $(date +%Y%m%d-%H%M%S) (files copied onto the server)" \
+    && echo "Recorded the released files in git: $(rgit log -1 --format=%h)" \
+    || echo "WARN could not commit the released files; the panel will sync-commit them on its next job"
+fi
 echo "Done. Check: docker compose --profile tools run --rm ops node server/ops/install-smoke.mjs --env /repo/deploy/.env"
