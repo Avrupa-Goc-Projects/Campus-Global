@@ -166,7 +166,7 @@ export function askTarget(): [string, string] | null {
   return null;
 }
 
-/** Target of a "Ücretsiz danışmanlık al" CTA: the full form, else the short form, else null. */
+/** Target of a "Ücretsiz Ön Görüşme" CTA: the full form, else the short form, else null. */
 export function leadTarget(): [string, string] | null {
   if (document.getElementById('ucretsiz-danismanlik')) return ['#ucretsiz-danismanlik', '#f-name'];
   if (document.getElementById('soru')) return ['#soru', '#q-name'];

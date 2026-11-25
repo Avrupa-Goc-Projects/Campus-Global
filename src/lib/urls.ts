@@ -13,7 +13,7 @@ export interface RouteRecord {
 const DEDICATED: RouteRecord[] = [
   ['/', 'Ana sayfa', 'T01'],
   ['/iletisim/', 'İletişim', 'T13'],
-  ['/ucretsiz-danismanlik/', 'Ücretsiz danışmanlık', 'T12'],
+  ['/ucretsiz-danismanlik/', 'Ücretsiz Ön Görüşme', 'T12'],
   ['/tesekkurler/', 'Teşekkürler', 'T12'],
   ['/kvkk/', 'KVKK', 'T12'],
   ['/cerez-politikasi/', 'Çerez politikası', 'T12'],

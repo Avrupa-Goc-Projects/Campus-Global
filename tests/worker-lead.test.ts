@@ -146,12 +146,13 @@ describe('validation', () => {
     const lead = { ...validJson(), calc: { total: 4200 } };
     await handleLead(jsonReq(lead), crmEnv(), deps(fetchMock as unknown as typeof fetch));
     const plain = JSON.parse((fetchMock.mock.calls[0][1] as RequestInit).body as string);
-    expect(plain.message).not.toContain('Hesaplama');
+    expect(plain.notes).not.toContain('Hesaplama');
 
     fetchMock.mockClear();
     await handleLead(jsonReq({ ...lead, form: 'calc' }), crmEnv(), deps(fetchMock as unknown as typeof fetch));
     const withCalc = JSON.parse((fetchMock.mock.calls[0][1] as RequestInit).body as string);
-    expect(withCalc.message).toContain('Hesaplama: {"total":4200}');
+    expect(withCalc.formSource).toBe('Hesaplama formu');
+    expect(withCalc.notes).toContain('Hesaplama — total: 4200');
   });
 });
 
@@ -203,8 +204,10 @@ describe('form-encoded posts (no JS)', () => {
     expect(res.status).toBe(303);
     const body = JSON.parse((fetchMock.mock.calls[0][1] as RequestInit).body as string);
     expect(body).toMatchObject({ firstName: 'Ayşe', lastName: 'Yılmaz', phone: '+905321234567', formKind: 'WEB_FORM' });
-    expect(body.message).toContain('Program: dil');
-    expect(body.message).toContain('Hesaplama: {"total":10}');
+    expect(body.formSource).toBe('Hesaplama formu');
+    expect(body.notes).toContain('Program: Dil okulu');
+    expect(body.notes).toContain('Hesaplama — total: 10');
+    expect(body.message).toContain('Form: Hesaplama formu');
   });
 });
 
@@ -259,9 +262,15 @@ describe('CRM mode', () => {
       source: 'WEBSITE',
       formKind: 'WEB_FORM',
       formSite: 'CampusGlobal',
+      formSource: 'Ücretsiz ön görüşme',
       referrer: 'ayse',
+      influencer_ref: 'ayse',
       pageUrl: 'https://campusglobal.com.tr/',
+      externalId: 'client-lead-0001',
     });
+    expect(body.message).toContain('Form: Ücretsiz ön görüşme');
+    expect(body.message).toContain('Sayfa: https://campusglobal.com.tr/');
+    expect(typeof body.notes).toBe('string');
   });
 
   it('answers 502 after three failed attempts so the client queues the lead', async () => {

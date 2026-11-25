@@ -293,7 +293,7 @@ describe('forms.ts (linkedom DOM)', () => {
     '<select id="f-country" name="country"><option value="">Seç</option><option value="Malta">Malta</option></select>' +
     '<input type="checkbox" id="f-kvkk" name="kvkk"><p id="f-kvkk-err" hidden></p>' +
     '<div class="seg"><button type="button" data-who="student" aria-pressed="true">Öğrenciyim</button><button type="button" data-who="parent" aria-pressed="false">Veliyim</button></div>' +
-    '<button type="submit">Ücretsiz danışmanlık al</button></form>';
+    '<button type="submit">Ücretsiz Ön Görüşme</button></form>';
 
   function setup(overrides: Partial<FormDeps> = {}, html = FORM_HTML) {
     const { document, window } = parseHTML(`<!doctype html><html><head><title>Test sayfa</title></head><body>${html}</body></html>`);
@@ -659,7 +659,7 @@ describe('rendered components', () => {
     expect(doc.querySelector('.mbar-item[href="tel:+902129092034"]')?.textContent).toContain('Ara');
     expect(doc.querySelector('button.mbar-item[data-wa]')?.textContent).toContain('WhatsApp');
     const cta = doc.querySelector('a.mbar-cta');
-    expect(cta?.textContent).toBe('Ücretsiz danışmanlık');
+    expect(cta?.textContent).toBe('Ücretsiz Ön Görüşme');
     expect(cta?.getAttribute('data-local-anchor')).toBe('#ucretsiz-danismanlik');
     expect(cta?.getAttribute('href')).toBe('/ucretsiz-danismanlik/');
   });

@@ -2,14 +2,14 @@
 # Free consultation (row 2). UtilityPage: hero, the body below, then the full lead form.
 path: /ucretsiz-danismanlik/
 template: T12
-title: "Ücretsiz danışmanlık: ilk görüşmeyi planla | Campus Global"
+title: "Ücretsiz Ön Görüşme: ilk görüşmeyi planla | Campus Global"
 description: "İlk görüşme ücretsiz: bütçeni, dil seviyeni, hedef ülkeni ve takvimini birlikte yazalım. Ofiste ya da online, dört kısa soruyla başla."
-h1: "Ücretsiz danışmanlık: İlk görüşmede planını birlikte yazalım."
+h1: "Ücretsiz Ön Görüşme: İlk görüşmede planını birlikte yazalım."
 lead: "Bütçeni, dil seviyeni, hedef ülkeni ve takvimini konuşuruz. Ofiste ya da online; formu doldur, danışmanın seni arasın."
-pill: "Ücretsiz danışmanlık"
+pill: "Ücretsiz Ön Görüşme"
 breadcrumb:
   - ["Ana sayfa", "/"]
-  - ["Ücretsiz danışmanlık", "/ucretsiz-danismanlik/"]
+  - ["Ücretsiz Ön Görüşme", "/ucretsiz-danismanlik/"]
 priority: P0
 phase: "1"
 updatedDate: 2026-11-04

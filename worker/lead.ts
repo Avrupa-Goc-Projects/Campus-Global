@@ -355,62 +355,158 @@ export function splitName(fullName: string): { firstName: string; lastName: stri
 
 const WHO_LABEL = { student: 'Öğrenci', parent: 'Veli' } as const;
 
-/** Compact attribution line for the CRM message, for example `utm_source=google; ref=ayse`. */
-function attributionLine(attribution: Record<string, unknown> | null): string | null {
+const FORM_LABEL: Record<FormKind, string> = {
+  lead: 'Ücretsiz ön görüşme',
+  soru: 'Kısa soru formu',
+  calc: 'Hesaplama formu',
+  eligibility: 'Uygunluk formu',
+  office: 'Ofis randevusu',
+  'yks-robot': 'YKS tercih robotu',
+};
+
+const PROGRAM_LABEL: Record<string, string> = {
+  dil: 'Dil okulu',
+  universite: 'Üniversite (lisans)',
+  yukseklisans: 'Yüksek lisans',
+  lise: 'Yurtdışında lise',
+  yazokulu: 'Yaz okulu',
+  workandstudy: 'Work & Study',
+  workandtravel: 'Work & Travel',
+  diploma: 'Diploma & sertifika',
+  teach: 'Teach in USA',
+  sinav: 'Sınav hazırlığı',
+  kararsiz: 'Henüz karar vermedi',
+};
+
+const DAY_LABEL: Record<string, string> = {
+  'fark-etmez': 'Fark etmez',
+  pazartesi: 'Pazartesi',
+  sali: 'Salı',
+  carsamba: 'Çarşamba',
+  persembe: 'Perşembe',
+  cuma: 'Cuma',
+};
+
+const REF_LABEL: Record<string, string> = {
+  instagramchat: 'Instagram sohbet',
+  instagram: 'Instagram',
+  facebook: 'Facebook',
+  google: 'Google',
+  tiktok: 'TikTok',
+  youtube: 'YouTube',
+};
+
+function labelOf(map: Record<string, string>, value: string | null | undefined): string | null {
+  if (!value) return null;
+  return map[value] ?? value;
+}
+
+function pageUrlOf(lead: Lead): string {
+  return `https://${lead.site}${lead.pagePath}`;
+}
+
+function formLabelOf(lead: Lead): string {
+  return FORM_LABEL[lead.form] ?? `Web formu (${lead.form})`;
+}
+
+function placementLabel(placement: string): string | null {
+  const p = placement.trim();
+  if (!p) return null;
+  if (/ucretsiz-danismanlik|ön-görüşme|on-goruşme|on-gorusme/i.test(p)) return 'Ücretsiz ön görüşme formu';
+  if (p.includes('#')) {
+    const hash = p.slice(p.indexOf('#') + 1).replace(/[-_]+/g, ' ').trim();
+    return hash || p;
+  }
+  return p;
+}
+
+/** Human-readable attribution for CRM notes (no raw utm dumps). */
+function attributionLabel(attribution: Record<string, unknown> | null): string | null {
   if (attribution === null) return null;
-  const parts: string[] = [];
   const ref = clean(attribution.influencer_ref, 80);
-  if (ref) parts.push(`ref=${ref}`);
+  if (ref) return labelOf(REF_LABEL, ref) ?? ref;
   for (const touch of ['last', 'first'] as const) {
     const t = asRecord(attribution[touch]);
     if (t === null) continue;
-    const bits = Object.entries(t)
-      .filter(([k]) => k.startsWith('utm_') || k.endsWith('clid'))
-      .map(([k, v]) => `${k}=${clean(v, 80) ?? ''}`)
-      .filter((s) => !s.endsWith('='));
-    if (bits.length > 0) {
-      parts.push(`${touch}: ${bits.join(', ')}`);
-      break;
-    }
+    const source = clean(t.utm_source, 80);
+    if (source) return labelOf(REF_LABEL, source) ?? source;
+    const medium = clean(t.utm_medium, 80);
+    if (medium) return medium;
   }
-  return parts.length > 0 ? parts.join('; ') : null;
+  return null;
 }
 
-/** Staff-facing summary stored in the CRM `message` field (Turkish, plain lines). */
-export function buildMessage(lead: Lead): string {
-  const lines = [`Campus Global web formu (${lead.form})`, `Sayfa: ${lead.pagePath}`, `Bölüm: ${lead.placement}`];
-  const add = (label: string, value: string | null) => value && lines.push(`${label}: ${value}`);
-  add('Kimin için', lead.who ? WHO_LABEL[lead.who] : null);
-  add('Program', lead.program);
+/**
+ * CRM `notes` / öğrenci mesajı: danışmanın okuyacağı Türkçe özet.
+ * Yapılandırılmış alanlar (ülke, sayfa, form) ayrıca JSON’da gider.
+ */
+export function buildCrmNotes(lead: Lead): string {
+  const lines: string[] = [];
+  const add = (label: string, value: string | null | undefined) => {
+    if (value) lines.push(`${label}: ${value}`);
+  };
+  add('İlgilenen', lead.who ? WHO_LABEL[lead.who] : null);
+  add('Program', labelOf(PROGRAM_LABEL, lead.program));
   add('Ülke', lead.country);
   add('Ofis', lead.office);
-  add('Tercih edilen gün', lead.preferredDay);
-  add('Kaynak', attributionLine(lead.attribution));
-  if (lead.calc) lines.push(`Hesaplama: ${JSON.stringify(lead.calc)}`);
-  lines.push(`Kayıt no: ${lead.leadId}`);
+  add('Tercih edilen gün', labelOf(DAY_LABEL, lead.preferredDay));
+  add('Form konumu', placementLabel(lead.placement));
+  if (lead.pageTitle) add('Sayfa başlığı', lead.pageTitle);
+  add('Referans', attributionLabel(lead.attribution));
+  if (lead.calc) {
+    const compact = Object.entries(lead.calc)
+      .filter(([, v]) => v != null && String(v).trim() !== '')
+      .map(([k, v]) => `${k}: ${typeof v === 'string' ? v : JSON.stringify(v)}`)
+      .slice(0, 8);
+    if (compact.length) lines.push(`Hesaplama — ${compact.join(' · ')}`);
+  }
+  return lines.join('\n');
+}
+
+/** @deprecated Prefer buildCrmNotes; kept for Make payload compatibility. */
+export function buildMessage(lead: Lead): string {
+  const lines = [
+    `Form: ${formLabelOf(lead)}`,
+    `Sayfa: ${pageUrlOf(lead)}`,
+    buildCrmNotes(lead),
+    `Kayıt no: ${lead.leadId}`,
+  ].filter(Boolean);
   return lines.join('\n');
 }
 
 /**
- * CRM body. TODO(client) Q1: the only written contract on disk is the Apply2Campus referral body
- * (campus-crm-referral.ts), so this follows it. `formSite` and `source` for Campus Global are not
- * confirmed: `formSite` defaults to "CampusGlobal" and `source` is omitted unless CRM_SOURCE is set.
+ * CRM webhook body. Structured fields map into CRM lead card; `notes` becomes
+ * the readable "Öğrenci mesajı". `message` keeps a short parseable Form/Sayfa pair.
  */
 export function toCrmBody(lead: Lead, env: Pick<Env, 'CRM_FORM_SITE' | 'CRM_SOURCE'>): Record<string, unknown> {
   const { firstName, lastName } = splitName(lead.name);
   const ref = lead.attribution ? clean(lead.attribution.influencer_ref, 80) : null;
+  const pageUrl = pageUrlOf(lead);
+  const formSource = formLabelOf(lead);
+  const notes = buildCrmNotes(lead);
   return {
     firstName,
     lastName,
     fullName: lead.name,
     phone: lead.phone,
-    ...(env.CRM_SOURCE ? { source: env.CRM_SOURCE } : {}),
+    ...(env.CRM_SOURCE ? { source: env.CRM_SOURCE } : { source: 'FORM' }),
     formKind: 'WEB_FORM',
     formSite: env.CRM_FORM_SITE || 'CampusGlobal',
-    ...(ref ? { referrer: ref } : {}),
+    formSource,
+    form_source: formSource,
+    form_label: formSource,
+    pageUrl,
+    page_url: pageUrl,
+    ...(lead.country ? { country: lead.country, interestedCountry: lead.country } : {}),
+    ...(lead.who ? { who: lead.who, kimin_icin: WHO_LABEL[lead.who] } : {}),
+    ...(lead.program ? { program: labelOf(PROGRAM_LABEL, lead.program) ?? lead.program } : {}),
+    ...(ref ? { referrer: ref, influencer_ref: ref } : {}),
     scenario: `site-${lead.form}`,
-    message: buildMessage(lead),
-    pageUrl: `https://${lead.site}${lead.pagePath}`,
+    // CRM parseLegacyFormMessage understands Form/Sayfa; leftover stays empty.
+    message: `Form: ${formSource}\nSayfa: ${pageUrl}`,
+    // Shown as "Öğrenci mesajı" after CRM maps `notes`.
+    notes,
+    externalId: lead.leadId,
   };
 }
 

@@ -37,7 +37,7 @@ const hasSide = Astro.slots.has('side');
       <p class="hc-lead">{lead}</p>
       {(cta !== false || wa) && (
         <div class="hc-row">
-          {cta !== false && <a class="btn btn-primary btn-lg" id="hero-cta" href={leadHref} data-local-anchor={cta?.href ? undefined : localTargets.lead.anchor}>{cta?.label ?? 'Ücretsiz danışmanlık al'}</a>}
+          {cta !== false && <a class="btn btn-primary btn-lg" id="hero-cta" href={leadHref} data-local-anchor={cta?.href ? undefined : localTargets.lead.anchor}>{cta?.label ?? 'Ücretsiz Ön Görüşme'}</a>}
           {wa && <button type="button" class="hc-link" data-wa>WhatsApp’tan sor<Icon name="arrow-right" /></button>}
         </div>
       )}
