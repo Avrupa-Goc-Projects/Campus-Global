@@ -431,7 +431,7 @@ describe('forms.ts (linkedom DOM)', () => {
   it('QuestionForm contract: #soru without hidden inputs borrows program, country and who from the page', async () => {
     const html =
       '<form id="soru"><input type="hidden" name="program" value="uni"><input type="hidden" name="country" value="almanya"><input id="q-name" name="name"><p id="q-name-err" hidden></p><input id="q-phone" name="phone"><p id="q-phone-err" hidden></p>' +
-      '<input type="checkbox" id="q-kvkk" name="kvkk"><p id="q-kvkk-err" hidden></p><button type="submit">Beni arayın</button></form>' +
+      '<input type="checkbox" id="q-kvkk" name="kvkk"><p id="q-kvkk-err" hidden></p><button type="submit">Bize Ulaşın!</button></form>' +
       '<form id="lead-form" data-lead><select id="f-program"><option value="">Seç</option><option value="universite" selected>U</option></select>' +
       '<select id="f-country"><option value="">Seç</option><option value="Almanya" selected>A</option></select>' +
       '<button data-who="parent" aria-pressed="true"></button></form>';
