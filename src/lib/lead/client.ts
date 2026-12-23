@@ -37,6 +37,14 @@ export async function sendLead(payload: LeadPayload, fetchImpl: FetchLike = fetc
       } catch {
         /* a 2xx without a JSON body still counts as delivered */
       }
+      try {
+        if (typeof window !== 'undefined') {
+          const skTrack = (window as Window & { skTrack?: (event: string, label?: string) => void }).skTrack;
+          if (typeof skTrack === 'function') skTrack('form_submit', payload.form || 'lead');
+        }
+      } catch {
+        /* tracker must never block a delivered lead */
+      }
       return { outcome: 'sent', status: res.status, duplicate };
     }
     const transient = res.status >= 500 || res.status === 408 || res.status === 429;

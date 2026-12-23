@@ -280,6 +280,47 @@ describe('consent-first events', () => {
   });
 });
 
+describe('SosyalKontrol form_submit', () => {
+  let win: { skTrack?: ReturnType<typeof vi.fn> };
+  beforeEach(() => {
+    win = { skTrack: vi.fn() };
+    vi.stubGlobal('window', win);
+    vi.stubGlobal('localStorage', memStorage());
+    vi.stubGlobal('sessionStorage', memStorage());
+  });
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('records one form_submit after a 2xx lead, using the form kind', async () => {
+    await submitLead(basePayload(), { fetch: async () => okResponse(), queue: { store: memStore() } });
+    expect(win.skTrack).toHaveBeenCalledTimes(1);
+    expect(win.skTrack).toHaveBeenCalledWith('form_submit', 'lead');
+  });
+
+  it('does not record form_submit when the lead send fails', async () => {
+    await submitLead(basePayload(), { fetch: async () => failResponse(503), queue: { store: memStore() } });
+    expect(win.skTrack).not.toHaveBeenCalled();
+  });
+
+  it('records form_submit when a queued lead later succeeds', async () => {
+    const store = memStore();
+    await submitLead(basePayload(), { fetch: async () => { throw new TypeError('offline'); }, queue: { store } });
+    expect(win.skTrack).not.toHaveBeenCalled();
+    await flushPendingLeads({ fetch: async () => okResponse(), queue: { store } });
+    expect(win.skTrack).toHaveBeenCalledTimes(1);
+    expect(win.skTrack).toHaveBeenCalledWith('form_submit', 'lead');
+  });
+});
+
+describe('SosyalKontrol layout', () => {
+  it('loads the tracker with automatic form counting off', async () => {
+    const { readFileSync } = await import('node:fs');
+    const src = readFileSync(new URL('../src/layouts/BaseLayout.astro', import.meta.url), 'utf8');
+    expect(src).toContain('data-site="sk_332adb2d3a4fffe7"');
+    expect(src).toContain('data-forms="false"');
+    expect(src).not.toContain('data-forms="true"');
+  });
+});
+
 describe('forms.ts (linkedom DOM)', () => {
   const FORM_HTML =
     '<form id="lead-form" data-lead>' +
@@ -529,7 +570,7 @@ describe('whatsapp data and sheet', () => {
     expect(pageCode('yl', 'guney-afrika')).toBe('[YL-GUNEY-AFRIKA]');
     expect(pageCode('uni')).toBe('[UN]');
     expect(pageCode(undefined, 'Almanya')).toBe('[ALMANYA]');
-    expect(pageCode()).toBe('[GENEL]');
+    expect(pageCode()).toBe('');
   });
 
   it('links carry the page code in the encoded message; every line uses the central number (user answer 2026-11-04)', () => {
