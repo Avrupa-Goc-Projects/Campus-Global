@@ -47,6 +47,11 @@ export function loadConfig(env = process.env) {
       maxAttempts: int(env.OUTBOX_MAX_ATTEMPTS, 12),
       intervalSec: int(env.OUTBOX_INTERVAL_SEC, 30),
     },
+    meta: {
+      pixelId: str(env.META_PIXEL_ID, '1115142594363113'),
+      capiToken: str(env.META_CAPI_TOKEN),
+      testEventCode: str(env.META_TEST_EVENT_CODE),
+    },
     mail: {
       transport: mailTransport, // smtp | file | none
       host: smtpHost,

@@ -1,6 +1,7 @@
 // Lead payload (plan 11.1). The /api/lead Worker (WP-14) maps it to the CRM shape.
 import { CALC_FORMS, KVKK_TEXT_VERSION, LEAD_SITE, type FormKind } from './config';
 import type { Attribution } from './attribution';
+import type { MetaFields } from './meta';
 
 export interface LeadPayload {
   lead_id: string;
@@ -22,6 +23,14 @@ export interface LeadPayload {
   hp: string;
   /** Cloudflare Turnstile token, only when the widget is rendered (PUBLIC_TURNSTILE_SITE_KEY set). */
   turnstile_token?: string;
+  /** Meta browser + CAPI dedup (spec 2026-12-24); `webEventId` equals `lead_id`. */
+  webEventId: string;
+  fbp?: string | null;
+  fbc?: string | null;
+  fbclid?: string | null;
+  marketingConsent: boolean;
+  eventSourceUrl?: string | null;
+  clientUserAgent?: string | null;
 }
 
 export interface PayloadInput {
@@ -37,6 +46,8 @@ export interface PayloadInput {
   hp?: string;
   /** Value of the widget's `cf-turnstile-response` input, when the form has one. */
   turnstileToken?: string | null;
+  /** Meta attachment; defaults from `leadId` when omitted. */
+  meta?: MetaFields & { marketingConsent?: boolean };
   now?: Date;
 }
 
@@ -83,5 +94,17 @@ export function buildPayload(input: PayloadInput): LeadPayload {
   if (CALC_FORMS.includes(input.form) && input.calc && Object.keys(input.calc).length > 0) {
     payload.calc = input.calc;
   }
+  const meta = input.meta;
+  const marketingConsent = meta?.marketingConsent === true || input.marketing === true;
+  payload.consent.marketing = marketingConsent;
+  payload.webEventId = meta?.webEventId ?? input.leadId;
+  payload.marketingConsent = marketingConsent;
+  if (meta?.fbp) payload.fbp = meta.fbp;
+  else if (meta && meta.fbp === null) payload.fbp = null;
+  if (meta?.fbc) payload.fbc = meta.fbc;
+  else if (meta && meta.fbc === null) payload.fbc = null;
+  if (meta?.fbclid) payload.fbclid = meta.fbclid;
+  if (meta?.eventSourceUrl) payload.eventSourceUrl = meta.eventSourceUrl;
+  if (meta?.clientUserAgent) payload.clientUserAgent = meta.clientUserAgent;
   return payload;
 }

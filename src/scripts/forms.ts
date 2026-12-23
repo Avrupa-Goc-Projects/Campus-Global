@@ -7,7 +7,8 @@
 import type { BootContext, PageConfig } from './boot';
 import { captureAttribution, readAttribution, type Attribution } from '@/lib/lead/attribution';
 import { submitLead, thankYouUrl, type SubmitResult } from '@/lib/lead/client';
-import { track } from '@/lib/lead/analytics';
+import { getConsent, track } from '@/lib/lead/analytics';
+import { collectMetaFields } from '@/lib/lead/meta';
 import { FORM_KINDS, type FormKind } from '@/lib/lead/config';
 import { countryValue, normalizeCountry, normalizeProgram, programValue } from '@/lib/lead/options';
 import { buildPayload, newLeadId, type LeadPayload } from '@/lib/lead/payload';
@@ -166,6 +167,9 @@ export function bindLeadForm(form: HTMLFormElement, deps: FormDeps): void {
     const program = normalizeProgram(field('program')?.value || shared('f-program')?.value || programValue(deps.page.program));
     const country = normalizeCountry(field('country')?.value || shared('f-country')?.value || countryValue(deps.page.country));
     const hiddenWho = field('who')?.value;
+    const marketing =
+      getConsent() === 'granted' || (field('marketing') as HTMLInputElement | null)?.checked === true;
+    const attribution = deps.attribution();
     return buildPayload({
       leadId,
       form: kind(),
@@ -185,8 +189,9 @@ export function bindLeadForm(form: HTMLFormElement, deps: FormDeps): void {
         preferred_day: field('preferred_day')?.value,
       },
       calc: parseCalc(field('calc')?.value),
-      marketing: (field('marketing') as HTMLInputElement | null)?.checked === true,
-      attribution: deps.attribution(),
+      marketing,
+      meta: collectMetaFields({ leadId, marketingConsent: marketing, attribution }),
+      attribution,
       hp: field('hp')?.value ?? '',
       turnstileToken: field('cf-turnstile-response')?.value,
     });

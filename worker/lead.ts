@@ -7,6 +7,11 @@
 // global @cloudflare/workers-types declarations.
 import { site } from '../src/data/site';
 import { nationalPhone } from '../src/lib/lead/validate';
+import {
+  createMemoryCapiReceiptStore,
+  sendCapiLeadEvent,
+  type CapiReceiptStore,
+} from './capi-lead';
 
 export interface RateLimiterBinding {
   limit(options: { key: string }): Promise<{ success: boolean }>;
@@ -32,6 +37,10 @@ export interface Env {
   TURNSTILE_SECRET?: string;
   /** Optional Workers Rate Limiting binding (wrangler `ratelimits`). */
   RATE_LIMITER?: RateLimiterBinding;
+  /** Meta CAPI (server env only; never commit the token). Default pixel: Campus Global. */
+  META_PIXEL_ID?: string;
+  META_CAPI_TOKEN?: string;
+  META_TEST_EVENT_CODE?: string;
 }
 
 /** Result of storing a lead locally (mode `db`). `duplicate` is true when the lead id was already stored. */
@@ -51,6 +60,8 @@ export interface Deps {
   store?: (lead: Lead) => Promise<StoreResult>;
   /** Client IP for the rate limit and Turnstile. Default: the `CF-Connecting-IP` header (Cloudflare). */
   clientIp?: (request: Request) => string | null;
+  /** Dedupes Meta CAPI Lead sends by `(pixel, event_name, event_id)`. */
+  capiReceipt?: CapiReceiptStore;
 }
 
 export const MAX_BODY_BYTES = 16 * 1024;
@@ -90,6 +101,12 @@ export interface Lead {
   consent: { kvkkVersion: string; acceptedAt: string; marketing: boolean };
   attribution: Record<string, unknown> | null;
   turnstileToken: string | null;
+  webEventId: string;
+  fbp: string | null;
+  fbc: string | null;
+  fbclid: string | null;
+  eventSourceUrl: string | null;
+  clientUserAgent: string | null;
 }
 
 export type RequestKind = 'json' | 'form';
@@ -214,6 +231,13 @@ interface Raw {
   marketing: unknown;
   attribution: unknown;
   turnstile: unknown;
+  webEventId: unknown;
+  fbp: unknown;
+  fbc: unknown;
+  fbclid: unknown;
+  marketingConsent: unknown;
+  eventSourceUrl: unknown;
+  clientUserAgent: unknown;
 }
 
 /** JSON body of plan 11.1. Top-level `name`/`phone`/... are accepted too, to be forgiving. */
@@ -242,9 +266,16 @@ function rawFromJson(body: Record<string, unknown>): Raw {
     calc: body.calc,
     kvkk: consent.kvkk_notice_accepted ?? body.kvkk,
     kvkkVersion: consent.kvkk_text_version,
-    marketing: consent.marketing ?? body.marketing,
+    marketing: consent.marketing ?? body.marketing ?? body.marketingConsent,
     attribution: body.attribution,
     turnstile: body.turnstile_token ?? body['cf-turnstile-response'],
+    webEventId: body.webEventId ?? body.lead_id,
+    fbp: body.fbp,
+    fbc: body.fbc,
+    fbclid: body.fbclid,
+    marketingConsent: body.marketingConsent ?? consent.marketing,
+    eventSourceUrl: body.eventSourceUrl,
+    clientUserAgent: body.clientUserAgent,
   };
 }
 
@@ -274,6 +305,13 @@ function rawFromForm(params: URLSearchParams): Raw {
     marketing: get('marketing'),
     attribution: undefined,
     turnstile: get('cf-turnstile-response'),
+    webEventId: get('lead_id'),
+    fbp: undefined,
+    fbc: undefined,
+    fbclid: undefined,
+    marketingConsent: get('marketing'),
+    eventSourceUrl: undefined,
+    clientUserAgent: undefined,
   };
 }
 
@@ -336,12 +374,59 @@ export function parseLead(
       consent: {
         kvkkVersion: clean(raw.kvkkVersion, 60) ?? (requestKind === 'form' ? 'form-post' : 'unknown'),
         acceptedAt: receivedAt,
-        marketing: truthyConsent(raw.marketing),
+        marketing: truthyConsent(raw.marketing) || truthyConsent(raw.marketingConsent),
       },
       attribution: asRecord(raw.attribution),
       turnstileToken: clean(raw.turnstile, 2048),
+      webEventId: (() => {
+        const s = typeof raw.webEventId === 'string' ? raw.webEventId.trim() : '';
+        return LEAD_ID_RE.test(s) ? s : leadId;
+      })(),
+      fbp: clean(raw.fbp, 200),
+      fbc: clean(raw.fbc, 200),
+      fbclid: clean(raw.fbclid, 200),
+      eventSourceUrl: clean(raw.eventSourceUrl, 500),
+      clientUserAgent: clean(raw.clientUserAgent, 500),
     },
   };
+}
+
+const DEFAULT_META_PIXEL = '1115142594363113';
+
+async function maybeSendCapi(
+  lead: Lead,
+  env: Env,
+  deps: ResolvedDeps,
+  request: Request,
+): Promise<void> {
+  if (lead.consent.marketing !== true) return;
+  const token = env.META_CAPI_TOKEN?.trim();
+  if (!token) return;
+  const pixelId = (env.META_PIXEL_ID?.trim() || DEFAULT_META_PIXEL).slice(0, 32);
+  const receipt = deps.capiReceipt ?? createMemoryCapiReceiptStore();
+  await sendCapiLeadEvent(
+    {
+      leadId: lead.leadId,
+      webEventId: lead.webEventId,
+      phone: lead.phone,
+      name: lead.name,
+      marketingConsent: true,
+      fbp: lead.fbp,
+      fbc: lead.fbc,
+      fbclid: lead.fbclid,
+      eventSourceUrl: lead.eventSourceUrl,
+      clientUserAgent: lead.clientUserAgent,
+      eventTimeIso: lead.clientCreatedAt ?? lead.receivedAt,
+      clientIp: deps.clientIp(request),
+    },
+    {
+      pixelId,
+      token,
+      testEventCode: env.META_TEST_EVENT_CODE?.trim() || undefined,
+      fetch: deps.fetch,
+      receipt,
+    },
+  );
 }
 
 // ---------------------------------------------------------------- sinks
@@ -507,6 +592,14 @@ export function toCrmBody(lead: Lead, env: Pick<Env, 'CRM_FORM_SITE' | 'CRM_SOUR
     // Shown as "Öğrenci mesajı" after CRM maps `notes`.
     notes,
     externalId: lead.leadId,
+    lead_id: lead.webEventId,
+    webEventId: lead.webEventId,
+    ...(lead.fbp ? { fbp: lead.fbp } : {}),
+    ...(lead.fbc ? { fbc: lead.fbc } : {}),
+    ...(lead.fbclid ? { fbclid: lead.fbclid } : {}),
+    marketingConsent: lead.consent.marketing === true,
+    ...(lead.eventSourceUrl ? { eventSourceUrl: lead.eventSourceUrl } : {}),
+    ...(lead.clientUserAgent ? { clientUserAgent: lead.clientUserAgent } : {}),
   };
 }
 
@@ -645,8 +738,8 @@ function logSink(lead: Lead): void {
 export type LeadMode = 'sink' | 'make' | 'crm' | 'both' | 'db';
 export const LEAD_MODES: readonly LeadMode[] = ['sink', 'make', 'crm', 'both', 'db'];
 
-/** Deps after defaults; `store` stays optional (only the self-hosted server has one). */
-type ResolvedDeps = Required<Omit<Deps, 'store'>> & Pick<Deps, 'store'>;
+/** Deps after defaults; `store` and `capiReceipt` stay optional. */
+type ResolvedDeps = Required<Omit<Deps, 'store' | 'capiReceipt'>> & Pick<Deps, 'store' | 'capiReceipt'>;
 
 /**
  * Resolves the delivery mode. Outside production an unset or unknown value is `sink`. In
@@ -786,6 +879,7 @@ export async function handleLead(request: Request, env: Env, partial: Deps = {})
     now: partial.now ?? (() => new Date()),
     uuid: partial.uuid ?? (() => crypto.randomUUID()),
     store: partial.store,
+    capiReceipt: partial.capiReceipt,
     clientIp: partial.clientIp ?? ((req) => req.headers.get('cf-connecting-ip')),
   };
 
@@ -864,6 +958,7 @@ export async function handleLead(request: Request, env: Env, partial: Deps = {})
   if (!result.ok) {
     return fail(requestKind, result.status, result.error, 'Formunuzu şu anda iletemedik, lütfen tekrar deneyin veya bizi arayın.', {}, { 'Retry-After': '60' });
   }
+  await maybeSendCapi(lead, env, deps, request);
   return requestKind === 'form'
     ? thankYou(request, lead.form)
     : json(200, { ok: true, leadId: result.leadId, duplicate: result.duplicate });

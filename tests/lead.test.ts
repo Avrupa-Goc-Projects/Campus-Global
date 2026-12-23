@@ -101,6 +101,8 @@ describe('payload (plan 11.1)', () => {
       page: { path: '/', title: 'Ana sayfa' },
       fields: { name: 'Ayşe Yılmaz', phone: '+905321234567', program: 'dil', who: 'student' },
       consent: { kvkk_notice_accepted: true, marketing: false },
+      webEventId: 'lead-1',
+      marketingConsent: false,
       attribution: { first: {}, last: {}, influencer_ref: null },
       hp: '',
     });
@@ -570,7 +572,7 @@ describe('whatsapp data and sheet', () => {
     expect(pageCode('yl', 'guney-afrika')).toBe('[YL-GUNEY-AFRIKA]');
     expect(pageCode('uni')).toBe('[UN]');
     expect(pageCode(undefined, 'Almanya')).toBe('[ALMANYA]');
-    expect(pageCode()).toBe('');
+    expect(pageCode()).toBe('[GENEL]');
   });
 
   it('links carry the page code in the encoded message; every line uses the central number (user answer 2026-11-04)', () => {

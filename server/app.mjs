@@ -6,6 +6,7 @@ import { KVKK_TEXT_VERSION } from '../src/lib/lead/config.ts';
 import { handleLead } from '../worker/lead.ts';
 import { createLoginThrottle } from './auth.mjs';
 import { forwardTargets } from './config.mjs';
+import { createSqliteCapiReceiptStore } from './capi-receipt.mjs';
 import { insertLead } from './db.mjs';
 import { createRateLimiter } from './net.mjs';
 import { handlePanel, healthFacts, PANEL_PREFIX } from './panel.mjs';
@@ -37,7 +38,11 @@ export function createApp(ctx) {
     MAKE_HOOK_URL: config.forward.makeHookUrl || undefined,
     TURNSTILE_SECRET: config.lead.turnstileSecret || undefined,
     RATE_LIMITER: rateLimiter,
+    META_PIXEL_ID: config.meta.pixelId || undefined,
+    META_CAPI_TOKEN: config.meta.capiToken || undefined,
+    META_TEST_EVENT_CODE: config.meta.testEventCode || undefined,
   };
+  const capiReceipt = createSqliteCapiReceiptStore(db);
 
   const store = async (lead) => {
     const result = insertLead(db, lead, { targets, siteKvkkVersion: KVKK_TEXT_VERSION, now: ctx.now?.() ?? new Date() });
@@ -54,6 +59,7 @@ export function createApp(ctx) {
         ...(ctx.fetch ? { fetch: ctx.fetch } : {}),
         ...(ctx.now ? { now: ctx.now } : {}),
         store,
+        capiReceipt,
         clientIp: () => info.ip ?? null,
       });
     }

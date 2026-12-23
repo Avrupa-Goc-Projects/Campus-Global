@@ -22,6 +22,8 @@ import { captureAttribution, readAttribution } from '@/lib/lead/attribution';
 import { flushParkedEvent, track } from '@/lib/lead/analytics';
 import { submitLead, type SubmitResult } from '@/lib/lead/client';
 import { countryValue, programValue } from '@/lib/lead/options';
+import { getConsent } from '@/lib/lead/analytics';
+import { collectMetaFields } from '@/lib/lead/meta';
 import { buildPayload, newLeadId, type LeadPayload } from '@/lib/lead/payload';
 import { local, readJson, writeJson, type SafeStore } from '@/lib/lead/storage';
 import { nameOk, phoneOk, toE164 } from '@/lib/lead/validate';
@@ -410,13 +412,17 @@ export function bindRobot(root: HTMLElement, deps: RobotDeps, reduced = false): 
       return readAttribution();
     })();
     const pageKey = pagePath().replace(/^\/|\/$/g, '');
+    const leadId = newLeadId();
+    const marketing = getConsent() === 'granted';
     return buildPayload({
-      leadId: newLeadId(),
+      leadId,
       form: 'yks-robot',
       placement: `${pageKey}#${opts.section}`,
       page: { path: pagePath(), template: hidden('template') || undefined, title: root.ownerDocument.title },
       fields: { name: opts.name, phone: opts.phone, program: programValue('uni'), country: countryValue('almanya'), who: s.who },
       calc: robotCalcPayload(s, match(), { requestType: opts.requestType, interestedUniversity: opts.ask, profile: gate.profile }),
+      marketing,
+      meta: collectMetaFields({ leadId, marketingConsent: marketing, attribution }),
       attribution,
       hp: hidden('hp'),
       turnstileToken: hidden('cf-turnstile-response'),

@@ -5,6 +5,7 @@ import { LEAD_ENDPOINT, THANK_YOU_PATH } from './config';
 import { enqueue, flushQueue, readQueue, type QueueOptions } from './queue';
 import type { LeadPayload } from './payload';
 import { parkEvent } from './analytics';
+import { trackMetaLead } from './meta';
 
 export type SendOutcome = 'sent' | 'rejected' | 'retry';
 
@@ -45,6 +46,7 @@ export async function sendLead(payload: LeadPayload, fetchImpl: FetchLike = fetc
       } catch {
         /* tracker must never block a delivered lead */
       }
+      trackMetaLead(payload);
       return { outcome: 'sent', status: res.status, duplicate };
     }
     const transient = res.status >= 500 || res.status === 408 || res.status === 429;

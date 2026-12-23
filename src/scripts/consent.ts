@@ -5,6 +5,7 @@
 // Also counts phone and WhatsApp link clicks (delegated), after consent.
 import type { BootContext } from './boot';
 import { flushParkedEvent, getConsent, setConsent, track } from '@/lib/lead/analytics';
+import { META_PIXEL_ID } from '@/lib/lead/meta';
 
 type TagWindow = Window & { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void } & Record<string, unknown>;
 
@@ -72,9 +73,44 @@ export function loadClarity(): boolean {
   return true;
 }
 
+let pixelLoaded = false;
+let pageViewTracked = false;
+
+type FbqFn = ((...args: unknown[]) => void) & { queue?: unknown[]; loaded?: boolean; version?: string };
+
+/** Injects Meta Pixel after analytics consent; PageView fires once per page load. */
+export function loadMetaPixel(): boolean {
+  if (getConsent() !== 'granted') return false;
+  const w = window as Window & { fbq?: FbqFn; _fbq?: FbqFn };
+  if (!w.fbq) {
+    const n: FbqFn = function fbq(..._args: unknown[]) {
+      // eslint-disable-next-line prefer-rest-params
+      (n.queue = n.queue ?? []).push(arguments);
+    };
+    n.loaded = true;
+    n.version = '2.0';
+    w.fbq = n;
+    if (!w._fbq) w._fbq = n;
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://connect.facebook.net/en_US/fbevents.js';
+    document.head.appendChild(script);
+    pixelLoaded = true;
+  } else {
+    pixelLoaded = true;
+  }
+  if (!pageViewTracked && typeof w.fbq === 'function') {
+    w.fbq('init', META_PIXEL_ID);
+    w.fbq('track', 'PageView');
+    pageViewTracked = true;
+  }
+  return pixelLoaded;
+}
+
 function loadAll(): void {
   loadTag();
   loadClarity();
+  loadMetaPixel();
 }
 
 function disableTag(): void {
@@ -102,9 +138,8 @@ export default function init(els: HTMLElement[], _ctx: BootContext): void {
   if (state === 'granted') {
     loadAll();
     flushParkedEvent();
-  } else if (state === null && banner && (gaId() || clarityId())) {
-    // Only ask when a tag is configured: without PUBLIC_GA_ID or PUBLIC_CLARITY_ID nothing can load, so nothing needs
-    // consent and the phone first screen stays as in mock C (no banner over the hero and #mbar).
+  } else if (state === null && banner) {
+    // Meta Pixel loads only after grant; GA4/Clarity load when their PUBLIC_* ids are set at build time.
     banner.hidden = false;
   }
 

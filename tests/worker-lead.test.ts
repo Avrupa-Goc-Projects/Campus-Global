@@ -273,6 +273,42 @@ describe('CRM mode', () => {
     expect(typeof body.notes).toBe('string');
   });
 
+  it('forwards Meta attribution fields on the CRM webhook body', async () => {
+    const fetchMock = mk(async () => reply(200, { ok: true, leadId: 'crm-meta' }));
+    const bodyIn = {
+      ...validJson(),
+      lead_id: 'meta-lead-42',
+      webEventId: 'meta-lead-42',
+      consent: { ...validJson().consent, marketing: true },
+      marketingConsent: true,
+      fbp: 'fb.1.111.aaa',
+      fbc: 'fb.1.222.bbb',
+      fbclid: 'bbb',
+      eventSourceUrl: 'https://campusglobal.com.tr/dil-okullari/',
+      clientUserAgent: 'Mozilla/5.0 (Test)',
+      attribution: {
+        first: { gclid: 'google-click-only' },
+        last: { gclid: 'google-click-only', utm_source: 'google' },
+        influencer_ref: null,
+      },
+    };
+    await handleLead(jsonReq(bodyIn), crmEnv(), deps(fetchMock as unknown as typeof fetch));
+    const body = JSON.parse((fetchMock.mock.calls[0][1] as RequestInit).body as string);
+    expect(body).toMatchObject({
+      lead_id: 'meta-lead-42',
+      webEventId: 'meta-lead-42',
+      fbp: 'fb.1.111.aaa',
+      fbc: 'fb.1.222.bbb',
+      fbclid: 'bbb',
+      marketingConsent: true,
+      eventSourceUrl: 'https://campusglobal.com.tr/dil-okullari/',
+      clientUserAgent: 'Mozilla/5.0 (Test)',
+      externalId: 'meta-lead-42',
+    });
+    expect(body.fbc).not.toBe('google-click-only');
+    expect(body.fbc).not.toContain('gclid');
+  });
+
   it('answers 502 after three failed attempts so the client queues the lead', async () => {
     const fetchMock = mk(async () => reply(503));
     const res = await handleLead(jsonReq(validJson()), crmEnv(), deps(fetchMock as unknown as typeof fetch));

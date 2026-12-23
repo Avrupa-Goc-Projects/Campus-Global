@@ -7,6 +7,7 @@
 # scripts/video-wall.ts (cg-chat-sound). The site's own code sets no HTTP cookie. Google's _ga cookies
 # appear only when PUBLIC_GA_ID is set at build time AND the visitor accepts (scripts/consent.ts).
 # Microsoft Clarity cookies (_clck, _clsk, CLID, MUID...) follow the same rule with PUBLIC_CLARITY_ID.
+# Meta Pixel (_fbp, _fbc) loads only after consent (scripts/consent.ts); Pixel id 1115142594363113.
 # Cookie names from learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-cookies (2026-10-16).
 # Videos are self-hosted mp4 files, fonts are self-hosted, there is no map or other third-party embed.
 # If any of this changes, update the table in the same commit.
@@ -54,12 +55,13 @@ Kullanım amacına göre:
 | --- | --- | --- | --- |
 | Zorunlu | Sitenin ve formların çalışması, gönderdiğiniz formun kaybolmaması, sizin istediğiniz bir özelliğin çalışması, çerez tercihinizin hatırlanması | Hizmetin sunulması için kesinlikle gerekli olma; hukuki yükümlülük (m. 5/2-ç) ve/veya veri sorumlusunun meşru menfaati (m. 5/2-f) | Hayır |
 | Analitik / ölçüm | Ziyaretçi sayısı, sayfa kullanımı ve form gönderimi gibi istatistiklerin ölçülmesi | Açık rıza (m. 5/1) | Evet |
+| Pazarlama / ölçüm | Meta Pixel ile reklam kampanyası performansının ölçülmesi ve iyileştirilmesi (form dönüşümleri dahil) | Açık rıza (m. 5/1) | Evet |
 
-Site’de reklam veya pazarlama çerezi kullanılmamaktadır.
+Ölçüme onay verdiğinizde Meta Pixel de yüklenir; onay vermezseniz Pixel çalışmaz ve sunucu tarafında Meta’ya dönüşüm gönderilmez.
 
 ## Site’de kullanılan çerezler
 
-Site’nin kendi kodu tarayıcınıza HTTP çerezi yerleştirmez; kendi kayıtlarını tarayıcınızın yerel depolama ve oturum depolaması alanlarında tutar. Tablodaki HTTP çerezleri (Google Analytics ve Microsoft Clarity çerezleri), yalnızca ölçüme onay vermeniz halinde bu sağlayıcılar tarafından yerleştirilir.
+Site’nin kendi kodu tarayıcınıza HTTP çerezi yerleştirmez; kendi kayıtlarını tarayıcınızın yerel depolama ve oturum depolaması alanlarında tutar. Tablodaki HTTP çerezleri (Google Analytics, Microsoft Clarity ve Meta Pixel çerezleri), yalnızca ölçüme onay vermeniz halinde bu sağlayıcılar tarafından yerleştirilir.
 
 | Ad | Sağlayıcı | Kategori | Amaç | Süre | Taraf |
 | --- | --- | --- | --- | --- | --- |
@@ -72,6 +74,7 @@ Site’nin kendi kodu tarayıcınıza HTTP çerezi yerleştirmez; kendi kayıtla
 | `cg-pending-event` (oturum depolaması) | Campus Global | Analitik / ölçüm | Form gönderiminden sonra açılan teşekkür sayfasında “form gönderildi” ölçümünün yapılabilmesi; ölçüme onay vermediyseniz hiçbir yere gönderilmez ve oturum sonunda silinir | Oturum | Birinci |
 | `_ga`, `_ga_<kimlik>` (çerez) | Google LLC (Google Analytics) | Analitik / ölçüm | Ziyaretlerin ve sayfa kullanımının istatistiksel olarak ölçülmesi; yalnızca ölçüme onay verirseniz yüklenir | 2 yıl | Üçüncü (Google aracı) |
 | `_clck`, `_clsk`, `CLID`, `MUID`, `MR`, `SM`, `ANONCHK` (çerez) | Microsoft Corporation (Microsoft Clarity) | Analitik / ölçüm | Sayfaların nasıl kullanıldığının (tıklama, kaydırma, sayfa geçişi) ölçülmesi ve iyileştirilmesi; yalnızca ölçüme onay verirseniz yüklenir | Microsoft’un belirlediği süre | Birinci ve üçüncü (Microsoft aracı) |
+| `_fbp`, `_fbc` (çerez) | Meta Platforms, Inc. (Meta Pixel) | Pazarlama / ölçüm | Reklam kampanyası performansının ölçülmesi ve iyileştirilmesi; form gönderimi gibi dönüşümlerin raporlanması; yalnızca ölçüme onay verirseniz yüklenir | Meta’nın belirlediği süre | Üçüncü (Meta aracı) |
 
 Bu kayıtlar dışında Site’deki videolar ve yazı tipleri Site’nin kendi sunucusundan yüklenir; Site’de harita, video platformu veya sosyal medya eklentisi gibi üçüncü taraf çerez yerleştirebilecek gömülü içerik bulunmamaktadır.
 
@@ -89,7 +92,7 @@ Tercihinizi istediğiniz zaman aşağıdaki “Çerez tercihini değiştir” d�
 
 ## Yurt dışına aktarım
 
-Ölçüme onay vermeniz halinde Google Analytics ve Microsoft Clarity aracılığıyla elde edilen veriler, sağlayıcıların yurt dışında bulunması nedeniyle Kanun’un 9. maddesine ve ilgili Yönetmelik hükümlerine uygun olarak yurt dışına aktarılabilir. Onay vermediğiniz sürece bu aktarım gerçekleşmez.
+Ölçüme onay vermeniz halinde Google Analytics, Microsoft Clarity ve Meta Pixel aracılığıyla elde edilen veriler, sağlayıcıların yurt dışında bulunması nedeniyle Kanun’un 9. maddesine ve ilgili Yönetmelik hükümlerine uygun olarak yurt dışına aktarılabilir. Onay vermediğiniz sürece bu aktarım gerçekleşmez.
 
 ## Haklarınız ve iletişim
 
