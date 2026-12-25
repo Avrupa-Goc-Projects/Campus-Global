@@ -76,19 +76,35 @@ export function loadClarity(): boolean {
 let pixelLoaded = false;
 let pageViewTracked = false;
 
-type FbqFn = ((...args: unknown[]) => void) & { queue?: unknown[]; loaded?: boolean; version?: string };
+type FbqFn = ((...args: unknown[]) => void) & {
+  queue?: unknown[];
+  loaded?: boolean;
+  version?: string;
+  callMethod?: (...args: unknown[]) => void;
+  push?: FbqFn;
+};
 
 /** Injects Meta Pixel after analytics consent; PageView fires once per page load. */
+function localMetaHost(): boolean {
+  const host = typeof location !== 'undefined' ? location.hostname : '';
+  return host === 'localhost' || host === '127.0.0.1' || host === '::1';
+}
+
 export function loadMetaPixel(): boolean {
-  if (getConsent() !== 'granted') return false;
+  if (localMetaHost() || getConsent() !== 'granted') return false;
   const w = window as Window & { fbq?: FbqFn; _fbq?: FbqFn };
   if (!w.fbq) {
-    const n: FbqFn = function fbq(..._args: unknown[]) {
+    const n: FbqFn = function fbq() {
+      // fbevents.js replaces the stub with callMethod; later Lead calls must go there, not stay queued.
       // eslint-disable-next-line prefer-rest-params
-      (n.queue = n.queue ?? []).push(arguments);
+      if (n.callMethod) n.callMethod.apply(n, arguments);
+      // eslint-disable-next-line prefer-rest-params
+      else (n.queue = n.queue ?? []).push(arguments);
     };
+    n.push = n;
     n.loaded = true;
     n.version = '2.0';
+    n.queue = [];
     w.fbq = n;
     if (!w._fbq) w._fbq = n;
     const script = document.createElement('script');
@@ -113,6 +129,15 @@ function loadAll(): void {
   loadMetaPixel();
 }
 
+function tellCounter(ok: boolean): void {
+  const w = window as Window & {
+    __skConsent?: { analytics: boolean; marketing: boolean };
+    skConsent?: (choice: { analytics: boolean; marketing: boolean }) => void;
+  };
+  w.__skConsent = { analytics: ok, marketing: ok };
+  if (typeof w.skConsent === 'function') w.skConsent(w.__skConsent);
+}
+
 function disableTag(): void {
   const w = window as unknown as TagWindow & { clarity?: ClarityFn };
   const id = gaId();
@@ -132,12 +157,16 @@ export default function init(els: HTMLElement[], _ctx: BootContext): void {
     } else {
       disableTag();
     }
+    tellCounter(analytics);
   };
 
   const state = getConsent();
   if (state === 'granted') {
     loadAll();
     flushParkedEvent();
+    tellCounter(true);
+  } else if (state === 'denied') {
+    tellCounter(false);
   } else if (state === null && banner) {
     // Meta Pixel loads only after grant; GA4/Clarity load when their PUBLIC_* ids are set at build time.
     banner.hidden = false;
@@ -161,7 +190,14 @@ export default function init(els: HTMLElement[], _ctx: BootContext): void {
     const link = target?.closest<HTMLAnchorElement>('a[href]');
     if (!link) return;
     const href = link.getAttribute('href') ?? '';
-    if (href.startsWith('tel:')) track('phone_click', { placement: link.closest('#mbar') ? 'mbar' : 'page' });
+    if (href.startsWith('tel:')) {
+      track('phone_click', { placement: link.closest('#mbar') ? 'mbar' : 'page' });
+      const label = (link.textContent || '').trim();
+      const w = window as Window & { fbq?: (...args: unknown[]) => void };
+      if (/^[+\d\s()-]+$/.test(label) && typeof w.fbq === 'function') {
+        w.fbq('track', 'Contact', { content_category: 'telefon' });
+      }
+    }
     else if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href) && !link.closest('#wa-sheet')) {
       track('whatsapp_click', { placement: 'page' });
     }

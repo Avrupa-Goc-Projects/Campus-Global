@@ -109,6 +109,26 @@ Başvurunuz, talebin niteliğine göre en kısa sürede ve en geç otuz gün iç
 
 Başvurunuzun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hallerinde; cevabı öğrendiğiniz tarihten itibaren otuz gün ve her halde başvuru tarihinden itibaren altmış gün içinde Kişisel Verileri Koruma Kurulu’na şikâyette bulunabilirsiniz (Kanun m. 14).
 
+## Çerezsiz ziyaret ölçümü
+
+Sitemizin kullanımını ölçmek için kendi ziyaret sayacımızı kullanıyoruz. Temel sayım çerez tercihinizden bağımsız çalışır ve siz analiz çerezlerini kabul etmedikçe cihazınıza çerez yerleştirmez. Ziyaret edilen sayfa, ziyaret zamanı ve süresi, siteye hangi kaynaktan veya kampanyadan gelindiği, cihaz ve tarayıcı türü, yaklaşık konum (ülke ve şehir), telefon, e-posta ve WhatsApp bağlantılarına tıklanması ve form gönderilip gönderilmediği ile çerez tercihiniz kaydedilir. Forma yazdığınız bilgiler bu sayaca aktarılmaz.
+
+IP adresiniz yalnızca yaklaşık konumu bulmak ve her gün değişen bir ziyaretçi kodu üretmek için anlık olarak işlenir, sayaç kayıtlarında saklanmaz. Veriler size özel reklam göstermek için kullanılmaz ve sizi farklı sitelerde takip etmek için birleştirilmez.
+
+Bu işleme, KVKK madde 5/2-f uyarınca sitemizi yönetmeye ve geliştirmeye yönelik meşru menfaatimize dayanır.
+
+## Onayınızla yapılan ayrıntılı ölçüm
+
+Analiz çerezlerini kabul ederseniz ölçüm sistemimiz cihazınıza `_sk_vid` adlı bir çerez yerleştirir. Çerez rastgele bir kod içerir, sizi sonraki ziyaretlerinizde tanımaya yarar ve en fazla 12 ay saklanır. Bu kodla, onay verdiğiniz sayfadan başlayarak ziyaretlerinizin zamanı, geldiğiniz kaynak, gezdiğiniz sayfalar, sayfada kalma süresi ve kaydırma oranı, formu doldurmaya başlayıp başlamadığınız ve form, WhatsApp, telefon, e-posta gibi işlemleriniz birbirine bağlanır.
+
+Pazarlama çerezlerini de kabul ederseniz reklam bağlantısındaki tıklama kodu (Meta, Google veya TikTok) bu kayda eklenir.
+
+Bu işleme açık rızanıza dayanır. Rızanızı çerez ayarlarından dilediğiniz an geri çekebilirsiniz; çerez silinir ve önceki kayıtlarınızın bu kodla bağı kaldırılır.
+
+## Saklama ve haklarınız
+
+Kayıtlar Almanya’da bulunan sunucuda en fazla 2 yıl saklanır. KVKK madde 11 kapsamındaki haklarınız için bize başvurabilirsiniz.
+
 ## Değişiklikler
 
 Bu metin, mevzuattaki veya uygulamalarımızdaki değişikliklere bağlı olarak güncellenebilir. Güncel metin Site’de yayımlandığı tarihten itibaren geçerlidir.

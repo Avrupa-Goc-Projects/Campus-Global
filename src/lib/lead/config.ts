@@ -25,7 +25,7 @@ export const QUEUE_MAX = 20;
 export const QUEUE_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 export const QUEUE_MAX_TRIES = 5;
 
-export const CONSENT_KEY = 'cg-consent';
+export const CONSENT_KEY = 'cg-consent-v2';
 export const PENDING_EVENT_KEY = 'cg-pending-event';
 export const ATTR_FIRST_KEY = 'cg-attr-first';
 export const ATTR_LAST_KEY = 'cg-attr-last';

@@ -165,8 +165,12 @@ describe('consent-gated Meta Pixel', () => {
     setConsent(true);
     expect(loadMetaPixel()).toBe(true);
     expect(appended.some((s) => String(s.src).includes('fbevents.js'))).toBe(true);
-    const w = window as Window & { fbq?: (...args: unknown[]) => void & { queue?: unknown[] } };
+    const w = window as Window & { fbq?: ((...args: unknown[]) => void) & { queue?: unknown[]; callMethod?: (...args: unknown[]) => void } };
     expect(typeof w.fbq).toBe('function');
+    const delivered: unknown[][] = [];
+    w.fbq!.callMethod = (...args: unknown[]) => { delivered.push(args); };
+    w.fbq!('track', 'Lead', { content_category: 'lead' }, { eventID: 'evt-1' });
+    expect(delivered).toEqual([['track', 'Lead', { content_category: 'lead' }, { eventID: 'evt-1' }]]);
     expect(loadMetaPixel()).toBe(true);
     expect(appended).toHaveLength(1);
     setConsent(false);

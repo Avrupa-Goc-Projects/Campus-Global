@@ -1,7 +1,7 @@
 ---
 # Cookie policy (row 6). Adapted on 2026-11-11 from Avrupa Göç's policy (avrupagoc.com/cerez-politikasi/).
 # The table lists what THIS site's code stores, read from the code, not AG's list:
-# src/lib/lead/config.ts (keys), analytics.ts (cg-consent, cg-pending-event), attribution.ts
+# src/lib/lead/config.ts (keys), analytics.ts (cg-consent-v2, cg-pending-event), attribution.ts
 # (cg-attr-first, cg-attr-last, cg_influencer_ref, sessionStorage while PERSIST_FIRST_TOUCH is false),
 # queue.ts (cg-lead-queue), scripts/yks-robot.ts (cg-yks-robot), scripts/social-proof.ts (cg-sp-off),
 # scripts/video-wall.ts (cg-chat-sound). The site's own code sets no HTTP cookie. Google's _ga cookies
@@ -65,7 +65,7 @@ Site’nin kendi kodu tarayıcınıza HTTP çerezi yerleştirmez; kendi kayıtla
 
 | Ad | Sağlayıcı | Kategori | Amaç | Süre | Taraf |
 | --- | --- | --- | --- | --- | --- |
-| `cg-consent` (yerel depolama) | Campus Global | Zorunlu | Ölçüm çerezlerine verdiğiniz onayın veya reddin ve tarihinin hatırlanması | Siz silene kadar | Birinci |
+| `cg-consent-v2` (yerel depolama) | Campus Global | Zorunlu | Ölçüm çerezlerine verdiğiniz onayın veya reddin ve tarihinin hatırlanması | Siz silene kadar | Birinci |
 | `cg-attr-first`, `cg-attr-last`, `cg_influencer_ref` (oturum depolaması) | Campus Global | Zorunlu | Site’ye hangi sayfa, yönlendiren adres, kampanya veya referans kodu üzerinden geldiğinizin kaydı; yalnızca bir form gönderirseniz başvurunuzla birlikte iletilir | Oturum | Birinci |
 | `cg-lead-queue` (yerel depolama) | Campus Global | Zorunlu | Gönderdiğiniz form bağlantı sorunu nedeniyle bize ulaşamazsa kaybolmaması ve sonraki sayfa açılışında yeniden gönderilmesi; iletildiğinde silinir | En fazla 7 gün | Birinci |
 | `cg-yks-robot` (yerel depolama) | Campus Global | Zorunlu | YKS ile Almanya Tercih Robotu’nda listeyi açtığınızda adınızın, telefon numaranızın ve öğrenci ya da veli seçiminizin saklanması; böylece liste açık kalır ve bir üniversiteyi danışmanınıza sorarken formu yeniden doldurmanız gerekmez | 30 gün | Birinci |
@@ -75,6 +75,7 @@ Site’nin kendi kodu tarayıcınıza HTTP çerezi yerleştirmez; kendi kayıtla
 | `_ga`, `_ga_<kimlik>` (çerez) | Google LLC (Google Analytics) | Analitik / ölçüm | Ziyaretlerin ve sayfa kullanımının istatistiksel olarak ölçülmesi; yalnızca ölçüme onay verirseniz yüklenir | 2 yıl | Üçüncü (Google aracı) |
 | `_clck`, `_clsk`, `CLID`, `MUID`, `MR`, `SM`, `ANONCHK` (çerez) | Microsoft Corporation (Microsoft Clarity) | Analitik / ölçüm | Sayfaların nasıl kullanıldığının (tıklama, kaydırma, sayfa geçişi) ölçülmesi ve iyileştirilmesi; yalnızca ölçüme onay verirseniz yüklenir | Microsoft’un belirlediği süre | Birinci ve üçüncü (Microsoft aracı) |
 | `_fbp`, `_fbc` (çerez) | Meta Platforms, Inc. (Meta Pixel) | Pazarlama / ölçüm | Reklam kampanyası performansının ölçülmesi ve iyileştirilmesi; form gönderimi gibi dönüşümlerin raporlanması; yalnızca ölçüme onay verirseniz yüklenir | Meta’nın belirlediği süre | Üçüncü (Meta aracı) |
+| `_sk_vid` (çerez) | Campus Global | Analiz | Geri gelen ziyaretçiyi tanıma; yalnızca analiz çerezlerini kabul ederseniz yerleşir | 12 ay | Birinci |
 
 Bu kayıtlar dışında Site’deki videolar ve yazı tipleri Site’nin kendi sunucusundan yüklenir; Site’de harita, video platformu veya sosyal medya eklentisi gibi üçüncü taraf çerez yerleştirebilecek gömülü içerik bulunmamaktadır.
 
@@ -97,6 +98,26 @@ Tercihinizi istediğiniz zaman aşağıdaki “Çerez tercihini değiştir” d�
 ## Haklarınız ve iletişim
 
 Çerezler aracılığıyla işlenen kişisel verilerinize ilişkin Kanun’un 11. maddesinden doğan haklarınız ve başvuru yöntemleri [KVKK aydınlatma metninde](/kvkk/) açıklanmıştır.
+
+## Çerezsiz ziyaret ölçümü
+
+Sitemizin kullanımını ölçmek için kendi ziyaret sayacımızı kullanıyoruz. Temel sayım çerez tercihinizden bağımsız çalışır ve siz analiz çerezlerini kabul etmedikçe cihazınıza çerez yerleştirmez. Ziyaret edilen sayfa, ziyaret zamanı ve süresi, siteye hangi kaynaktan veya kampanyadan gelindiği, cihaz ve tarayıcı türü, yaklaşık konum (ülke ve şehir), telefon, e-posta ve WhatsApp bağlantılarına tıklanması ve form gönderilip gönderilmediği ile çerez tercihiniz kaydedilir. Forma yazdığınız bilgiler bu sayaca aktarılmaz.
+
+IP adresiniz yalnızca yaklaşık konumu bulmak ve her gün değişen bir ziyaretçi kodu üretmek için anlık olarak işlenir, sayaç kayıtlarında saklanmaz. Veriler size özel reklam göstermek için kullanılmaz ve sizi farklı sitelerde takip etmek için birleştirilmez.
+
+Bu işleme, KVKK madde 5/2-f uyarınca sitemizi yönetmeye ve geliştirmeye yönelik meşru menfaatimize dayanır.
+
+## Onayınızla yapılan ayrıntılı ölçüm
+
+Analiz çerezlerini kabul ederseniz ölçüm sistemimiz cihazınıza `_sk_vid` adlı bir çerez yerleştirir. Çerez rastgele bir kod içerir, sizi sonraki ziyaretlerinizde tanımaya yarar ve en fazla 12 ay saklanır. Bu kodla, onay verdiğiniz sayfadan başlayarak ziyaretlerinizin zamanı, geldiğiniz kaynak, gezdiğiniz sayfalar, sayfada kalma süresi ve kaydırma oranı, formu doldurmaya başlayıp başlamadığınız ve form, WhatsApp, telefon, e-posta gibi işlemleriniz birbirine bağlanır.
+
+Pazarlama çerezlerini de kabul ederseniz reklam bağlantısındaki tıklama kodu (Meta, Google veya TikTok) bu kayda eklenir.
+
+Bu işleme açık rızanıza dayanır. Rızanızı çerez ayarlarından dilediğiniz an geri çekebilirsiniz; çerez silinir ve önceki kayıtlarınızın bu kodla bağı kaldırılır.
+
+## Saklama ve haklarınız
+
+Kayıtlar Almanya’da bulunan sunucuda en fazla 2 yıl saklanır. KVKK madde 11 kapsamındaki haklarınız için bize başvurabilirsiniz.
 
 ## Değişiklikler
 

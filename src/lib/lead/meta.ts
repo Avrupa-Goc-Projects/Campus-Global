@@ -98,6 +98,8 @@ type FbqFn = (...args: unknown[]) => void;
 /** Browser Lead after the server accepted the form (`eventID` = `lead_id`). */
 export function trackMetaLead(payload: LeadPayload): void {
   if (typeof window === 'undefined') return;
+  const host = typeof location !== 'undefined' ? location.hostname : '';
+  if (host === 'localhost' || host === '127.0.0.1' || host === '::1') return;
   if (payload.marketingConsent !== true && payload.consent.marketing !== true) return;
   const w = window as Window & { fbq?: FbqFn };
   if (typeof w.fbq !== 'function') return;
